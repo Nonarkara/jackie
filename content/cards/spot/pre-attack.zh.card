@@ -1,0 +1,39 @@
+%%front
+title: 攻击之前会发生什么
+say: "我不想惹麻烦，我先走了。"
+do:
+- 看他正在做什么，而不是看他是谁。
+- 记住顺序：羞辱，然后威胁，然后逼近，然后动手。
+- 趁它还只是交谈，就离开。
+run: 窗口在第一拳之前，不在之后。
+%%back
+## 结论
+
+攻击通常是一段过程的终点，而不是起点。在 1949 年以来针对公众人物的 83 起袭击和未遂袭击中，袭击都是一段可辨识的思考与行动过程的终点 [@fein-vossekuil-1999-assassination]。在 2016 至 2020 年间发生在公共场所的 173 起针对性大规模袭击中，袭击者在升级的过程中，向周围各个系统都表现出令人担忧的行为 [@ntac-2023-mass-attacks]。
+
+## 它发生的顺序
+
+在 159 起杀人与伤害案件中，争端按可辨认的顺序推进：攻击对方身份、试图压服对方、威胁，然后才是肢体暴力 [@felson-steadman-1983-situational]。实际意义在于：存在一个窗口，而它不是最后一秒。
+
+## 你读不出来的东西
+
+你无法从一个人的外表读出危险。
+
+- FBI 对 63 名主动枪手的研究，没有发现任何可以指认他们的人口学特征 [@silver-2018-pre-attack]。
+- 人们识别谎言的准确率约为 54%，几乎等同于猜；限制在于线索本身太弱，而不在于读的人 [@bond-depaulo-2006-deception]。
+- 对一张脸的印象在 100 毫秒内形成，给更多时间也几乎不变。那衡量的是速度，不是准确度 [@willis-todorov-2006-first-impressions]。
+
+恐惧值得你采取行动，把它当作"去找证据、然后离开"的提示。但恐惧本身不是证据 [@kahneman-klein-2009-intuitive-expertise]。
+
+## 关于那句话
+
+"我不想惹麻烦，我先走了。"是一种做法，不是研究结论。研究支持的是在顺序走完之前离开。这句话的作用，是让你更容易把"离开"说出口，也让旁观的人看清楚：是你在退。
+
+%%sources
+- fein-vossekuil-1999-assassination
+- ntac-2023-mass-attacks
+- felson-steadman-1983-situational
+- silver-2018-pre-attack
+- bond-depaulo-2006-deception
+- willis-todorov-2006-first-impressions
+- kahneman-klein-2009-intuitive-expertise

@@ -1,0 +1,7 @@
+dist/
+shots/
+node_modules/
+assets/fonts-src/
+.chrome-*/
+.DS_Store
+image-request.json

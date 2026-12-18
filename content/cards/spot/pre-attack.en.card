@@ -1,0 +1,39 @@
+%%front
+title: What precedes an attack
+say: "I'm not looking for trouble. I'm going."
+do:
+- Watch what is being done, not who is doing it.
+- Learn the order: insult, then threat, then a step closer, then hands.
+- Leave while it is still a conversation.
+run: The window is before the first blow, not after it.
+%%back
+## The finding
+
+An attack is usually the end of a process, not the start of one. In all 83 attacks and near-lethal approaches on public figures since 1949, the attack was the end of a discernible process of thinking and action [@fein-vossekuil-1999-assassination]. Across 173 targeted mass attacks in public spaces between 2016 and 2020, the attackers showed concerning behaviour across the systems around them as they escalated [@ntac-2023-mass-attacks].
+
+## The order it happens in
+
+In 159 homicide and assault incidents, disputes moved through a recognisable sequence: an attack on identity, an attempt to influence, a threat, and only then physical violence [@felson-steadman-1983-situational]. The practical consequence is that there is a window, and it is not the last second.
+
+## What you cannot read
+
+You cannot read danger off a person.
+
+- The FBI's study of 63 active shooters found no demographic profile that identifies one [@silver-2018-pre-attack].
+- People detect lies at about 54%, barely above chance, and the limit is the weakness of the cues themselves, not the reader [@bond-depaulo-2006-deception].
+- An impression of a face forms in 100 milliseconds and barely changes with more time. That measures speed, not accuracy [@willis-todorov-2006-first-impressions].
+
+A feeling of fear is worth acting on, as a prompt to look for evidence and to leave. It is not itself evidence [@kahneman-klein-2009-intuitive-expertise].
+
+## About the line
+
+"I'm not looking for trouble. I'm going." is a practice, not a finding. What the research supports is leaving before the sequence completes. The words exist to make leaving easier to say out loud, and to make it plain to anyone watching that you are the one leaving.
+
+%%sources
+- fein-vossekuil-1999-assassination
+- ntac-2023-mass-attacks
+- felson-steadman-1983-situational
+- silver-2018-pre-attack
+- bond-depaulo-2006-deception
+- willis-todorov-2006-first-impressions
+- kahneman-klein-2009-intuitive-expertise

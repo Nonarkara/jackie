@@ -1,0 +1,570 @@
+/* Jackie — one stylesheet, no framework.
+ *
+ * House rules applied (see STYLE.md):
+ *   radius 0 · no shadows · no gradients · no glass · no idle motion
+ *   paper ground, navy ink, one accent with one job (coral = act now),
+ *   one second accent with a second job (teal = the way out)
+ *   prose measure 65ch · type steps at least 1.5x between levels
+ */
+
+:root {
+  --paper: #fbfaf7;
+  --ink: #10182b;
+  --muted: #5a6072;
+  --rule: #10182b;
+  --rule-faint: #c9cbd2;
+  --coral: #e4572e;
+  --coral-ink: #c23a14;
+  --teal: #1b7a72;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 16px;
+  --s4: 24px;
+  --s5: 32px;
+  --s6: 48px;
+  --s7: 64px;
+
+  --t-meta: 13px;
+  --t-body: 18px;
+  --t-title: 28px;
+  --t-hero: 42px;
+  --t-panic: 63px;
+
+  --measure: 65ch;
+  --rail: 176px;
+  --strip: 56px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+/* Every stack lists the page's own script face first and the others after it,
+   so a stray Chinese citation on a Japanese page is drawn by a shipped face
+   instead of falling back to whatever the device has. tools/subset-fonts.py
+   fails the build if any character on the site has no shipped face. */
+body { font-family: "Jost", "Prompt", "Noto Sans SC", "Noto Sans JP", "Noto Sans KR", sans-serif; }
+
+html[lang="th"] body { font-family: "Jost", "Prompt", "Noto Sans SC", "Noto Sans JP", "Noto Sans KR", sans-serif; }
+html[lang="zh"] body { font-family: "Jost", "Noto Sans SC", "Noto Sans JP", "Noto Sans KR", "Prompt", sans-serif; }
+html[lang="ja"] body { font-family: "Jost", "Noto Sans JP", "Noto Sans SC", "Noto Sans KR", "Prompt", sans-serif; }
+html[lang="ko"] body { font-family: "Jost", "Noto Sans KR", "Noto Sans SC", "Noto Sans JP", "Prompt", sans-serif; }
+
+/* the language switch shows every language in its own script */
+[lang="th"] { font-family: "Prompt", "Jost", sans-serif; }
+[lang="zh"] { font-family: "Noto Sans SC", "Jost", sans-serif; }
+[lang="ja"] { font-family: "Noto Sans JP", "Jost", sans-serif; }
+[lang="ko"] { font-family: "Noto Sans KR", "Jost", sans-serif; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: var(--t-body);
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+  /* an unbreakable string in a citation must never widen the page */
+  overflow-wrap: anywhere;
+}
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:focus-visible,
+button:focus-visible,
+textarea:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+
+h1, h2, h3, h4 { margin: 0; font-weight: 600; line-height: 1.15; }
+p { margin: 0 0 var(--s3); }
+ul, ol { margin: 0 0 var(--s3); padding-left: var(--s4); }
+li { margin-bottom: var(--s1); }
+img { max-width: 100%; height: auto; display: block; }
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+}
+
+/* ------------------------------------------------------------ identity band */
+
+.ident {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  min-height: 44px;
+  padding: 0 var(--s3);
+  border-bottom: 1px solid var(--rule);
+  font-size: var(--t-meta);
+  line-height: 1.2;
+}
+.brand { font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+.ident-sep { color: var(--muted); }
+.ident-tab { text-decoration: none; }
+.ident a, .ident .lang { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
+.ident-count { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ident .langs { display: none; }
+
+.langs { display: flex; gap: var(--s1); align-items: center; }
+.lang {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 var(--s2);
+  font-size: var(--t-meta);
+  text-decoration: none;
+}
+.lang.is-current { font-weight: 700; text-decoration: underline; }
+
+/* --------------------------------------------------------------- index tabs */
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--paper);
+  border-bottom: 2px solid var(--rule);
+}
+.tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 var(--s1);
+  font-size: var(--t-meta);
+  line-height: 1.1;
+  text-align: center;
+  text-decoration: none;
+  border-right: 1px solid var(--rule-faint);
+}
+.tab:last-child { border-right: 0; }
+.tab.is-active {
+  background: var(--coral);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* --------------------------------------------------------------- card spread */
+
+.spread { display: block; }
+
+.card, .notes { padding: var(--s4) var(--s3); }
+.card { border-bottom: 2px solid var(--rule); }
+
+.card-title {
+  font-size: var(--t-title);
+  margin-bottom: var(--s3);
+  max-width: 20ch;
+}
+
+.label {
+  display: block;
+  font-size: var(--t-meta);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: var(--s1);
+}
+
+.say { margin-bottom: var(--s4); }
+.say-line {
+  display: block;
+  font-size: var(--t-title);
+  line-height: 1.2;
+  border-left: 4px solid var(--coral);
+  padding-left: var(--s3);
+  max-width: 26ch;
+}
+
+.do { margin-bottom: var(--s4); }
+.do-list { padding-left: var(--s4); max-width: var(--measure); }
+.do-list li { margin-bottom: var(--s2); }
+
+.run { margin-bottom: var(--s4); }
+.run-line {
+  display: block;
+  border-left: 4px solid var(--teal);
+  padding-left: var(--s3);
+  color: var(--teal);
+  font-weight: 600;
+  max-width: 30ch;
+}
+
+.plate { margin: 0; border: 1px solid var(--rule); }
+.plate img { width: 100%; }
+.plate figcaption {
+  padding: var(--s2) var(--s3);
+  border-top: 1px solid var(--rule);
+  font-size: var(--t-meta);
+  color: var(--muted);
+}
+
+/* notes side */
+
+.notes { background: var(--paper); }
+.notes-title { font-size: var(--t-title); margin-bottom: var(--s3); max-width: 24ch; }
+.notes-body { max-width: var(--measure); }
+.notes-body h2 { font-size: var(--t-body); font-weight: 700; margin: var(--s4) 0 var(--s2); }
+.notes-body h3 { font-size: var(--t-body); font-weight: 600; margin: var(--s3) 0 var(--s2); }
+.notes-body blockquote {
+  margin: 0 0 var(--s3);
+  padding-left: var(--s3);
+  border-left: 2px solid var(--rule);
+  color: var(--muted);
+}
+
+/* On a phone the citation number is a marker, not a control: a 9px superscript
+   cannot be a 44px tap target without wrecking the line, and the full source
+   list sits a scroll below on the same page with real targets. On desktop the
+   number is a link. Both are rendered; CSS decides which one exists. */
+.cite { font-size: var(--t-meta); line-height: 0; color: var(--coral-ink); font-weight: 700; }
+.cite-link { display: none; text-decoration: none; color: inherit; }
+.cite-num { display: inline; }
+
+.pad { margin-top: var(--s5); max-width: var(--measure); }
+.pad-label { display: block; font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.pad-hint { font-size: var(--t-meta); color: var(--muted); margin: var(--s1) 0 var(--s2); }
+.pad-area {
+  display: block;
+  width: 100%;
+  padding: 0 var(--s2);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background-color: var(--paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='32'%3E%3Crect width='8' height='1' y='31' fill='%2310182b' fill-opacity='.2'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  font: inherit;
+  line-height: 32px;
+  color: var(--ink);
+  resize: vertical;
+}
+.pad-clear {
+  margin-top: var(--s2);
+  min-height: 44px;
+  padding: 0 var(--s3);
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  font: inherit;
+  font-size: var(--t-meta);
+  cursor: pointer;
+}
+
+.sources { margin-top: var(--s5); max-width: var(--measure); }
+.h-sources { font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: var(--s2); }
+.source-list { padding-left: var(--s4); font-size: var(--t-meta); }
+.source-list li { margin-bottom: var(--s2); }
+.src-cite { display: block; }
+.src-url { display: block; padding: 12px 0; color: var(--coral-ink); word-break: break-all; }
+.src-checked { display: block; color: var(--muted); }
+
+/* ------------------------------------------------- bottom strip (phone only) */
+
+.strip {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 6;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: stretch;
+  background: var(--paper);
+  border-top: 2px solid var(--rule);
+}
+.strip a, .strip button {
+  display: flex;
+  align-items: center;
+  min-height: var(--strip);
+  padding: 0 var(--s3);
+  font: inherit;
+  font-size: var(--t-meta);
+  text-decoration: none;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  cursor: pointer;
+  color: var(--ink);
+}
+.strip .step-prev { justify-content: flex-start; }
+.strip .step-next { justify-content: flex-end; text-align: right; }
+.strip .flip {
+  border-left: 1px solid var(--rule);
+  border-right: 1px solid var(--rule);
+  font-weight: 700;
+  min-width: 132px;
+  justify-content: center;
+}
+.strip .step-none { visibility: hidden; }
+body.is-card { padding-bottom: var(--strip); }
+
+/* phone: the notes side is behind the card until flipped */
+body.is-card .notes { display: none; }
+body.is-card.is-flipped .notes { display: block; }
+body.is-card.is-flipped .card { display: none; }
+
+/* ------------------------------------------------------------- index pages */
+
+.page { padding: var(--s5) var(--s3); max-width: 60ch; }
+.page-wide { max-width: 90ch; }
+.page-title { font-size: var(--t-hero); margin-bottom: var(--s3); }
+.page-lead { font-size: var(--t-title); line-height: 1.3; margin-bottom: var(--s5); max-width: 34ch; }
+
+.rows { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+.row { border-bottom: 1px solid var(--rule); margin: 0; }
+.row a, .row > span { display: flex; gap: var(--s3); align-items: baseline; padding: var(--s3) 0; text-decoration: none; }
+.row-num { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 2.5ch; }
+.row-title { flex: 1; }
+.row.is-planned .row-title { color: var(--muted); }
+.row-flag { font-size: var(--t-meta); color: var(--muted); }
+.row.is-written a:hover .row-title { text-decoration: underline; }
+
+.note { margin-top: var(--s5); font-size: var(--t-meta); color: var(--muted); max-width: var(--measure); }
+
+/* -------------------------------------------------------------------- home */
+
+.home { padding: var(--s5) var(--s3); }
+.cover { max-width: 40ch; margin-bottom: var(--s6); }
+.cover-tag { font-size: var(--t-meta); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: var(--s3); }
+.cover-title { font-size: var(--t-hero); margin-bottom: var(--s3); }
+.cover-lead { max-width: var(--measure); margin-bottom: var(--s4); }
+
+.panic-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 64px;
+  padding: 0 var(--s4);
+  background: var(--coral);
+  color: var(--ink);
+  font-size: var(--t-title);
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--rule);
+}
+.panic-hint { margin-top: var(--s2); font-size: var(--t-meta); color: var(--muted); }
+
+.index-title { font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: var(--s3); }
+.tabrows { list-style: none; padding: 0; margin: 0; border-top: 2px solid var(--rule); max-width: 80ch; }
+.tabrow { border-bottom: 1px solid var(--rule); margin: 0; }
+.tabrow-link {
+  display: grid;
+  grid-template-columns: 9ch 1fr auto;
+  gap: var(--s3);
+  align-items: baseline;
+  padding: var(--s3) 0;
+  text-decoration: none;
+}
+.tabrow-label { font-weight: 700; }
+.tabrow-sum { color: var(--muted); font-size: var(--t-meta); }
+.tabrow-count { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; }
+.tabrow-first { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0 var(--s2) 9ch; font-size: var(--t-meta); color: var(--coral-ink); }
+
+.foot-home { display: flex; gap: var(--s4); padding: var(--s4) var(--s3); border-top: 1px solid var(--rule); font-size: var(--t-meta); }
+.foot-home a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* phone only: the language switch repeated at the foot, because the identity
+   band has no room for five 44px targets */
+.foot-langs { display: flex; padding: var(--s3); border-top: 1px solid var(--rule); }
+.foot-langs .langs { flex-wrap: wrap; }
+
+/* ------------------------------------------------------------------ sources */
+
+.jump { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s5); font-size: var(--t-meta); }
+.jump a { min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 var(--s2); border: 1px solid var(--rule); text-decoration: none; }
+.bibgroup { margin-bottom: var(--s6); }
+.bibgroup-title { font-size: var(--t-title); margin-bottom: var(--s3); padding-bottom: var(--s2); border-bottom: 2px solid var(--rule); }
+.bibgroup-n { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; }
+.bibl { list-style: none; padding: 0; margin: 0; }
+.bib { padding: var(--s2) 0; border-bottom: 1px solid var(--rule-faint); font-size: var(--t-meta); }
+.bib-cite { display: block; }
+.bib-url { display: block; padding: 12px 0; color: var(--coral-ink); word-break: break-all; }
+.bib-meta { display: block; color: var(--muted); }
+
+/* -------------------------------------------------------------------- panic */
+
+.is-panic .panic { padding: var(--s3); max-width: 44ch; }
+.panic-title { font-size: var(--t-title); margin-bottom: var(--s2); }
+.psteps { list-style: none; padding: 0; margin: 0 0 var(--s3); border-top: 2px solid var(--rule); }
+.pstep {
+  display: grid;
+  grid-template-columns: 2ch 1fr;
+  gap: var(--s3);
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  margin: 0;
+}
+.pstep-n { font-size: var(--t-title); font-weight: 700; color: var(--coral-ink); font-variant-numeric: tabular-nums; line-height: 1.25; }
+.pstep-t { font-size: var(--t-title); line-height: 1.25; }
+.panic-run {
+  font-size: var(--t-title);
+  color: var(--teal);
+  font-weight: 600;
+  border-left: 4px solid var(--teal);
+  padding-left: var(--s3);
+  margin-bottom: var(--s3);
+}
+
+.pbox { border-top: 2px solid var(--rule); padding: var(--s2) 0; }
+.pbox-title { font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: var(--s2); }
+.pbtn {
+  min-height: 56px;
+  padding: 0 var(--s4);
+  background: var(--coral);
+  color: var(--ink);
+  border: 2px solid var(--rule);
+  border-radius: 0;
+  font: inherit;
+  font-size: var(--t-title);
+  font-weight: 700;
+  cursor: pointer;
+}
+.pout { margin-top: var(--s2); font-size: var(--t-body); font-variant-numeric: tabular-nums; word-break: break-word; }
+
+/* One row per country, every number a 44px target. Seven countries in a
+   three-column grid left the seventh alone beside two empty cells, so the
+   list is a single column: name on the left, numbers on the right. */
+.ecountries { list-style: none; padding: 0; margin: 0; }
+.ecountry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s1) var(--s3);
+  border-bottom: 1px solid var(--rule-faint);
+  margin: 0;
+  padding: var(--s2) 0;
+}
+.ecountry-name { font-size: var(--t-body); line-height: 1.2; }
+.enums { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--s3); margin-left: auto; }
+.enum {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+.enum-num { font-size: var(--t-title); font-weight: 700; line-height: 1.1; }
+.enum-label { font-size: var(--t-meta); color: var(--muted); line-height: 1.2; }
+
+.panic-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); border-top: 2px solid var(--rule); padding-top: var(--s2); }
+.panic-foot a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--t-meta); }
+
+/* ------------------------------------------------------------------ prose */
+
+.is-prose .page { max-width: var(--measure); }
+.is-prose h1 { font-size: var(--t-hero); margin-bottom: var(--s4); }
+.is-prose h2 { font-size: var(--t-title); margin: var(--s5) 0 var(--s2); }
+.is-prose h3 { font-size: var(--t-body); font-weight: 700; margin: var(--s4) 0 var(--s2); }
+.is-prose table { border-collapse: collapse; width: 100%; font-size: var(--t-meta); margin-bottom: var(--s4); }
+.is-prose th, .is-prose td { border: 1px solid var(--rule); padding: var(--s2); text-align: left; vertical-align: top; }
+
+/* ----------------------------------------------------------------- desktop */
+
+@media (min-width: 1024px) {
+  body.is-card, body.is-index, body.is-sources, body.is-prose {
+    display: grid;
+    grid-template-columns: var(--rail) minmax(0, 1fr);
+    align-content: start;
+  }
+
+  .ident { padding: 0 var(--s5); grid-column: 2; grid-row: 1; }
+  .ident .langs { display: flex; margin-left: var(--s4); }
+  .ident-count { margin-left: auto; }
+
+  /* the index tabs become a rail on the left edge of the book */
+  .tabs {
+    grid-column: 1;
+    grid-row: 2 / span 4;
+    position: sticky;
+    top: 0;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    border-bottom: 0;
+    border-right: 2px solid var(--rule);
+  }
+  .tab {
+    justify-content: flex-start;
+    min-height: 56px;
+    padding: 0 var(--s3);
+    border-right: 0;
+    border-bottom: 1px solid var(--rule-faint);
+    text-align: left;
+    font-size: var(--t-body);
+  }
+  .tab.is-active { border-bottom: 1px solid var(--rule); }
+
+  main, .strip, .foot { grid-column: 2; }
+  main { grid-row: 2; }
+  .strip, .foot { grid-row: 3; }
+
+  /* the open notebook: card on the left, notes on the right */
+  .spread { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+  .card {
+    border-bottom: 0;
+    border-right: 2px solid var(--rule);
+    padding: var(--s6) var(--s5);
+    position: sticky;
+    top: 0;
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+  .notes { padding: var(--s6) var(--s5); }
+  /* the card already carries the title; repeating it over the notes is noise */
+  .notes-title { display: none; }
+  .cite-link { display: inline; }
+  .cite-num { display: none; }
+  body.is-card .notes { display: block; }
+  body.is-card.is-flipped .card { display: block; }
+  /* a card with no plate is only as tall as its content, so it does not
+     become a half-empty panel; a card with a plate holds the column */
+  .card.no-figure { position: static; max-height: none; overflow: visible; }
+
+  .strip { position: static; border-top: 1px solid var(--rule); background: none; }
+  .strip .flip { display: none; }
+  .strip .step-prev, .strip .step-next { min-height: 56px; }
+  body.is-card { padding-bottom: 0; }
+
+  /* index and sources: the heading holds the left column, the list the right */
+  .page {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: var(--s6);
+    align-items: start;
+    max-width: none;
+    padding: var(--s6) var(--s5);
+  }
+  .page-head { position: sticky; top: var(--s5); }
+  .page-lead { margin-bottom: var(--s4); }
+
+  /* prose keeps a single reading column; the margin is the reading margin */
+  body.is-prose .page { display: block; max-width: calc(var(--measure) + var(--s5) * 2); }
+
+  /* home: the cover holds the left column, the index the right */
+  .home {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: var(--s6);
+    align-items: start;
+    padding: var(--s6) var(--s5);
+  }
+  .cover { position: sticky; top: var(--s5); margin-bottom: 0; }
+  .cover-title { font-size: var(--t-panic); max-width: 16ch; }
+  .tabrow-link { grid-template-columns: 12ch 1fr auto; padding: var(--s4) 0; }
+  .tabrow-first { padding-left: 12ch; }
+  .foot-home { padding: var(--s4) var(--s5); }
+  .foot-langs { display: none; }
+}
+
+@media (min-width: 1440px) {
+  :root { --rail: 200px; }
+  .spread { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
