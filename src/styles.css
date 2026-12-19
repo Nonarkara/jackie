@@ -313,8 +313,7 @@ body.is-card { padding-bottom: var(--strip); }
 [hidden] { display: none !important; }
 @media (max-width: 1023px) {
   .can-flip:not(.is-flipped) .notes, .can-flip.is-flipped .card { display: none; }
-  .spread :is(h1, h2, li, a)[id] { scroll-margin-top: 60px; }
-  body.is-card { scroll-padding-top: 56px; scroll-padding-bottom: 64px; }
+  html:has(body.is-card) { scroll-padding-top: 56px; scroll-padding-bottom: 64px; }
 }
 
 /* ------------------------------------------------------------- index pages */

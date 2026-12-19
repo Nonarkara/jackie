@@ -263,7 +263,27 @@ for (const p of pages) {
         width: v.w, height: v.h, deviceScaleFactor: 1, mobile: false,
       });
     }
-    report.push({ page: p.name, viewport: v.name, ...m.result.value });
+    let noteFocusVisible = null;
+    if (v.textScale && m.result.value.url === '/en/spot/pre-attack/') {
+      await cdp('Runtime.evaluate', { expression: 'document.querySelector("[data-flip]").click()' });
+      await cdp('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
+      await cdp('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
+      const focus = await cdp('Runtime.evaluate', {
+        expression: `new Promise(resolve => requestAnimationFrame(() => {
+          const link = document.activeElement;
+          const rect = link.getBoundingClientRect();
+          const tabBottom = document.querySelector('.tabs').getBoundingClientRect().bottom;
+          const stripTop = document.querySelector('.strip').getBoundingClientRect().top;
+          resolve(link.matches('.cite-link') && rect.top >= tabBottom && rect.bottom <= stripTop &&
+            getComputedStyle(link).outlineStyle !== 'none');
+        }))`,
+        awaitPromise: true, returnByValue: true,
+      });
+      noteFocusVisible = focus.result.value;
+      const notesShot = await cdp('Page.captureScreenshot', { format: 'png' });
+      fs.writeFileSync(path.join(OUT, 'notes-en.390-text-200.png'), Buffer.from(notesShot.data, 'base64'));
+    }
+    report.push({ page: p.name, viewport: v.name, noteFocusVisible, ...m.result.value });
   }
   console.log(`measured ${p.name}`);
 }
@@ -292,7 +312,7 @@ try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDel
 // The 44px tap rule is a phone rule (L13). On desktop a superscript citation
 // is allowed to be small, so it is only judged at 390.
 const bad = report.filter(
-  (r) => r.horizontalOverflow || r.imgsNoAlt > 0 || (r.viewport === '390' &&
+  (r) => r.horizontalOverflow || r.imgsNoAlt > 0 || r.noteFocusVisible === false || (r.viewport === '390' &&
     (r.smallTaps.length > 0 || r.chromeHeight > r.vh * 0.15)) ||
     (['390', '390-text-200'].includes(r.viewport) && r.urgentPathVisible === false)
 );
@@ -302,6 +322,7 @@ if (bad.length) {
   for (const r of bad) {
     console.log(`  ${r.page} @${r.viewport}  scrollWidth=${r.scrollWidth} vw=${r.vw}`);
     if (r.urgentPathVisible === false) console.log('     urgent path below the fold');
+    if (r.noteFocusVisible === false) console.log('     focused citation obscured by phone chrome');
     if (r.chromeHeight > r.vh * 0.15) console.log(`     chrome ${r.chromeHeight}px`);
     for (const o of r.overflowing.slice(0, 4)) console.log(`     ${o.tag}.${o.cls} right=${o.right}`);
     for (const t of r.smallTaps.slice(0, 4)) console.log(`     small tap ${t.cls} ${t.w}x${t.h}`);
