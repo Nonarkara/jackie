@@ -62,8 +62,14 @@ def page_text(path: Path) -> str:
     raw = path.read_text(encoding="utf-8", errors="ignore")
     raw = re.sub(r"<script\b.*?</script>", " ", raw, flags=re.S)
     raw = re.sub(r"<style\b.*?</style>", " ", raw, flags=re.S)
-    raw = re.sub(r"<[^>]+>", " ", raw)
-    return htmllib.unescape(raw)
+    labels = []
+    for tag in re.findall(r"<[^>]+>", raw):
+        labels.extend(re.findall(
+            r'\s(?:alt|aria-label|placeholder|data-(?:locating|denied|unavailable|timeout|notes-unavailable|clear-unavailable))="([^"]*)"',
+            tag,
+        ))
+    body = re.sub(r"<[^>]+>", " ", raw)
+    return htmllib.unescape(" ".join([body, *labels]))
 
 
 def collect():

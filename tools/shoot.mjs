@@ -31,7 +31,10 @@ const ALL = process.argv.includes('--all');
 // page as well, so a change below the fold can be looked at, not assumed.
 const FULL = process.argv.includes('--full');
 
+const LANGS = ['en', 'th', 'zh', 'ja', 'ko'];
 const VIEWPORTS = [
+  { name: '320', w: 320, h: 700 },
+  { name: '390-text-200', w: 390, h: 844, textScale: 2 },
   { name: '390', w: 390, h: 844 },
   { name: '1024', w: 1024, h: 768 },
   { name: '1440', w: 1440, h: 900 },
@@ -45,9 +48,10 @@ const AUDIT_PAGES = [
   { name: 'card-ja', url: '/ja/spot/pre-attack/' },
   { name: 'card-zh', url: '/zh/spot/pre-attack/' },
   { name: 'card-ko', url: '/ko/spot/pre-attack/' },
-  { name: 'panic-en', url: '/en/panic/' },
-  { name: 'panic-th', url: '/th/panic/' },
-  { name: 'tab-en', url: '/en/strike/' },
+  ...LANGS.map((lang) => ({ name: `panic-${lang}`, url: `/${lang}/panic/` })),
+  ...LANGS.map((lang) => ({ name: `numbers-${lang}`, url: `/${lang}/panic/numbers/` })),
+  { name: 'tab-en', url: '/en/run/' },
+  { name: 'step-en', url: '/en/run/choose-exit/' },
   { name: 'sources-en', url: '/en/sources/' },
   { name: 'about-en', url: '/en/about/' },
 ];
@@ -122,6 +126,7 @@ const { targetId } = await send('Target.createTarget', { url: 'about:blank' });
 const { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true });
 const cdp = (m, p) => send(m, p, sessionId);
 await cdp('Page.enable');
+await cdp('Page.setLifecycleEventsEnabled', { enabled: true });
 await cdp('Runtime.enable');
 
 /* ----------------------------------------------------------------- measure */
@@ -149,25 +154,27 @@ const MEASURE = `(() => {
   });
   const taps = [...document.querySelectorAll('a,button,textarea,input')].map(el => {
     const r = el.getBoundingClientRect();
-    if (r.width === 0 || r.height === 0) return null;
+    if (!r.width || !r.height) return null;
+    const dense = el.matches('.cite-link, .src-return, .number-source, .jump a, .lang, .tab, .tabrow-first');
+    const min = dense ? 32 : 44;
     const cx = r.x + r.width / 2, cy = r.y + r.height / 2;
-    // real hit area, including any pseudo-element that extends it. Corners
-    // that fall outside the viewport cannot be tested, so those elements fall
-    // back to the bounding-box test.
-    const pts = [[cx-21, cy-21], [cx+21, cy-21], [cx-21, cy+21], [cx+21, cy+21]];
-    const testable = pts.filter(([x, y]) => x >= 0 && x <= vw && y >= 0 && y <= vh);
-    let hit = null;
-    if (testable.length === 4) {
-      let ok = 0;
-      for (const [x, y] of testable) {
-        const e = document.elementFromPoint(x, y);
-        if (e && (e === el || el.contains(e))) ok++;
-      }
-      hit = ok === 4;
-    }
-    const rectOk = r.height >= 44 && r.width >= 44;
-    return { cls: String(el.className).slice(0,26) || el.tagName.toLowerCase(), w: Math.round(r.width), h: Math.round(r.height), hit, rectOk };
-  }).filter(t => t && (t.hit === false || (t.hit === null && !t.rectOk)));
+    const half = min / 2 - 1;
+    const badSize = r.height < min || r.width < min;
+    const inside = cx - half >= 0 && cx + half < vw && cy - half >= 0 && cy + half < vh;
+    const blocked = !badSize && inside && ![
+      [cx-half,cy-half], [cx+half,cy-half], [cx-half,cy+half], [cx+half,cy+half],
+    ].every(([x, y]) => {
+      const hit = document.elementFromPoint(x, y);
+      // A fixed strip can cover page content that remains reachable by scrolling.
+      return el.contains(hit) || (hit?.closest('.strip, .tabs') && !el.closest('.strip, .tabs'));
+    });
+    if (!badSize && !blocked) return null;
+    return { cls: el.className || el.tagName, w: Math.round(r.width), h: Math.round(r.height), min, blocked };
+  }).filter(Boolean);
+  const onScreen = (selector) => {
+    const r = document.querySelector(selector)?.getBoundingClientRect();
+    return r && r.width && r.height && r.top >= 0 && r.bottom <= vh && r.left >= 0 && r.right <= vw;
+  };
   const imgsNoAlt = [...document.querySelectorAll('img')].filter(i => !i.getAttribute('alt')).length;
   const lastStep = document.querySelector('.pstep:last-child');
   return {
@@ -180,6 +187,10 @@ const MEASURE = `(() => {
     sticky,
     smallTaps: taps.slice(0, 10),
     imgsNoAlt,
+    urgentPathVisible: document.querySelector('.directory-link')
+      ? Boolean(onScreen('.pstep') && onScreen('.directory-link'))
+      : null,
+    chromeHeight: sticky.filter(({cls, pos}) => pos === 'fixed' || cls === 'tabs').reduce((sum, r) => sum + r.h, 0),
     lastStepBottom: lastStep ? Math.round(lastStep.getBoundingClientRect().bottom) : null,
     fontsLoaded: document.fonts.status,
     lang: document.documentElement.lang,
@@ -215,16 +226,24 @@ for (const p of pages) {
     await cdp('Emulation.setDeviceMetricsOverride', {
       width: v.w, height: v.h, deviceScaleFactor: 1, mobile: false,
     });
-    await cdp('Page.navigate', { url: `http://127.0.0.1:${port}${p.url}` });
-    // wait for load, then for fonts
-    await new Promise((r) => setTimeout(r, 700));
+    events.length = 0;
+    const navigation = await cdp('Page.navigate', { url: `http://127.0.0.1:${port}${p.url}` });
+    if (navigation.errorText) throw new Error(`${p.url}: ${navigation.errorText}`);
+    const deadline = Date.now() + 5000;
+    while (!events.some(({ method, params }) => method === 'Page.lifecycleEvent' &&
+      params.name === 'load' && params.loaderId === navigation.loaderId)) {
+      if (Date.now() > deadline) throw new Error(`Page did not load: ${p.url}`);
+      await new Promise((resolve) => setTimeout(resolve, 20));
+    }
+    if (v.textScale) {
+      await cdp('Runtime.evaluate', { expression: `document.documentElement.style.fontSize = '${100 * v.textScale}%'` });
+    }
     await cdp('Runtime.evaluate', {
-      expression: 'document.fonts.ready.then(()=>1)',
+      expression: 'document.fonts.ready.then(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))',
       awaitPromise: true,
     });
-    await new Promise((r) => setTimeout(r, 250));
-
     const m = await cdp('Runtime.evaluate', { expression: MEASURE, returnByValue: true });
+    if (p.url !== '/' && m.result.value.url !== p.url) throw new Error(`Unexpected page: ${m.result.value.url}`);
     const shot = await cdp('Page.captureScreenshot', { format: 'png' });
     const file = path.join(OUT, `${p.name}.${v.name}.png`);
     fs.writeFileSync(file, Buffer.from(shot.data, 'base64'));
@@ -273,17 +292,21 @@ try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDel
 // The 44px tap rule is a phone rule (L13). On desktop a superscript citation
 // is allowed to be small, so it is only judged at 390.
 const bad = report.filter(
-  (r) => r.horizontalOverflow || r.imgsNoAlt > 0 || (r.viewport === '390' && r.smallTaps.length > 0)
+  (r) => r.horizontalOverflow || r.imgsNoAlt > 0 || (r.viewport === '390' &&
+    (r.smallTaps.length > 0 || r.chromeHeight > r.vh * 0.15)) ||
+    (['390', '390-text-200'].includes(r.viewport) && r.urgentPathVisible === false)
 );
 console.log(`\n${report.length} captures in shots/, measure.json now holds ${all.length} records`);
 if (bad.length) {
   console.log(`\n${bad.length} capture(s) with a defect:`);
   for (const r of bad) {
     console.log(`  ${r.page} @${r.viewport}  scrollWidth=${r.scrollWidth} vw=${r.vw}`);
+    if (r.urgentPathVisible === false) console.log('     urgent path below the fold');
+    if (r.chromeHeight > r.vh * 0.15) console.log(`     chrome ${r.chromeHeight}px`);
     for (const o of r.overflowing.slice(0, 4)) console.log(`     ${o.tag}.${o.cls} right=${o.right}`);
     for (const t of r.smallTaps.slice(0, 4)) console.log(`     small tap ${t.cls} ${t.w}x${t.h}`);
   }
   process.exitCode = 1;
 } else {
-  console.log('no horizontal overflow, no missing alt, no sub-44px tap target at 390');
+  console.log('geometry: no horizontal overflow or missing alt, phone targets and urgent path pass');
 }

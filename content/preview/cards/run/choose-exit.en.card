@@ -1,0 +1,10 @@
+%%front
+title: Choose a way out
+say: Where is the exit?
+do:
+- Look for a marked exit you can reach.
+- If the way is clear, move toward people or staff.
+%%back
+ProtectUK advises moving to a busy nearby public area when you think you are being followed. This card uses that advice to rehearse leaving a public place. Judge whether a route is open and usable where you are. [@protectuk-public-area]
+%%sources
+- protectuk-public-area

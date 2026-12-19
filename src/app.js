@@ -12,31 +12,63 @@
   'use strict';
 
   var body = document.body;
+  var phone = window.matchMedia('(max-width: 1023px)');
 
   /* ---- 1. flip ---- */
   var flip = document.querySelector('[data-flip]');
   if (flip) {
-    flip.addEventListener('click', function () {
-      var flipped = body.classList.toggle('is-flipped');
+    var notes = document.getElementById('notes');
+    function showNotes(flipped) {
+      body.classList.toggle('is-flipped', flipped);
       flip.querySelector('[data-flip-to-notes]').hidden = flipped;
       flip.querySelector('[data-flip-to-card]').hidden = !flipped;
-      window.scrollTo(0, 0);
+      flip.setAttribute('aria-expanded', String(flipped));
+      flip.setAttribute('href', flipped ? '#card-title' : '#notes-title');
+    }
+    function syncFragment() {
+      var target = document.getElementById(location.hash.slice(1));
+      showNotes(notes.contains(target));
+      if (target && phone.matches) target.scrollIntoView();
+    }
+    flip.addEventListener('click', function (event) {
+      if (!phone.matches || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      var flipped = !body.classList.contains('is-flipped');
+      showNotes(flipped);
+      var heading = document.getElementById(flipped ? 'notes-title' : 'card-title');
+      history.replaceState(null, '', flipped ? '#notes-title' : location.pathname + location.search);
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView();
     });
+    body.classList.add('can-flip');
+    syncFragment();
+    window.addEventListener('hashchange', syncFragment);
   }
 
   /* ---- 2. notes, stored locally ---- */
   var pad = document.querySelector('.pad-area');
   if (pad) {
+    var panel = pad.closest('.pad');
+    var status = panel.querySelector('.pad-status');
     var key = 'jackie:' + pad.getAttribute('data-key');
-    var load = function () { try { pad.value = window.localStorage.getItem(key) || ''; } catch (e) {} };
-    var save = function () { try { window.localStorage.setItem(key, pad.value); } catch (e) {} };
-    load();
+    panel.hidden = false;
+    try { pad.value = window.localStorage.getItem(key) || ''; }
+    catch { status.textContent = panel.dataset.notesUnavailable; }
+    var save = function () {
+      try {
+        window.localStorage.setItem(key, pad.value);
+        status.textContent = '';
+      } catch { status.textContent = panel.dataset.notesUnavailable; }
+    };
     pad.addEventListener('input', save);
     var clear = document.querySelector('[data-clear]');
     if (clear) {
       clear.addEventListener('click', function () {
-        pad.value = '';
-        try { window.localStorage.removeItem(key); } catch (e) {}
+        try {
+          window.localStorage.removeItem(key);
+          pad.value = '';
+          status.textContent = '';
+        } catch { status.textContent = panel.dataset.clearUnavailable; }
         pad.focus();
       });
     }
@@ -48,9 +80,14 @@
   var x0 = null, y0 = null, t0 = 0;
 
   document.addEventListener('touchstart', function (e) {
+    x0 = null;
+    if (!phone.matches || e.touches.length !== 1 ||
+        !e.target.closest('.spread') ||
+        e.target.closest('a, button, input, textarea, select, label, .pad, .langs')) return;
     var t = e.changedTouches[0];
     x0 = t.clientX; y0 = t.clientY; t0 = Date.now();
   }, { passive: true });
+  document.addEventListener('touchcancel', function () { x0 = null; }, { passive: true });
 
   document.addEventListener('touchend', function (e) {
     if (x0 === null) return;
@@ -66,15 +103,22 @@
   var locate = document.querySelector('[data-locate]');
   var out = document.querySelector('[data-locate-out]');
   if (locate && out) {
+    locate.closest('[data-location]').hidden = false;
     locate.addEventListener('click', function () {
-      var denied = locate.getAttribute('data-denied') || '';
-      out.textContent = locate.getAttribute('data-locating') || '';
-      if (!navigator.geolocation) { out.textContent = denied; return; }
+      out.textContent = locate.dataset.locating;
+      if (!navigator.geolocation) { out.textContent = locate.dataset.unavailable; return; }
+      if (locate.getAttribute('aria-disabled') === 'true') return;
+      locate.setAttribute('aria-disabled', 'true');
       navigator.geolocation.getCurrentPosition(
         function (p) {
           out.textContent = p.coords.latitude.toFixed(5) + ', ' + p.coords.longitude.toFixed(5);
+          locate.removeAttribute('aria-disabled');
         },
-        function () { out.textContent = denied; },
+        function (error) {
+          var messages = { 1: locate.dataset.denied, 2: locate.dataset.unavailable, 3: locate.dataset.timeout };
+          out.textContent = messages[error.code] || locate.dataset.unavailable;
+          locate.removeAttribute('aria-disabled');
+        },
         { enableHighAccuracy: true, timeout: 10000, maximumAge: 0 }
       );
     });

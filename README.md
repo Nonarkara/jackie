@@ -2,14 +2,15 @@
 
 A pocket manual for getting out of trouble.
 
-Six tabs: **Spot** (read the situation), **Run** (get away), **Strike** (where
-the body gives way), **Women** (situations that apply specifically to women),
-**Jungle** (survive), **After** (the ten minutes after, the wounds, the law,
-the mind). Five languages: English, ไทย, 中文, 日本語, 한국어.
+The four-card preview covers noticing when to leave, choosing an exit,
+asking for help, and making an emergency call. It includes an urgent-help
+page and a jurisdiction-based emergency directory in English, ไทย, 中文,
+日本語, and 한국어. The work in progress is preserved in the full outline
+and manuscripts.
 
-Every factual claim carries a source. Every source was checked against a
-publisher page, a journal page, a DOI record or an official report before it
-was allowed into the book.
+The notebook on each preview card explains the supporting guidance and
+links to its source. Emergency directory entries show the source and review
+date. The preview awaits fluent language review before public launch.
 
 For Chef Jackie Liang.
 
@@ -23,7 +24,8 @@ content/
   site.json                 interface strings, emergency numbers
   panic.<lang>.card         the panic surface: five actions, huge type
   cards/<tab>/<slug>.<lang>.card    written cards
-  pages/about.<lang>.md     about, method, limits
+  pages/about.<lang>.md     original about, method, limits
+  preview/                  release list and the copy rendered in this preview
 research/                   the verified bibliographies (one file per domain)
 src/                        styles.css, app.js, favicon, generated fonts.css
 tools/                      fonts, subsetting, screenshot + measurement
@@ -80,10 +82,11 @@ An attack is usually the end of a process, not the start of one … [@fein-vosse
 `node build.mjs --check` fails the build if a key does not resolve, so a claim
 cannot ship without its source.
 
-To add a card: add its title to `content/outline.json` in all five languages,
-then write `content/cards/<tab>/<slug>.<lang>.card`. A card that exists in only
-one language is shown in that language and the other languages fall back to the
-tab contents, so a half-translated card never produces a dead link.
+To propose a card, add its title to `content/outline.json` and put the
+manuscript in `content/cards/`. For the preview, include the approved route
+in `content/preview/cards.json` and provide complete versions in all five
+languages in `content/preview/cards/`. The preview derives its tabs, counts,
+navigation, and sources from that list.
 
 ## The research
 
@@ -106,21 +109,12 @@ panic surface: every number printed in `content/site.json` is listed there with
 the official page that states it, and a number that is not in that file does not
 ship.
 
-Two findings shape the whole book, and both are in the sources:
-
-1. **Resistance works.** A randomised trial cut first-year university women's
-   one-year risk of completed rape from 9.8% to 5.2%. The honest caveat is
-   that a weapon already in the offender's hand changes the pattern.
-2. **You cannot judge danger by appearance.** No validated profile identifies a
-   violent person; lie detection sits at about 54%, barely above chance.
-
 ## The panic surface
 
-`/{lang}/panic/` is the page for someone who is in trouble *now*. Five
-actions, the largest type on the site, no tab bar, no navigation. The five
-actions are guaranteed to be inside the first screen at 390×844 — this is
-measured, not asserted. A "where am I" control asks the device for its own
-coordinates and shows exactly what the device returns.
+`/{lang}/panic/` puts three urgent actions and the emergency-directory link
+on the first phone screen. `/{lang}/panic/numbers/` groups the dial links by
+jurisdiction. Both routes work without JavaScript. With JavaScript, the
+location control asks the device for its coordinates on request.
 
 ## Design
 
@@ -143,8 +137,9 @@ screenshots.
 
 ## Deployment
 
-The site is static. `npm run build` produces `dist/`, which can be served by
-anything. The canonical host is `https://jackie.nonarkara.org`.
+The site is static. `npm run build` produces `dist/`. Serve the preview
+on loopback for review. The planned public host is `https://jackie.nonarkara.org`.
+The preview HTML carries a noindex directive.
 
 ## Licence
 

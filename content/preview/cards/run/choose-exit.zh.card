@@ -1,0 +1,10 @@
+%%front
+title: 选一条离开的路
+say: 出口在哪里？
+do:
+- 找一个你能到达的有标识的出口。
+- 如果道路畅通，走向人群或工作人员。
+%%back
+英国 ProtectUK 建议，怀疑有人跟踪时，前往附近人多的公共场所。这张卡片用这条建议来练习如何离开公共场所。请根据现场情况判断通道是否开放、能否通行。 [@protectuk-public-area]
+%%sources
+- protectuk-public-area

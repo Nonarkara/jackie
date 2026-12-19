@@ -1,0 +1,10 @@
+%%front
+title: Notice when you need to leave
+say: I'm leaving now.
+do:
+- Notice what is happening around you.
+- If you can leave safely, go toward a busy public place.
+%%back
+ProtectUK advises going to a busy public area if you think someone is following you in the street. That guidance concerns being followed. You can rehearse the words on the front as a way to end a conversation. [@protectuk-public-area]
+%%sources
+- protectuk-public-area
