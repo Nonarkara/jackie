@@ -342,7 +342,7 @@ const helpLink = (lang) => `<a class="ident-help" href="/${lang}/panic/">${esc(s
 const pageFoot = (lang, current) => {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
   const links = [['sources', s('sourcesTitle')], ['about', s('aboutTitle')]].filter(([id]) => id !== current);
-  return `<footer class="foot">${links.map(([id, label]) => `<a href="/${lang}/${id}/">${esc(label)}</a>`).join('')}</footer>`;
+  return `<footer class="foot">${links.map(([id, label]) => `<a href="/${lang}/${id}/">${esc(label)}</a>`).join('')}<p class="preview-note">${esc(s('previewNote'))}</p></footer>`;
 };
 
 /* ---- source list block shared by card pages ---- */
@@ -365,6 +365,18 @@ ${list
 </ol>
 </section>`;
 }
+
+/* ---- the action side of a card: say, do, run. Shared by the card page and
+   the tab contents, so the contents show the same front the card does. ---- */
+const frontHtml = (front, s) => `${front.say ? `<p class="say"><span class="label">${esc(s('say'))}</span><span class="say-line">${esc(front.say)}</span></p>` : ''}
+    ${
+      front.do && front.do.length
+        ? `<div class="do"><span class="label">${esc(s('do'))}</span><ol class="do-list">${front.do
+            .map((d) => `<li>${esc(d)}</li>`)
+            .join('')}</ol></div>`
+        : ''
+    }
+    ${front.run ? `<p class="run"><span class="label">${esc(s('run'))}</span><span class="run-line">${esc(front.run)}</span></p>` : ''}`;
 
 /* ---- one card spread ---- */
 function cardPage(lang, c) {
@@ -400,15 +412,7 @@ ${tabsNav(TABS, lang, c.tab)}
 <main class="spread" id="spread">
   <section class="card${card.front.figure ? '' : ' no-figure'}" id="card" aria-labelledby="card-title">
     <h1 class="card-title" id="card-title" tabindex="-1">${esc(card.front.title || title)}</h1>
-    ${card.front.say ? `<p class="say"><span class="label">${esc(s('say'))}</span><span class="say-line">${esc(card.front.say)}</span></p>` : ''}
-    ${
-      card.front.do && card.front.do.length
-        ? `<div class="do"><span class="label">${esc(s('do'))}</span><ol class="do-list">${card.front.do
-            .map((d) => `<li>${esc(d)}</li>`)
-            .join('')}</ol></div>`
-        : ''
-    }
-    ${card.front.run ? `<p class="run"><span class="label">${esc(s('run'))}</span><span class="run-line">${esc(card.front.run)}</span></p>` : ''}
+    ${frontHtml(card.front, s)}
     ${fig}
     <!-- The reader's own notes belong under the action, not under the evidence.
          At the foot of the notes column they sat below every quoted source, so
@@ -462,11 +466,15 @@ function tabPage(lang, tab) {
   const s = (k) => string(lang, k);
   const list = cardIndex(tab.id);
   // A contents page that lists only titles makes the reader open every card to
-  // find out what it is for. The line each card asks you to practise is the one
-  // piece of the card that belongs in the contents.
+  // find out what it is for. Each row carries the card's whole front — say, do,
+  // run — so the tab is usable on its own; the evidence stays on the card.
   const rows = list.map((c) => {
-    const say = loadCard(c.tab, c.slug, lang).front.say;
-    return `<li class="row is-written"><a href="${cardHref(lang, c)}"><span class="row-num">${CARDS.indexOf(c) + 1}</span><span class="row-text"><span class="row-title">${esc(t(c.title, lang))}</span>${say ? `<span class="row-say">${esc(say)}</span>` : ''}</span></a></li>`;
+    const card = loadCard(c.tab, c.slug, lang);
+    // The first paragraph of the back is the reason to trust the front. Its
+    // citation markers point at the card's own source list, so here they are
+    // dropped and the paragraph links to the card's evidence instead.
+    const why = card.back.trim().split(/\n\s*\n/)[0].replace(/\s*\[@[^\]]+\]/g, '').trim();
+    return `<li class="row is-written"><a href="${cardHref(lang, c)}"><span class="row-num">${CARDS.indexOf(c) + 1}</span><span class="row-text"><span class="row-title">${esc(t(c.title, lang))}</span></span></a><div class="row-front">${frontHtml(card.front, s)}<div class="row-why"><span class="label">${esc(s('flipToEvidence'))}</span><p>${esc(why)} <a href="${cardHref(lang, c)}#notes-title">${esc(s('sourcesLabel'))}</a></p></div></div></li>`;
   }).join('\n');
 
   const body = `
@@ -545,6 +553,7 @@ ${tabBlocks}
 <footer class="foot foot-home">
   <a class="step" href="/${lang}/sources/">${esc(s('sourcesTitle'))} (${BIB.length})</a>
   <a class="step" href="/${lang}/about/">${esc(s('aboutTitle'))}</a>
+  <p class="preview-note">${esc(s('previewNote'))}</p>
 </footer>
 `;
 
@@ -791,7 +800,8 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
       .map((u) => `  <url><loc>https://jackie.nonarkara.org${u}</loc></url>`)
       .join('\n')}\n</urlset>\n`
   );
-  writeFile(path.join(DIST, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://jackie.nonarkara.org/sitemap.xml\n');
+  writeFile(path.join(DIST, 'robots.txt'), // ponytail: no Sitemap line while every page is noindex; add it back at public launch
+    'User-agent: *\nAllow: /\n');
 
   const pages = urls.length;
   console.log(`built ${pages} pages, ${BIB.length} bibliography entries, ${CARDS.length * LANGS.length} localized cards`);

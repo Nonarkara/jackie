@@ -195,6 +195,11 @@ def main():
         if not chars:
             problems.append(f"no characters assigned to {family}")
             continue
+        # Sara am (U+0E33) is decomposed by the font's own shaping into nikhahit
+        # (U+0E4D) + sara aa (U+0E32). The site text never contains U+0E4D, so a
+        # text-only subset drops it and the browser draws "ำ" in a fallback face.
+        if "\u0e33" in chars:
+            chars = chars | {"\u0e4d", "\u0e32"}
         text = "".join(sorted(chars))
         dst = OUT_FONTS / out_name
         missing, covered = do_subset(SRC_FONTS / src_of[out_name], dst, text)

@@ -346,7 +346,9 @@ body.is-card { padding-bottom: var(--strip); }
   }
   body.is-card .spread { flex: 1 1 auto; display: flex; flex-direction: column; }
   body.is-card .card, body.is-card .notes { margin-block: auto; }
-  body.is-index main, body.is-prose main, body.is-sources main, body.is-home main { margin-block: auto; }
+  /* a tab page is a list of card fronts that starts under the chrome; centring
+     it left equal voids above and below a one-card tab */
+  body.is-prose main, body.is-sources main, body.is-home main { margin-block: auto; }
 }
 
 /* ------------------------------------------------------------- index pages */
@@ -360,7 +362,14 @@ body.is-card { padding-bottom: var(--strip); }
 .row { border-bottom: 1px solid var(--rule); margin: 0; }
 .row a, .row > span { display: flex; gap: var(--s3); align-items: baseline; padding: var(--s3) 0; text-decoration: none; }
 .row-text { display: flex; flex-direction: column; gap: var(--s1); flex: 1; }
-.row-say { font-size: var(--t-meta); color: var(--muted); }
+.row-front { padding: 0 0 var(--s4) calc(2.5ch + var(--s3)); }
+.row-why p { color: var(--muted); max-width: var(--measure); }
+.row-why a { color: var(--ink); text-decoration: underline; }
+
+/* Korean breaks between words, not inside them; the action lines never leave
+   one word or one syllable alone on a last line */
+.lang-ko { word-break: keep-all; }
+.say-line, .run-line, .do-list li, .page-lead, .panic-run { text-wrap: pretty; }
 .row-num { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 2.5ch; }
 .row-title { flex: 1; }
 .row.is-planned .row-title { color: var(--muted); }
@@ -405,9 +414,10 @@ body.is-card { padding-bottom: var(--strip); }
 .tabrow-label { font-weight: 700; }
 .tabrow-sum { color: var(--muted); font-size: var(--t-meta); }
 .tabrow-count { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; }
-.tabrow-first { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3) 0 0; margin-right: var(--s1); font-size: var(--t-meta); color: var(--coral-ink); }
+.tabrow-first { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3) 0 0; margin-right: var(--s1); font-size: var(--t-meta); color: var(--ink); }
 
 .foot, .foot-home { display: flex; flex-wrap: wrap; gap: var(--s4); padding: var(--s4) var(--s3); border-top: 1px solid var(--rule); font-size: var(--t-meta); }
+.preview-note { flex-basis: 100%; margin: 0; color: var(--muted); }
 .foot a, .foot-home a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 
 /* phone only: the language switch repeated at the foot, because the identity
@@ -600,6 +610,7 @@ body.is-card { padding-bottom: var(--strip); }
 
   main, .strip, .foot { grid-column: 2; }
   main { grid-row: 2; align-self: center; }
+  body.is-index main { align-self: start; }
   .strip, .foot { grid-row: 3; }
 
   /* the open notebook: card on the left, notes on the right */
@@ -675,4 +686,16 @@ body.is-card { padding-bottom: var(--strip); }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
+}
+
+/* Between 1024 and 1440 the 4fr heading column of a tab page holds one word
+   above a tall list of card fronts, so it is an empty column, not a margin.
+   The heading goes back above the list until the screen is wide enough for
+   the two to sit side by side. */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  body.is-index .page { display: block; max-width: none; }
+  /* the full width is used by the front itself: action on the left, the way
+     out and the evidence on the right, as on the card spread */
+  body.is-index .row-front { columns: 2; column-gap: var(--s5); }
+  body.is-index .row-front > * { break-inside: avoid; }
 }
