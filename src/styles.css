@@ -221,17 +221,19 @@ code {
 }
 
 .cite { font-size: var(--t-meta); color: var(--coral-ink); font-weight: 700; vertical-align: baseline; }
-/* The citation marker is a real link, so it is held to the same 44px as every
-   other tap target. The box is 44px tall but contributes 32px to the line, so
-   a paragraph that carries a citation does not grow a taller line. */
-.cite-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 44px;
-  min-height: 44px;
-  margin-block: -6px;
-  padding: 0 var(--s1);
+/* The citation marker is a link inside running text (MSH): it is drawn at the
+   size of its digit and carries an invisible 44px hit area, so the line does
+   not grow and two marks do not sit 44px apart. */
+.cite + .cite { margin-left: 0.25em; }
+.cite-link { position: relative; padding: 0 2px; }
+.cite-link::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
 }
 .src-return {
   display: inline-flex;

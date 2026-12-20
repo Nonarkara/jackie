@@ -163,6 +163,22 @@ const MEASURE = `(() => {
     const min = 44;
     const cx = r.x + r.width / 2, cy = r.y + r.height / 2;
     const half = min / 2 - 1;
+    // Owner's ruling (MSH, 21 Dec 2026): a link inside running text keeps the
+    // line's height and gets an invisible hit area, not a 44px box. The rule is
+    // structural, not a class list: the link is display:inline, it sits in a
+    // paragraph or list item with other text, and its hit area is an absolutely
+    // positioned ::after. That ::after is measured against the same 44px. Its
+    // neighbours may overlap it, so the corner hit-test does not apply.
+    const cs = getComputedStyle(el);
+    const block = el.closest('p, li');
+    const inText = cs.display === 'inline' && block && block.textContent.trim().length > el.textContent.trim().length;
+    if (inText) {
+      const after = getComputedStyle(el, '::after');
+      const hitW = after.position === 'absolute' ? Math.max(r.width, parseFloat(after.width) || 0) : r.width;
+      const hitH = after.position === 'absolute' ? Math.max(r.height, parseFloat(after.height) || 0) : r.height;
+      if (hitW >= min && hitH >= min) return null;
+      return { cls: el.className || el.tagName, w: Math.round(hitW), h: Math.round(hitH), min, inText: true };
+    }
     const badSize = r.height < min || r.width < min;
     const inside = cx - half >= 0 && cx + half < vw && cy - half >= 0 && cy + half < vh;
     const blocked = !badSize && inside && ![
