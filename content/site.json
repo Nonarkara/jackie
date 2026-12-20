@@ -25,9 +25,10 @@
       "say": "Say",
       "do": "Do",
       "run": "Run",
-      "flipToNotes": "Notes",
+      "flipToEvidence": "Evidence",
       "flipToCard": "Card",
       "sourcesLabel": "Sources",
+      "sourceLabel": "Source",
       "notesLabel": "Your notes",
       "notesHint": "Notes are saved in this browser on this device.",
       "notesPlaceholder": "Write here.",
@@ -48,6 +49,7 @@
       "panicExit": "Back to the manual",
       "callEmergency": "Call emergency",
       "whereAmI": "Where am I",
+      "locationHint": "Shown on this screen only. This page sends your location nowhere.",
       "locating": "Asking this device for its position",
       "locationDenied": "This device refused to give its position. Say the nearest landmark instead.",
       "copyLocation": "Copy",
@@ -84,9 +86,10 @@
       "say": "พูด",
       "do": "ทำ",
       "run": "หนี",
-      "flipToNotes": "บันทึก",
+      "flipToEvidence": "หลักฐาน",
       "flipToCard": "การ์ด",
       "sourcesLabel": "ที่มา",
+      "sourceLabel": "แหล่งอ้างอิง",
       "notesLabel": "บันทึกของคุณ",
       "notesHint": "บันทึกจะเก็บไว้ในเบราว์เซอร์บนอุปกรณ์นี้",
       "notesPlaceholder": "เขียนตรงนี้",
@@ -107,6 +110,7 @@
       "panicExit": "กลับไปที่คู่มือ",
       "callEmergency": "โทรฉุกเฉิน",
       "whereAmI": "ฉันอยู่ที่ไหน",
+      "locationHint": "แสดงบนหน้าจอนี้เท่านั้น หน้านี้ไม่ส่งตำแหน่งของคุณไปที่ใด",
       "locating": "กำลังขอตำแหน่งจากเครื่องนี้",
       "locationDenied": "เครื่องนี้ไม่ให้ตำแหน่ง ให้บอกจุดสังเกตใกล้ที่สุดแทน",
       "copyLocation": "คัดลอก",
@@ -143,9 +147,10 @@
       "say": "说",
       "do": "做",
       "run": "跑",
-      "flipToNotes": "笔记",
+      "flipToEvidence": "依据",
       "flipToCard": "卡片",
       "sourcesLabel": "出处",
+      "sourceLabel": "出处",
       "notesLabel": "你的笔记",
       "notesHint": "笔记保存在这台设备的浏览器中。",
       "notesPlaceholder": "写在这里。",
@@ -166,6 +171,7 @@
       "panicExit": "回到手册",
       "callEmergency": "呼叫急救",
       "whereAmI": "我在哪里",
+      "locationHint": "只显示在本屏幕上。本页不会把你的位置发送到任何地方。",
       "locating": "正在向这台设备索取位置",
       "locationDenied": "这台设备拒绝提供位置。请改说最近的地标。",
       "copyLocation": "复制",
@@ -202,9 +208,10 @@
       "say": "言う",
       "do": "する",
       "run": "逃げる",
-      "flipToNotes": "メモ",
+      "flipToEvidence": "根拠",
       "flipToCard": "カード",
       "sourcesLabel": "出典",
+      "sourceLabel": "出典",
       "notesLabel": "あなたのメモ",
       "notesHint": "メモはこの端末のブラウザーに保存されます。",
       "notesPlaceholder": "ここに書く。",
@@ -225,6 +232,7 @@
       "panicExit": "手引書に戻る",
       "callEmergency": "救急通報",
       "whereAmI": "今どこにいるか",
+      "locationHint": "この画面にのみ表示されます。このページはあなたの位置情報をどこにも送信しません。",
       "locating": "この端末に位置を問い合わせています",
       "locationDenied": "この端末は位置を返しませんでした。近くの目印を口で伝えてください。",
       "copyLocation": "コピー",
@@ -261,9 +269,10 @@
       "say": "말하기",
       "do": "하기",
       "run": "도망",
-      "flipToNotes": "메모",
+      "flipToEvidence": "근거",
       "flipToCard": "카드",
       "sourcesLabel": "출처",
+      "sourceLabel": "출처",
       "notesLabel": "내 메모",
       "notesHint": "메모는 이 기기의 브라우저에 저장됩니다.",
       "notesPlaceholder": "여기에 쓰세요.",
@@ -284,6 +293,7 @@
       "panicExit": "설명서로 돌아가기",
       "callEmergency": "응급 전화",
       "whereAmI": "지금 어디인가",
+      "locationHint": "이 화면에만 표시됩니다. 이 페이지는 당신의 위치를 어디에도 보내지 않습니다.",
       "locating": "이 기기에 위치를 묻고 있습니다",
       "locationDenied": "이 기기가 위치를 알려주지 않았습니다. 가까운 표지를 말로 대신하세요.",
       "copyLocation": "복사",
@@ -328,7 +338,7 @@
             },
             "num": "191",
             "source": "th-prd-emergency-contacts",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           },
           {
             "label": {
@@ -340,7 +350,7 @@
             },
             "num": "1669",
             "source": "th-prd-emergency-contacts",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           },
           {
             "label": {
@@ -352,7 +362,7 @@
             },
             "num": "1155",
             "source": "th-prd-emergency-contacts",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           }
         ]
       },
@@ -376,7 +386,7 @@
             },
             "num": "110",
             "source": "jp-moj-110-119",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           },
           {
             "label": {
@@ -388,7 +398,7 @@
             },
             "num": "119",
             "source": "jp-moj-110-119",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           }
         ]
       },
@@ -411,8 +421,8 @@
               "ko": "경찰"
             },
             "num": "112",
-            "source": "kr-busan-emergency",
-            "reviewed": "2026-12-19"
+            "source": "kr-knpa-112",
+            "reviewed": "2026-12-20"
           },
           {
             "label": {
@@ -423,8 +433,8 @@
               "ko": "소방·구급"
             },
             "num": "119",
-            "source": "kr-busan-emergency",
-            "reviewed": "2026-12-19"
+            "source": "kr-mois-112-119",
+            "reviewed": "2026-12-20"
           }
         ]
       },
@@ -448,7 +458,7 @@
             },
             "num": "110",
             "source": "cn-beijing-emergency-numbers",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           },
           {
             "label": {
@@ -460,7 +470,7 @@
             },
             "num": "120",
             "source": "cn-beijing-emergency-numbers",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           },
           {
             "label": {
@@ -472,7 +482,7 @@
             },
             "num": "119",
             "source": "cn-beijing-emergency-numbers",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           }
         ]
       },
@@ -496,7 +506,7 @@
             },
             "num": "911",
             "source": "us-911gov",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           }
         ]
       },
@@ -520,7 +530,7 @@
             },
             "num": "999",
             "source": "uk-gov-999-112",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           },
           {
             "label": {
@@ -532,7 +542,7 @@
             },
             "num": "112",
             "source": "uk-gov-999-112",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           }
         ]
       },
@@ -556,7 +566,7 @@
             },
             "num": "112",
             "source": "eu-ec-112",
-            "reviewed": "2026-12-19"
+            "reviewed": "2026-12-20"
           }
         ]
       }

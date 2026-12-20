@@ -182,7 +182,9 @@ code {
 }
 
 .do { margin-bottom: var(--s4); }
-.do-list { padding-left: var(--s4); max-width: var(--measure); }
+/* em, not px: at 200% text a fixed 24px indent leaves the marker hanging
+   outside the text column */
+.do-list { padding-left: 1.6em; max-width: var(--measure); }
 .do-list li { margin-bottom: var(--s2); }
 
 .run { margin-bottom: var(--s4); }
@@ -219,12 +221,24 @@ code {
 }
 
 .cite { font-size: var(--t-meta); color: var(--coral-ink); font-weight: 700; vertical-align: baseline; }
-.cite-link, .src-return {
+/* The citation marker is a real link, so it is held to the same 44px as every
+   other tap target. The box is 44px tall but contributes 32px to the line, so
+   a paragraph that carries a citation does not grow a taller line. */
+.cite-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 32px;
-  min-height: 32px;
+  min-width: 44px;
+  min-height: 44px;
+  margin-block: -6px;
+  padding: 0 var(--s1);
+}
+.src-return {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
   padding: 0 var(--s1);
 }
 .src-url, .bib-url { min-height: 44px; }
@@ -307,6 +321,11 @@ code {
   justify-content: center;
 }
 .strip .step-none { visibility: hidden; }
+/* A card with no neighbour on either side has no steps to hold open, so the
+   flip takes the whole strip instead of sitting between two empty cells. */
+.strip:has(> .step-none:first-child):has(> .step-none:last-child) { grid-template-columns: 1fr; }
+.strip:has(> .step-none:first-child):has(> .step-none:last-child) .step-none { display: none; }
+.strip:has(> .step-none:first-child):has(> .step-none:last-child) .flip { border: 0; }
 body.is-card { padding-bottom: var(--strip); }
 
 /* The enhanced phone view flips. Plain HTML presents both sides. */
@@ -314,6 +333,20 @@ body.is-card { padding-bottom: var(--strip); }
 @media (max-width: 1023px) {
   .can-flip:not(.is-flipped) .notes, .can-flip.is-flipped .card { display: none; }
   html:has(body.is-card) { scroll-padding-top: 56px; scroll-padding-bottom: 64px; }
+
+  /* A page that is shorter than the screen is held up in the space the chrome
+     leaves. Centring it splits the empty paper above and below, so the space
+     frames the page instead of pooling under it — B1: dead space is space at
+     the bottom. margin-block:auto collapses to nothing the moment the page is
+     taller than the screen, so the top of a long page is never cut off. */
+  body.is-card, body.is-index, body.is-prose, body.is-sources, body.is-home {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  body.is-card .spread { flex: 1 1 auto; display: flex; flex-direction: column; }
+  body.is-card .card, body.is-card .notes { margin-block: auto; }
+  body.is-index main, body.is-prose main, body.is-sources main, body.is-home main { margin-block: auto; }
 }
 
 /* ------------------------------------------------------------- index pages */
@@ -326,6 +359,8 @@ body.is-card { padding-bottom: var(--strip); }
 .rows { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
 .row { border-bottom: 1px solid var(--rule); margin: 0; }
 .row a, .row > span { display: flex; gap: var(--s3); align-items: baseline; padding: var(--s3) 0; text-decoration: none; }
+.row-text { display: flex; flex-direction: column; gap: var(--s1); flex: 1; }
+.row-say { font-size: var(--t-meta); color: var(--muted); }
 .row-num { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 2.5ch; }
 .row-title { flex: 1; }
 .row.is-planned .row-title { color: var(--muted); }
@@ -372,8 +407,8 @@ body.is-card { padding-bottom: var(--strip); }
 .tabrow-count { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; }
 .tabrow-first { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3) 0 0; margin-right: var(--s1); font-size: var(--t-meta); color: var(--coral-ink); }
 
-.foot-home { display: flex; gap: var(--s4); padding: var(--s4) var(--s3); border-top: 1px solid var(--rule); font-size: var(--t-meta); }
-.foot-home a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.foot, .foot-home { display: flex; flex-wrap: wrap; gap: var(--s4); padding: var(--s4) var(--s3); border-top: 1px solid var(--rule); font-size: var(--t-meta); }
+.foot a, .foot-home a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 
 /* phone only: the language switch repeated at the foot, because the identity
    band has no room for five 44px targets */
@@ -396,6 +431,10 @@ body.is-card { padding-bottom: var(--strip); }
 /* -------------------------------------------------------------------- panic */
 
 .is-panic .panic { padding: var(--s3); max-width: 36rem; margin-inline: auto; }
+/* The urgent block is framed, not stacked against the top edge: a compact
+   language leaves a third of the screen empty underneath it otherwise. */
+.is-panic .panic:not(.directory) { min-height: 100vh; display: flex; flex-direction: column; }
+.panic-body { margin-block: auto; }
 .directory-link { min-height: 48px; margin-bottom: var(--s3); font-size: var(--t-body); }
 .panic-title { font-size: var(--t-title); margin-bottom: var(--s2); }
 .psteps { list-style: none; padding: 0; margin: 0 0 var(--s3); border-top: 2px solid var(--rule); }
@@ -407,8 +446,10 @@ body.is-card { padding-bottom: var(--strip); }
   border-bottom: 1px solid var(--rule);
   margin: 0;
 }
-.pstep-n { font-size: var(--t-body); font-weight: 700; color: var(--coral-ink); font-variant-numeric: tabular-nums; line-height: 1.25; }
-.pstep-t { font-size: var(--t-body); line-height: 1.25; }
+/* The panic actions are the largest reading type on the site: someone in
+   trouble is not reading, they are looking for the next thing to do. */
+.pstep-n { font-size: var(--t-title); font-weight: 700; color: var(--coral-ink); font-variant-numeric: tabular-nums; line-height: 1.25; }
+.pstep-t { font-size: var(--t-title); line-height: 1.25; }
 .pstep:first-child .pstep-t { font-weight: 700; }
 .panic-run {
   font-size: var(--t-title);
@@ -434,11 +475,38 @@ body.is-card { padding-bottom: var(--strip); }
   cursor: pointer;
 }
 .pout { margin: var(--s2) 0 0; font-size: var(--t-body); font-variant-numeric: tabular-nums; word-break: break-word; }
+.pbox-hint { margin: 0; font-size: var(--t-meta); color: var(--muted); }
+.pbtn-copy { margin-top: var(--s2); }
 
-.directory .jump { margin: var(--s2) 0 var(--s3); }
+/* Seven jurisdictions in four columns leave three on the last row, never one
+   alone. Four columns cannot hold a country name once the reader enlarges the
+   text — "Thaila/nd", "United Kingd/om" — so below 16em the count drops to two
+   and the seventh spans the row. The test is the width of the page measured in
+   its own type, not in pixels: doubling the text leaves the window exactly as
+   wide as it was, and only the em count notices. The container is the page,
+   set in the 18px body size, so 16em is 288px — the switch therefore also fires
+   at 320px, where four columns would be 66px wide. Measured across the five
+   languages: four columns at 390, 768, 1024 and 1440 at normal size; two
+   columns at 320, and at 390 from 125% text upward. No chip splits a Latin
+   word at any of those. Thai still wraps United Kingdom across two lines at
+   390, which is ordinary Thai line breaking — the script has no word spaces —
+   and not a broken word. */
+.panic.directory { container-type: inline-size; }
+.directory .jump {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s2);
+  margin: var(--s2) 0 var(--s3);
+}
+.directory .jump a { padding: var(--s1); text-align: center; line-height: 1.2; }
+@container (max-width: 16em) {
+  .directory .jump { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .directory .jump a:last-child { grid-column: 1 / -1; }
+}
 .ecountries, .enums { list-style: none; padding: 0; margin: 0; }
 .ecountry { border-top: 1px solid var(--rule); margin: 0; padding: var(--s3) 0; }
 .ecountry-name { font-size: var(--t-body); margin-bottom: var(--s2); }
+.enums { display: flex; flex-direction: column; gap: var(--s1); }
 .enums li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s3); }
 .enum {
   display: inline-flex;
@@ -451,12 +519,23 @@ body.is-card { padding-bottom: var(--strip); }
   font-variant-numeric: tabular-nums;
 }
 .enum-num { font-size: var(--t-title); font-weight: 700; line-height: 1.1; }
-.number-source { display: inline-flex; gap: var(--s1); align-items: center; min-height: 32px; font-size: var(--t-meta); }
+/* The dial link is the one a frightened reader is aiming at, so the source link
+   is pushed to the far edge of the row rather than sitting a few pixels from
+   the number it explains. A mis-tap here does not misdial — it leaves the page. */
+.number-source { display: inline-flex; gap: var(--s1); align-items: center; min-height: 44px; font-size: var(--t-meta); margin-left: auto; }
 :target { outline: 2px solid var(--coral-ink); outline-offset: 2px; }
 
 .panic-foot .langs { flex-wrap: wrap; }
 .panic-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); border-top: 2px solid var(--rule); padding-top: var(--s2); }
 .panic-foot a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--t-meta); }
+
+.legal-note {
+  margin-top: var(--s5);
+  padding-top: var(--s3);
+  border-top: 1px solid var(--rule);
+  font-size: var(--t-meta);
+  color: var(--muted);
+}
 
 /* ------------------------------------------------------------------ prose */
 
@@ -470,11 +549,27 @@ body.is-card { padding-bottom: var(--strip); }
 /* ----------------------------------------------------------------- desktop */
 
 @media (min-width: 1024px) {
+  /* The row that holds the page stretches to the window, and the page sits in
+     the middle of it. A short document on a tall monitor then has paper above
+     and below it — space that frames the document — instead of a third of the
+     screen pooled underneath it (L2, B1). Once a page is taller than the
+     window the row grows with it and the centring does nothing. */
   body.is-card, body.is-index, body.is-sources, body.is-prose {
     display: grid;
     grid-template-columns: var(--rail) minmax(0, 1fr);
-    align-content: start;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
   }
+
+  /* home has no tab rail, so it is one column that still stretches to the
+     window and centres its cover and index the same way every other page does */
+  body.is-home {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+  }
+  body.is-home .ident, body.is-home main, body.is-home .foot { grid-column: 1; }
 
   .ident { flex-wrap: wrap; padding: 0 var(--s5); grid-column: 2; grid-row: 1; }
   .ident .langs { display: flex; flex-wrap: wrap; margin-left: var(--s4); }
@@ -504,7 +599,7 @@ body.is-card { padding-bottom: var(--strip); }
   .tab.is-active { border-bottom: 1px solid var(--rule); }
 
   main, .strip, .foot { grid-column: 2; }
-  main { grid-row: 2; }
+  main { grid-row: 2; align-self: center; }
   .strip, .foot { grid-row: 3; }
 
   /* the open notebook: card on the left, notes on the right */
@@ -525,11 +620,23 @@ body.is-card { padding-bottom: var(--strip); }
      become a half-empty panel; a card with a plate holds the column */
   .card.no-figure { position: static; max-height: none; overflow: visible; }
 
+  /* the panic page is the one page that should grow with the screen: the
+     actions are the content, and half an empty screen is not calm, it is thin */
+  .is-panic .panic { max-width: 46rem; padding: var(--s6) var(--s5); }
+  .is-panic .panic.directory { max-width: 52rem; }
+  .panic-title { font-size: var(--t-hero); }
+  .pstep-n, .pstep-t { font-size: var(--t-hero); }
+  .panic-run { font-size: var(--t-hero); }
+  .directory-link { font-size: var(--t-title); min-height: 56px; }
+
   .strip { position: static; border-top: 1px solid var(--rule); background: none; }
   .strip:not(:has(.step[href])) { display: none; }
   .strip .flip { display: none; }
   .strip .step-prev, .strip .step-next { min-height: 56px; }
   body.is-card { padding-bottom: 0; }
+  /* the identity band has room for the language switch from 1024 up, so the
+     copy at the foot of the page would be the same five links twice */
+  .foot-langs { display: none; }
 
   /* index and sources: the heading holds the left column, the list the right */
   .page {

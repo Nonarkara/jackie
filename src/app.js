@@ -102,6 +102,7 @@
   /* ---- 4. where am I ---- */
   var locate = document.querySelector('[data-locate]');
   var out = document.querySelector('[data-locate-out]');
+  var copy = document.querySelector('[data-copy]');
   if (locate && out) {
     locate.closest('[data-location]').hidden = false;
     locate.addEventListener('click', function () {
@@ -113,6 +114,7 @@
         function (p) {
           out.textContent = p.coords.latitude.toFixed(5) + ', ' + p.coords.longitude.toFixed(5);
           locate.removeAttribute('aria-disabled');
+          if (copy) copy.hidden = false;
         },
         function (error) {
           var messages = { 1: locate.dataset.denied, 2: locate.dataset.unavailable, 3: locate.dataset.timeout };
@@ -121,6 +123,22 @@
         },
         { enableHighAccuracy: true, timeout: 10000, maximumAge: 0 }
       );
+    });
+  }
+
+  /* ---- 5. copy the coordinates ----
+     Five decimals is not something a frightened caller can read out, so the
+     button puts the same text on the clipboard. If the clipboard is refused the
+     coordinates stay on screen and nothing claims to have copied them. */
+  if (copy && out) {
+    copy.addEventListener('click', function () {
+      var value = out.textContent;
+      if (!value || !navigator.clipboard) return;
+      navigator.clipboard.writeText(value).then(function () {
+        var label = copy.textContent;
+        copy.textContent = copy.dataset.copied;
+        window.setTimeout(function () { copy.textContent = label; }, 2000);
+      }, function () {});
     });
   }
 })();

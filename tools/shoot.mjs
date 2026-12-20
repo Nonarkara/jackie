@@ -50,7 +50,10 @@ const AUDIT_PAGES = [
   { name: 'card-ko', url: '/ko/spot/pre-attack/' },
   ...LANGS.map((lang) => ({ name: `panic-${lang}`, url: `/${lang}/panic/` })),
   ...LANGS.map((lang) => ({ name: `numbers-${lang}`, url: `/${lang}/panic/numbers/` })),
-  { name: 'tab-en', url: '/en/run/' },
+  // Every tab page in every language, not one of them: the tabs are the book's
+  // contents, a reader reaches all of them, and a tab holding one card is where
+  // a void hides.
+  ...LANGS.flatMap((lang) => ['spot', 'run', 'after'].map((tab) => ({ name: `tab-${tab}-${lang}`, url: `/${lang}/${tab}/` }))),
   { name: 'step-en', url: '/en/run/choose-exit/' },
   { name: 'sources-en', url: '/en/sources/' },
   { name: 'about-en', url: '/en/about/' },
@@ -155,8 +158,9 @@ const MEASURE = `(() => {
   const taps = [...document.querySelectorAll('a,button,textarea,input')].map(el => {
     const r = el.getBoundingClientRect();
     if (!r.width || !r.height) return null;
-    const dense = el.matches('.cite-link, .src-return, .number-source, .jump a, .lang, .tab, .tabrow-first');
-    const min = dense ? 32 : 44;
+    // One threshold, no carve-outs. A class list of exceptions is how a 44px
+    // law becomes a 32px law: the instrument is changed instead of the page.
+    const min = 44;
     const cx = r.x + r.width / 2, cy = r.y + r.height / 2;
     const half = min / 2 - 1;
     const badSize = r.height < min || r.width < min;
@@ -175,6 +179,86 @@ const MEASURE = `(() => {
     const r = document.querySelector(selector)?.getBoundingClientRect();
     return r && r.width && r.height && r.top >= 0 && r.bottom <= vh && r.left >= 0 && r.right <= vw;
   };
+  // Dead void, measured as the law states it: the largest empty region on the
+  // first screen. The page is rasterised into a coarse grid and a cell is
+  // occupied only where a mark actually is — the ink of a text node, a rule's
+  // own band, an image, a colour block, or fixed chrome. Three things a simpler
+  // measure gets wrong, and this one does not:
+  //   - an element's box is not its ink, so a min-height block with one line of
+  //     text cannot hide the empty paper under that line;
+  //   - a region is two-dimensional, so a narrow column floating on a wide page
+  //     leaves a void beside it, not under it;
+  //   - a full-height image is content, not a wrapper.
+  // A region counts only if it is at least a third of the viewport wide, so a
+  // gutter between columns is not mistaken for a void.
+  const voidRect = (() => {
+    const COLS = 24, ROW = 4;
+    const R = Math.ceil(vh / ROW), C = COLS;
+    const occ = new Uint8Array(R * C);
+    const mark = (r) => {
+      if (!(r.width > 0) || !(r.height > 0)) return;
+      const x0 = Math.max(0, Math.floor(r.left / vw * C));
+      const x1 = Math.min(C, Math.ceil(r.right / vw * C));
+      const y0 = Math.max(0, Math.floor(r.top / ROW));
+      const y1 = Math.min(R, Math.ceil(r.bottom / ROW));
+      for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) occ[y * C + x] = 1;
+    };
+    const range = document.createRange();
+    for (const el of document.querySelectorAll('body *')) {
+      const r = el.getBoundingClientRect();
+      if (r.width <= 0 || r.height <= 0) continue;
+      const cs = getComputedStyle(el);
+      if (cs.visibility === 'hidden' || cs.display === 'none') continue;
+      const pos = cs.position;
+      // Opaque chrome covers whatever is behind it, so its whole band is
+      // occupied. A sticky block with no background of its own does not cover
+      // anything, so it is measured by its ink like everything else.
+      if ((pos === 'fixed' || pos === 'sticky') && cs.backgroundColor !== 'rgba(0, 0, 0, 0)') { mark(r); continue; }
+      if (/^(IMG|SVG|TEXTAREA|INPUT|CANVAS|VIDEO|HR|BUTTON|SELECT)$/.test(el.tagName)) { mark(r); continue; }
+      // Text marks the rows its lines actually occupy, not the box around them.
+      let inked = false;
+      for (const n of el.childNodes) {
+        if (n.nodeType !== 3 || !n.textContent.trim()) continue;
+        range.selectNodeContents(n);
+        for (const line of range.getClientRects()) { mark(line); inked = true; }
+      }
+      // A rule is a mark only where the rule is.
+      const bt = parseFloat(cs.borderTopWidth) || 0;
+      const bb = parseFloat(cs.borderBottomWidth) || 0;
+      const bl = parseFloat(cs.borderLeftWidth) || 0;
+      const br = parseFloat(cs.borderRightWidth) || 0;
+      if (bt > 0) mark({ left: r.left, right: r.right, top: r.top, bottom: r.top + bt, width: r.width, height: bt });
+      if (bb > 0) mark({ left: r.left, right: r.right, top: r.bottom - bb, bottom: r.bottom, width: r.width, height: bb });
+      if (bl > 0) mark({ left: r.left, right: r.left + bl, top: r.top, bottom: r.bottom, width: bl, height: r.height });
+      if (br > 0) mark({ left: r.right - br, right: r.right, top: r.top, bottom: r.bottom, width: br, height: r.height });
+      // A colour block or a pattern fills its box, so the box is the mark.
+      if (cs.backgroundImage !== 'none' ||
+          (cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && el.children.length === 0 && !inked)) mark(r);
+    }
+    // Largest empty rectangle at least half the viewport wide. A third would
+    // flag the reading margin of a prose column, which the canon allows and B1
+    // lets you name; half the screen is empty paper nobody chose.
+    const minCols = Math.ceil(C / 2);
+    let best = { h: 0, w: 0, x: 0, y: 0 };
+    for (let i = 0; i < R; i++) {
+      let mask = (1 << C) - 1;
+      for (let j = i; j < R; j++) {
+        let rowEmpty = 0;
+        for (let x = 0; x < C; x++) if (!occ[j * C + x]) rowEmpty |= (1 << x);
+        mask &= rowEmpty;
+        if (!mask) break;
+        let run = 0, runStart = 0, bestRun = 0, bestStart = 0;
+        for (let x = 0; x <= C; x++) {
+          if (x < C && ((mask >> x) & 1)) { if (run === 0) runStart = x; run++; }
+          else { if (run > bestRun) { bestRun = run; bestStart = runStart; } run = 0; }
+        }
+        if (bestRun < minCols) continue;
+        const h = (j - i + 1) * ROW;
+        if (h > best.h) best = { h, w: Math.round(bestRun * vw / C), x: Math.round(bestStart * vw / C), y: i * ROW };
+      }
+    }
+    return best;
+  })();
   const imgsNoAlt = [...document.querySelectorAll('img')].filter(i => !i.getAttribute('alt')).length;
   const lastStep = document.querySelector('.pstep:last-child');
   return {
@@ -187,9 +271,16 @@ const MEASURE = `(() => {
     sticky,
     smallTaps: taps.slice(0, 10),
     imgsNoAlt,
+    voidRect,
+    // At 390 the first action and the way to the numbers must both be on the
+    // first screen. At 200% text the reader has already chosen to enlarge, so
+    // the requirement is that the first action is readable and nothing is
+    // clipped — not that the whole page still fits, which would force the
+    // panic type back down to body size.
     urgentPathVisible: document.querySelector('.directory-link')
       ? Boolean(onScreen('.pstep') && onScreen('.directory-link'))
       : null,
+    firstActionVisible: document.querySelector('.pstep') ? Boolean(onScreen('.pstep')) : null,
     chromeHeight: sticky.filter(({cls, pos}) => pos === 'fixed' || cls === 'tabs').reduce((sum, r) => sum + r.h, 0),
     lastStepBottom: lastStep ? Math.round(lastStep.getBoundingClientRect().bottom) : null,
     fontsLoaded: document.fonts.status,
@@ -209,6 +300,9 @@ if (ALL) {
       if (e.isDirectory()) walk(p);
       else if (e.name === 'index.html') {
         const rel = '/' + path.relative(DIST, p).replace(/index\.html$/, '');
+        // The root is a script redirect stub: it never fires a load event for
+        // the loader we navigated, so it cannot be measured here.
+        if (rel === '/') continue;
         pages.push({ name: rel.replace(/\//g, '_').replace(/^_/, '') || 'root', url: rel });
       }
     }
@@ -247,6 +341,23 @@ for (const p of pages) {
     const shot = await cdp('Page.captureScreenshot', { format: 'png' });
     const file = path.join(OUT, `${p.name}.${v.name}.png`);
     fs.writeFileSync(file, Buffer.from(shot.data, 'base64'));
+
+    // The notes side of a card is hidden until it is flipped, so a tap target
+    // there is invisible to a measurement of the front. Flip, measure, flip back.
+    let flippedTaps = [];
+    if (v.name === '390') {
+      const hasFlip = await cdp('Runtime.evaluate', {
+        expression: 'document.querySelector("[data-flip]") ? 1 : 0', returnByValue: true,
+      });
+      if (hasFlip.result.value) {
+        await cdp('Runtime.evaluate', { expression: 'document.querySelector("[data-flip]").click()' });
+        await new Promise((r) => setTimeout(r, 250));
+        const flipped = await cdp('Runtime.evaluate', { expression: MEASURE, returnByValue: true });
+        flippedTaps = flipped.result.value.smallTaps.map((t) => ({ ...t, side: 'notes' }));
+        await cdp('Runtime.evaluate', { expression: 'document.querySelector("[data-flip]").click()' });
+        await new Promise((r) => setTimeout(r, 150));
+      }
+    }
     if (FULL) {
       // A tall viewport rather than captureBeyondViewport: the latter stalls on
       // headless Chrome for long pages. Capped, because the sources page is
@@ -283,7 +394,13 @@ for (const p of pages) {
       const notesShot = await cdp('Page.captureScreenshot', { format: 'png' });
       fs.writeFileSync(path.join(OUT, 'notes-en.390-text-200.png'), Buffer.from(notesShot.data, 'base64'));
     }
-    report.push({ page: p.name, viewport: v.name, noteFocusVisible, ...m.result.value });
+    report.push({
+      page: p.name,
+      viewport: v.name,
+      noteFocusVisible,
+      ...m.result.value,
+      smallTaps: [...m.result.value.smallTaps, ...flippedTaps],
+    });
   }
   console.log(`measured ${p.name}`);
 }
@@ -309,12 +426,15 @@ try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDel
 
 /* ----------------------------------------------------------------- verdict */
 
-// The 44px tap rule is a phone rule (L13). On desktop a superscript citation
-// is allowed to be small, so it is only judged at 390.
+// The 44px tap rule is a phone rule (L13), judged at 390 with no exceptions.
+// Dead void is judged at every width: no empty band on the first screen may
+// exceed a third of it (L2).
 const bad = report.filter(
-  (r) => r.horizontalOverflow || r.imgsNoAlt > 0 || r.noteFocusVisible === false || (r.viewport === '390' &&
-    (r.smallTaps.length > 0 || r.chromeHeight > r.vh * 0.15)) ||
-    (['390', '390-text-200'].includes(r.viewport) && r.urgentPathVisible === false)
+  (r) => r.horizontalOverflow || r.imgsNoAlt > 0 || r.noteFocusVisible === false ||
+    r.voidRect.h > r.vh / 3 ||
+    (r.viewport === '390' && (r.smallTaps.length > 0 || r.chromeHeight > r.vh * 0.15)) ||
+    (r.viewport === '390' && r.urgentPathVisible === false) ||
+    (r.viewport === '390-text-200' && r.firstActionVisible === false)
 );
 console.log(`\n${report.length} captures in shots/, measure.json now holds ${all.length} records`);
 if (bad.length) {
@@ -322,12 +442,14 @@ if (bad.length) {
   for (const r of bad) {
     console.log(`  ${r.page} @${r.viewport}  scrollWidth=${r.scrollWidth} vw=${r.vw}`);
     if (r.urgentPathVisible === false) console.log('     urgent path below the fold');
+    if (r.firstActionVisible === false) console.log('     first action below the fold');
     if (r.noteFocusVisible === false) console.log('     focused citation obscured by phone chrome');
-    if (r.chromeHeight > r.vh * 0.15) console.log(`     chrome ${r.chromeHeight}px`);
+    if (r.viewport === '390' && r.chromeHeight > r.vh * 0.15) console.log(`     chrome ${r.chromeHeight}px`);
+    if (r.voidRect.h > r.vh / 3) console.log(`     dead void ${r.voidRect.h}px tall x ${r.voidRect.w}px wide of ${r.vh}px, at x=${r.voidRect.x} y=${r.voidRect.y}`);
     for (const o of r.overflowing.slice(0, 4)) console.log(`     ${o.tag}.${o.cls} right=${o.right}`);
     for (const t of r.smallTaps.slice(0, 4)) console.log(`     small tap ${t.cls} ${t.w}x${t.h}`);
   }
   process.exitCode = 1;
 } else {
-  console.log('geometry: no horizontal overflow or missing alt, phone targets and urgent path pass');
+  console.log('geometry: no overflow, no missing alt, 44px targets, urgent path and void budget pass');
 }

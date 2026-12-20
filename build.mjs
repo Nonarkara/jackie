@@ -229,11 +229,18 @@ function parseBibliography() {
       const lang = (rest.match(/\[lang:\s*([^\]]+)\]/) || [])[1] || '';
       const url = (rest.match(/(https?:\/\/\S+)/) || [])[1] || '';
       rest = rest.replace(/\s*\[type:[^\]]+\]\s*/g, ' ').replace(/\s*\[lang:[^\]]+\]\s*/g, ' ').trim();
+      // The URL is rendered as its own link, so it is taken out of the citation
+      // text instead of being printed twice.
+      if (url) rest = rest.replace(url, '').replace(/\s{2,}/g, ' ').trim();
       entries.push({ key, cite: rest, type: type.trim(), lang: lang.trim(), url, checked: checked.trim(), domain });
     }
   }
   return entries;
 }
+
+/** A citation carries *emphasis* for the work's title. Escape first, then
+ *  turn the markers into real emphasis, so a title never shows its asterisks. */
+const citeHtml = (text) => esc(text).replace(/\*([^*]+)\*/g, '<em>$1</em>');
 
 /* ------------------------------------------------------------------ shell */
 
@@ -257,7 +264,7 @@ const tabsNav = (tabs, lang, active) =>
     })
     .join('')}</nav>`;
 
-function shell({ lang, langs, title, description, body, activeTab = '', canonical, hreflangs = [], bodyClass = '', tabs = [], panic = false, langHref = (l) => `/${l.id}/` }) {
+function shell({ lang, langs, title, description, body, activeTab = '', canonical, hreflangs = [], bodyClass = '', tabs = [], panic = false, afterFoot = '', langHref = (l) => `/${l.id}/` }) {
   // On a phone the identity band has no room for five 44px language targets,
   // so the switch is repeated at the foot. Same links, one source of truth.
   const footLangs = panic ? '' : `<div class="foot-langs">${langSwitch(langs, lang, langHref)}</div>`;
@@ -278,6 +285,7 @@ ${exists(path.join(SRC, 'fonts.css')) ? '<link rel="stylesheet" href="/assets/fo
 <body class="lang-${lang}${activeTab ? ` tab-${activeTab}` : ''}${bodyClass ? ` ${bodyClass}` : ''}"${panic ? ' data-panic="1"' : ''}>
 ${body}
 ${footLangs}
+${afterFoot}
 <script src="/assets/app.js" defer></script>
 </body>
 </html>
@@ -328,6 +336,15 @@ for (const key of sourceKeys) {
 
 const helpLink = (lang) => `<a class="ident-help" href="/${lang}/panic/">${esc(string(lang, 'backToPanic'))}</a>`;
 
+// Sources and About were reachable only from the home page, so a reader who
+// landed on a tab or a prose page had no way to the evidence. The foot repeats
+// the home page's two links and leaves out the page it is on.
+const pageFoot = (lang, current) => {
+  const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
+  const links = [['sources', s('sourcesTitle')], ['about', s('aboutTitle')]].filter(([id]) => id !== current);
+  return `<footer class="foot">${links.map(([id, label]) => `<a href="/${lang}/${id}/">${esc(label)}</a>`).join('')}</footer>`;
+};
+
 /* ---- source list block shared by card pages ---- */
 function sourcesBlock(lang, keys, counts) {
   const list = keys.map((k) => BIB_BY_KEY.get(k)).filter(Boolean);
@@ -338,8 +355,8 @@ function sourcesBlock(lang, keys, counts) {
 <ol class="source-list">
 ${list
   .map(
-    (e) => `<li id="${esc(e.key)}"><span class="src-cite">${esc(e.cite)}</span>${
-      e.url ? ` <a class="src-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, '').slice(0, 60))}</a>` : ''
+    (e) => `<li id="${esc(e.key)}"><span class="src-cite">${citeHtml(e.cite)}</span>${
+      e.url ? ` <a class="src-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, ''))}</a>` : ''
     }${Array.from({ length: counts.get(e.key) ?? 0 }, (_, i) =>
       ` <a class="src-return" href="#cite-${esc(e.key)}-${i + 1}">${esc(s('backToCitation'))}${counts.get(e.key) > 1 ? ` ${i + 1}` : ''}</a>`
     ).join('')}<span class="src-checked">${esc(s('checkedLabel'))}: ${esc(e.checked)}</span></li>`
@@ -350,16 +367,20 @@ ${list
 }
 
 /* ---- one card spread ---- */
-function cardPage(lang, c, idx, list) {
+function cardPage(lang, c) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
   const card = loadCard(c.tab, c.slug, lang);
   const title = t(c.title, lang);
-  const prev = list[idx - 1];
-  const next = list[idx + 1];
+  // The strip walks the whole book, not the tab. The count above it says "Card
+  // 2 of 4"; a strip that cannot reach card 1 contradicts the number it sits
+  // under, and leaves the reader no way back except the tab bar.
+  const idx = CARDS.indexOf(c);
+  const prev = CARDS[idx - 1];
+  const next = CARDS[idx + 1];
   const citationCounts = new Map();
   const notes = md(card.back, { cites: [...card.sources], citationCounts });
   const n = idx + 1;
-  const m = list.length;
+  const m = CARDS.length;
   const fig = card.front.figure
     ? `<figure class="plate"><img src="/assets/figures/${esc(card.front.figure)}" alt="${esc(card.front.figure_alt || '')}" loading="lazy">${
         card.front.figure_caption ? `<figcaption>${esc(card.front.figure_caption)}</figcaption>` : ''
@@ -389,10 +410,12 @@ ${tabsNav(TABS, lang, c.tab)}
     }
     ${card.front.run ? `<p class="run"><span class="label">${esc(s('run'))}</span><span class="run-line">${esc(card.front.run)}</span></p>` : ''}
     ${fig}
-  </section>
-  <section class="notes" id="notes" aria-labelledby="notes-title">
-    <h2 class="notes-title" id="notes-title" tabindex="-1">${esc(title)}</h2>
-    <div class="notes-body">${notes}</div>
+    <!-- The reader's own notes belong under the action, not under the evidence.
+         At the foot of the notes column they sat below every quoted source, so
+         writing anything meant scrolling past the whole back of the card; and on
+         a phone they were only reachable after flipping. On the front they are
+         where the reader already is, and they hold the card column open on a
+         tall screen instead of leaving a third of it empty. -->
     <div class="pad" hidden data-notes-unavailable="${esc(s('notesUnavailable'))}" data-clear-unavailable="${esc(s('clearUnavailable'))}">
       <label class="pad-label" for="pad">${esc(s('notesLabel'))}</label>
       <p class="pad-hint">${esc(s('notesHint'))}</p>
@@ -400,21 +423,31 @@ ${tabsNav(TABS, lang, c.tab)}
       <p class="pad-status" role="status"></p>
       <button type="button" class="pad-clear" data-clear>${esc(s('clearNotes'))}</button>
     </div>
+  </section>
+  <section class="notes" id="notes" aria-labelledby="notes-title">
+    <h2 class="notes-title" id="notes-title" tabindex="-1">${esc(title)}</h2>
+    <div class="notes-body">${notes}</div>
     ${sourcesBlock(lang, card.sources, citationCounts)}
   </section>
 </main>
+`;
+
+  // The strip is fixed to the bottom of a phone screen but must come after the
+  // language row in the document, or focus jumps from the top of the page to
+  // the bottom and back up again.
+  const afterFoot = `
 <nav class="strip" aria-label="${esc(s('cardNavigation'))}">
   ${prev ? `<a class="step step-prev" href="${cardHref(lang, prev)}" aria-label="${esc(s('prevCard'))} · ${esc(t(prev.title, lang))}">${esc(s('prevCard'))}</a>` : '<span class="step step-none"></span>'}
-  <a class="flip" href="#notes-title" data-flip aria-controls="notes"><span data-flip-to-notes>${esc(s('flipToNotes'))}</span><span data-flip-to-card hidden>${esc(s('flipToCard'))}</span></a>
+  <a class="flip" href="#notes-title" data-flip aria-controls="notes"><span data-flip-to-notes>${esc(s('flipToEvidence'))}</span><span data-flip-to-card hidden>${esc(s('flipToCard'))}</span></a>
   ${next ? `<a class="step step-next" href="${cardHref(lang, next)}" aria-label="${esc(s('nextCard'))} · ${esc(t(next.title, lang))}">${esc(s('nextCard'))}</a>` : '<span class="step step-none"></span>'}
-</nav>
-`;
+</nav>`;
 
   return shell({
     lang, langs: LANGS, tabs: TABS,
     title: `${title} · ${s('siteName')}`,
     description: card.front.say || title,
     body,
+    afterFoot,
     activeTab: c.tab,
     canonical: `https://jackie.nonarkara.org${cardHref(lang, c)}`,
     hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org${cardHref(l.id, c)}` })),
@@ -428,9 +461,13 @@ const tabSummary = (lang, tab) => tab.id === 'after' ? '' : t(tab.summary, lang)
 function tabPage(lang, tab) {
   const s = (k) => string(lang, k);
   const list = cardIndex(tab.id);
-  const rows = list.map((c) =>
-    `<li class="row is-written"><a href="${cardHref(lang, c)}"><span class="row-title">${esc(t(c.title, lang))}</span></a></li>`
-  ).join('\n');
+  // A contents page that lists only titles makes the reader open every card to
+  // find out what it is for. The line each card asks you to practise is the one
+  // piece of the card that belongs in the contents.
+  const rows = list.map((c) => {
+    const say = loadCard(c.tab, c.slug, lang).front.say;
+    return `<li class="row is-written"><a href="${cardHref(lang, c)}"><span class="row-num">${CARDS.indexOf(c) + 1}</span><span class="row-text"><span class="row-title">${esc(t(c.title, lang))}</span>${say ? `<span class="row-say">${esc(say)}</span>` : ''}</span></a></li>`;
+  }).join('\n');
 
   const body = `
 <header class="ident">
@@ -452,6 +489,7 @@ ${rows}
     </ol>
   </div>
 </main>
+${pageFoot(lang, '')}
 `;
 
   return shell({
@@ -531,13 +569,18 @@ function panicPage(lang) {
   ).join('\n');
   const body = `
 <main class="panic">
-  <h1 class="panic-title">${esc(card.front.title)}</h1>
-  <ol class="psteps" role="list">${items}</ol>
-  <a class="panic-cta directory-link" href="/${lang}/panic/numbers/">${esc(s('emergencyNumbersLabel'))}</a>
-  <section class="pbox" data-location hidden>
-    <button type="button" class="pbtn" data-locate data-locating="${esc(s('locating'))}" data-denied="${esc(s('locationDenied'))}" data-unavailable="${esc(s('locationUnavailable'))}" data-timeout="${esc(s('locationTimeout'))}">${esc(s('whereAmI'))}</button>
-    <p class="pout" data-locate-out role="status"></p>
-  </section>
+  <div class="panic-body">
+    <h1 class="panic-title">${esc(card.front.title)}</h1>
+    <ol class="psteps" role="list">${items}</ol>
+    ${card.front.run ? `<p class="panic-run">${esc(card.front.run)}</p>` : ''}
+    <a class="panic-cta directory-link" href="/${lang}/panic/numbers/">${esc(s('emergencyNumbersLabel'))}</a>
+    <section class="pbox" data-location hidden>
+      <button type="button" class="pbtn" data-locate data-locating="${esc(s('locating'))}" data-denied="${esc(s('locationDenied'))}" data-unavailable="${esc(s('locationUnavailable'))}" data-timeout="${esc(s('locationTimeout'))}">${esc(s('whereAmI'))}</button>
+      <p class="pbox-hint">${esc(s('locationHint'))}</p>
+      <p class="pout" data-locate-out role="status"></p>
+      <button type="button" class="pbtn pbtn-copy" data-copy data-copied="${esc(s('copied'))}" hidden>${esc(s('copyLocation'))}</button>
+    </section>
+  </div>
   <div class="panic-foot">
     <a href="/${lang}/">${esc(s('panicExit'))}</a>
     ${langSwitch(LANGS, lang, (l) => `/${l.id}/panic/`)}
@@ -561,7 +604,7 @@ function directoryPage(lang) {
     const numbers = country.numbers.map((number) => {
       const label = esc(t(number.label, lang));
       return `<li><a class="enum" href="tel:${esc(number.num)}" aria-label="${name} · ${label} · ${esc(number.num)}"><span class="enum-num">${esc(number.num)}</span> ${label}</a>
-        <a class="number-source" href="/${lang}/sources/#${esc(number.source)}">${esc(s('sourcesLabel'))} · <time datetime="${esc(number.reviewed)}">${esc(number.reviewed)}</time></a></li>`;
+        <a class="number-source" href="/${lang}/sources/#${esc(number.source)}">${esc(s('sourceLabel'))} · <time datetime="${esc(number.reviewed)}">${esc(number.reviewed)}</time></a></li>`;
     }).join('');
     return `<li class="ecountry" id="region-${esc(country.id)}"><h2 class="ecountry-name" tabindex="-1">${name}</h2><ul class="enums">${numbers}</ul></li>`;
   }).join('\n');
@@ -594,8 +637,8 @@ function sourcesPage(lang) {
     .map((d) => {
       const rows = BIB.filter((e) => e.domain === d)
         .map(
-          (e) => `<li id="${esc(e.key)}" class="bib"><span class="bib-cite">${esc(e.cite)}</span>${
-            e.url ? ` <a class="bib-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, '').slice(0, 70))}</a>` : ''
+          (e) => `<li id="${esc(e.key)}" class="bib"><span class="bib-cite">${citeHtml(e.cite)}</span>${
+            e.url ? ` <a class="bib-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, ''))}</a>` : ''
           }<span class="bib-meta">${esc(e.type)}${e.lang ? ` · ${esc(e.lang)}` : ''} · ${esc(s('checkedLabel'))}: ${esc(e.checked)}</span></li>`
         )
         .join('\n');
@@ -621,6 +664,7 @@ function sourcesPage(lang) {
 ${groups}
   </div>
 </main>
+${pageFoot(lang, 'sources')}
 `;
 
   return shell({
@@ -651,7 +695,9 @@ function prosePage(lang, name) {
 <main class="page">
 <h1>${esc(title)}</h1>
 ${md(src.replace(/^# .+\n+/, ''), { sourcesHref: `/${lang}/sources/` })}
+<p class="legal-note">${esc(s('legalNote'))}</p>
 </main>
+${pageFoot(lang, name)}
 `;
 
   return shell({
@@ -682,10 +728,9 @@ function build() {
 
     for (const tab of TABS) {
       writeFile(path.join(DIST, lang, tab.id, 'index.html'), tabPage(lang, tab));
-      const list = cardIndex(tab.id);
-      list.forEach((c, i) => {
-        writeFile(path.join(DIST, lang, tab.id, c.slug, 'index.html'), cardPage(lang, c, i, list));
-      });
+      for (const c of cardIndex(tab.id)) {
+        writeFile(path.join(DIST, lang, tab.id, c.slug, 'index.html'), cardPage(lang, c));
+      }
     }
   }
 

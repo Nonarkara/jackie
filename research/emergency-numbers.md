@@ -2,7 +2,9 @@
 
 Every number printed on the panic surface (`content/site.json` → `emergency`)
 is listed here with the official page that states it. A number that is not in
-this file does not ship. Checked 2026-12-18.
+this file does not ship. First checked 2026-12-18; every entry the site cites
+was re-read on 2026-12-20, and the `reviewed` date in `content/site.json` is
+that second pass.
 
 ## Verified
 
@@ -15,7 +17,7 @@ this file does not ship. Checked 2026-12-18.
 - `th-uk-fcdo-191` | UK Foreign, Commonwealth & Development Office (accessed 2026). *Thailand travel advice — getting help*. GOV.UK. https://www.gov.uk/foreign-travel-advice/thailand/getting-help [type: government] [lang: en] — checked: page lists 191 (ambulance, fire, police), Ambulance 1669, Fire 199, Police 191, Tourist police 1155.
 - `th-au-smartraveller` | Australian Government, Department of Foreign Affairs and Trade (accessed 2026). *Thailand — local emergency contacts*. Smartraveller. https://www.smartraveller.gov.au/destinations/asia/thailand [type: government] [lang: en] — checked: police 191, tourist police 1155, fire and rescue 199, medical emergencies 1669 (1724 for an ambulance in Bangkok).
 - `jp-npa-110-119` | National Police Agency, Japan (accessed 2026). *Follow the Rules for Safe Driving in Japan*. National Police Agency. https://www.npa.go.jp/english/bureau/traffic/document/r8_followtherules_en01.pdf [type: government] [lang: en] — checked: official NPA leaflet: notify the police (dial 110); if someone is injured call an ambulance (119).
-- `jp-moj-110-119` | Ministry of Justice, Japan (accessed 2026). *Chapter 10 — Emergencies and Disasters*. Ministry of Justice. https://www.moj.go.jp/isa/content/001450885.pdf#page=125 [type: government] [lang: en] — checked: official guide: dial 119 for medical emergency, injury or fire; dial 110 for traffic accidents and crimes needing immediate police assistance; both free from public telephones. Section 1-2 advises asking a person nearby for help if you cannot call yourself.
+- `jp-moj-110-119` | Immigration Services Agency, Ministry of Justice, Japan (March 2025). *Guidebook on Living and Working in Japan, 7th edition — Chapter 10, Emergencies and Disasters* (chapter extract). Immigration Services Agency. https://www.moj.go.jp/isa/content/001451207.pdf [type: government] [lang: en] — checked: chapter extract read in full: 1-1 "Dial 119 in the case of a medical emergency, injury, or fire"; 1-2 "call 110 for help" for traffic accidents and crimes; emergency calls from public telephones need no coins or card; 1-2 also says "If you cannot make a phone call by yourself, ask someone around you to help." The full guidebook is https://www.moj.go.jp/isa/content/001450885.pdf; the extract is cited because it is the document that was read.
 - `kr-knpa-112` | Korean National Police Agency (accessed 2026). *Contacts for help*. Korean National Police Agency. https://www.police.go.kr/eng/main.do [type: government] [lang: en] — checked: official English front page lists Crime Report 112 and Fire/Accidents/Rescue 119.
 - `kr-mois-112-119` | Ministry of the Interior and Safety, Republic of Korea (accessed 2026). *Integrated Emergency Telephone Number Service*. MOIS. https://www.mois.go.kr/eng/sub/a03/bestPractices3/screen.do [type: government] [lang: en] — checked: official page states the emergency numbers were integrated into 112 and 119, with 110 for public service.
 - `cn-mofcom-110-119-120` | Ministry of Commerce of the People's Republic of China (2024). *How to Get Help in Case of Emergencies*. Beijing Municipal People's Government (English portal). https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/notes/202404/t20240424_3635054.html [type: government] [lang: en] — checked: personal assault or property crime 110; fire 119; first aid 120.

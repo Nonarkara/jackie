@@ -2,9 +2,14 @@
 title: Choose a way out
 say: Where is the exit?
 do:
-- Look for a marked exit you can reach.
-- If the way is clear, move toward people or staff.
+- Keep moving.
+- Head for a busy place: a shop, a garage, a police station.
+- Use the route you know best.
+run: Stay near a group of people.
 %%back
-ProtectUK advises moving to a busy nearby public area when you think you are being followed. This card uses that advice to rehearse leaving a public place. Judge whether a route is open and usable where you are. [@protectuk-public-area]
+ProtectUK's Blue Book says that if you are still being followed you should "keep moving. Make for a busy area and tell people what is happening", that you should "consider heading to a public place and/or somewhere you know there will be other people, for example a garage or shop", that you should "try to use well-lit, busy streets and use the route you know best", and that "if you are at all worried, try and stay near a group of people". The police briefing for canvassers lists the same kind of place: a busy nearby public area such as a police station, a shopping area or a hospital. [@protectuk-bluebook-away] [@protectuk-public-area]
+
+The line on the front is practice wording. The sources say where to go. They do not promise that an exit will be marked, or that staff will be there to help. [@protectuk-bluebook-away]
 %%sources
+- protectuk-bluebook-away
 - protectuk-public-area
