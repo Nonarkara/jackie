@@ -143,8 +143,9 @@ The preview HTML carries a noindex directive.
 
 ## Licence
 
-Code: MIT. Text and research: written for this project. Fonts: Jost, Prompt
-and Noto Sans are SIL Open Font License, self-hosted and subset.
+Code: MIT. Text and research: CC BY 4.0. Both are © 2026 Non Arkaraprasertkul
+and spelled out in [`LICENSE`](LICENSE). Fonts: Jost, Prompt and Noto Sans are
+SIL Open Font License, self-hosted and subset.
 
 ## This is not advice
 

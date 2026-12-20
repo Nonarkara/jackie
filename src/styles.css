@@ -476,7 +476,11 @@ body.is-card { padding-bottom: var(--strip); }
 .pbox-title { font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: var(--s2); }
 .pbtn {
   min-height: 44px;
-  padding: var(--s1) 0;
+  /* A control that only appears after a successful fix is still a control. The
+     Copy button is hidden until the coordinates arrive, so the instrument never
+     measured it, and in three languages it was 32–43px wide. */
+  min-width: 44px;
+  padding: var(--s1) var(--s2);
   background: none;
   color: var(--ink);
   border: 0;
@@ -519,7 +523,7 @@ body.is-card { padding-bottom: var(--strip); }
 .ecountry { border-top: 1px solid var(--rule); margin: 0; padding: var(--s3) 0; }
 .ecountry-name { font-size: var(--t-body); margin-bottom: var(--s2); }
 .enums { display: flex; flex-direction: column; gap: var(--s1); }
-.enums li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s3); }
+.enums li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
 .enum {
   display: inline-flex;
   align-items: baseline;
@@ -663,8 +667,11 @@ body.is-card { padding-bottom: var(--strip); }
   .page-head { position: sticky; top: var(--s5); }
   .page-lead { margin-bottom: var(--s4); }
 
-  /* prose keeps a single reading column; the margin is the reading margin */
-  body.is-prose .page { display: block; max-width: calc(var(--measure) + var(--s5) * 2); }
+  /* prose keeps a single reading column; the margin is the reading margin. The
+     column sits in the middle of the space it has, so on a wide screen the
+     margin is split either side of the text instead of pooling 900px to the
+     right of it — which is a hole a reader sees, not a margin. */
+  body.is-prose .page { display: block; max-width: calc(var(--measure) + var(--s5) * 2); margin-inline: auto; }
 
   /* home: the cover holds the left column, the index the right */
   .home {

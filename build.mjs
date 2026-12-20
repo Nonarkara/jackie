@@ -253,6 +253,10 @@ const langSwitch = (langs, current, hrefFor) =>
     )
     .join('')}</nav>`;
 
+// A tab is a filter, not a place. The home page already lists every tab and
+// every card, so a contents page for one or two cards only repeated it and left
+// a third of a desktop screen empty. The rail therefore opens the tab's first
+// card, and the strip walks the whole book from there.
 const tabsNav = (tabs, lang, active) =>
   `<nav class="tabs" aria-label="${esc(string(lang, 'tabsHeading'))}" style="--tab-count: ${tabs.length}">${tabs
     .map((tab) => {
@@ -260,7 +264,7 @@ const tabsNav = (tabs, lang, active) =>
       const inner = `<span class="tab-label">${esc(t(tab.label, lang))}</span>`;
       return tab.id === active
         ? `<span class="${cls}" aria-current="page">${inner}</span>`
-        : `<a class="${cls}" href="/${lang}/${tab.id}/">${inner}</a>`;
+        : `<a class="${cls}" href="${cardHref(lang, cardIndex(tab.id)[0])}">${inner}</a>`;
     })
     .join('')}</nav>`;
 
@@ -403,7 +407,7 @@ function cardPage(lang, c) {
 <header class="ident">
   <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
   <span class="ident-sep" aria-hidden="true">/</span>
-  <a class="ident-tab" href="/${lang}/${c.tab}/">${esc(t(TABS.find((x) => x.id === c.tab).label, lang))}</a>
+  <span class="ident-tab">${esc(t(TABS.find((x) => x.id === c.tab).label, lang))}</span>
   <span class="ident-count">${esc(s('cardOf').replace('{n}', n).replace('{m}', m))}</span>
   ${helpLink(lang)}
   ${langSwitch(LANGS, lang, (l) => cardHref(l.id, c))}
@@ -462,69 +466,21 @@ ${tabsNav(TABS, lang, c.tab)}
 
 /* ---- tab contents page ---- */
 const tabSummary = (lang, tab) => tab.id === 'after' ? '' : t(tab.summary, lang);
-function tabPage(lang, tab) {
-  const s = (k) => string(lang, k);
-  const list = cardIndex(tab.id);
-  // A contents page that lists only titles makes the reader open every card to
-  // find out what it is for. Each row carries the card's whole front — say, do,
-  // run — so the tab is usable on its own; the evidence stays on the card.
-  const rows = list.map((c) => {
-    const card = loadCard(c.tab, c.slug, lang);
-    // The first paragraph of the back is the reason to trust the front. Its
-    // citation markers point at the card's own source list, so here they are
-    // dropped and the paragraph links to the card's evidence instead.
-    const why = card.back.trim().split(/\n\s*\n/)[0].replace(/\s*\[@[^\]]+\]/g, '').trim();
-    return `<li class="row is-written"><a href="${cardHref(lang, c)}"><span class="row-num">${CARDS.indexOf(c) + 1}</span><span class="row-text"><span class="row-title">${esc(t(c.title, lang))}</span></span></a><div class="row-front">${frontHtml(card.front, s)}<div class="row-why"><span class="label">${esc(s('flipToEvidence'))}</span><p>${esc(why)} <a href="${cardHref(lang, c)}#notes-title">${esc(s('sourcesLabel'))}</a></p></div></div></li>`;
-  }).join('\n');
-
-  const body = `
-<header class="ident">
-  <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
-  <span class="ident-sep" aria-hidden="true">/</span>
-  <span class="ident-tab">${esc(t(tab.label, lang))}</span>
-  ${helpLink(lang)}
-  ${langSwitch(LANGS, lang, (l) => `/${l.id}/${tab.id}/`)}
-</header>
-${tabsNav(TABS, lang, tab.id)}
-<main class="page">
-  <header class="page-head">
-    <h1 class="page-title">${esc(t(tab.label, lang))}</h1>
-    ${tabSummary(lang, tab) ? `<p class="page-lead">${esc(tabSummary(lang, tab))}</p>` : ''}
-  </header>
-  <div class="page-body">
-    <ol class="rows">
-${rows}
-    </ol>
-  </div>
-</main>
-${pageFoot(lang, '')}
-`;
-
-  return shell({
-    lang, langs: LANGS, tabs: TABS,
-    title: `${t(tab.label, lang)} · ${s('siteName')}`,
-    description: tabSummary(lang, tab),
-    body,
-    activeTab: tab.id,
-    canonical: `https://jackie.nonarkara.org/${lang}/${tab.id}/`,
-    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org/${l.id}/${tab.id}/` })),
-    bodyClass: 'is-index',
-    langHref: (l) => `/${l.id}/${tab.id}/`,
-  });
-}
 
 /* ---- home ---- */
 function homePage(lang) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
   const total = CARDS.length;
 
+  // The tab label heads its group; it is not a second link to the first card
+  // underneath it, because a tab is a filter and not a place.
   const tabBlocks = TABS.map((tab) => {
     const list = cardIndex(tab.id);
     return `<li class="tabrow">
-      <a class="tabrow-link" href="/${lang}/${tab.id}/">
+      <span class="tabrow-link">
         <span class="tabrow-label">${esc(t(tab.label, lang))}</span>
         ${tabSummary(lang, tab) ? `<span class="tabrow-sum">${esc(tabSummary(lang, tab))}</span>` : ''}
-      </a>
+      </span>
       ${list.map((c) => `<a class="tabrow-first" href="${cardHref(lang, c)}">${esc(t(c.title, lang))}</a>`).join('')}
     </li>`;
   }).join('\n');
@@ -736,7 +692,6 @@ function build() {
     writeFile(path.join(DIST, lang, 'about', 'index.html'), prosePage(lang, 'about'));
 
     for (const tab of TABS) {
-      writeFile(path.join(DIST, lang, tab.id, 'index.html'), tabPage(lang, tab));
       for (const c of cardIndex(tab.id)) {
         writeFile(path.join(DIST, lang, tab.id, c.slug, 'index.html'), cardPage(lang, c));
       }
@@ -839,11 +794,13 @@ function check(urls) {
     return [route, { html, ids }];
   }));
 
-  // Baseline defects that previously passed the build.
+  // Baseline defects that previously passed the build. The clean-path fixture
+  // points at a card, because the tab contents pages these used to resolve to
+  // are gone: a tab is a filter and the rail opens its first card.
   const spot = '/en/spot/pre-attack/';
   assert.match(internalLinkProblem('//en/run/', spot, pages), /off-origin/);
   assert.match(internalLinkProblem('#sources#protectuk-public-area', spot, pages), /fragment/);
-  assert.equal(internalLinkProblem('/en/run/', spot, pages), '');
+  assert.equal(internalLinkProblem('/en/run/choose-exit/', spot, pages), '');
   assert.equal(internalLinkProblem('#protectuk-public-area', spot, pages), '');
 
   for (const [route, { html, ids }] of pages) {

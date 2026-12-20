@@ -8,10 +8,13 @@
  * Emulation.setDeviceMetricsOverride sets the real viewport, and lets us read
  * the numbers back instead of eyeballing a picture.
  *
- *   node tools/shoot.mjs            capture + measure the audit set
- *   node tools/shoot.mjs --all      every page
+ *   node tools/shoot.mjs            capture + measure every page the build made
  *   node tools/shoot.mjs --full     also write whole-page captures to shots/full/
- *   node tools/shoot.mjs --only=panic-en,home-en   re-measure named pages only
+ *   node tools/shoot.mjs --only=en_panic,en   re-measure named pages only
+ *
+ * The audit set is read from dist/, never from a list in this file: a list
+ * names the pages someone remembered, and the page nobody measured is exactly
+ * where a void hides.
  *
  * Writes shots/*.png and shots/measure.json.
  */
@@ -26,12 +29,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const OUT = path.join(ROOT, 'shots');
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const ALL = process.argv.includes('--all');
 // A viewport capture only proves the first screen. --full writes the whole
 // page as well, so a change below the fold can be looked at, not assumed.
 const FULL = process.argv.includes('--full');
 
-const LANGS = ['en', 'th', 'zh', 'ja', 'ko'];
 const VIEWPORTS = [
   { name: '320', w: 320, h: 700 },
   { name: '390-text-200', w: 390, h: 844, textScale: 2 },
@@ -40,24 +41,30 @@ const VIEWPORTS = [
   { name: '1440', w: 1440, h: 900 },
 ];
 
-const AUDIT_PAGES = [
-  { name: 'home-en', url: '/en/' },
-  { name: 'home-th', url: '/th/' },
-  { name: 'card-en', url: '/en/spot/pre-attack/' },
-  { name: 'card-th', url: '/th/spot/pre-attack/' },
-  { name: 'card-ja', url: '/ja/spot/pre-attack/' },
-  { name: 'card-zh', url: '/zh/spot/pre-attack/' },
-  { name: 'card-ko', url: '/ko/spot/pre-attack/' },
-  ...LANGS.map((lang) => ({ name: `panic-${lang}`, url: `/${lang}/panic/` })),
-  ...LANGS.map((lang) => ({ name: `numbers-${lang}`, url: `/${lang}/panic/numbers/` })),
-  // Every tab page in every language, not one of them: the tabs are the book's
-  // contents, a reader reaches all of them, and a tab holding one card is where
-  // a void hides.
-  ...LANGS.flatMap((lang) => ['spot', 'run', 'after'].map((tab) => ({ name: `tab-${tab}-${lang}`, url: `/${lang}/${tab}/` }))),
-  { name: 'step-en', url: '/en/run/choose-exit/' },
-  { name: 'sources-en', url: '/en/sources/' },
-  { name: 'about-en', url: '/en/about/' },
-];
+/* The audit set is whatever the build produced, never a hand-written list. A
+   list drifts: it names the pages someone remembered, and the page nobody
+   measured is exactly where a void hides. It did — the Thai, Chinese and Korean
+   about pages failed at 1440 while the default set, which named only about-en,
+   reported clean. */
+function pagesFromDist() {
+  if (!fs.existsSync(DIST)) throw new Error(`no build at ${DIST} — run node build.mjs first`);
+  const found = [];
+  const walk = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) walk(p);
+      else if (e.name === 'index.html') {
+        const rel = '/' + path.relative(DIST, p).replace(/index\.html$/, '');
+        // The root is a script redirect stub: it never fires a load event for
+        // the loader we navigated, so it cannot be measured here.
+        if (rel === '/') continue;
+        found.push({ name: rel.replace(/\//g, '_').replace(/^_/, '').replace(/_$/, '') || 'root', url: rel });
+      }
+    }
+  };
+  walk(DIST);
+  return found.sort((a, b) => a.url.localeCompare(b.url));
+}
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
@@ -293,6 +300,13 @@ const MEASURE = `(() => {
     // the requirement is that the first action is readable and nothing is
     // clipped — not that the whole page still fits, which would force the
     // panic type back down to body size.
+    //
+    // Owner's ruling (21 Dec 2026): keep this, with the cost written down. At
+    // 200% on a 390x844 screen only step 1 fits and the emergency-numbers link
+    // sits about 400px below the fold; the reader scrolls to reach it. The
+    // alternative was shrinking the panic type, which is the one thing a reader
+    // who enlarged the text asked not to happen. This is a decision, not an
+    // oversight, and the next person to see the gate should know it was taken.
     urgentPathVisible: document.querySelector('.directory-link')
       ? Boolean(onScreen('.pstep') && onScreen('.directory-link'))
       : null,
@@ -307,24 +321,7 @@ const MEASURE = `(() => {
 
 /* ------------------------------------------------------------------ pages */
 
-let pages = AUDIT_PAGES;
-if (ALL) {
-  pages = [];
-  const walk = (dir) => {
-    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-      const p = path.join(dir, e.name);
-      if (e.isDirectory()) walk(p);
-      else if (e.name === 'index.html') {
-        const rel = '/' + path.relative(DIST, p).replace(/index\.html$/, '');
-        // The root is a script redirect stub: it never fires a load event for
-        // the loader we navigated, so it cannot be measured here.
-        if (rel === '/') continue;
-        pages.push({ name: rel.replace(/\//g, '_').replace(/^_/, '') || 'root', url: rel });
-      }
-    }
-  };
-  walk(DIST);
-}
+let pages = pagesFromDist();
 
 fs.mkdirSync(OUT, { recursive: true });
 const only = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7);
@@ -374,6 +371,30 @@ for (const p of pages) {
         await new Promise((r) => setTimeout(r, 150));
       }
     }
+    // A control that only appears after the reader acts is still a control. The
+    // Copy button stays hidden until the coordinates arrive, so a measurement of
+    // the page as loaded never sees it — and it was 32–43px wide in three
+    // languages while the instrument reported zero small taps. Reveal, measure,
+    // hide again.
+    let revealedTaps = [];
+    if (v.name === '390') {
+      const hasHidden = await cdp('Runtime.evaluate', {
+        expression: 'document.querySelectorAll("[data-copy][hidden], [data-location][hidden]").length',
+        returnByValue: true,
+      });
+      if (hasHidden.result.value) {
+        await cdp('Runtime.evaluate', {
+          expression: 'document.querySelectorAll("[data-copy][hidden], [data-location][hidden]").forEach(e => { e.dataset.wasHidden = "1"; e.hidden = false; })',
+        });
+        await new Promise((r) => setTimeout(r, 200));
+        const revealed = await cdp('Runtime.evaluate', { expression: MEASURE, returnByValue: true });
+        revealedTaps = revealed.result.value.smallTaps.map((t) => ({ ...t, side: 'revealed' }));
+        await cdp('Runtime.evaluate', {
+          expression: 'document.querySelectorAll("[data-was-hidden]").forEach(e => { e.hidden = true; delete e.dataset.wasHidden; })',
+        });
+        await new Promise((r) => setTimeout(r, 150));
+      }
+    }
     if (FULL) {
       // A tall viewport rather than captureBeyondViewport: the latter stalls on
       // headless Chrome for long pages. Capped, because the sources page is
@@ -415,7 +436,7 @@ for (const p of pages) {
       viewport: v.name,
       noteFocusVisible,
       ...m.result.value,
-      smallTaps: [...m.result.value.smallTaps, ...flippedTaps],
+      smallTaps: [...m.result.value.smallTaps, ...flippedTaps, ...revealedTaps],
     });
   }
   console.log(`measured ${p.name}`);
@@ -444,19 +465,32 @@ try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDel
 
 // The 44px tap rule is a phone rule (L13), judged at 390 with no exceptions.
 // Dead void is judged at every width: no empty band on the first screen may
-// exceed a third of it (L2).
-const bad = report.filter(
-  (r) => r.horizontalOverflow || r.imgsNoAlt > 0 || r.noteFocusVisible === false ||
-    r.voidRect.h > r.vh / 3 ||
-    (r.viewport === '390' && (r.smallTaps.length > 0 || r.chromeHeight > r.vh * 0.15)) ||
-    (r.viewport === '390' && r.urgentPathVisible === false) ||
-    (r.viewport === '390-text-200' && r.firstActionVisible === false)
-);
-console.log(`\n${report.length} captures in shots/, measure.json now holds ${all.length} records`);
+// exceed a third of it (L2). The verdict runs over `all`, not over this run's
+// captures: a --only subset that judged only its own fresh records could print
+// a pass while failures from an earlier run were still sitting in the file.
+const isBad = (r) =>
+  r.horizontalOverflow || r.imgsNoAlt > 0 || r.noteFocusVisible === false ||
+  r.fontsLoaded !== 'loaded' ||
+  r.voidRect.h > r.vh / 3 ||
+  (r.viewport === '390' && (r.smallTaps.length > 0 || r.chromeHeight > r.vh * 0.15)) ||
+  (r.viewport === '390' && r.urgentPathVisible === false) ||
+  (r.viewport === '390-text-200' && r.firstActionVisible === false);
+const bad = all.filter(isBad);
+const carried = all.length - report.length;
+// An empty run is not a pass. A name filter that matches nothing would
+// otherwise print the all-clear line for a site nobody measured.
+if (all.length === 0) {
+  console.log('\nNO CAPTURES — nothing was measured, so nothing passed.');
+  if (only) console.log(`  --only=${only} matched no page. Names look like: ${pagesFromDist().slice(0, 6).map((p) => p.name).join(', ')}`);
+  process.exit(1);
+}
+console.log(`\n${report.length} captures in shots/, measure.json now holds ${all.length} records` +
+  (carried ? ` (${carried} carried over from earlier runs and judged with these)` : ''));
 if (bad.length) {
   console.log(`\n${bad.length} capture(s) with a defect:`);
   for (const r of bad) {
     console.log(`  ${r.page} @${r.viewport}  scrollWidth=${r.scrollWidth} vw=${r.vw}`);
+    if (r.fontsLoaded !== 'loaded') console.log(`     fonts ${r.fontsLoaded}`);
     if (r.urgentPathVisible === false) console.log('     urgent path below the fold');
     if (r.firstActionVisible === false) console.log('     first action below the fold');
     if (r.noteFocusVisible === false) console.log('     focused citation obscured by phone chrome');
