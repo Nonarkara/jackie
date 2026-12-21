@@ -402,20 +402,28 @@ for (const p of pages) {
     }
     let practiceTaps = [];
     let practiceOverflow = false;
-    if (v.name === '390') {
+    let practiceRevealVisible = null;
+    if (v.name === '390' || v.textScale) {
       const practice = await cdp('Runtime.evaluate', {
-        expression: `(() => {
+        expression: `(async () => {
           const flap = document.querySelector('.practice');
-          if (!flap) return false;
-          flap.open = true;
-          flap.querySelector('.practice-answer').open = true;
-          return true;
+          if (!flap) return null;
+          const ready = new Promise(resolve => flap.addEventListener('toggle', resolve, { once: true }));
+          flap.querySelector('summary').click();
+          await ready;
+          const answer = flap.querySelector('.practice-answer');
+          const reveal = answer.querySelector('summary').getBoundingClientRect();
+          const strip = document.querySelector('.strip').getBoundingClientRect();
+          const tabs = document.querySelector('.tabs').getBoundingClientRect();
+          answer.open = true;
+          return reveal.top >= tabs.bottom && reveal.bottom <= strip.top;
         })()`,
-        returnByValue: true,
+        awaitPromise: true, returnByValue: true,
       });
-      if (practice.result.value) {
+      practiceRevealVisible = practice.result.value;
+      if (practiceRevealVisible !== null) {
         const opened = await cdp('Runtime.evaluate', { expression: MEASURE, returnByValue: true });
-        practiceTaps = opened.result.value.smallTaps.map((t) => ({ ...t, side: 'practice' }));
+        if (v.name === '390') practiceTaps = opened.result.value.smallTaps.map((t) => ({ ...t, side: 'practice' }));
         practiceOverflow = opened.result.value.horizontalOverflow;
         await cdp('Runtime.evaluate', {
           expression: 'document.querySelectorAll(".practice, .practice-answer").forEach(flap => { flap.open = false; })',
@@ -465,6 +473,7 @@ for (const p of pages) {
       ...m.result.value,
       smallTaps: [...m.result.value.smallTaps, ...flippedTaps, ...revealedTaps, ...practiceTaps],
       practiceOverflow,
+      practiceRevealVisible,
     });
   }
   console.log(`measured ${p.name}`);
@@ -497,7 +506,8 @@ try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDel
 // captures: a --only subset that judged only its own fresh records could print
 // a pass while failures from an earlier run were still sitting in the file.
 const isBad = (r) =>
-  r.horizontalOverflow || r.practiceOverflow || r.imgsNoAlt > 0 || r.noteFocusVisible === false ||
+  r.horizontalOverflow || r.practiceOverflow || r.practiceRevealVisible === false ||
+  r.imgsNoAlt > 0 || r.noteFocusVisible === false ||
   r.fontsLoaded !== 'loaded' ||
   r.voidRect.h > r.vh / 3 ||
   (r.viewport === '390' && (r.smallTaps.length > 0 || r.chromeHeight > r.vh * 0.15)) ||
@@ -522,6 +532,7 @@ if (bad.length) {
     if (r.urgentPathVisible === false) console.log('     urgent path below the fold');
     if (r.prepEntryVisible === false) console.log('     prep entry below the fold');
     if (r.practiceOverflow) console.log('     open practice flap overflows');
+    if (r.practiceRevealVisible === false) console.log('     open practice has a covered Reveal control');
     if (r.firstActionVisible === false) console.log('     first action below the fold');
     if (r.noteFocusVisible === false) console.log('     focused citation obscured by phone chrome');
     if (r.viewport === '390' && r.chromeHeight > r.vh * 0.15) console.log(`     chrome ${r.chromeHeight}px`);

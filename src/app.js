@@ -50,14 +50,18 @@
   var practice = document.querySelector('.practice');
   if (practice) {
     var answer = practice.querySelector('.practice-answer');
+    var reveal = answer.querySelector('summary');
+    var strip = document.querySelector('.strip');
     practice.addEventListener('toggle', function () {
       if (!practice.open) {
         answer.open = false;
         return;
       }
-      if (phone.matches && answer.querySelector('summary').getBoundingClientRect().bottom >
-          document.querySelector('.strip').getBoundingClientRect().top) {
+      if (phone.matches && reveal.getBoundingClientRect().bottom > strip.getBoundingClientRect().top) {
         practice.scrollIntoView({ block: 'start' });
+        if (!practice.querySelector('summary').matches(':focus-visible')) {
+          reveal.scrollIntoView({ block: 'nearest' });
+        }
       }
     });
   }

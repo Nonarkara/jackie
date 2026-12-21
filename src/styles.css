@@ -413,6 +413,8 @@ body.is-card { padding-bottom: var(--strip); }
   .can-flip:not(.is-flipped) .notes, .can-flip.is-flipped .card { display: none; }
   html:has(body.is-card) { scroll-padding-top: 56px; scroll-padding-bottom: 64px; }
   .strip a, .strip button { padding-inline: var(--s2); }
+  /* Give enlarged prompt text room without shrinking the reader's type. */
+  .practice-plate { width: min(100%, clamp(152px, 288px - 4rem, 224px)); }
 
   /* A page that is shorter than the screen is held up in the space the chrome
      leaves. Centring it splits the empty paper above and below, so the space
