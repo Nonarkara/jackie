@@ -59,11 +59,28 @@ def is_latin(c):
 
 
 def page_text(path: Path) -> str:
+    """Everything on this page that can reach a reader's screen as a glyph.
+
+    Text nodes, plus the attributes that hold text: alt, title, placeholder, the
+    aria- text alternatives, value, and every data- attribute. The last one is
+    the point. This used to name six data- attributes by hand; `data-copied` was
+    not among them, so the Korean "복사됨" that the Copy button writes into its
+    own label was never subset, and the gate — which only ever looks at what
+    this function returns — reported the site fully covered while that one glyph
+    fell back to a system font. Naming the attributes that can carry text is a
+    short list; naming the ones that cannot is endless (href, src, class, lang
+    and the rest are plumbing), so the short list is the one to write down.
+    """
     raw = path.read_text(encoding="utf-8", errors="ignore")
     raw = re.sub(r"<script\b.*?</script>", " ", raw, flags=re.S)
     raw = re.sub(r"<style\b.*?</style>", " ", raw, flags=re.S)
-    raw = re.sub(r"<[^>]+>", " ", raw)
-    return htmllib.unescape(raw)
+    values = []
+    for tag in re.findall(r"<[^>]+>", raw):
+        values.extend(re.findall(
+            r'\s(?:alt|title|placeholder|value|aria-label|aria-description|aria-valuetext|data-[a-z0-9-]+)="([^"]*)"',
+            tag, re.I))
+    body = re.sub(r"<[^>]+>", " ", raw)
+    return htmllib.unescape(" ".join([body, *values]))
 
 
 def collect():
@@ -118,7 +135,60 @@ def do_subset(src: Path, dst: Path, text: str):
     return missing, covered
 
 
+def shipped_coverage():
+    """what the fonts and the stylesheet actually in the repo can draw"""
+    cmaps = set()
+    for f in sorted(OUT_FONTS.glob("*.woff2")):
+        font = TTFont(str(f))
+        cmaps |= set(font.getBestCmap().keys())
+        font.close()
+    ranges = set()
+    if CSS_OUT.exists():
+        for m in re.finditer(r"unicode-range:\s*([^;]+);", CSS_OUT.read_text(encoding="utf-8")):
+            for part in m.group(1).split(","):
+                mm = re.match(r"U\+([0-9A-Fa-f]+)(?:-([0-9A-Fa-f]+))?", part.strip())
+                if mm:
+                    a = int(mm.group(1), 16)
+                    b = int(mm.group(2), 16) if mm.group(2) else a
+                    ranges |= set(range(a, b + 1))
+    return cmaps, ranges
+
+
+def check():
+    """Verify the shipped fonts against the built site. Writes nothing.
+
+    Running the subsetter cannot fail on stale fonts, because it overwrites
+    them before it looks. This is the half that can: it reads what is committed
+    and asks whether that covers what the build now says.
+    """
+    per_lang = collect()
+    allchars = set().union(*per_lang.values())
+    cmaps, ranges = shipped_coverage()
+    no_glyph = sorted(c for c in allchars if ord(c) not in cmaps)
+    no_range = sorted(c for c in allchars if ord(c) not in ranges)
+    print(f"{len(allchars)} distinct characters on the site")
+    print(f"  shipped font glyphs : {len(cmaps)}")
+    print(f"  unicode-range points: {len(ranges)}")
+    if not no_glyph and not no_range:
+        print("\nOK — every character on the site is drawable by a shipped face")
+        return 0
+    if no_glyph:
+        print(f"\n{len(no_glyph)} character(s) no shipped font can draw:")
+        for c in no_glyph[:40]:
+            langs = sorted(l for l, cs in per_lang.items() if c in cs)
+            print(f"  U+{ord(c):04X} {c!r} in {', '.join(langs)}")
+    if no_range:
+        print(f"\n{len(no_range)} character(s) outside every unicode-range:")
+        for c in no_range[:40]:
+            print(f"  U+{ord(c):04X} {c!r}")
+    print("\nrun `python3 tools/subset-fonts.py` to rebuild the subsets")
+    return 1
+
+
 def main():
+    if "--check" in sys.argv:
+        sys.exit(check())
+
     per_lang = collect()
     allchars = set().union(*per_lang.values())
 
@@ -189,6 +259,11 @@ def main():
         if not chars:
             problems.append(f"no characters assigned to {family}")
             continue
+        # Sara am (U+0E33) is decomposed by the font's own shaping into nikhahit
+        # (U+0E4D) + sara aa (U+0E32). The site text never contains U+0E4D, so a
+        # text-only subset drops it and the browser draws "ำ" in a fallback face.
+        if "\u0e33" in chars:
+            chars = chars | {"\u0e4d", "\u0e32"}
         text = "".join(sorted(chars))
         dst = OUT_FONTS / out_name
         missing, covered = do_subset(SRC_FONTS / src_of[out_name], dst, text)

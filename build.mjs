@@ -20,6 +20,7 @@
  *   dist/<lang>/...                   one real page per card, per language
  */
 
+import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,6 +28,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
 const CONTENT = path.join(ROOT, 'content');
+const PREVIEW = path.join(CONTENT, 'preview');
+const ORIGIN = 'https://jackie.nonarkara.org';
 const RESEARCH = path.join(ROOT, 'research');
 const SRC = path.join(ROOT, 'src');
 const CHECK = process.argv.includes('--check');
@@ -57,7 +60,10 @@ function md(src, ctx = {}) {
   const cite = (key) => {
     if (!cites.includes(key)) cites.push(key);
     const n = cites.indexOf(key) + 1;
-    return `<sup class="cite"><a class="cite-link" href="${ctx.sourcesHref || '#sources'}#${esc(key)}" id="cite-${esc(key)}">${n}</a><span class="cite-num">${n}</span></sup>`;
+    const counts = ctx.citationCounts ??= new Map();
+    const occurrence = (counts.get(key) ?? 0) + 1;
+    counts.set(key, occurrence);
+    return `<sup class="cite"><a class="cite-link" href="${ctx.sourcesHref || ''}#${esc(key)}" id="cite-${esc(key)}-${occurrence}">${n}</a></sup>`;
   };
 
   const inline = (s) => {
@@ -192,6 +198,7 @@ function parseCard(text) {
 /* ------------------------------------------------------------ bibliography */
 
 const DOMAIN_LABELS = {
+  'public-places': { en: 'Public places', th: 'ที่สาธารณะ', zh: '公共场所', ja: '公共の場所', ko: '공공장소' },
   threat: { en: 'Threat and violence', th: 'ภัยคุกคามและความรุนแรง', zh: '威胁与暴力', ja: '脅威と暴力', ko: '위협과 폭력' },
   programs: { en: 'Does training work', th: 'การฝึกได้ผลหรือไม่', zh: '训练是否有效', ja: '訓練は効くか', ko: '훈련이 효과가 있는가' },
   anatomy: { en: 'Anatomy and injury', th: 'กายวิภาคและการบาดเจ็บ', zh: '解剖与损伤', ja: '解剖と損傷', ko: '해부학과 손상' },
@@ -222,16 +229,23 @@ function parseBibliography() {
       const lang = (rest.match(/\[lang:\s*([^\]]+)\]/) || [])[1] || '';
       const url = (rest.match(/(https?:\/\/\S+)/) || [])[1] || '';
       rest = rest.replace(/\s*\[type:[^\]]+\]\s*/g, ' ').replace(/\s*\[lang:[^\]]+\]\s*/g, ' ').trim();
+      // The URL is rendered as its own link, so it is taken out of the citation
+      // text instead of being printed twice.
+      if (url) rest = rest.replace(url, '').replace(/\s{2,}/g, ' ').trim();
       entries.push({ key, cite: rest, type: type.trim(), lang: lang.trim(), url, checked: checked.trim(), domain });
     }
   }
   return entries;
 }
 
+/** A citation carries *emphasis* for the work's title. Escape first, then
+ *  turn the markers into real emphasis, so a title never shows its asterisks. */
+const citeHtml = (text) => esc(text).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+
 /* ------------------------------------------------------------------ shell */
 
 const langSwitch = (langs, current, hrefFor) =>
-  `<nav class="langs" aria-label="Language">${langs
+  `<nav class="langs" aria-label="${esc(string(current, 'languageLabel'))}">${langs
     .map((l) =>
       l.id === current
         ? `<span class="lang is-current" lang="${l.id}" aria-current="true">${esc(l.native)}</span>`
@@ -239,19 +253,22 @@ const langSwitch = (langs, current, hrefFor) =>
     )
     .join('')}</nav>`;
 
-const tabsNav = (tabs, lang, active, prefix) =>
-  `<nav class="tabs" aria-label="${esc(t(prefix + 'tabsHeading'))}">${tabs
+// A tab is a filter, not a place. The home page already lists every tab and
+// every card, so a contents page for one or two cards only repeated it and left
+// a third of a desktop screen empty. The rail therefore opens the tab's first
+// card, and the strip walks the whole book from there.
+const tabsNav = (tabs, lang, active) =>
+  `<nav class="tabs" aria-label="${esc(string(lang, 'tabsHeading'))}" style="--tab-count: ${tabs.length}">${tabs
     .map((tab) => {
       const cls = tab.id === active ? 'tab is-active' : 'tab';
       const inner = `<span class="tab-label">${esc(t(tab.label, lang))}</span>`;
       return tab.id === active
         ? `<span class="${cls}" aria-current="page">${inner}</span>`
-        : `<a class="${cls}" href="${prefix === '' ? '/' : prefix}/${lang}/${tab.id}/">${inner}</a>`;
+        : `<a class="${cls}" href="${cardHref(lang, cardIndex(tab.id)[0])}">${inner}</a>`;
     })
     .join('')}</nav>`;
 
-function shell({ lang, langs, title, description, body, activeTab = '', canonical, hreflangs = [], bodyClass = '', tabs = [], panic = false, langHref = (l) => `/${l.id}/` }) {
-  const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k] ?? k;
+function shell({ lang, langs, title, description, body, activeTab = '', canonical, hreflangs = [], bodyClass = '', tabs = [], panic = false, afterFoot = '', langHref = (l) => `/${l.id}/` }) {
   // On a phone the identity band has no room for five 44px language targets,
   // so the switch is repeated at the foot. Same links, one source of truth.
   const footLangs = panic ? '' : `<div class="foot-langs">${langSwitch(langs, lang, langHref)}</div>`;
@@ -260,6 +277,7 @@ function shell({ lang, langs, title, description, body, activeTab = '', canonica
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
@@ -271,6 +289,7 @@ ${exists(path.join(SRC, 'fonts.css')) ? '<link rel="stylesheet" href="/assets/fo
 <body class="lang-${lang}${activeTab ? ` tab-${activeTab}` : ''}${bodyClass ? ` ${bodyClass}` : ''}"${panic ? ' data-panic="1"' : ''}>
 ${body}
 ${footLangs}
+${afterFoot}
 <script src="/assets/app.js" defer></script>
 </body>
 </html>
@@ -283,28 +302,65 @@ const STR = JSON.parse(read(path.join(CONTENT, 'site.json')));
 const OUTLINE = JSON.parse(read(path.join(CONTENT, 'outline.json')));
 const LANGS = STR.languages;
 const DEFAULT = STR.default;
-const TABS = OUTLINE.tabs;
-const CARDS = OUTLINE.cards;
-const BIB = parseBibliography();
-const BIB_BY_KEY = new Map(BIB.map((e) => [e.key, e]));
-
+const string = (lang, key) => STR.strings[lang][key] ?? STR.strings[DEFAULT][key];
+const PRACTICE_PLATES = {
+  'run/choose-exit': 'exit',
+  'run/crowd-help': 'help',
+  'after/emergency-call': 'call',
+};
+const PRACTICE_ART = 'practice-triptych.webp';
+const published = JSON.parse(read(path.join(PREVIEW, 'cards.json')));
+const CARDS = published.map((route) => {
+  const entry = OUTLINE.cards.find((c) => `${c.tab}/${c.slug}` === route);
+  if (!entry) throw new Error(`Unknown preview card: ${route}`);
+  return {
+    ...entry,
+    title: Object.fromEntries(LANGS.map(({ id }) => [id, loadCard(entry.tab, entry.slug, id).front.title])),
+  };
+});
+const TABS = OUTLINE.tabs.filter((tab) => CARDS.some((c) => c.tab === tab.id));
 const cardIndex = (tabId) => CARDS.filter((c) => c.tab === tabId);
 const cardHref = (lang, c) => `/${lang}/${c.tab}/${c.slug}/`;
 
 function loadCard(tab, slug, lang) {
-  const p = path.join(CONTENT, 'cards', tab, `${slug}.${lang}.card`);
-  if (!exists(p)) return null;
-  return parseCard(read(p));
+  const file = path.join(PREVIEW, 'cards', tab, `${slug}.${lang}.card`);
+  const card = parseCard(read(file));
+  if (!card.front.title || !card.front.do?.length || !card.back.trim() || !card.sources.length) {
+    throw new Error(`Incomplete preview card: ${tab}/${slug}.${lang}`);
+  }
+  if (PRACTICE_PLATES[`${tab}/${slug}`] &&
+      (!card.front.practice || !card.front.practice_alt || !(card.front.practice_answer || card.front.say))) {
+    throw new Error(`Incomplete practice flap: ${tab}/${slug}.${lang}`);
+  }
+  return card;
 }
 
-const written = new Set();
-for (const c of CARDS) {
-  for (const l of LANGS) if (loadCard(c.tab, c.slug, l.id)) written.add(`${c.tab}/${c.slug}/${l.id}`);
+const sourceKeys = new Set(STR.emergency.countries.flatMap((c) => c.numbers.map((n) => n.source)));
+for (const { tab, slug } of CARDS) {
+  for (const { id } of LANGS) {
+    for (const key of loadCard(tab, slug, id).sources) sourceKeys.add(key);
+  }
 }
-const isWritten = (c, lang) => written.has(`${c.tab}/${c.slug}/${lang}`);
+const BIB = parseBibliography().filter((entry) => sourceKeys.has(entry.key));
+const BIB_BY_KEY = new Map(BIB.map((entry) => [entry.key, entry]));
+if (BIB.length !== BIB_BY_KEY.size) throw new Error('Duplicate published bibliography keys');
+for (const key of sourceKeys) {
+  if (!BIB_BY_KEY.has(key)) throw new Error(`Unknown published source: ${key}`);
+}
+
+const helpLink = (lang) => `<a class="ident-help" href="/${lang}/panic/">${esc(string(lang, 'backToPanic'))}</a>`;
+
+// Sources and About were reachable only from the home page, so a reader who
+// landed on a tab or a prose page had no way to the evidence. The foot repeats
+// the home page's two links and leaves out the page it is on.
+const pageFoot = (lang, current) => {
+  const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
+  const links = [['sources', s('sourcesTitle')], ['about', s('aboutTitle')]].filter(([id]) => id !== current);
+  return `<footer class="foot">${links.map(([id, label]) => `<a href="/${lang}/${id}/">${esc(label)}</a>`).join('')}<p class="preview-note">${esc(s('previewNote'))}</p></footer>`;
+};
 
 /* ---- source list block shared by card pages ---- */
-function sourcesBlock(lang, keys) {
+function sourcesBlock(lang, keys, counts) {
   const list = keys.map((k) => BIB_BY_KEY.get(k)).filter(Boolean);
   if (!list.length) return '';
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
@@ -313,28 +369,61 @@ function sourcesBlock(lang, keys) {
 <ol class="source-list">
 ${list
   .map(
-    (e) => `<li id="${esc(e.key)}"><span class="src-cite">${esc(e.cite)}</span>${
-      e.url ? ` <a class="src-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, '').slice(0, 60))}</a>` : ''
-    }<span class="src-checked">${esc(s('checkedLabel'))}: ${esc(e.checked)}</span></li>`
+    (e) => `<li id="${esc(e.key)}"><span class="src-cite">${citeHtml(e.cite)}</span>${
+      e.url ? ` <a class="src-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, ''))}</a>` : ''
+    }${Array.from({ length: counts.get(e.key) ?? 0 }, (_, i) =>
+      ` <a class="src-return" href="#cite-${esc(e.key)}-${i + 1}">${esc(s('backToCitation'))}${counts.get(e.key) > 1 ? ` ${i + 1}` : ''}</a>`
+    ).join('')}<span class="src-checked">${esc(s('checkedLabel'))}: ${esc(e.checked)}</span></li>`
   )
   .join('\n')}
 </ol>
 </section>`;
 }
 
+/* ---- the action side of a card: say, do, run. Shared by the card page and
+   the tab contents, so the contents show the same front the card does. ---- */
+const frontHtml = (front, s) => `${front.when ? `<p class="card-when">${esc(front.when)}</p>` : ''}
+    ${front.say ? `<p class="say"><span class="label">${esc(s('say'))}</span><span class="say-line">${esc(front.say)}</span></p>` : ''}
+    ${
+      front.do && front.do.length
+        ? `<div class="do"><span class="label">${esc(s('do'))}</span><ol class="do-list">${front.do
+            .map((d) => `<li>${esc(d)}</li>`)
+            .join('')}</ol></div>`
+        : ''
+    }
+    ${front.run ? `<p class="run"><span class="label">${esc(s('run'))}</span><span class="run-line">${esc(front.run)}</span></p>` : ''}`;
+
+function practiceFlap(front, panel, lang, s) {
+  return `<details class="practice" id="practice">
+  <summary>${esc(s('practiceLabel'))}</summary>
+  <figure class="practice-plate practice-${panel}">
+    <img src="/assets/figures/${PRACTICE_ART}" width="2172" height="724" loading="lazy" alt="${esc(front.practice_alt)}">
+  </figure>
+  <p class="practice-prompt">${esc(front.practice)}</p>
+  <details class="practice-answer">
+    <summary>${esc(s('practiceReveal'))}</summary>
+    <p>${esc(front.practice_answer || front.say)}</p>
+    <a class="practice-prep" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
+  </details>
+</details>`;
+}
+
 /* ---- one card spread ---- */
-function cardPage(lang, c, idx, list) {
+function cardPage(lang, c) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
   const card = loadCard(c.tab, c.slug, lang);
   const title = t(c.title, lang);
-  // neighbours are the nearest cards that actually exist in this language,
-  // so the strip never points at a page that was never written
-  const writtenIdx = list.map((x, i) => (isWritten(x, lang) ? i : -1)).filter((i) => i >= 0);
-  const pos = writtenIdx.indexOf(idx);
-  const prev = pos > 0 ? list[writtenIdx[pos - 1]] : null;
-  const next = pos >= 0 && pos < writtenIdx.length - 1 ? list[writtenIdx[pos + 1]] : null;
+  // The strip walks the whole book, not the tab. The count above it says "Card
+  // 2 of 4"; a strip that cannot reach card 1 contradicts the number it sits
+  // under, and leaves the reader no way back except the tab bar.
+  const idx = CARDS.indexOf(c);
+  const prev = CARDS[idx - 1];
+  const next = CARDS[idx + 1];
+  const citationCounts = new Map();
+  const notes = md(card.back, { cites: [...card.sources], citationCounts });
   const n = idx + 1;
-  const m = list.length;
+  const m = CARDS.length;
+  const panel = PRACTICE_PLATES[`${c.tab}/${c.slug}`];
   const fig = card.front.figure
     ? `<figure class="plate"><img src="/assets/figures/${esc(card.front.figure)}" alt="${esc(card.front.figure_alt || '')}" loading="lazy">${
         card.front.figure_caption ? `<figcaption>${esc(card.front.figure_caption)}</figcaption>` : ''
@@ -345,130 +434,89 @@ function cardPage(lang, c, idx, list) {
 <header class="ident">
   <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
   <span class="ident-sep" aria-hidden="true">/</span>
-  <a class="ident-tab" href="/${lang}/${c.tab}/">${esc(t(TABS.find((x) => x.id === c.tab).label, lang))}</a>
+  <span class="ident-tab">${esc(t(TABS.find((x) => x.id === c.tab).label, lang))}</span>
   <span class="ident-count">${esc(s('cardOf').replace('{n}', n).replace('{m}', m))}</span>
-  ${langSwitch(LANGS, lang, (l) => (isWritten(c, l.id) ? cardHref(l.id, c) : `/${l.id}/${c.tab}/`))}
+  ${helpLink(lang)}
+  ${langSwitch(LANGS, lang, (l) => cardHref(l.id, c))}
 </header>
-${tabsNav(TABS, lang, c.tab, '')}
+${tabsNav(TABS, lang, c.tab)}
 <main class="spread" id="spread">
   <section class="card${card.front.figure ? '' : ' no-figure'}" id="card" aria-labelledby="card-title">
-    <h1 class="card-title" id="card-title">${esc(card.front.title || title)}</h1>
-    ${card.front.say ? `<p class="say"><span class="label">${esc(s('say'))}</span><span class="say-line">${esc(card.front.say)}</span></p>` : ''}
-    ${
-      card.front.do && card.front.do.length
-        ? `<div class="do"><span class="label">${esc(s('do'))}</span><ol class="do-list">${card.front.do
-            .map((d) => `<li>${esc(d)}</li>`)
-            .join('')}</ol></div>`
-        : ''
-    }
-    ${card.front.run ? `<p class="run"><span class="label">${esc(s('run'))}</span><span class="run-line">${esc(card.front.run)}</span></p>` : ''}
+    <h1 class="card-title" id="card-title" tabindex="-1">${esc(card.front.title || title)}</h1>
+    ${frontHtml(card.front, s)}
     ${fig}
-  </section>
-  <section class="notes" id="notes" aria-labelledby="notes-title">
-    <h2 class="notes-title" id="notes-title">${esc(title)}</h2>
-    <div class="notes-body">${md(card.back, { cites: card.sources, sourcesHref: '#sources' })}</div>
-    <div class="pad">
+    ${panel ? practiceFlap(card.front, panel, lang, s) : ''}
+    <!-- The reader's own notes belong under the action, not under the evidence.
+         At the foot of the notes column they sat below every quoted source, so
+         writing anything meant scrolling past the whole back of the card; and on
+         a phone they were only reachable after flipping. On the front they are
+         where the reader already is, and they hold the card column open on a
+         tall screen instead of leaving a third of it empty. -->
+    <div class="pad" hidden data-notes-unavailable="${esc(s('notesUnavailable'))}" data-clear-unavailable="${esc(s('clearUnavailable'))}">
       <label class="pad-label" for="pad">${esc(s('notesLabel'))}</label>
       <p class="pad-hint">${esc(s('notesHint'))}</p>
       <textarea id="pad" class="pad-area" data-key="${lang}/${c.tab}/${c.slug}" placeholder="${esc(s('notesPlaceholder'))}" rows="6"></textarea>
+      <p class="pad-status" role="status"></p>
       <button type="button" class="pad-clear" data-clear>${esc(s('clearNotes'))}</button>
     </div>
-    ${sourcesBlock(lang, card.sources)}
+  </section>
+  <section class="notes" id="notes" aria-labelledby="notes-title">
+    <h2 class="notes-title" id="notes-title" tabindex="-1">${esc(title)}</h2>
+    <div class="notes-body">${notes}</div>
+    ${sourcesBlock(lang, card.sources, citationCounts)}
   </section>
 </main>
-<nav class="strip" aria-label="Card">
-  ${prev ? `<a class="step step-prev" href="${cardHref(lang, prev)}">${esc(s('prevCard'))}: ${esc(t(prev.title, lang))}</a>` : '<span class="step step-none"></span>'}
-  <button type="button" class="flip" data-flip aria-controls="spread"><span data-flip-to-notes>${esc(s('flipToNotes'))}</span><span data-flip-to-card hidden>${esc(s('flipToCard'))}</span></button>
-  ${next ? `<a class="step step-next" href="${cardHref(lang, next)}">${esc(s('nextCard'))}: ${esc(t(next.title, lang))}</a>` : '<span class="step step-none"></span>'}
-</nav>
 `;
+
+  // The strip is fixed to the bottom of a phone screen but must come after the
+  // language row in the document, or focus jumps from the top of the page to
+  // the bottom and back up again.
+  const afterFoot = `
+<nav class="strip" aria-label="${esc(s('cardNavigation'))}">
+  ${prev ? `<a class="step step-prev" href="${cardHref(lang, prev)}" aria-label="${esc(s('prevCard'))} · ${esc(t(prev.title, lang))}">${esc(s('prevCard'))}</a>` : '<span class="step step-none"></span>'}
+  <a class="flip" href="#notes-title" data-flip aria-controls="notes"><span data-flip-to-notes>${esc(s('flipToEvidence'))}</span><span data-flip-to-card hidden>${esc(s('flipToCard'))}</span></a>
+  ${next ? `<a class="step step-next" href="${cardHref(lang, next)}" aria-label="${esc(s('nextCard'))} · ${esc(t(next.title, lang))}">${esc(s('nextCard'))}</a>` : '<span class="step step-none"></span>'}
+</nav>`;
 
   return shell({
     lang, langs: LANGS, tabs: TABS,
     title: `${title} · ${s('siteName')}`,
     description: card.front.say || title,
     body,
+    afterFoot,
     activeTab: c.tab,
     canonical: `https://jackie.nonarkara.org${cardHref(lang, c)}`,
-    hreflangs: LANGS.filter((l) => isWritten(c, l.id)).map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org${cardHref(l.id, c)}` })),
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org${cardHref(l.id, c)}` })),
     bodyClass: 'is-card',
-    langHref: (l) => (isWritten(c, l.id) ? cardHref(l.id, c) : `/${l.id}/${c.tab}/`),
+    langHref: (l) => cardHref(l.id, c),
   });
 }
 
 /* ---- tab contents page ---- */
-function tabPage(lang, tab) {
-  const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
-  const list = cardIndex(tab.id);
-  const rows = list
-    .map((c, i) => {
-      const ok = isWritten(c, lang);
-      const num = String(i + 1).padStart(2, '0');
-      return ok
-        ? `<li class="row is-written"><a href="${cardHref(lang, c)}"><span class="row-num">${num}</span><span class="row-title">${esc(t(c.title, lang))}</span></a></li>`
-        : `<li class="row is-planned"><span class="row-num">${num}</span><span class="row-title">${esc(t(c.title, lang))}</span><span class="row-flag">${esc(s('plannedLabel'))}</span></li>`;
-    })
-    .join('\n');
-
-  const body = `
-<header class="ident">
-  <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
-  <span class="ident-sep" aria-hidden="true">/</span>
-  <span class="ident-tab">${esc(t(tab.label, lang))}</span>
-  <span class="ident-count">${list.length} ${esc(s('cardsLabel'))}</span>
-  ${langSwitch(LANGS, lang, (l) => `/${l.id}/${tab.id}/`)}
-</header>
-${tabsNav(TABS, lang, tab.id, '')}
-<main class="page">
-  <header class="page-head">
-    <h1 class="page-title">${esc(t(tab.label, lang))}</h1>
-    <p class="page-lead">${esc(t(tab.summary, lang))}</p>
-    <p class="note">${esc(s('skeletonNote'))}</p>
-  </header>
-  <div class="page-body">
-    <ol class="rows">
-${rows}
-    </ol>
-  </div>
-</main>
-`;
-
-  return shell({
-    lang, langs: LANGS, tabs: TABS,
-    title: `${t(tab.label, lang)} · ${s('siteName')}`,
-    description: t(tab.summary, lang),
-    body,
-    activeTab: tab.id,
-    canonical: `https://jackie.nonarkara.org/${lang}/${tab.id}/`,
-    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org/${l.id}/${tab.id}/` })),
-    bodyClass: 'is-index',
-    langHref: (l) => `/${l.id}/${tab.id}/`,
-  });
-}
+const tabSummary = (lang, tab) => tab.id === 'after' ? '' : t(tab.summary, lang);
 
 /* ---- home ---- */
 function homePage(lang) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
   const total = CARDS.length;
-  const done = CARDS.filter((c) => isWritten(c, lang)).length;
 
+  // The tab label heads its group; it is not a second link to the first card
+  // underneath it, because a tab is a filter and not a place.
   const tabBlocks = TABS.map((tab) => {
     const list = cardIndex(tab.id);
-    const first = list.find((c) => isWritten(c, lang));
     return `<li class="tabrow">
-      <a class="tabrow-link" href="/${lang}/${tab.id}/">
+      <span class="tabrow-link">
         <span class="tabrow-label">${esc(t(tab.label, lang))}</span>
-        <span class="tabrow-sum">${esc(t(tab.summary, lang))}</span>
-        <span class="tabrow-count">${list.length} ${esc(s('cardsLabel'))}</span>
-      </a>
-      ${first ? `<a class="tabrow-first" href="${cardHref(lang, first)}">${esc(t(first.title, lang))}</a>` : ''}
+        ${tabSummary(lang, tab) ? `<span class="tabrow-sum">${esc(tabSummary(lang, tab))}</span>` : ''}
+      </span>
+      ${list.map((c) => `<a class="tabrow-first" href="${cardHref(lang, c)}">${esc(t(c.title, lang))}</a>`).join('')}
     </li>`;
   }).join('\n');
 
   const body = `
 <header class="ident">
   <span class="brand">${esc(s('siteName'))}</span>
-  <span class="ident-count">${done}/${total} ${esc(s('cardsLabel'))}</span>
+  <span class="ident-count">${total} ${esc(s('cardsLabel'))}</span>
   ${langSwitch(LANGS, lang, (l) => `/${l.id}/`)}
 </header>
 <main class="home">
@@ -480,16 +528,19 @@ function homePage(lang) {
     <p class="panic-hint">${esc(s('panicHint'))}</p>
   </section>
   <section class="index">
-    <h2 class="index-title">${esc(s('tabsHeading'))}</h2>
+    <header class="index-head">
+      <h2 class="index-title">${esc(s('tabsHeading'))}</h2>
+      <a class="prep-link" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
+    </header>
     <ul class="tabrows">
 ${tabBlocks}
     </ul>
-    <p class="note">${esc(s('skeletonNote'))}</p>
   </section>
 </main>
 <footer class="foot foot-home">
   <a class="step" href="/${lang}/sources/">${esc(s('sourcesTitle'))} (${BIB.length})</a>
   <a class="step" href="/${lang}/about/">${esc(s('aboutTitle'))}</a>
+  <p class="preview-note">${esc(s('previewNote'))}</p>
 </footer>
 `;
 
@@ -504,65 +555,130 @@ ${tabBlocks}
   });
 }
 
+function prepPage(lang) {
+  const s = (key) => string(lang, key);
+  const href = (id) => `/${id}/prepare/`;
+  const fields = [['exit', 'prepExit'], ['landmark', 'prepLandmark'], ['contact', 'prepContact']];
+  const rows = fields.map(([name, key]) => `
+    <div class="prep-row">
+      <label class="prep-check">
+        <input type="checkbox" data-prep-key="${name}-checked" aria-label="${esc(s('prepChecked') + ' · ' + s(key))}">
+      </label>
+      <div class="prep-line">
+        <label for="prep-${name}">${esc(s(key))}</label>
+        <textarea id="prep-${name}" data-prep-key="${name}" rows="1" maxlength="500" autocomplete="off"></textarea>
+        <p class="prep-print-value" data-print-for="${name}"></p>
+      </div>
+    </div>`).join('');
+  const body = `
+<header class="ident">
+  <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
+  ${helpLink(lang)}
+  ${langSwitch(LANGS, lang, (l) => href(l.id))}
+</header>
+<main class="page prep-page">
+  <header class="page-head">
+    <h1 class="page-title">${esc(s('prepTitle'))}</h1>
+    <p class="prep-privacy">${esc(s('prepPrivacy'))}</p>
+  </header>
+  <section class="prep-sheet" aria-label="${esc(s('prepTitle'))}" data-prep
+    data-save-failed="${esc(s('prepSaveFailed'))}" data-clear-failed="${esc(s('prepClearFailed'))}"
+    data-cleared="${esc(s('prepCleared'))}" data-confirm="${esc(s('prepConfirm'))}">
+    <div class="prep-place prep-line">
+      <label for="prep-place">${esc(s('prepPlace'))}</label>
+      <textarea id="prep-place" data-prep-key="place" rows="1" maxlength="500" autocomplete="off"></textarea>
+      <p class="prep-print-value" data-print-for="place"></p>
+    </div>
+    ${rows}
+    <div class="prep-actions" hidden>
+      <button type="button" data-prep-print>${esc(s('prepPrint'))}</button>
+      <button type="button" data-prep-clear>${esc(s('prepClear'))}</button>
+    </div>
+    <p class="prep-status" role="status"></p>
+    <noscript><p>${esc(s('prepNoScript'))}</p></noscript>
+  </section>
+</main>
+${pageFoot(lang, 'prepare')}`;
+  return shell({
+    lang, langs: LANGS, title: `${s('prepTitle')} · ${s('siteName')}`,
+    description: s('prepPrivacy'), body, bodyClass: 'is-prep',
+    canonical: ORIGIN + href(lang),
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: ORIGIN + href(l.id) })),
+    langHref: (l) => href(l.id),
+  });
+}
+
 /* ---- panic surface ---- */
 function panicPage(lang) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
-  const p = path.join(CONTENT, `panic.${lang}.card`);
-  const fallback = path.join(CONTENT, `panic.${DEFAULT}.card`);
-  const card = parseCard(read(exists(p) ? p : fallback));
-  const items = (card.front.do || []).map((d, i) => `<li class="pstep"><span class="pstep-n">${i + 1}</span><span class="pstep-t">${esc(d)}</span></li>`).join('\n');
-
-  // Every number in site.json is drawn. A number that exists in the data but
-  // never reaches the screen is a number nobody can dial.
-  const countries = STR.emergency.countries
-    .map((c) => {
-      const nums = c.numbers
-        .map(
-          (n) =>
-            `<a class="enum" href="tel:${esc(n.num)}"><span class="enum-num">${esc(n.num)}</span><span class="enum-label">${esc(t(n.label, lang))}</span></a>`
-        )
-        .join('');
-      return `<li class="ecountry"><span class="ecountry-name">${esc(t(c.name, lang))}</span><span class="enums">${nums}</span></li>`;
-    })
-    .join('\n');
-
+  const card = parseCard(read(path.join(PREVIEW, `panic.${lang}.card`)));
+  if (!card.front.title || !card.front.do?.length) throw new Error(`Incomplete panic page: ${lang}`);
+  const items = card.front.do.map((step, i) =>
+    `<li class="pstep"><span class="pstep-n" aria-hidden="true">${i + 1}</span><span class="pstep-t">${esc(step)}</span></li>`
+  ).join('\n');
   const body = `
 <main class="panic">
-  <h1 class="panic-title">${esc(card.front.title || s('panicTitle'))}</h1>
-  <ol class="psteps">
-${items}
-  </ol>
-  ${card.front.run ? `<p class="panic-run">${esc(card.front.run)}</p>` : ''}
-  <section class="pbox">
-    <button type="button" class="pbtn" data-locate data-locating="${esc(s('locating'))}" data-denied="${esc(s('locationDenied'))}">${esc(s('whereAmI'))}</button>
-    <p class="pout" data-locate-out aria-live="polite"></p>
-  </section>
-  <section class="pbox">
-    <h2 class="pbox-title">${esc(s('emergencyNumbersLabel'))}</h2>
-    <ul class="ecountries">
-${countries}
-    </ul>
-  </section>
+  <div class="panic-body">
+    <h1 class="panic-title">${esc(card.front.title)}</h1>
+    <ol class="psteps" role="list">${items}</ol>
+    ${card.front.run ? `<p class="panic-run">${esc(card.front.run)}</p>` : ''}
+    <a class="panic-cta directory-link" href="/${lang}/panic/numbers/">${esc(s('emergencyNumbersLabel'))}</a>
+    <section class="pbox" data-location hidden>
+      <button type="button" class="pbtn" data-locate data-locating="${esc(s('locating'))}" data-denied="${esc(s('locationDenied'))}" data-unavailable="${esc(s('locationUnavailable'))}" data-timeout="${esc(s('locationTimeout'))}">${esc(s('whereAmI'))}</button>
+      <p class="pbox-hint">${esc(s('locationHint'))}</p>
+      <p class="pout" data-locate-out role="status"></p>
+      <button type="button" class="pbtn pbtn-copy" data-copy data-copied="${esc(s('copied'))}" hidden>${esc(s('copyLocation'))}</button>
+    </section>
+  </div>
   <div class="panic-foot">
     <a href="/${lang}/">${esc(s('panicExit'))}</a>
     ${langSwitch(LANGS, lang, (l) => `/${l.id}/panic/`)}
   </div>
-</main>
-`;
+</main>`;
 
   return shell({
-    lang, langs: LANGS, tabs: TABS,
-    title: s('panicTitle'),
-    description: s('panicHint'),
-    body,
-    canonical: `https://jackie.nonarkara.org/${lang}/panic/`,
-    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org/${l.id}/panic/` })),
-    bodyClass: 'is-panic',
-    panic: true,
+    lang, title: s('panicTitle'), description: s('panicHint'), body,
+    canonical: `${ORIGIN}/${lang}/panic/`,
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `${ORIGIN}/${l.id}/panic/` })),
+    bodyClass: 'is-panic', panic: true,
   });
 }
 
-/* ---- sources ---- */
+function directoryPage(lang) {
+  const s = (key) => string(lang, key);
+  const countries = STR.emergency.countries;
+  const href = (id) => `/${id}/panic/numbers/`;
+  const rows = countries.map((country) => {
+    const name = esc(t(country.name, lang));
+    const numbers = country.numbers.map((number) => {
+      const label = esc(t(number.label, lang));
+      return `<li><a class="enum" href="tel:${esc(number.num)}" aria-label="${name} · ${label} · ${esc(number.num)}"><span class="enum-num">${esc(number.num)}</span> ${label}</a>
+        <a class="number-source" href="/${lang}/sources/#${esc(number.source)}">${esc(s('sourceLabel'))} · <time datetime="${esc(number.reviewed)}">${esc(number.reviewed)}</time></a></li>`;
+    }).join('');
+    return `<li class="ecountry" id="region-${esc(country.id)}"><h2 class="ecountry-name" tabindex="-1">${name}</h2><ul class="enums">${numbers}</ul></li>`;
+  }).join('\n');
+  const body = `
+<main class="panic directory">
+  <h1 class="panic-title">${esc(s('emergencyNumbersLabel'))}</h1>
+  <p id="region-label">${esc(s('jurisdictionPrompt'))}</p>
+  <nav class="jump" aria-labelledby="region-label">
+    ${countries.map((c) => `<a href="#region-${esc(c.id)}">${esc(t(c.name, lang))}</a>`).join('')}
+  </nav>
+  <p>${esc(s('unlisted'))}</p>
+  <ul class="ecountries">${rows}</ul>
+  <div class="panic-foot">
+    <a href="/${lang}/panic/">${esc(s('backToPanic'))}</a>
+    ${langSwitch(LANGS, lang, (l) => href(l.id))}
+  </div>
+</main>`;
+  return shell({
+    lang, title: s('emergencyNumbersLabel'), description: s('jurisdictionPrompt'), body,
+    canonical: ORIGIN + href(lang),
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: ORIGIN + href(l.id) })),
+    bodyClass: 'is-panic', panic: true,
+  });
+}
+
 function sourcesPage(lang) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
   const domains = [...new Set(BIB.map((e) => e.domain))];
@@ -570,8 +686,8 @@ function sourcesPage(lang) {
     .map((d) => {
       const rows = BIB.filter((e) => e.domain === d)
         .map(
-          (e) => `<li id="${esc(e.key)}" class="bib"><span class="bib-cite">${esc(e.cite)}</span>${
-            e.url ? ` <a class="bib-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, '').slice(0, 70))}</a>` : ''
+          (e) => `<li id="${esc(e.key)}" class="bib"><span class="bib-cite">${citeHtml(e.cite)}</span>${
+            e.url ? ` <a class="bib-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, ''))}</a>` : ''
           }<span class="bib-meta">${esc(e.type)}${e.lang ? ` · ${esc(e.lang)}` : ''} · ${esc(s('checkedLabel'))}: ${esc(e.checked)}</span></li>`
         )
         .join('\n');
@@ -584,19 +700,20 @@ function sourcesPage(lang) {
   <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
   <span class="ident-sep" aria-hidden="true">/</span>
   <span class="ident-tab">${esc(s('sourcesTitle'))}</span>
-  <span class="ident-count">${esc(s('sourcesCount').replace('{n}', BIB.length))}</span>
+  ${helpLink(lang)}
   ${langSwitch(LANGS, lang, (l) => `/${l.id}/sources/`)}
 </header>
 <main class="page page-wide">
   <header class="page-head">
     <h1 class="page-title">${esc(s('sourcesTitle'))}</h1>
     <p class="page-lead">${esc(s('sourcesLead'))}</p>
-    <nav class="jump">${domains.map((d) => `<a href="#d-${esc(d)}">${esc(t(DOMAIN_LABELS[d] || { en: d }, lang))}</a>`).join('')}</nav>
+    <nav class="jump" aria-label="${esc(s('filterDomain'))}">${domains.map((d) => `<a href="#d-${esc(d)}">${esc(t(DOMAIN_LABELS[d] || { en: d }, lang))}</a>`).join('')}</nav>
   </header>
   <div class="page-body">
 ${groups}
   </div>
 </main>
+${pageFoot(lang, 'sources')}
 `;
 
   return shell({
@@ -614,20 +731,22 @@ ${groups}
 /* ---- long-form pages ---- */
 function prosePage(lang, name) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
-  const p = path.join(CONTENT, 'pages', `${name}.${lang}.md`);
-  const fb = path.join(CONTENT, 'pages', `${name}.${DEFAULT}.md`);
-  const src = read(exists(p) ? p : fb);
+  const src = read(path.join(PREVIEW, `${name}.${lang}.md`));
   const title = (src.match(/^#\s+(.*)$/m) || [])[1] || name;
   const body = `
 <header class="ident">
   <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
   <span class="ident-sep" aria-hidden="true">/</span>
   <span class="ident-tab">${esc(title)}</span>
+  ${helpLink(lang)}
   ${langSwitch(LANGS, lang, (l) => `/${l.id}/${name}/`)}
 </header>
 <main class="page">
-${md(src, { cites: [], sourcesHref: `/${lang}/sources/` })}
+<h1>${esc(title)}</h1>
+${md(src.replace(/^# .+\n+/, ''), { sourcesHref: `/${lang}/sources/` })}
+<p class="legal-note">${esc(s('legalNote'))}</p>
 </main>
+${pageFoot(lang, name)}
 `;
 
   return shell({
@@ -652,16 +771,15 @@ function build() {
     const lang = l.id;
     writeFile(path.join(DIST, lang, 'index.html'), homePage(lang));
     writeFile(path.join(DIST, lang, 'panic', 'index.html'), panicPage(lang));
+    writeFile(path.join(DIST, lang, 'panic', 'numbers', 'index.html'), directoryPage(lang));
     writeFile(path.join(DIST, lang, 'sources', 'index.html'), sourcesPage(lang));
     writeFile(path.join(DIST, lang, 'about', 'index.html'), prosePage(lang, 'about'));
+    writeFile(path.join(DIST, lang, 'prepare', 'index.html'), prepPage(lang));
 
     for (const tab of TABS) {
-      writeFile(path.join(DIST, lang, tab.id, 'index.html'), tabPage(lang, tab));
-      const list = cardIndex(tab.id);
-      list.forEach((c, i) => {
-        if (!isWritten(c, lang)) return;
-        writeFile(path.join(DIST, lang, tab.id, c.slug, 'index.html'), cardPage(lang, c, i, list));
-      });
+      for (const c of cardIndex(tab.id)) {
+        writeFile(path.join(DIST, lang, tab.id, c.slug, 'index.html'), cardPage(lang, c));
+      }
     }
   }
 
@@ -670,6 +788,7 @@ function build() {
     path.join(DIST, 'index.html'),
     `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Jackie</title>
 <link rel="canonical" href="https://jackie.nonarkara.org/${DEFAULT}/">
 ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jackie.nonarkara.org/${l.id}/">`).join('\n')}
@@ -678,7 +797,7 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
   var want = (navigator.language || 'en').toLowerCase().slice(0,2);
   var map = {en:1, th:1, zh:1, ja:1, ko:1};
   var target = map[want] ? want : '${DEFAULT}';
-  if (target !== '${DEFAULT}') location.replace('/' + target + '/');
+  location.replace('/' + target + '/');
 })();
 </script>
 </head><body>
@@ -697,10 +816,11 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
     ensureDir(path.join(DIST, 'assets', 'fonts'));
     for (const f of fs.readdirSync(fonts)) fs.copyFileSync(path.join(fonts, f), path.join(DIST, 'assets', 'fonts', f));
   }
-  const figs = path.join(ROOT, 'assets', 'figures');
-  if (exists(figs)) {
+  const figures = new Set(CARDS.flatMap((c) => LANGS.map((l) => loadCard(c.tab, c.slug, l.id).front.figure)).filter(Boolean));
+  if (published.some((route) => PRACTICE_PLATES[route])) figures.add(PRACTICE_ART);
+  for (const figure of figures) {
     ensureDir(path.join(DIST, 'assets', 'figures'));
-    for (const f of fs.readdirSync(figs)) fs.copyFileSync(path.join(figs, f), path.join(DIST, 'assets', 'figures', f));
+    fs.copyFileSync(path.join(ROOT, 'assets', 'figures', figure), path.join(DIST, 'assets', 'figures', figure));
   }
   if (exists(path.join(SRC, 'fonts.css'))) fs.copyFileSync(path.join(SRC, 'fonts.css'), path.join(DIST, 'assets', 'fonts.css'));
   if (exists(path.join(SRC, 'favicon.svg'))) fs.copyFileSync(path.join(SRC, 'favicon.svg'), path.join(DIST, 'assets', 'favicon.svg'));
@@ -721,58 +841,93 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
       .map((u) => `  <url><loc>https://jackie.nonarkara.org${u}</loc></url>`)
       .join('\n')}\n</urlset>\n`
   );
-  writeFile(path.join(DIST, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: https://jackie.nonarkara.org/sitemap.xml\n');
+  writeFile(path.join(DIST, 'robots.txt'), // ponytail: no Sitemap line while every page is noindex; add it back at public launch
+    'User-agent: *\nAllow: /\n');
 
   const pages = urls.length;
-  console.log(`built ${pages} pages, ${BIB.length} bibliography entries, ${written.size} written cards`);
+  console.log(`built ${pages} pages, ${BIB.length} bibliography entries, ${CARDS.length * LANGS.length} localized cards`);
   return { urls, pages };
 }
 
 /* ------------------------------------------------------------------ check */
 
-function check() {
-  const problems = [];
-  const walk = (dir) => {
-    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-      const p = path.join(dir, e.name);
-      if (e.isDirectory()) walk(p);
-      else if (e.name.endsWith('.html')) {
-        const html = read(p);
-        for (const m of html.matchAll(/(?:href|src)="(\/[^"#]*)/g)) {
-          const href = m[1];
-          if (href.startsWith('/assets/')) {
-            if (!exists(path.join(DIST, href.slice(1)))) problems.push(`${path.relative(DIST, p)} -> missing asset ${href}`);
-            continue;
-          }
-          const target = path.join(DIST, href.replace(/\/$/, ''), 'index.html');
-          if (!exists(target) && !exists(path.join(DIST, href.slice(1)))) problems.push(`${path.relative(DIST, p)} -> dead link ${href}`);
-        }
-        for (const m of html.matchAll(/<img [^>]*alt=""/g)) problems.push(`${path.relative(DIST, p)} -> image with empty alt`);
-        for (const m of html.matchAll(/\[@([a-z0-9-]+)\]/gi)) problems.push(`${path.relative(DIST, p)} -> unresolved citation ${m[1]}`);
-      }
-    }
-  };
-  walk(DIST);
+function internalLinkProblem(href, route, pages) {
+  const target = new URL(href, ORIGIN + route);
+  if (target.origin !== ORIGIN) {
+    return /^[a-z]+:/i.test(href) ? '' : `off-origin link ${href}`;
+  }
+  const pathname = decodeURIComponent(target.pathname);
+  const page = pages.get(pathname) ?? pages.get(pathname.replace(/index\.html$/, ''));
+  if (!page) {
+    const asset = path.join(DIST, pathname);
+    return pathname.startsWith('/assets/') && exists(asset) && fs.statSync(asset).isFile()
+      ? '' : `dead link ${href}`;
+  }
+  if (target.hash && page.ids.get(decodeURIComponent(target.hash.slice(1))) !== 1) {
+    return `missing or ambiguous fragment ${href}`;
+  }
+  return '';
+}
 
-  // every citation key used on a page must resolve to a bibliography entry
-  for (const c of CARDS) {
-    for (const l of LANGS) {
-      const card = loadCard(c.tab, c.slug, l.id);
-      if (!card) continue;
-      for (const k of card.sources) if (!BIB_BY_KEY.has(k)) problems.push(`card ${c.tab}/${c.slug}.${l.id} -> unknown source key ${k}`);
-      for (const k of card.back.matchAll(/\[@([a-z0-9-]+)\]/gi)) {
-        if (!BIB_BY_KEY.has(k[1])) problems.push(`card ${c.tab}/${c.slug}.${l.id} -> unknown citation ${k[1]}`);
+function check(urls) {
+  const problems = [];
+  const pages = new Map(urls.map((route) => {
+    const html = read(path.join(DIST, route, 'index.html'));
+    const ids = new Map();
+    for (const [, id] of html.matchAll(/<[a-z][^<>]*?\sid="([^"]+)"/gi)) {
+      ids.set(id, (ids.get(id) ?? 0) + 1);
+    }
+    return [route, { html, ids }];
+  }));
+
+  // Baseline defects that previously passed the build. The clean-path fixture
+  // points at a card, because the tab contents pages these used to resolve to
+  // are gone: a tab is a filter and the rail opens its first card.
+  const spot = '/en/spot/pre-attack/';
+  assert.match(internalLinkProblem('//en/run/', spot, pages), /off-origin/);
+  assert.match(internalLinkProblem('#sources#protectuk-public-area', spot, pages), /fragment/);
+  assert.equal(internalLinkProblem('/en/run/choose-exit/', spot, pages), '');
+  assert.equal(internalLinkProblem('#protectuk-public-area', spot, pages), '');
+
+  for (const [route, { html, ids }] of pages) {
+    for (const [id, count] of ids) if (count !== 1) problems.push(`${route} duplicate ID ${id}`);
+    for (const [, raw] of html.matchAll(/<[a-z][^<>]*?\s(?:href|src)="([^"]*)"/gi)) {
+      const problem = internalLinkProblem(raw.replace(/&amp;/g, '&'), route, pages);
+      if (problem) problems.push(`${route} ${problem}`);
+    }
+      for (const match of html.matchAll(/<img\b[^>]*>/gi)) {
+      if (!/\salt="[^"]+"/.test(match[0])) problems.push(`${route} image with missing alt`);
+    }
+    if (/\[@[a-z0-9-]+\]/i.test(html)) problems.push(`${route} unresolved citation`);
+  }
+
+  for (const { tab, slug } of CARDS) {
+    for (const { id } of LANGS) {
+      const card = loadCard(tab, slug, id);
+      for (const [, key] of card.back.matchAll(/\[@([a-z0-9-]+)\]/gi)) {
+        if (!card.sources.includes(key)) problems.push(`${tab}/${slug}.${id} missing declared citation ${key}`);
       }
     }
+  }
+
+  const numbers = STR.emergency.countries.flatMap((country) => country.numbers);
+  for (const number of numbers) {
+    if (!/^\d+$/.test(number.num) || !/^\d{4}-\d{2}-\d{2}$/.test(number.reviewed)) {
+      problems.push(`Invalid emergency entry ${number.num}`);
+    }
+  }
+  for (const { id } of LANGS) {
+    const { html } = pages.get(`/${id}/panic/numbers/`);
+    assert.deepEqual([...html.matchAll(/href="tel:([^"]+)"/g)].map((match) => match[1]), numbers.map((number) => number.num));
   }
 
   if (problems.length) {
-    console.error(`\n${problems.length} problem(s):`);
-    for (const p of problems.slice(0, 60)) console.error('  ' + p);
-    process.exit(1);
+    console.error(problems.join('\n'));
+    process.exitCode = 1;
+  } else {
+    console.log(`check: ${pages.size} pages, valid navigation and source fragments, ${numbers.length} dial entries in each locale`);
   }
-  console.log('check: no dead links, no unresolved citations, no empty alt text');
 }
 
-const result = build();
-if (CHECK) check();
+const { urls } = build();
+if (CHECK) check(urls);

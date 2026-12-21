@@ -1,0 +1,13 @@
+%%front
+title: Make an emergency call
+say: I'm at the main entrance of [place]. I need help.
+do:
+- Call the emergency service for where you are.
+- Give the address or a nearby landmark, and explain what happened.
+- Answer the call taker’s questions and follow their instructions.
+practice: Imagine you are at the main entrance of a place you can name. Say your first sentence to the call taker aloud.
+practice_alt: A woman speaks on a phone beside a building entrance.
+%%back
+The U.S. National 911 Program asks callers to be ready with the location, a callback number, and what happened. This is an example from the United States. Use your local emergency service and let the operator guide the call. [@us-911gov]
+%%sources
+- us-911gov

@@ -1,0 +1,64 @@
+Jackie — licence
+================
+
+Copyright (c) 2026 Non Arkaraprasertkul
+
+This work is licensed under two licences: one for the code, one for the writing.
+
+
+Code — MIT
+----------
+
+Applies to `build.mjs`, `src/app.js`, `src/styles.css`, `src/fonts.css`,
+`tools/`, and every other program file in this repository.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Text and research — CC BY 4.0
+-----------------------------
+
+Applies to `content/`, `research/`, `docs/`, the built pages under `dist/`, and
+the card text in every language.
+
+Licensed under the Creative Commons Attribution 4.0 International License.
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the licence, and
+indicate whether changes were made.
+
+    https://creativecommons.org/licenses/by/4.0/
+
+The full legal text is at that address; it is not reproduced here.
+
+
+Fonts
+-----
+
+Jost, Prompt and Noto Sans are licensed under the SIL Open Font License 1.1.
+They are self-hosted and subset to the characters this site actually uses. The
+font licences travel with the fonts, not with this repository's licences.
+
+
+Quoted material
+---------------
+
+Where a card quotes a source, the quotation belongs to its author and is
+reproduced under the terms that source publishes it under. The quotation is not
+relicensed by this file. Every quoted passage is cited on the card's evidence
+side and in `research/`.

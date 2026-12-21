@@ -25,11 +25,11 @@
   --s6: 48px;
   --s7: 64px;
 
-  --t-meta: 13px;
-  --t-body: 18px;
-  --t-title: 28px;
-  --t-hero: 42px;
-  --t-panic: 63px;
+  --t-meta: 0.8125rem;
+  --t-body: 1.125rem;
+  --t-title: 1.75rem;
+  --t-hero: 2.625rem;
+  --t-panic: 3.9375rem;
 
   --measure: 65ch;
   --rail: 176px;
@@ -89,19 +89,21 @@ code {
 .ident {
   display: flex;
   align-items: center;
-  gap: var(--s2);
+  gap: 0 var(--s2);
+  flex-wrap: wrap;
   min-height: 44px;
   padding: 0 var(--s3);
   border-bottom: 1px solid var(--rule);
   font-size: var(--t-meta);
   line-height: 1.2;
 }
-.brand { font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+.brand { white-space: nowrap; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
 .ident-sep { color: var(--muted); }
-.ident-tab { text-decoration: none; }
+.ident-tab { overflow-wrap: normal; text-decoration: none; }
 .ident a, .ident .lang { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
 .ident-count { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
 .ident .langs { display: none; }
+.ident .ident-help { color: var(--coral-ink); margin-left: auto; }
 
 .langs { display: flex; gap: var(--s1); align-items: center; }
 .lang {
@@ -120,7 +122,7 @@ code {
 
 .tabs {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(var(--tab-count), minmax(0, 1fr));
   position: sticky;
   top: 0;
   z-index: 5;
@@ -180,7 +182,9 @@ code {
 }
 
 .do { margin-bottom: var(--s4); }
-.do-list { padding-left: var(--s4); max-width: var(--measure); }
+/* em, not px: at 200% text a fixed 24px indent leaves the marker hanging
+   outside the text column */
+.do-list { padding-left: 1.6em; max-width: var(--measure); }
 .do-list li { margin-bottom: var(--s2); }
 
 .run { margin-bottom: var(--s4); }
@@ -202,6 +206,83 @@ code {
   color: var(--muted);
 }
 
+.card-when { max-width: var(--measure); }
+.practice {
+  margin-top: var(--s4);
+  border-block: 1px solid var(--rule);
+  max-width: var(--measure);
+}
+.practice summary {
+  inline-size: fit-content;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  align-content: center;
+  padding: var(--s1) var(--s2);
+  cursor: pointer;
+  font-weight: 700;
+}
+.practice summary:focus-visible { outline: 3px solid var(--coral-ink); outline-offset: 2px; }
+.practice-plate {
+  width: min(100%, 224px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  position: relative;
+  margin: var(--s2) 0 var(--s3);
+}
+.practice-plate img { position: absolute; inset-block-start: 0; width: 300%; max-width: none; }
+.practice-exit img { inset-inline-start: 0; }
+.practice-help img { inset-inline-start: -100%; }
+.practice-call img { inset-inline-start: -200%; }
+.practice-prompt { margin-bottom: var(--s2); }
+.practice-answer { margin-bottom: var(--s2); }
+.practice-answer p { border-left: 2px solid var(--rule); padding-left: var(--s3); }
+
+.prep-link, .practice-prep {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+.index-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s3); }
+.index-head .index-title { margin-bottom: 0; }
+.prep-privacy { margin: var(--s2) 0 var(--s4); max-width: 38ch; color: var(--muted); }
+.prep-sheet { min-width: 0; max-width: var(--measure); }
+.prep-place, .prep-row { border-top: 1px solid var(--rule); padding: var(--s2) 0; }
+.prep-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s2); }
+.prep-check { display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; }
+.prep-check input { accent-color: var(--coral-ink); width: 20px; height: 20px; margin: 0; }
+.prep-line label { display: block; font-weight: 700; }
+.prep-line textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  padding: var(--s2);
+  resize: vertical;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.prep-print-value { display: none; }
+.prep-actions { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); }
+.prep-actions button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: var(--s1) var(--s2);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.prep-status { margin: var(--s2) 0 0; }
+.prep-status:empty { margin: 0; }
+.prep-check:has(:focus-visible) { outline: 3px solid var(--coral-ink); outline-offset: 2px; }
+
+
 /* notes side */
 
 .notes { background: var(--paper); }
@@ -216,18 +297,37 @@ code {
   color: var(--muted);
 }
 
-/* On a phone the citation number is a marker, not a control: a 9px superscript
-   cannot be a 44px tap target without wrecking the line, and the full source
-   list sits a scroll below on the same page with real targets. On desktop the
-   number is a link. Both are rendered; CSS decides which one exists. */
-.cite { font-size: var(--t-meta); line-height: 0; color: var(--coral-ink); font-weight: 700; }
-.cite-link { display: none; text-decoration: none; color: inherit; }
-.cite-num { display: inline; }
+.cite { font-size: var(--t-meta); color: var(--coral-ink); font-weight: 700; vertical-align: baseline; }
+/* The citation marker is a link inside running text (MSH): it is drawn at the
+   size of its digit and carries an invisible 44px hit area, so the line does
+   not grow and two marks do not sit 44px apart. */
+.cite + .cite { margin-left: 0.25em; }
+.cite-link { position: relative; padding: 0 2px; }
+.cite-link::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+}
+.src-return {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 var(--s1);
+}
+.src-url, .bib-url { min-height: 44px; }
+.pad-status:empty, .pout:empty { margin: 0; }
 
 .pad { margin-top: var(--s5); max-width: var(--measure); }
 .pad-label { display: block; font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
 .pad-hint { font-size: var(--t-meta); color: var(--muted); margin: var(--s1) 0 var(--s2); }
 .pad-area {
+  --note-line: max(32px, 1.4em);
   display: block;
   width: 100%;
   padding: 0 var(--s2);
@@ -236,8 +336,9 @@ code {
   background-color: var(--paper);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='32'%3E%3Crect width='8' height='1' y='31' fill='%2310182b' fill-opacity='.2'/%3E%3C/svg%3E");
   background-repeat: repeat;
+  background-size: 8px var(--note-line);
   font: inherit;
-  line-height: 32px;
+  line-height: var(--note-line);
   color: var(--ink);
   resize: vertical;
 }
@@ -295,16 +396,42 @@ code {
   border-left: 1px solid var(--rule);
   border-right: 1px solid var(--rule);
   font-weight: 700;
-  min-width: 132px;
+  min-width: 44px;
   justify-content: center;
 }
 .strip .step-none { visibility: hidden; }
+/* A card with no neighbour on either side has no steps to hold open, so the
+   flip takes the whole strip instead of sitting between two empty cells. */
+.strip:has(> .step-none:first-child):has(> .step-none:last-child) { grid-template-columns: 1fr; }
+.strip:has(> .step-none:first-child):has(> .step-none:last-child) .step-none { display: none; }
+.strip:has(> .step-none:first-child):has(> .step-none:last-child) .flip { border: 0; }
 body.is-card { padding-bottom: var(--strip); }
 
-/* phone: the notes side is behind the card until flipped */
-body.is-card .notes { display: none; }
-body.is-card.is-flipped .notes { display: block; }
-body.is-card.is-flipped .card { display: none; }
+/* The enhanced phone view flips. Plain HTML presents both sides. */
+[hidden] { display: none !important; }
+@media (max-width: 1023px) {
+  .can-flip:not(.is-flipped) .notes, .can-flip.is-flipped .card { display: none; }
+  html:has(body.is-card) { scroll-padding-top: 56px; scroll-padding-bottom: 64px; }
+  .strip a, .strip button { padding-inline: var(--s2); }
+  /* Give enlarged prompt text room without shrinking the reader's type. */
+  .practice-plate { width: min(100%, clamp(152px, 288px - 4rem, 224px)); }
+
+  /* A page that is shorter than the screen is held up in the space the chrome
+     leaves. Centring it splits the empty paper above and below, so the space
+     frames the page instead of pooling under it — B1: dead space is space at
+     the bottom. margin-block:auto collapses to nothing the moment the page is
+     taller than the screen, so the top of a long page is never cut off. */
+  body.is-card, body.is-index, body.is-prose, body.is-sources, body.is-home {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  body.is-card .spread { flex: 1 1 auto; display: flex; flex-direction: column; }
+  body.is-card .card, body.is-card .notes { margin-block: auto; }
+  /* a tab page is a list of card fronts that starts under the chrome; centring
+     it left equal voids above and below a one-card tab */
+  body.is-prose main, body.is-sources main, body.is-home main { margin-block: auto; }
+}
 
 /* ------------------------------------------------------------- index pages */
 
@@ -316,6 +443,15 @@ body.is-card.is-flipped .card { display: none; }
 .rows { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
 .row { border-bottom: 1px solid var(--rule); margin: 0; }
 .row a, .row > span { display: flex; gap: var(--s3); align-items: baseline; padding: var(--s3) 0; text-decoration: none; }
+.row-text { display: flex; flex-direction: column; gap: var(--s1); flex: 1; }
+.row-front { padding: 0 0 var(--s4) calc(2.5ch + var(--s3)); }
+.row-why p { color: var(--muted); max-width: var(--measure); }
+.row-why a { color: var(--ink); text-decoration: underline; }
+
+/* Korean breaks between words, not inside them; the action lines never leave
+   one word or one syllable alone on a last line */
+.lang-ko { word-break: keep-all; }
+.say-line, .run-line, .do-list li, .page-lead, .panic-run { text-wrap: pretty; }
 .row-num { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 2.5ch; }
 .row-title { flex: 1; }
 .row.is-planned .row-title { color: var(--muted); }
@@ -351,7 +487,7 @@ body.is-card.is-flipped .card { display: none; }
 .tabrow { border-bottom: 1px solid var(--rule); margin: 0; }
 .tabrow-link {
   display: grid;
-  grid-template-columns: 9ch 1fr auto;
+  grid-template-columns: minmax(5ch, 9ch) minmax(0, 1fr);
   gap: var(--s3);
   align-items: baseline;
   padding: var(--s3) 0;
@@ -360,10 +496,11 @@ body.is-card.is-flipped .card { display: none; }
 .tabrow-label { font-weight: 700; }
 .tabrow-sum { color: var(--muted); font-size: var(--t-meta); }
 .tabrow-count { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; }
-.tabrow-first { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0 var(--s2) 9ch; font-size: var(--t-meta); color: var(--coral-ink); }
+.tabrow-first { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3) 0 0; margin-right: var(--s1); font-size: var(--t-meta); color: var(--ink); }
 
-.foot-home { display: flex; gap: var(--s4); padding: var(--s4) var(--s3); border-top: 1px solid var(--rule); font-size: var(--t-meta); }
-.foot-home a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot, .foot-home { display: flex; flex-wrap: wrap; gap: var(--s4); padding: var(--s4) var(--s3); border-top: 1px solid var(--rule); font-size: var(--t-meta); }
+.preview-note { flex-basis: 100%; margin: 0; color: var(--muted); }
+.foot a, .foot-home a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 
 /* phone only: the language switch repeated at the foot, because the identity
    band has no room for five 44px targets */
@@ -385,7 +522,12 @@ body.is-card.is-flipped .card { display: none; }
 
 /* -------------------------------------------------------------------- panic */
 
-.is-panic .panic { padding: var(--s3); max-width: 44ch; }
+.is-panic .panic { padding: var(--s3); max-width: 36rem; margin-inline: auto; }
+/* The urgent block is framed, not stacked against the top edge: a compact
+   language leaves a third of the screen empty underneath it otherwise. */
+.is-panic .panic:not(.directory) { min-height: 100vh; display: flex; flex-direction: column; }
+.panic-body { margin-block: auto; }
+.directory-link { min-height: 48px; margin-bottom: var(--s3); font-size: var(--t-body); }
 .panic-title { font-size: var(--t-title); margin-bottom: var(--s2); }
 .psteps { list-style: none; padding: 0; margin: 0 0 var(--s3); border-top: 2px solid var(--rule); }
 .pstep {
@@ -396,8 +538,11 @@ body.is-card.is-flipped .card { display: none; }
   border-bottom: 1px solid var(--rule);
   margin: 0;
 }
+/* The panic actions are the largest reading type on the site: someone in
+   trouble is not reading, they are looking for the next thing to do. */
 .pstep-n { font-size: var(--t-title); font-weight: 700; color: var(--coral-ink); font-variant-numeric: tabular-nums; line-height: 1.25; }
 .pstep-t { font-size: var(--t-title); line-height: 1.25; }
+.pstep:first-child .pstep-t { font-weight: 700; }
 .panic-run {
   font-size: var(--t-title);
   color: var(--teal);
@@ -410,48 +555,83 @@ body.is-card.is-flipped .card { display: none; }
 .pbox { border-top: 2px solid var(--rule); padding: var(--s2) 0; }
 .pbox-title { font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: var(--s2); }
 .pbtn {
-  min-height: 56px;
-  padding: 0 var(--s4);
-  background: var(--coral);
+  min-height: 44px;
+  /* A control that only appears after a successful fix is still a control. The
+     Copy button is hidden until the coordinates arrive, so the instrument never
+     measured it, and in three languages it was 32–43px wide. */
+  min-width: 44px;
+  padding: var(--s1) var(--s2);
+  background: none;
   color: var(--ink);
-  border: 2px solid var(--rule);
+  border: 0;
   border-radius: 0;
   font: inherit;
-  font-size: var(--t-title);
+  text-decoration: underline;
   font-weight: 700;
   cursor: pointer;
 }
-.pout { margin-top: var(--s2); font-size: var(--t-body); font-variant-numeric: tabular-nums; word-break: break-word; }
+.pout { margin: var(--s2) 0 0; font-size: var(--t-body); font-variant-numeric: tabular-nums; word-break: break-word; }
+.pbox-hint { margin: 0; font-size: var(--t-meta); color: var(--muted); }
+.pbtn-copy { margin-top: var(--s2); }
 
-/* One row per country, every number a 44px target. Seven countries in a
-   three-column grid left the seventh alone beside two empty cells, so the
-   list is a single column: name on the left, numbers on the right. */
-.ecountries { list-style: none; padding: 0; margin: 0; }
-.ecountry {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--s1) var(--s3);
-  border-bottom: 1px solid var(--rule-faint);
-  margin: 0;
-  padding: var(--s2) 0;
+/* Seven jurisdictions in four columns leave three on the last row, never one
+   alone. Four columns cannot hold a country name once the reader enlarges the
+   text — "Thaila/nd", "United Kingd/om" — so below 16em the count drops to two
+   and the seventh spans the row. The test is the width of the page measured in
+   its own type, not in pixels: doubling the text leaves the window exactly as
+   wide as it was, and only the em count notices. The container is the page,
+   set in the 18px body size, so 16em is 288px — the switch therefore also fires
+   at 320px, where four columns would be 66px wide. Measured across the five
+   languages: four columns at 390, 768, 1024 and 1440 at normal size; two
+   columns at 320, and at 390 from 125% text upward. No chip splits a Latin
+   word at any of those. Thai still wraps United Kingdom across two lines at
+   390, which is ordinary Thai line breaking — the script has no word spaces —
+   and not a broken word. */
+.panic.directory { container-type: inline-size; }
+.directory .jump {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s2);
+  margin: var(--s2) 0 var(--s3);
 }
-.ecountry-name { font-size: var(--t-body); line-height: 1.2; }
-.enums { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--s3); margin-left: auto; }
+.directory .jump a { padding: var(--s1); text-align: center; line-height: 1.2; }
+@container (max-width: 16em) {
+  .directory .jump { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .directory .jump a:last-child { grid-column: 1 / -1; }
+}
+.ecountries, .enums { list-style: none; padding: 0; margin: 0; }
+.ecountry { border-top: 1px solid var(--rule); margin: 0; padding: var(--s3) 0; }
+.ecountry-name { font-size: var(--t-body); margin-bottom: var(--s2); }
+.enums { display: flex; flex-direction: column; gap: var(--s1); }
+.enums li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
 .enum {
   display: inline-flex;
-  flex-direction: column;
-  justify-content: center;
+  align-items: baseline;
+  align-content: center;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  padding: var(--s1) 0;
   min-height: 44px;
-  text-decoration: none;
   font-variant-numeric: tabular-nums;
 }
 .enum-num { font-size: var(--t-title); font-weight: 700; line-height: 1.1; }
-.enum-label { font-size: var(--t-meta); color: var(--muted); line-height: 1.2; }
+/* The dial link is the one a frightened reader is aiming at, so the source link
+   is pushed to the far edge of the row rather than sitting a few pixels from
+   the number it explains. A mis-tap here does not misdial — it leaves the page. */
+.number-source { display: inline-flex; gap: var(--s1); align-items: center; min-height: 44px; font-size: var(--t-meta); margin-left: auto; }
+:target { outline: 2px solid var(--coral-ink); outline-offset: 2px; }
 
+.panic-foot .langs { flex-wrap: wrap; }
 .panic-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); border-top: 2px solid var(--rule); padding-top: var(--s2); }
 .panic-foot a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--t-meta); }
+
+.legal-note {
+  margin-top: var(--s5);
+  padding-top: var(--s3);
+  border-top: 1px solid var(--rule);
+  font-size: var(--t-meta);
+  color: var(--muted);
+}
 
 /* ------------------------------------------------------------------ prose */
 
@@ -465,14 +645,30 @@ body.is-card.is-flipped .card { display: none; }
 /* ----------------------------------------------------------------- desktop */
 
 @media (min-width: 1024px) {
-  body.is-card, body.is-index, body.is-sources, body.is-prose {
+  /* The row that holds the page stretches to the window, and the page sits in
+     the middle of it. A short document on a tall monitor then has paper above
+     and below it — space that frames the document — instead of a third of the
+     screen pooled underneath it (L2, B1). Once a page is taller than the
+     window the row grows with it and the centring does nothing. */
+  body.is-card, body.is-index, body.is-sources, body.is-prose, body.is-prep {
     display: grid;
     grid-template-columns: var(--rail) minmax(0, 1fr);
-    align-content: start;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
   }
 
-  .ident { padding: 0 var(--s5); grid-column: 2; grid-row: 1; }
-  .ident .langs { display: flex; margin-left: var(--s4); }
+  /* home has no tab rail, so it is one column that still stretches to the
+     window and centres its cover and index the same way every other page does */
+  body.is-home {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+  }
+  body.is-home .ident, body.is-home main, body.is-home .foot { grid-column: 1; }
+
+  .ident { flex-wrap: wrap; padding: 0 var(--s5); grid-column: 2; grid-row: 1; }
+  .ident .langs { display: flex; flex-wrap: wrap; margin-left: var(--s4); }
   .ident-count { margin-left: auto; }
 
   /* the index tabs become a rail on the left edge of the book */
@@ -499,7 +695,8 @@ body.is-card.is-flipped .card { display: none; }
   .tab.is-active { border-bottom: 1px solid var(--rule); }
 
   main, .strip, .foot { grid-column: 2; }
-  main { grid-row: 2; }
+  main { grid-row: 2; align-self: center; }
+  body.is-index main { align-self: start; }
   .strip, .foot { grid-row: 3; }
 
   /* the open notebook: card on the left, notes on the right */
@@ -515,19 +712,28 @@ body.is-card.is-flipped .card { display: none; }
   }
   .notes { padding: var(--s6) var(--s5); }
   /* the card already carries the title; repeating it over the notes is noise */
-  .notes-title { display: none; }
-  .cite-link { display: inline; }
-  .cite-num { display: none; }
-  body.is-card .notes { display: block; }
-  body.is-card.is-flipped .card { display: block; }
+  .notes-title { font-size: var(--t-body); }
   /* a card with no plate is only as tall as its content, so it does not
      become a half-empty panel; a card with a plate holds the column */
   .card.no-figure { position: static; max-height: none; overflow: visible; }
 
+  /* the panic page is the one page that should grow with the screen: the
+     actions are the content, and half an empty screen is not calm, it is thin */
+  .is-panic .panic { max-width: 46rem; padding: var(--s6) var(--s5); }
+  .is-panic .panic.directory { max-width: 52rem; }
+  .panic-title { font-size: var(--t-hero); }
+  .pstep-n, .pstep-t { font-size: var(--t-hero); }
+  .panic-run { font-size: var(--t-hero); }
+  .directory-link { font-size: var(--t-title); min-height: 56px; }
+
   .strip { position: static; border-top: 1px solid var(--rule); background: none; }
+  .strip:not(:has(.step[href])) { display: none; }
   .strip .flip { display: none; }
   .strip .step-prev, .strip .step-next { min-height: 56px; }
   body.is-card { padding-bottom: 0; }
+  /* the identity band has room for the language switch from 1024 up, so the
+     copy at the foot of the page would be the same five links twice */
+  .foot-langs { display: none; }
 
   /* index and sources: the heading holds the left column, the list the right */
   .page {
@@ -541,8 +747,11 @@ body.is-card.is-flipped .card { display: none; }
   .page-head { position: sticky; top: var(--s5); }
   .page-lead { margin-bottom: var(--s4); }
 
-  /* prose keeps a single reading column; the margin is the reading margin */
-  body.is-prose .page { display: block; max-width: calc(var(--measure) + var(--s5) * 2); }
+  /* prose keeps a single reading column; the margin is the reading margin. The
+     column sits in the middle of the space it has, so on a wide screen the
+     margin is split either side of the text instead of pooling 900px to the
+     right of it — which is a hole a reader sees, not a margin. */
+  body.is-prose .page { display: block; max-width: calc(var(--measure) + var(--s5) * 2); margin-inline: auto; }
 
   /* home: the cover holds the left column, the index the right */
   .home {
@@ -554,8 +763,7 @@ body.is-card.is-flipped .card { display: none; }
   }
   .cover { position: sticky; top: var(--s5); margin-bottom: 0; }
   .cover-title { font-size: var(--t-panic); max-width: 16ch; }
-  .tabrow-link { grid-template-columns: 12ch 1fr auto; padding: var(--s4) 0; }
-  .tabrow-first { padding-left: 12ch; }
+  .tabrow-link { grid-template-columns: 12ch minmax(0, 1fr); padding: var(--s4) 0; }
   .foot-home { padding: var(--s4) var(--s5); }
   .foot-langs { display: none; }
 }
@@ -567,4 +775,32 @@ body.is-card.is-flipped .card { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
+}
+
+/* Between 1024 and 1440 the 4fr heading column of a tab page holds one word
+   above a tall list of card fronts, so it is an empty column, not a margin.
+   The heading goes back above the list until the screen is wide enough for
+   the two to sit side by side. */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  body.is-index .page { display: block; max-width: none; }
+  /* the full width is used by the front itself: action on the left, the way
+     out and the evidence on the right, as on the card spread */
+  body.is-index .row-front { columns: 2; column-gap: var(--s5); }
+  body.is-index .row-front > * { break-inside: avoid; }
+}
+
+@media print {
+  body.is-prep { display: block; }
+  .is-prep .ident, .is-prep .foot, .is-prep .foot-langs, .prep-actions,
+  .prep-status, .prep-privacy, .prep-line textarea, .prep-sheet noscript { display: none; }
+  .is-prep .prep-page { display: block; max-width: none; padding: 0; }
+  .is-prep .page-head { position: static; margin-bottom: var(--s3); }
+  .prep-print-value {
+    display: block;
+    min-height: 1.6em;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    border-bottom: 1px solid var(--rule);
+  }
+  .prep-row { break-inside: avoid; }
 }

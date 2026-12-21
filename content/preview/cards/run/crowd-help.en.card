@@ -1,0 +1,12 @@
+%%front
+title: Ask someone for help
+say: Excuse me. Please call emergency services.
+do:
+- Speak to someone nearby or a member of staff.
+- Ask for one action. Give them the location to report.
+practice: Rehearse asking a nearby shop worker to call for help. What would you say first?
+practice_alt: A woman speaks to a shop worker across a counter.
+%%back
+Japan’s Immigration Services Agency advises asking someone nearby for help if you cannot make an emergency call yourself. The line on the front is practice wording. Use the emergency service for your location. [@jp-moj-110-119]
+%%sources
+- jp-moj-110-119

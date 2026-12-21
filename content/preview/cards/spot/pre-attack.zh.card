@@ -1,0 +1,15 @@
+%%front
+title: 怀疑有人在跟踪你？
+say: 我先走了。
+do:
+- 相信这种感觉，并且行动。
+- 转身看看身后是谁。
+- 不要回家。
+run: 往人多的地方走，并告诉别人发生了什么。
+%%back
+英国 ProtectUK 的《蓝皮书》写道："如果你觉得有人在跟踪你，相信你的直觉并采取行动。尽可能从容地过马路，同时转身看看身后是谁。"同一页还说，要继续往前走，到人多的地方去，并告诉别人发生了什么。面向拉票人员的警方简报补充了一条：不要去你自己的住址。[@protectuk-bluebook-away] [@protectuk-public-area]
+
+要说的那句话是本手册自己的措辞。正面的其余内容都是出处的建议。出处并没有说哪一句话能结束对峙。[@protectuk-bluebook-away]
+%%sources
+- protectuk-bluebook-away
+- protectuk-public-area

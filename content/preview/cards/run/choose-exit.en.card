@@ -1,0 +1,19 @@
+%%front
+title: Head toward other people
+when: If you still think someone is following you, look for a busy place you can reach.
+say: May I wait here? I think someone is following me.
+do:
+- Keep moving.
+- Head toward a busy place, such as an open shop or a police station.
+- Use the route you know best.
+run: Stay near a group of people.
+practice: In this rehearsal, you think someone is still following you. There are people inside an open shop ahead. Where would you go?
+practice_answer: I would go into the open shop where there are people.
+practice_alt: A woman walks toward an open doorway.
+%%back
+ProtectUK's Blue Book says that if you are still being followed you should "keep moving. Make for a busy area and tell people what is happening", that you should "consider heading to a public place and/or somewhere you know there will be other people, for example a garage or shop", that you should "try to use well-lit, busy streets and use the route you know best", and that "if you are at all worried, try and stay near a group of people". The police briefing for canvassers lists the same kind of place: a busy nearby public area such as a police station, a shopping area or a hospital. [@protectuk-bluebook-away] [@protectuk-public-area]
+
+The line on the front is an example of what to say after you reach a place with other people. The guidance is to look for a public place where you can find others. Check the place as you approach. [@protectuk-bluebook-away]
+%%sources
+- protectuk-bluebook-away
+- protectuk-public-area

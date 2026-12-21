@@ -1,5 +1,5 @@
 {
-  "_note": "Every string the interface shows. Five languages, no machine translation of safety content: each language is written by hand. Add a language by adding a key here and a card file per card.",
+  "_note": "Every string the interface shows. Interface copy in five languages. Preview copy is pending fluent human review.",
   "languages": [
     { "id": "en", "name": "English", "native": "English", "dir": "ltr" },
     { "id": "th", "name": "Thai", "native": "ไทย", "dir": "ltr" },
@@ -12,10 +12,10 @@
     "en": {
       "siteName": "Jackie",
       "tagline": "A pocket manual for getting out of trouble",
-      "heroHeadline": "Get away first. Everything else is second.",
-      "heroLead": "Six tabs, one card each. Read the situation, run, and if you cannot run, where the body gives way. Every claim here carries its source.",
+      "heroHeadline": "Get away first.",
+      "heroLead": "Read the situation, find a way out, and ask for help.",
       "panicCta": "In trouble now",
-      "panicHint": "Five actions, large type, no reading required.",
+      "panicHint": "Quick steps and emergency numbers.",
       "tabsHeading": "The manual",
       "cardsLabel": "cards",
       "plannedLabel": "planned",
@@ -25,11 +25,12 @@
       "say": "Say",
       "do": "Do",
       "run": "Run",
-      "flipToNotes": "Notes",
+      "flipToEvidence": "Evidence",
       "flipToCard": "Card",
       "sourcesLabel": "Sources",
+      "sourceLabel": "Source",
       "notesLabel": "Your notes",
-      "notesHint": "Written on this device only. Nothing is sent anywhere.",
+      "notesHint": "Notes are saved in this browser on this device.",
       "notesPlaceholder": "Write here.",
       "clearNotes": "Clear",
       "prevCard": "Previous",
@@ -48,23 +49,51 @@
       "panicExit": "Back to the manual",
       "callEmergency": "Call emergency",
       "whereAmI": "Where am I",
+      "locationHint": "Shown on this screen only. This page sends your location nowhere.",
       "locating": "Asking this device for its position",
       "locationDenied": "This device refused to give its position. Say the nearest landmark instead.",
       "copyLocation": "Copy",
       "copied": "Copied",
       "legalNote": "This is information, not legal or medical advice. The law where you are decides what you may do.",
+      "previewNote": "Preview. The Thai, Chinese, Japanese and Korean text is waiting for review by fluent readers.",
       "emergencyNumbersLabel": "Emergency numbers",
       "skeletonNote": "The book is being written card by card. Titles above are the plan; written cards open.",
       "method": "Method",
-      "limits": "Limits"
+      "limits": "Limits",
+      "languageLabel": "Language",
+      "cardNavigation": "Card navigation",
+      "jurisdictionPrompt": "Choose where you are.",
+      "unlisted": "Elsewhere? Use the local emergency number or ask someone nearby to call for help.",
+      "notesUnavailable": "This browser could not save your notes.",
+      "clearUnavailable": "This browser could not remove saved notes.",
+      "locationUnavailable": "Location unavailable. Give a nearby landmark.",
+      "locationTimeout": "Location lookup timed out. Give a nearby landmark.",
+      "backToPanic": "Urgent help",
+      "backToCitation": "Back to citation",
+      "practiceLabel": "Practice",
+      "practiceReveal": "Reveal the sample answer",
+      "prepTitle": "My prep checklist",
+      "prepPrivacy": "Pick one familiar place. Your entries stay in this browser on this device.",
+      "prepPlace": "Place",
+      "prepExit": "An exit I can use",
+      "prepLandmark": "Address or landmark to report",
+      "prepContact": "Person or service I can contact",
+      "prepChecked": "Checked",
+      "prepPrint": "Print checklist",
+      "prepClear": "Clear checklist",
+      "prepConfirm": "Clear this checklist from this browser?",
+      "prepCleared": "Checklist cleared.",
+      "prepSaveFailed": "Entries could not be saved in this browser.",
+      "prepClearFailed": "Saved entries could not be cleared.",
+      "prepNoScript": "Saving requires JavaScript. You can print a blank copy to fill in by hand."
     },
     "th": {
       "siteName": "แจ็กกี้",
       "tagline": "คู่มือพกพาสำหรับหลบหนีจากปัญหา",
-      "heroHeadline": "หนีให้พ้นก่อน เรื่องอื่นค่อยว่า",
-      "heroLead": "หกหมวด หมวดละหนึ่งการ์ด อ่านสถานการณ์ หนี และถ้าหนีไม่ได้ จุดไหนของร่างกายที่ยอมแพ้ ทุกข้อความในที่นี้มีที่มา",
+      "heroHeadline": "หนีให้พ้นก่อน",
+      "heroLead": "สังเกตสถานการณ์ หาทางออก และขอความช่วยเหลือ",
       "panicCta": "กำลังมีปัญหาตอนนี้",
-      "panicHint": "ห้าการกระทำ ตัวหนังสือใหญ่ ไม่ต้องอ่านมาก",
+      "panicHint": "ขั้นตอนเร่งด่วนและเบอร์ฉุกเฉิน",
       "tabsHeading": "คู่มือ",
       "cardsLabel": "การ์ด",
       "plannedLabel": "วางแผนไว้",
@@ -74,11 +103,12 @@
       "say": "พูด",
       "do": "ทำ",
       "run": "หนี",
-      "flipToNotes": "บันทึก",
+      "flipToEvidence": "หลักฐาน",
       "flipToCard": "การ์ด",
       "sourcesLabel": "ที่มา",
+      "sourceLabel": "แหล่งอ้างอิง",
       "notesLabel": "บันทึกของคุณ",
-      "notesHint": "เขียนไว้บนเครื่องนี้เท่านั้น ไม่มีการส่งไปที่ใด",
+      "notesHint": "บันทึกจะเก็บไว้ในเบราว์เซอร์บนอุปกรณ์นี้",
       "notesPlaceholder": "เขียนตรงนี้",
       "clearNotes": "ลบ",
       "prevCard": "ก่อนหน้า",
@@ -97,23 +127,51 @@
       "panicExit": "กลับไปที่คู่มือ",
       "callEmergency": "โทรฉุกเฉิน",
       "whereAmI": "ฉันอยู่ที่ไหน",
+      "locationHint": "แสดงบนหน้าจอนี้เท่านั้น หน้านี้ไม่ส่งตำแหน่งของคุณไปที่ใด",
       "locating": "กำลังขอตำแหน่งจากเครื่องนี้",
       "locationDenied": "เครื่องนี้ไม่ให้ตำแหน่ง ให้บอกจุดสังเกตใกล้ที่สุดแทน",
       "copyLocation": "คัดลอก",
       "copied": "คัดลอกแล้ว",
       "legalNote": "นี่คือข้อมูล ไม่ใช่คำปรึกษาทางกฎหมายหรือการแพทย์ กฎหมายในที่ที่คุณอยู่เป็นตัวกำหนดว่าคุณทำอะไรได้",
+      "previewNote": "ฉบับทดลอง ข้อความภาษาไทย จีน ญี่ปุ่น และเกาหลี กำลังรอผู้ใช้ภาษาเป็นภาษาแม่ตรวจทาน",
       "emergencyNumbersLabel": "เบอร์ฉุกเฉิน",
       "skeletonNote": "หนังสือเล่มนี้กำลังเขียนทีละการ์ด ชื่อด้านบนคือแผน การ์ดที่เขียนแล้วจะเปิดได้",
       "method": "วิธีทำงาน",
-      "limits": "ข้อจำกัด"
+      "limits": "ข้อจำกัด",
+      "languageLabel": "ภาษา",
+      "cardNavigation": "การนำทางการ์ด",
+      "jurisdictionPrompt": "เลือกพื้นที่ที่คุณอยู่",
+      "unlisted": "ถ้าไม่พบพื้นที่ของคุณ ให้ใช้เบอร์ฉุกเฉินของพื้นที่นั้น หรือขอให้คนใกล้ตัวโทรขอความช่วยเหลือ",
+      "notesUnavailable": "เบราว์เซอร์นี้บันทึกข้อความไม่ได้",
+      "clearUnavailable": "เบราว์เซอร์นี้ลบข้อความที่บันทึกไว้ไม่ได้",
+      "locationUnavailable": "หาตำแหน่งไม่ได้ ให้บอกจุดสังเกตใกล้เคียง",
+      "locationTimeout": "ค้นหาตำแหน่งนานเกินไป ให้บอกจุดสังเกตใกล้เคียง",
+      "backToPanic": "ขอความช่วยเหลือด่วน",
+      "backToCitation": "กลับไปที่จุดอ้างอิง",
+      "practiceLabel": "ฝึกซ้อม",
+      "practiceReveal": "เปิดดูตัวอย่างคำตอบ",
+      "prepTitle": "เช็กลิสต์เตรียมตัว",
+      "prepPrivacy": "เลือกสถานที่ที่คุ้นเคยหนึ่งแห่ง ข้อมูลจะเก็บไว้ในเบราว์เซอร์บนอุปกรณ์นี้",
+      "prepPlace": "สถานที่",
+      "prepExit": "ทางออกที่ฉันใช้ได้",
+      "prepLandmark": "ที่อยู่หรือจุดสังเกตที่จะบอก",
+      "prepContact": "คนหรือหน่วยงานที่ฉันติดต่อได้",
+      "prepChecked": "ตรวจแล้ว",
+      "prepPrint": "พิมพ์เช็กลิสต์",
+      "prepClear": "ล้างเช็กลิสต์",
+      "prepConfirm": "ล้างเช็กลิสต์นี้ออกจากเบราว์เซอร์หรือไม่",
+      "prepCleared": "ล้างเช็กลิสต์แล้ว",
+      "prepSaveFailed": "เบราว์เซอร์นี้บันทึกข้อมูลไม่ได้",
+      "prepClearFailed": "ลบข้อมูลที่บันทึกไว้ไม่ได้",
+      "prepNoScript": "ต้องเปิด JavaScript เพื่อบันทึก คุณพิมพ์แบบฟอร์มเปล่าไปกรอกด้วยมือได้"
     },
     "zh": {
       "siteName": "Jackie",
       "tagline": "一本随身手册：如何脱身",
-      "heroHeadline": "先脱身，其余的排在后面。",
-      "heroLead": "六个标签，每个标签一张卡。读懂处境、逃离；逃不掉时，身体哪里最薄弱。这里的每一条都有出处。",
+      "heroHeadline": "先脱身。",
+      "heroLead": "留意处境，找到出路，开口求助。",
       "panicCta": "我现在有麻烦",
-      "panicHint": "五个动作，字大，不需要读很多。",
+      "panicHint": "紧急步骤和电话号码。",
       "tabsHeading": "手册",
       "cardsLabel": "张卡",
       "plannedLabel": "已规划",
@@ -123,11 +181,12 @@
       "say": "说",
       "do": "做",
       "run": "跑",
-      "flipToNotes": "笔记",
+      "flipToEvidence": "依据",
       "flipToCard": "卡片",
       "sourcesLabel": "出处",
+      "sourceLabel": "出处",
       "notesLabel": "你的笔记",
-      "notesHint": "只写在这台设备上，不会发送到任何地方。",
+      "notesHint": "笔记保存在这台设备的浏览器中。",
       "notesPlaceholder": "写在这里。",
       "clearNotes": "清除",
       "prevCard": "上一张",
@@ -146,23 +205,51 @@
       "panicExit": "回到手册",
       "callEmergency": "呼叫急救",
       "whereAmI": "我在哪里",
+      "locationHint": "只显示在本屏幕上。本页不会把你的位置发送到任何地方。",
       "locating": "正在向这台设备索取位置",
       "locationDenied": "这台设备拒绝提供位置。请改说最近的地标。",
       "copyLocation": "复制",
       "copied": "已复制",
       "legalNote": "这是信息，不是法律或医疗建议。你所在地的法律决定你可以做什么。",
+      "previewNote": "预览版。泰文、中文、日文和韩文内容正在等待母语读者审校。",
       "emergencyNumbersLabel": "紧急电话",
       "skeletonNote": "这本书正在逐张写出。上面的标题是计划；已写好的卡片可以打开。",
       "method": "方法",
-      "limits": "局限"
+      "limits": "局限",
+      "languageLabel": "语言",
+      "cardNavigation": "卡片导航",
+      "jurisdictionPrompt": "选择你所在的地区。",
+      "unlisted": "所在地未列出？请拨打当地的紧急电话，或请身边的人帮忙呼救。",
+      "notesUnavailable": "此浏览器无法保存笔记。",
+      "clearUnavailable": "此浏览器无法删除已保存的笔记。",
+      "locationUnavailable": "无法获取位置。请说出附近的地标。",
+      "locationTimeout": "定位超时。请说出附近的地标。",
+      "backToPanic": "紧急求助",
+      "backToCitation": "返回引用处",
+      "practiceLabel": "练习",
+      "practiceReveal": "查看示例答案",
+      "prepTitle": "我的准备清单",
+      "prepPrivacy": "选一个熟悉的地方。填写的内容仅保存在这台设备的浏览器中。",
+      "prepPlace": "地点",
+      "prepExit": "我能使用的出口",
+      "prepLandmark": "可报告的地址或地标",
+      "prepContact": "我能联系的人或机构",
+      "prepChecked": "已核对",
+      "prepPrint": "打印清单",
+      "prepClear": "清空清单",
+      "prepConfirm": "要从此浏览器中清除这份清单吗？",
+      "prepCleared": "清单已清空。",
+      "prepSaveFailed": "此浏览器无法保存填写的内容。",
+      "prepClearFailed": "无法清除已保存的内容。",
+      "prepNoScript": "保存需要 JavaScript。你可以打印空白清单手写。"
     },
     "ja": {
       "siteName": "Jackie",
       "tagline": "困ったときの手持ちの手引書",
-      "heroHeadline": "まず逃げる。ほかはそのあと。",
-      "heroLead": "六つのタブ、各一枚のカード。状況を読む、逃げる、逃げられないなら身体のどこが脆いか。ここに書く主張にはすべて出典がある。",
-      "panicCta": "今、危険にいる",
-      "panicHint": "五つの行動。大きな文字。読む必要はほとんどない。",
+      "heroHeadline": "まず離れる。",
+      "heroLead": "状況を見て、出口を探し、助けを求める。",
+      "panicCta": "今、困っています",
+      "panicHint": "緊急時の行動と通報先。",
       "tabsHeading": "手引書",
       "cardsLabel": "枚",
       "plannedLabel": "計画中",
@@ -172,11 +259,12 @@
       "say": "言う",
       "do": "する",
       "run": "逃げる",
-      "flipToNotes": "メモ",
+      "flipToEvidence": "根拠",
       "flipToCard": "カード",
       "sourcesLabel": "出典",
+      "sourceLabel": "出典",
       "notesLabel": "あなたのメモ",
-      "notesHint": "この端末にだけ保存されます。どこにも送信されません。",
+      "notesHint": "メモはこの端末のブラウザーに保存されます。",
       "notesPlaceholder": "ここに書く。",
       "clearNotes": "消す",
       "prevCard": "前へ",
@@ -191,27 +279,55 @@
       "checkedLabel": "確認",
       "aboutTitle": "この手引書について",
       "dedication": "シェフ・ジャッキー・リャンに。",
-      "panicTitle": "今、危険にいる",
+      "panicTitle": "今、困っています",
       "panicExit": "手引書に戻る",
       "callEmergency": "救急通報",
       "whereAmI": "今どこにいるか",
+      "locationHint": "この画面にのみ表示されます。このページはあなたの位置情報をどこにも送信しません。",
       "locating": "この端末に位置を問い合わせています",
       "locationDenied": "この端末は位置を返しませんでした。近くの目印を口で伝えてください。",
       "copyLocation": "コピー",
       "copied": "コピーしました",
       "legalNote": "これは情報であり、法律や医療上の助言ではありません。あなたがいる場所の法律が、してよいことを決めます。",
+      "previewNote": "プレビュー版です。タイ語・中国語・日本語・韓国語の文章は、母語話者による確認を待っています。",
       "emergencyNumbersLabel": "緊急電話番号",
       "skeletonNote": "この本は一枚ずつ執筆中です。上の題名は計画で、書かれたカードは開けます。",
       "method": "方法",
-      "limits": "限界"
+      "limits": "限界",
+      "languageLabel": "言語",
+      "cardNavigation": "カードの移動",
+      "jurisdictionPrompt": "今いる地域を選んでください。",
+      "unlisted": "地域が見つからない場合は、現地の緊急番号に電話するか、近くの人に通報を頼んでください。",
+      "notesUnavailable": "このブラウザーではメモを保存できませんでした。",
+      "clearUnavailable": "このブラウザーでは保存済みのメモを削除できませんでした。",
+      "locationUnavailable": "位置を取得できません。近くの目印を伝えてください。",
+      "locationTimeout": "位置の取得に時間がかかりすぎました。近くの目印を伝えてください。",
+      "backToPanic": "緊急時の行動",
+      "backToCitation": "引用箇所に戻る",
+      "practiceLabel": "練習する",
+      "practiceReveal": "回答例を見る",
+      "prepTitle": "自分の準備リスト",
+      "prepPrivacy": "よく知っている場所を一つ選んでください。入力内容はこの端末のブラウザーに保存されます。",
+      "prepPlace": "場所",
+      "prepExit": "自分が使える出口",
+      "prepLandmark": "伝える住所や目印",
+      "prepContact": "連絡できる人や窓口",
+      "prepChecked": "確認済み",
+      "prepPrint": "リストを印刷",
+      "prepClear": "リストを消去",
+      "prepConfirm": "このブラウザーからリストを消去しますか。",
+      "prepCleared": "リストを消去しました。",
+      "prepSaveFailed": "このブラウザーでは入力内容を保存できません。",
+      "prepClearFailed": "保存済みの内容を消去できませんでした。",
+      "prepNoScript": "保存には JavaScript が必要です。空欄のリストを印刷して手書きできます。"
     },
     "ko": {
       "siteName": "Jackie",
       "tagline": "곤란에서 빠져나오기 위한 주머니 속 설명서",
-      "heroHeadline": "먼저 벗어나라. 나머지는 그다음이다.",
-      "heroLead": "여섯 개의 탭, 탭마다 카드 한 장. 상황을 읽고, 도망치고, 도망칠 수 없다면 몸의 어디가 약한가. 여기 있는 모든 문장에는 출처가 있다.",
+      "heroHeadline": "먼저 벗어나세요.",
+      "heroLead": "상황을 살피고, 나갈 길을 찾고, 도움을 요청하세요.",
       "panicCta": "지금 곤란한 상황",
-      "panicHint": "다섯 가지 행동. 큰 글씨. 많이 읽을 필요 없다.",
+      "panicHint": "긴급 행동과 신고 번호.",
       "tabsHeading": "설명서",
       "cardsLabel": "장",
       "plannedLabel": "계획됨",
@@ -221,11 +337,12 @@
       "say": "말하기",
       "do": "하기",
       "run": "도망",
-      "flipToNotes": "메모",
+      "flipToEvidence": "근거",
       "flipToCard": "카드",
       "sourcesLabel": "출처",
+      "sourceLabel": "출처",
       "notesLabel": "내 메모",
-      "notesHint": "이 기기에만 저장됩니다. 어디에도 전송되지 않습니다.",
+      "notesHint": "메모는 이 기기의 브라우저에 저장됩니다.",
       "notesPlaceholder": "여기에 쓰세요.",
       "clearNotes": "지우기",
       "prevCard": "이전",
@@ -244,55 +361,300 @@
       "panicExit": "설명서로 돌아가기",
       "callEmergency": "응급 전화",
       "whereAmI": "지금 어디인가",
+      "locationHint": "이 화면에만 표시됩니다. 이 페이지는 당신의 위치를 어디에도 보내지 않습니다.",
       "locating": "이 기기에 위치를 묻고 있습니다",
       "locationDenied": "이 기기가 위치를 알려주지 않았습니다. 가까운 표지를 말로 대신하세요.",
       "copyLocation": "복사",
       "copied": "복사됨",
       "legalNote": "이것은 정보이며 법률·의료 자문이 아니다. 당신이 있는 곳의 법이 무엇을 해도 되는지 정한다.",
-      "emergencyNumbersLabel": "응급 전화번호",
+      "previewNote": "미리 보기입니다. 태국어·중국어·일본어·한국어 문장은 원어민 검토를 기다리고 있습니다.",
+      "emergencyNumbersLabel": "긴급 신고 번호",
       "skeletonNote": "이 책은 카드 한 장씩 쓰고 있다. 위의 제목은 계획이고, 쓰인 카드는 열린다.",
       "method": "방법",
-      "limits": "한계"
+      "limits": "한계",
+      "languageLabel": "언어",
+      "cardNavigation": "카드 이동",
+      "jurisdictionPrompt": "현재 있는 지역을 고르세요.",
+      "unlisted": "목록에 없다면 현지 긴급 번호를 이용하거나 가까운 사람에게 신고를 부탁하세요.",
+      "notesUnavailable": "이 브라우저에 메모를 저장하지 못했습니다.",
+      "clearUnavailable": "이 브라우저에서 저장된 메모를 지우지 못했습니다.",
+      "locationUnavailable": "위치를 확인할 수 없습니다. 가까운 건물이나 표지물을 알려 주세요.",
+      "locationTimeout": "위치를 찾는 시간이 초과되었습니다. 가까운 건물이나 표지물을 알려 주세요.",
+      "backToPanic": "긴급 도움",
+      "backToCitation": "인용한 곳으로 돌아가기",
+      "practiceLabel": "연습하기",
+      "practiceReveal": "답변 예시 보기",
+      "prepTitle": "준비 목록",
+      "prepPrivacy": "익숙한 장소를 한 곳 고르세요. 입력 내용은 이 기기의 브라우저에 저장됩니다.",
+      "prepPlace": "장소",
+      "prepExit": "이용할 수 있는 출구",
+      "prepLandmark": "알려 줄 주소나 표지물",
+      "prepContact": "연락할 사람이나 기관",
+      "prepChecked": "확인함",
+      "prepPrint": "체크리스트 인쇄",
+      "prepClear": "체크리스트 지우기",
+      "prepConfirm": "이 브라우저에서 체크리스트를 지울까요?",
+      "prepCleared": "체크리스트를 지웠습니다.",
+      "prepSaveFailed": "이 브라우저에 입력 내용을 저장하지 못했습니다.",
+      "prepClearFailed": "저장된 내용을 지우지 못했습니다.",
+      "prepNoScript": "저장하려면 JavaScript가 필요합니다. 빈 양식을 인쇄해 손으로 작성할 수 있습니다."
     }
   },
   "emergency": {
     "_note": "National emergency numbers. Verified against official sources; see research/emergency-numbers.md. If your country is not listed, dial the number your phone's emergency screen shows.",
     "countries": [
-      { "id": "th", "name": { "en": "Thailand", "th": "ประเทศไทย", "zh": "泰国", "ja": "タイ", "ko": "태국" },
+      {
+        "id": "th",
+        "name": {
+          "en": "Thailand",
+          "th": "ประเทศไทย",
+          "zh": "泰国",
+          "ja": "タイ",
+          "ko": "태국"
+        },
         "numbers": [
-          { "label": { "en": "Police", "th": "ตำรวจ", "zh": "警察", "ja": "警察", "ko": "경찰" }, "num": "191" },
-          { "label": { "en": "Ambulance", "th": "รถพยาบาล", "zh": "救护车", "ja": "救急車", "ko": "구급차" }, "num": "1669" },
-          { "label": { "en": "Tourist police", "th": "ตำรวจท่องเที่ยว", "zh": "旅游警察", "ja": "観光警察", "ko": "관광경찰" }, "num": "1155" }
-        ] },
-      { "id": "jp", "name": { "en": "Japan", "th": "ญี่ปุ่น", "zh": "日本", "ja": "日本", "ko": "일본" },
+          {
+            "label": {
+              "en": "Police",
+              "th": "ตำรวจ",
+              "zh": "警察",
+              "ja": "警察",
+              "ko": "경찰"
+            },
+            "num": "191",
+            "source": "th-prd-emergency-contacts",
+            "reviewed": "2026-12-20"
+          },
+          {
+            "label": {
+              "en": "Ambulance",
+              "th": "รถพยาบาล",
+              "zh": "救护车",
+              "ja": "救急車",
+              "ko": "구급차"
+            },
+            "num": "1669",
+            "source": "th-prd-emergency-contacts",
+            "reviewed": "2026-12-20"
+          },
+          {
+            "label": {
+              "en": "Tourist police",
+              "th": "ตำรวจท่องเที่ยว",
+              "zh": "旅游警察",
+              "ja": "観光警察",
+              "ko": "관광경찰"
+            },
+            "num": "1155",
+            "source": "th-prd-emergency-contacts",
+            "reviewed": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "jp",
+        "name": {
+          "en": "Japan",
+          "th": "ญี่ปุ่น",
+          "zh": "日本",
+          "ja": "日本",
+          "ko": "일본"
+        },
         "numbers": [
-          { "label": { "en": "Police", "th": "ตำรวจ", "zh": "警察", "ja": "警察", "ko": "경찰" }, "num": "110" },
-          { "label": { "en": "Fire and ambulance", "th": "ดับเพลิงและรถพยาบาล", "zh": "消防与救护", "ja": "消防・救急", "ko": "소방·구급" }, "num": "119" }
-        ] },
-      { "id": "kr", "name": { "en": "South Korea", "th": "เกาหลีใต้", "zh": "韩国", "ja": "韓国", "ko": "한국" },
+          {
+            "label": {
+              "en": "Police",
+              "th": "ตำรวจ",
+              "zh": "警察",
+              "ja": "警察",
+              "ko": "경찰"
+            },
+            "num": "110",
+            "source": "jp-moj-110-119",
+            "reviewed": "2026-12-20"
+          },
+          {
+            "label": {
+              "en": "Fire and ambulance",
+              "th": "ดับเพลิงและรถพยาบาล",
+              "zh": "消防与救护",
+              "ja": "消防・救急",
+              "ko": "소방·구급"
+            },
+            "num": "119",
+            "source": "jp-moj-110-119",
+            "reviewed": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "kr",
+        "name": {
+          "en": "South Korea",
+          "th": "เกาหลีใต้",
+          "zh": "韩国",
+          "ja": "韓国",
+          "ko": "한국"
+        },
         "numbers": [
-          { "label": { "en": "Police", "th": "ตำรวจ", "zh": "警察", "ja": "警察", "ko": "경찰" }, "num": "112" },
-          { "label": { "en": "Fire and ambulance", "th": "ดับเพลิงและรถพยาบาล", "zh": "消防与救护", "ja": "消防・救急", "ko": "소방·구급" }, "num": "119" }
-        ] },
-      { "id": "cn", "name": { "en": "China", "th": "จีน", "zh": "中国", "ja": "中国", "ko": "중국" },
+          {
+            "label": {
+              "en": "Police",
+              "th": "ตำรวจ",
+              "zh": "警察",
+              "ja": "警察",
+              "ko": "경찰"
+            },
+            "num": "112",
+            "source": "kr-knpa-112",
+            "reviewed": "2026-12-20"
+          },
+          {
+            "label": {
+              "en": "Fire and ambulance",
+              "th": "ดับเพลิงและรถพยาบาล",
+              "zh": "消防与救护",
+              "ja": "消防・救急",
+              "ko": "소방·구급"
+            },
+            "num": "119",
+            "source": "kr-mois-112-119",
+            "reviewed": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "cn",
+        "name": {
+          "en": "China",
+          "th": "จีน",
+          "zh": "中国",
+          "ja": "中国",
+          "ko": "중국"
+        },
         "numbers": [
-          { "label": { "en": "Police", "th": "ตำรวจ", "zh": "警察", "ja": "警察", "ko": "경찰" }, "num": "110" },
-          { "label": { "en": "Ambulance", "th": "รถพยาบาล", "zh": "救护车", "ja": "救急車", "ko": "구급차" }, "num": "120" },
-          { "label": { "en": "Fire", "th": "ดับเพลิง", "zh": "消防", "ja": "消防", "ko": "소방" }, "num": "119" }
-        ] },
-      { "id": "us", "name": { "en": "United States", "th": "สหรัฐอเมริกา", "zh": "美国", "ja": "アメリカ", "ko": "미국" },
+          {
+            "label": {
+              "en": "Police",
+              "th": "ตำรวจ",
+              "zh": "警察",
+              "ja": "警察",
+              "ko": "경찰"
+            },
+            "num": "110",
+            "source": "cn-beijing-emergency-numbers",
+            "reviewed": "2026-12-20"
+          },
+          {
+            "label": {
+              "en": "Ambulance",
+              "th": "รถพยาบาล",
+              "zh": "救护车",
+              "ja": "救急車",
+              "ko": "구급차"
+            },
+            "num": "120",
+            "source": "cn-beijing-emergency-numbers",
+            "reviewed": "2026-12-20"
+          },
+          {
+            "label": {
+              "en": "Fire",
+              "th": "ดับเพลิง",
+              "zh": "消防",
+              "ja": "消防",
+              "ko": "소방"
+            },
+            "num": "119",
+            "source": "cn-beijing-emergency-numbers",
+            "reviewed": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "us",
+        "name": {
+          "en": "United States",
+          "th": "สหรัฐอเมริกา",
+          "zh": "美国",
+          "ja": "アメリカ",
+          "ko": "미국"
+        },
         "numbers": [
-          { "label": { "en": "Police, fire, ambulance", "th": "ตำรวจ ดับเพลิง รถพยาบาล", "zh": "警察、消防、救护", "ja": "警察・消防・救急", "ko": "경찰·소방·구급" }, "num": "911" }
-        ] },
-      { "id": "gb", "name": { "en": "United Kingdom", "th": "สหราชอาณาจักร", "zh": "英国", "ja": "イギリス", "ko": "영국" },
+          {
+            "label": {
+              "en": "Police, fire, ambulance",
+              "th": "ตำรวจ ดับเพลิง รถพยาบาล",
+              "zh": "警察、消防、救护",
+              "ja": "警察・消防・救急",
+              "ko": "경찰·소방·구급"
+            },
+            "num": "911",
+            "source": "us-911gov",
+            "reviewed": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "gb",
+        "name": {
+          "en": "United Kingdom",
+          "th": "สหราชอาณาจักร",
+          "zh": "英国",
+          "ja": "イギリス",
+          "ko": "영국"
+        },
         "numbers": [
-          { "label": { "en": "Police, fire, ambulance", "th": "ตำรวจ ดับเพลิง รถพยาบาล", "zh": "警察、消防、救护", "ja": "警察・消防・救急", "ko": "경찰·소방·구급" }, "num": "999" },
-          { "label": { "en": "112 also works", "th": "112 ใช้ได้ด้วย", "zh": "112 同样可用", "ja": "112も使える", "ko": "112도 가능" }, "num": "112" }
-        ] },
-      { "id": "eu", "name": { "en": "European Union", "th": "สหภาพยุโรป", "zh": "欧盟", "ja": "欧州連合", "ko": "유럽연합" },
+          {
+            "label": {
+              "en": "Police, fire, ambulance",
+              "th": "ตำรวจ ดับเพลิง รถพยาบาล",
+              "zh": "警察、消防、救护",
+              "ja": "警察・消防・救急",
+              "ko": "경찰·소방·구급"
+            },
+            "num": "999",
+            "source": "uk-gov-999-112",
+            "reviewed": "2026-12-20"
+          },
+          {
+            "label": {
+              "en": "Police, fire, ambulance",
+              "th": "ตำรวจ ดับเพลิง รถพยาบาล",
+              "zh": "警察、消防、救护",
+              "ja": "警察・消防・救急",
+              "ko": "경찰·소방·구급"
+            },
+            "num": "112",
+            "source": "uk-gov-999-112",
+            "reviewed": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "id": "eu",
+        "name": {
+          "en": "European Union",
+          "th": "สหภาพยุโรป",
+          "zh": "欧盟",
+          "ja": "欧州連合",
+          "ko": "유럽연합"
+        },
         "numbers": [
-          { "label": { "en": "Emergency, any member state", "th": "ฉุกเฉิน ทุกประเทศสมาชิก", "zh": "紧急求助，任意成员国", "ja": "緊急通報（加盟国すべて）", "ko": "긴급신고, 모든 회원국" }, "num": "112" }
-        ] }
+          {
+            "label": {
+              "en": "Emergency, any member state",
+              "th": "ฉุกเฉิน ทุกประเทศสมาชิก",
+              "zh": "紧急求助，任意成员国",
+              "ja": "緊急通報（加盟国すべて）",
+              "ko": "긴급신고, 모든 회원국"
+            },
+            "num": "112",
+            "source": "eu-ec-112",
+            "reviewed": "2026-12-20"
+          }
+        ]
+      }
     ]
   }
 }
