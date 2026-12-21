@@ -1,5 +1,5 @@
 %%front
-title: Notice when you need to leave
+title: Think someone is following you?
 say: I'm leaving now.
 do:
 - Trust the feeling and act on it.

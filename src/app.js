@@ -1,10 +1,12 @@
 /* Jackie — the only JavaScript on the site.
  *
- * Four jobs, all of them things the page cannot do by itself:
+ * Enhancements for the static pages:
  *   1. flip a card between its two sides (phone)
  *   2. keep the reader's own notes on their own device
  *   3. swipe to the previous / next card
  *   4. ask the device where it is (panic surface only)
+ *   5. copy coordinates on request
+ *   6. keep the prep checklist on the reader's device
  *
  * No analytics, no network calls, nothing that runs before the reader acts.
  */
@@ -45,6 +47,21 @@
     window.addEventListener('hashchange', syncFragment);
   }
 
+  var practice = document.querySelector('.practice');
+  if (practice) {
+    var answer = practice.querySelector('.practice-answer');
+    practice.addEventListener('toggle', function () {
+      if (!practice.open) {
+        answer.open = false;
+        return;
+      }
+      if (phone.matches && answer.querySelector('summary').getBoundingClientRect().bottom >
+          document.querySelector('.strip').getBoundingClientRect().top) {
+        practice.scrollIntoView({ block: 'start' });
+      }
+    });
+  }
+
   /* ---- 2. notes, stored locally ---- */
   var pad = document.querySelector('.pad-area');
   if (pad) {
@@ -83,7 +100,7 @@
     x0 = null;
     if (!phone.matches || e.touches.length !== 1 ||
         !e.target.closest('.spread') ||
-        e.target.closest('a, button, input, textarea, select, label, .pad, .langs')) return;
+        e.target.closest('a, button, input, textarea, select, label, .pad, .langs, .practice')) return;
     var t = e.changedTouches[0];
     x0 = t.clientX; y0 = t.clientY; t0 = Date.now();
   }, { passive: true });
@@ -139,6 +156,66 @@
         copy.textContent = copy.dataset.copied;
         window.setTimeout(function () { copy.textContent = label; }, 2000);
       }, function () {});
+    });
+  }
+
+  /* ---- 6. prep checklist, shared across languages on this origin ---- */
+  var prep = document.querySelector('[data-prep]');
+  if (prep) {
+    var planKey = 'jackie:prep:v1';
+    var fields = Array.from(prep.querySelectorAll('[data-prep-key]'));
+    var mirrors = Array.from(prep.querySelectorAll('[data-print-for]'));
+    var planStatus = prep.querySelector('.prep-status');
+    var readPlan = function () {
+      var saved = JSON.parse(window.localStorage.getItem(planKey) || '{}');
+      return saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
+    };
+    var refreshPrint = function () {
+      for (var mirror of mirrors) {
+        mirror.textContent = fields.find(function (field) {
+          return field.dataset.prepKey === mirror.dataset.printFor;
+        }).value;
+      }
+    };
+    var showPlan = function (plan) {
+      for (var field of fields) {
+        var value = plan[field.dataset.prepKey];
+        if (field.type === 'checkbox') field.checked = value === true;
+        else field.value = typeof value === 'string' ? value : '';
+      }
+      refreshPrint();
+    };
+    try { showPlan(readPlan()); }
+    catch { planStatus.textContent = prep.dataset.saveFailed; }
+    prep.querySelector('.prep-actions').hidden = false;
+    prep.addEventListener('input', function (event) {
+      var field = event.target;
+      if (!field.hasAttribute('data-prep-key')) return;
+      refreshPrint();
+      try {
+        var plan = readPlan();
+        plan[field.dataset.prepKey] = field.type === 'checkbox' ? field.checked : field.value;
+        window.localStorage.setItem(planKey, JSON.stringify(plan));
+        planStatus.textContent = '';
+      } catch { planStatus.textContent = prep.dataset.saveFailed; }
+    });
+    window.addEventListener('storage', function (event) {
+      if (event.key !== planKey && event.key !== null) return;
+      try { showPlan(readPlan()); }
+      catch { planStatus.textContent = prep.dataset.saveFailed; }
+    });
+    prep.querySelector('[data-prep-print]').addEventListener('click', function () {
+      refreshPrint();
+      window.print();
+    });
+    prep.querySelector('[data-prep-clear]').addEventListener('click', function () {
+      if (!window.confirm(prep.dataset.confirm)) return;
+      try {
+        window.localStorage.removeItem(planKey);
+        showPlan({});
+        planStatus.textContent = prep.dataset.cleared;
+        fields[0].focus();
+      } catch { planStatus.textContent = prep.dataset.clearFailed; }
     });
   }
 })();

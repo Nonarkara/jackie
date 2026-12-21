@@ -303,6 +303,12 @@ const OUTLINE = JSON.parse(read(path.join(CONTENT, 'outline.json')));
 const LANGS = STR.languages;
 const DEFAULT = STR.default;
 const string = (lang, key) => STR.strings[lang][key] ?? STR.strings[DEFAULT][key];
+const PRACTICE_PLATES = {
+  'run/choose-exit': 'exit',
+  'run/crowd-help': 'help',
+  'after/emergency-call': 'call',
+};
+const PRACTICE_ART = 'practice-triptych.webp';
 const published = JSON.parse(read(path.join(PREVIEW, 'cards.json')));
 const CARDS = published.map((route) => {
   const entry = OUTLINE.cards.find((c) => `${c.tab}/${c.slug}` === route);
@@ -321,6 +327,10 @@ function loadCard(tab, slug, lang) {
   const card = parseCard(read(file));
   if (!card.front.title || !card.front.do?.length || !card.back.trim() || !card.sources.length) {
     throw new Error(`Incomplete preview card: ${tab}/${slug}.${lang}`);
+  }
+  if (PRACTICE_PLATES[`${tab}/${slug}`] &&
+      (!card.front.practice || !card.front.practice_alt || !(card.front.practice_answer || card.front.say))) {
+    throw new Error(`Incomplete practice flap: ${tab}/${slug}.${lang}`);
   }
   return card;
 }
@@ -372,7 +382,8 @@ ${list
 
 /* ---- the action side of a card: say, do, run. Shared by the card page and
    the tab contents, so the contents show the same front the card does. ---- */
-const frontHtml = (front, s) => `${front.say ? `<p class="say"><span class="label">${esc(s('say'))}</span><span class="say-line">${esc(front.say)}</span></p>` : ''}
+const frontHtml = (front, s) => `${front.when ? `<p class="card-when">${esc(front.when)}</p>` : ''}
+    ${front.say ? `<p class="say"><span class="label">${esc(s('say'))}</span><span class="say-line">${esc(front.say)}</span></p>` : ''}
     ${
       front.do && front.do.length
         ? `<div class="do"><span class="label">${esc(s('do'))}</span><ol class="do-list">${front.do
@@ -381,6 +392,21 @@ const frontHtml = (front, s) => `${front.say ? `<p class="say"><span class="labe
         : ''
     }
     ${front.run ? `<p class="run"><span class="label">${esc(s('run'))}</span><span class="run-line">${esc(front.run)}</span></p>` : ''}`;
+
+function practiceFlap(front, panel, lang, s) {
+  return `<details class="practice" id="practice">
+  <summary>${esc(s('practiceLabel'))}</summary>
+  <figure class="practice-plate practice-${panel}">
+    <img src="/assets/figures/${PRACTICE_ART}" width="2172" height="724" loading="lazy" alt="${esc(front.practice_alt)}">
+  </figure>
+  <p class="practice-prompt">${esc(front.practice)}</p>
+  <details class="practice-answer">
+    <summary>${esc(s('practiceReveal'))}</summary>
+    <p>${esc(front.practice_answer || front.say)}</p>
+    <a class="practice-prep" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
+  </details>
+</details>`;
+}
 
 /* ---- one card spread ---- */
 function cardPage(lang, c) {
@@ -397,6 +423,7 @@ function cardPage(lang, c) {
   const notes = md(card.back, { cites: [...card.sources], citationCounts });
   const n = idx + 1;
   const m = CARDS.length;
+  const panel = PRACTICE_PLATES[`${c.tab}/${c.slug}`];
   const fig = card.front.figure
     ? `<figure class="plate"><img src="/assets/figures/${esc(card.front.figure)}" alt="${esc(card.front.figure_alt || '')}" loading="lazy">${
         card.front.figure_caption ? `<figcaption>${esc(card.front.figure_caption)}</figcaption>` : ''
@@ -418,6 +445,7 @@ ${tabsNav(TABS, lang, c.tab)}
     <h1 class="card-title" id="card-title" tabindex="-1">${esc(card.front.title || title)}</h1>
     ${frontHtml(card.front, s)}
     ${fig}
+    ${panel ? practiceFlap(card.front, panel, lang, s) : ''}
     <!-- The reader's own notes belong under the action, not under the evidence.
          At the foot of the notes column they sat below every quoted source, so
          writing anything meant scrolling past the whole back of the card; and on
@@ -500,7 +528,10 @@ function homePage(lang) {
     <p class="panic-hint">${esc(s('panicHint'))}</p>
   </section>
   <section class="index">
-    <h2 class="index-title">${esc(s('tabsHeading'))}</h2>
+    <header class="index-head">
+      <h2 class="index-title">${esc(s('tabsHeading'))}</h2>
+      <a class="prep-link" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
+    </header>
     <ul class="tabrows">
 ${tabBlocks}
     </ul>
@@ -521,6 +552,59 @@ ${tabBlocks}
     canonical: `https://jackie.nonarkara.org/${lang}/`,
     hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org/${l.id}/` })),
     bodyClass: 'is-home',
+  });
+}
+
+function prepPage(lang) {
+  const s = (key) => string(lang, key);
+  const href = (id) => `/${id}/prepare/`;
+  const fields = [['exit', 'prepExit'], ['landmark', 'prepLandmark'], ['contact', 'prepContact']];
+  const rows = fields.map(([name, key]) => `
+    <div class="prep-row">
+      <label class="prep-check">
+        <input type="checkbox" data-prep-key="${name}-checked" aria-label="${esc(s('prepChecked') + ' · ' + s(key))}">
+      </label>
+      <div class="prep-line">
+        <label for="prep-${name}">${esc(s(key))}</label>
+        <textarea id="prep-${name}" data-prep-key="${name}" rows="1" maxlength="500" autocomplete="off"></textarea>
+        <p class="prep-print-value" data-print-for="${name}"></p>
+      </div>
+    </div>`).join('');
+  const body = `
+<header class="ident">
+  <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
+  ${helpLink(lang)}
+  ${langSwitch(LANGS, lang, (l) => href(l.id))}
+</header>
+<main class="page prep-page">
+  <header class="page-head">
+    <h1 class="page-title">${esc(s('prepTitle'))}</h1>
+    <p class="prep-privacy">${esc(s('prepPrivacy'))}</p>
+  </header>
+  <section class="prep-sheet" aria-label="${esc(s('prepTitle'))}" data-prep
+    data-save-failed="${esc(s('prepSaveFailed'))}" data-clear-failed="${esc(s('prepClearFailed'))}"
+    data-cleared="${esc(s('prepCleared'))}" data-confirm="${esc(s('prepConfirm'))}">
+    <div class="prep-place prep-line">
+      <label for="prep-place">${esc(s('prepPlace'))}</label>
+      <textarea id="prep-place" data-prep-key="place" rows="1" maxlength="500" autocomplete="off"></textarea>
+      <p class="prep-print-value" data-print-for="place"></p>
+    </div>
+    ${rows}
+    <div class="prep-actions" hidden>
+      <button type="button" data-prep-print>${esc(s('prepPrint'))}</button>
+      <button type="button" data-prep-clear>${esc(s('prepClear'))}</button>
+    </div>
+    <p class="prep-status" role="status"></p>
+    <noscript><p>${esc(s('prepNoScript'))}</p></noscript>
+  </section>
+</main>
+${pageFoot(lang, 'prepare')}`;
+  return shell({
+    lang, langs: LANGS, title: `${s('prepTitle')} · ${s('siteName')}`,
+    description: s('prepPrivacy'), body, bodyClass: 'is-prep',
+    canonical: ORIGIN + href(lang),
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: ORIGIN + href(l.id) })),
+    langHref: (l) => href(l.id),
   });
 }
 
@@ -690,6 +774,7 @@ function build() {
     writeFile(path.join(DIST, lang, 'panic', 'numbers', 'index.html'), directoryPage(lang));
     writeFile(path.join(DIST, lang, 'sources', 'index.html'), sourcesPage(lang));
     writeFile(path.join(DIST, lang, 'about', 'index.html'), prosePage(lang, 'about'));
+    writeFile(path.join(DIST, lang, 'prepare', 'index.html'), prepPage(lang));
 
     for (const tab of TABS) {
       for (const c of cardIndex(tab.id)) {
@@ -732,6 +817,7 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
     for (const f of fs.readdirSync(fonts)) fs.copyFileSync(path.join(fonts, f), path.join(DIST, 'assets', 'fonts', f));
   }
   const figures = new Set(CARDS.flatMap((c) => LANGS.map((l) => loadCard(c.tab, c.slug, l.id).front.figure)).filter(Boolean));
+  if (published.some((route) => PRACTICE_PLATES[route])) figures.add(PRACTICE_ART);
   for (const figure of figures) {
     ensureDir(path.join(DIST, 'assets', 'figures'));
     fs.copyFileSync(path.join(ROOT, 'assets', 'figures', figure), path.join(DIST, 'assets', 'figures', figure));

@@ -206,6 +206,83 @@ code {
   color: var(--muted);
 }
 
+.card-when { max-width: var(--measure); }
+.practice {
+  margin-top: var(--s4);
+  border-block: 1px solid var(--rule);
+  max-width: var(--measure);
+}
+.practice summary {
+  inline-size: fit-content;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  align-content: center;
+  padding: var(--s1) var(--s2);
+  cursor: pointer;
+  font-weight: 700;
+}
+.practice summary:focus-visible { outline: 3px solid var(--coral-ink); outline-offset: 2px; }
+.practice-plate {
+  width: min(100%, 224px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  position: relative;
+  margin: var(--s2) 0 var(--s3);
+}
+.practice-plate img { position: absolute; inset-block-start: 0; width: 300%; max-width: none; }
+.practice-exit img { inset-inline-start: 0; }
+.practice-help img { inset-inline-start: -100%; }
+.practice-call img { inset-inline-start: -200%; }
+.practice-prompt { margin-bottom: var(--s2); }
+.practice-answer { margin-bottom: var(--s2); }
+.practice-answer p { border-left: 2px solid var(--rule); padding-left: var(--s3); }
+
+.prep-link, .practice-prep {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+.index-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s3); }
+.index-head .index-title { margin-bottom: 0; }
+.prep-privacy { margin: var(--s2) 0 var(--s4); max-width: 38ch; color: var(--muted); }
+.prep-sheet { min-width: 0; max-width: var(--measure); }
+.prep-place, .prep-row { border-top: 1px solid var(--rule); padding: var(--s2) 0; }
+.prep-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s2); }
+.prep-check { display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; }
+.prep-check input { accent-color: var(--coral-ink); width: 20px; height: 20px; margin: 0; }
+.prep-line label { display: block; font-weight: 700; }
+.prep-line textarea {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  padding: var(--s2);
+  resize: vertical;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.prep-print-value { display: none; }
+.prep-actions { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); }
+.prep-actions button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: var(--s1) var(--s2);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.prep-status { margin: var(--s2) 0 0; }
+.prep-status:empty { margin: 0; }
+.prep-check:has(:focus-visible) { outline: 3px solid var(--coral-ink); outline-offset: 2px; }
+
+
 /* notes side */
 
 .notes { background: var(--paper); }
@@ -335,6 +412,7 @@ body.is-card { padding-bottom: var(--strip); }
 @media (max-width: 1023px) {
   .can-flip:not(.is-flipped) .notes, .can-flip.is-flipped .card { display: none; }
   html:has(body.is-card) { scroll-padding-top: 56px; scroll-padding-bottom: 64px; }
+  .strip a, .strip button { padding-inline: var(--s2); }
 
   /* A page that is shorter than the screen is held up in the space the chrome
      leaves. Centring it splits the empty paper above and below, so the space
@@ -570,7 +648,7 @@ body.is-card { padding-bottom: var(--strip); }
      and below it — space that frames the document — instead of a third of the
      screen pooled underneath it (L2, B1). Once a page is taller than the
      window the row grows with it and the centring does nothing. */
-  body.is-card, body.is-index, body.is-sources, body.is-prose {
+  body.is-card, body.is-index, body.is-sources, body.is-prose, body.is-prep {
     display: grid;
     grid-template-columns: var(--rail) minmax(0, 1fr);
     grid-template-rows: auto 1fr auto;
@@ -707,4 +785,20 @@ body.is-card { padding-bottom: var(--strip); }
      out and the evidence on the right, as on the card spread */
   body.is-index .row-front { columns: 2; column-gap: var(--s5); }
   body.is-index .row-front > * { break-inside: avoid; }
+}
+
+@media print {
+  body.is-prep { display: block; }
+  .is-prep .ident, .is-prep .foot, .is-prep .foot-langs, .prep-actions,
+  .prep-status, .prep-privacy, .prep-line textarea, .prep-sheet noscript { display: none; }
+  .is-prep .prep-page { display: block; max-width: none; padding: 0; }
+  .is-prep .page-head { position: static; margin-bottom: var(--s3); }
+  .prep-print-value {
+    display: block;
+    min-height: 1.6em;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    border-bottom: 1px solid var(--rule);
+  }
+  .prep-row { break-inside: avoid; }
 }

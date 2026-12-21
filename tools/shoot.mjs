@@ -149,6 +149,7 @@ const MEASURE = `(() => {
     return { sel, x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height), text: (el.textContent||'').trim().slice(0,40) };
   });
   const overflowing = [...document.querySelectorAll('body *')].filter(el => {
+    if (!el.checkVisibility()) return false;
     const r = el.getBoundingClientRect();
     return r.width > 0 && (r.right > vw + 1 || r.left < -1);
   }).slice(0, 12).map(el => {
@@ -162,7 +163,9 @@ const MEASURE = `(() => {
     const r = el.getBoundingClientRect();
     return { cls: String(el.className).slice(0,30), pos: getComputedStyle(el).position, h: Math.round(r.height) };
   });
-  const taps = [...document.querySelectorAll('a,button,textarea,input')].map(el => {
+  const taps = [...document.querySelectorAll('a,button,textarea,summary,input:not([type="checkbox"]),label:has(> input[type="checkbox"])')].map(el => {
+    // Closed details can still report a layout rectangle for hidden descendants.
+    if (!el.checkVisibility()) return null;
     const r = el.getBoundingClientRect();
     if (!r.width || !r.height) return null;
     // One threshold, no carve-outs. A class list of exceptions is how a 44px
@@ -228,6 +231,7 @@ const MEASURE = `(() => {
     };
     const range = document.createRange();
     for (const el of document.querySelectorAll('body *')) {
+      if (!el.checkVisibility()) continue;
       const r = el.getBoundingClientRect();
       if (r.width <= 0 || r.height <= 0) continue;
       const cs = getComputedStyle(el);
@@ -311,6 +315,7 @@ const MEASURE = `(() => {
       ? Boolean(onScreen('.pstep') && onScreen('.directory-link'))
       : null,
     firstActionVisible: document.querySelector('.pstep') ? Boolean(onScreen('.pstep')) : null,
+    prepEntryVisible: document.querySelector('.prep-link') ? Boolean(onScreen('.prep-link')) : null,
     chromeHeight: sticky.filter(({cls, pos}) => pos === 'fixed' || cls === 'tabs').reduce((sum, r) => sum + r.h, 0),
     lastStepBottom: lastStep ? Math.round(lastStep.getBoundingClientRect().bottom) : null,
     fontsLoaded: document.fonts.status,
@@ -395,6 +400,28 @@ for (const p of pages) {
         await new Promise((r) => setTimeout(r, 150));
       }
     }
+    let practiceTaps = [];
+    let practiceOverflow = false;
+    if (v.name === '390') {
+      const practice = await cdp('Runtime.evaluate', {
+        expression: `(() => {
+          const flap = document.querySelector('.practice');
+          if (!flap) return false;
+          flap.open = true;
+          flap.querySelector('.practice-answer').open = true;
+          return true;
+        })()`,
+        returnByValue: true,
+      });
+      if (practice.result.value) {
+        const opened = await cdp('Runtime.evaluate', { expression: MEASURE, returnByValue: true });
+        practiceTaps = opened.result.value.smallTaps.map((t) => ({ ...t, side: 'practice' }));
+        practiceOverflow = opened.result.value.horizontalOverflow;
+        await cdp('Runtime.evaluate', {
+          expression: 'document.querySelectorAll(".practice, .practice-answer").forEach(flap => { flap.open = false; })',
+        });
+      }
+    }
     if (FULL) {
       // A tall viewport rather than captureBeyondViewport: the latter stalls on
       // headless Chrome for long pages. Capped, because the sources page is
@@ -436,7 +463,8 @@ for (const p of pages) {
       viewport: v.name,
       noteFocusVisible,
       ...m.result.value,
-      smallTaps: [...m.result.value.smallTaps, ...flippedTaps, ...revealedTaps],
+      smallTaps: [...m.result.value.smallTaps, ...flippedTaps, ...revealedTaps, ...practiceTaps],
+      practiceOverflow,
     });
   }
   console.log(`measured ${p.name}`);
@@ -469,11 +497,11 @@ try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDel
 // captures: a --only subset that judged only its own fresh records could print
 // a pass while failures from an earlier run were still sitting in the file.
 const isBad = (r) =>
-  r.horizontalOverflow || r.imgsNoAlt > 0 || r.noteFocusVisible === false ||
+  r.horizontalOverflow || r.practiceOverflow || r.imgsNoAlt > 0 || r.noteFocusVisible === false ||
   r.fontsLoaded !== 'loaded' ||
   r.voidRect.h > r.vh / 3 ||
   (r.viewport === '390' && (r.smallTaps.length > 0 || r.chromeHeight > r.vh * 0.15)) ||
-  (r.viewport === '390' && r.urgentPathVisible === false) ||
+  (r.viewport === '390' && (r.urgentPathVisible === false || r.prepEntryVisible === false)) ||
   (r.viewport === '390-text-200' && r.firstActionVisible === false);
 const bad = all.filter(isBad);
 const carried = all.length - report.length;
@@ -492,6 +520,8 @@ if (bad.length) {
     console.log(`  ${r.page} @${r.viewport}  scrollWidth=${r.scrollWidth} vw=${r.vw}`);
     if (r.fontsLoaded !== 'loaded') console.log(`     fonts ${r.fontsLoaded}`);
     if (r.urgentPathVisible === false) console.log('     urgent path below the fold');
+    if (r.prepEntryVisible === false) console.log('     prep entry below the fold');
+    if (r.practiceOverflow) console.log('     open practice flap overflows');
     if (r.firstActionVisible === false) console.log('     first action below the fold');
     if (r.noteFocusVisible === false) console.log('     focused citation obscured by phone chrome');
     if (r.viewport === '390' && r.chromeHeight > r.vh * 0.15) console.log(`     chrome ${r.chromeHeight}px`);
