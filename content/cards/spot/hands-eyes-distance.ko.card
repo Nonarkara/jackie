@@ -1,0 +1,29 @@
+%%front
+title: 손, 눈, 거리
+say: 다가오지 마십시오. 떠나겠습니다.
+do:
+- 손을 먼저 본다.
+- 사이 거리가 줄어드는지 본다.
+- 위협 뒤에 거리가 줄어들면 떠난다.
+run: 거리는 시간이다. 시간은 떠나는 데 쓴다.
+%%back
+## 손
+
+숙련된 경찰관은 마지막 주시의 71%에서 가해자의 무기나 손을 보았다. 신참은 최고 34%였다 [@vickers-lewinski-2012]. 그것은 위협 아래에서 훈련된 보는 습관이지, 숨긴 무기가 모두 보인다는 주장이 아니다.
+
+무기가 이미 가해자의 손에 있으면 저항의 양상이 바뀐다. 힘으로 싸우는 것은 더 많은 부상과 연결되었고, 소리 지르거나 도망치는 것은 덜 심한 성적 학대와 연결되었다 [@ullman-knight-1993-resistance].
+
+## 거리와 순서
+
+살인과 폭행 159건에서 다툼은 정체성 공격, 영향력, 위협, 그리고 신체적 폭력으로 진행되었다 [@felson-steadman-1983-situational]. 위협 뒤에 한 걸음 다가서는 것은 그 순서의 일부다. 상황 인식은 그 변화를 알아차리고 다음 단계를 내다보는 일이다 [@endsley-1995-situation-awareness].
+
+## 눈
+
+누군가를 보는 것과 그 사람을 읽는 것은 다르다. 거짓말 탐지는 찍기에 가깝다 [@bond-depaulo-2006-deception]. 주의와 손이 어디로 가는지 본다. 응시로 성격을 진단하려 하지 않는다.
+
+%%sources
+- vickers-lewinski-2012
+- ullman-knight-1993-resistance
+- felson-steadman-1983-situational
+- endsley-1995-situation-awareness
+- bond-depaulo-2006-deception

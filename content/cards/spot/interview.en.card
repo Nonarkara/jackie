@@ -1,0 +1,32 @@
+%%front
+title: When they talk to you first
+say: I cannot help. I am going.
+do:
+- Keep walking if you can do so safely.
+- Do not go with them to a second place.
+- If the talk turns to a threat or a closing gap, leave and tell someone.
+run: A conversation is not a duty to stay.
+%%back
+## Why the opening talk matters
+
+Many disputes escalate in a recognisable order: an attack on identity, an attempt to influence, a threat, then force [@felson-steadman-1983-situational]. Leaving while it is still talk is the window.
+
+Sexual offenders' decisions are shaped by victim and situational cues; the hunting process is described as a sequence of choices, not a single impulse [@beauregard-2007-hunting] [@beauregard-leclerc-2007]. That is a description of offender decision-making, not a script you can always see.
+
+## What not to do
+
+Do not try to catch a lie from demeanour. Accuracy is about 54% [@bond-depaulo-2006-deception]. Do not confront a person you think is following you [@protectuk-public-area].
+
+De-escalation training has some evidence of slight-to-moderate improvement, but almost all evaluations were of questionable quality [@engel-2020-deescalation-review]. This card does not claim that a particular sentence calms an attacker.
+
+## The line
+
+"I cannot help. I am going." is practice wording so that leaving is easier to say. The research supports leaving before the sequence completes.
+
+%%sources
+- felson-steadman-1983-situational
+- beauregard-2007-hunting
+- beauregard-leclerc-2007
+- bond-depaulo-2006-deception
+- protectuk-public-area
+- engel-2020-deescalation-review

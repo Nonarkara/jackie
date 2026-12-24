@@ -1,0 +1,31 @@
+%%front
+title: 看懂喝醉的人
+say: 我不留下来应付这个。
+do:
+- 看行为：音量、逼近、抓人、挡路。
+- 不要试图让对方醒酒，也不要去赢这场争论。
+- 朝工作人员、人群或有灯的街道离开。
+run: 酒精会提高攻击的可能。距离是第一件工具。
+%%back
+## 酒精会做什么
+
+实验表明酒精会引起攻击；一项对 30 项研究的综述发现了这一效应 [@bushman-1990-alcohol-aggression]。酒精与暴力的关联出现在多项荟萃分析中，包括亲密伴侣暴力 [@duke-2018-meta-meta] [@foran-2008-alcohol-ipv]。
+
+公共场合饮酒不只是酒精问题：对 23 家持证场所的观察发现，暴力与场所本身以及场所如何经营有关，而不只与酒本身有关 [@homel-1992-public-drinking] [@graham-homel-2008-raising-bar]。
+
+至少一半的性侵害事件涉及酒精；重度间歇性饮酒，是大学女生在失去反抗能力后被强奸的近端风险因素 [@testa-2009-alcohol-vulnerability] [@abbey-2002-alcohol-assault]。喝醉并不把责任转到喝酒的人身上。
+
+## 你仍然做不到的事
+
+你无法从一张脸读出危险，无论对方醉还是醒 [@silver-2018-pre-attack] [@willis-todorov-2006-first-impressions]。看对方正在做什么。
+
+%%sources
+- bushman-1990-alcohol-aggression
+- duke-2018-meta-meta
+- foran-2008-alcohol-ipv
+- homel-1992-public-drinking
+- graham-homel-2008-raising-bar
+- testa-2009-alcohol-vulnerability
+- abbey-2002-alcohol-assault
+- silver-2018-pre-attack
+- willis-todorov-2006-first-impressions

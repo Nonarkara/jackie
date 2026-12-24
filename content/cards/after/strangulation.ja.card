@@ -1,0 +1,27 @@
+%%front
+title: 首絞め：痕がないことは無害を意味しない
+say: 首を絞められました。診察が必要です。
+do:
+- 首が普通に見えても、救急のケアを受ける。
+- 声の変化、飲み込みにくさ、息苦しさ、意識を失ったことを、臨床家に伝える。
+- 関係のなかの首絞めは、私的な事柄ではなく、殺人リスクの警告として扱う。
+run: あざがないことは、損傷がないことを意味しない。
+%%back
+## 痕がない
+
+首絞めの被害者の約半数には、目に見える損傷がない [@strack-2001-300-cases-legal]。ある臨床集積では、23.5%に検出できる首の損傷がなかった [@parekh-2025-nfs]。2024年のFFLM指針は、目に見える損傷がないことを、画像検査をするかどうかの判断材料にしてはならない、と述べている [@white-2024-fflm-nfs-guideline]。
+
+症状には首の痛み、息切れ、めまいが含まれうる。喉頭の損傷があることもある [@linton-2024-nfs-ent]。用手的な首絞めのあと、遅発性の頸動脈解離が続きうる [@clarot-2005-delayed-carotid-dissection]。
+
+## なぜ別種の緊急事態か
+
+以前の致死に至らない首絞めは、その後の殺人の未遂と既遂と結びつき、オッズ比はおよそ7である [@glass-2008-nfs-homicide-risk]。致死に至らない首絞めは、親密な相手からの暴力があるとき、より多い [@zilkens-2016-nfs-sexual-assault]。
+
+%%sources
+- strack-2001-300-cases-legal
+- parekh-2025-nfs
+- white-2024-fflm-nfs-guideline
+- linton-2024-nfs-ent
+- clarot-2005-delayed-carotid-dissection
+- glass-2008-nfs-homicide-risk
+- zilkens-2016-nfs-sexual-assault

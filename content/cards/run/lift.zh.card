@@ -1,0 +1,25 @@
+%%front
+title: 在电梯里
+say: 我等下一趟。
+do:
+- 如果你不想和别人同乘，就等。没有义务进去。
+- 站在按钮旁。知道警报和开门键在哪里。
+- 如果有人挡住你，或电梯停错了，按警报、喊，并在第一个安全楼层出去。
+run: 有人的大堂才是出口。不要继续坐到安静的楼层。
+%%back
+## 为什么电梯不一样
+
+电梯是一间出口很少的小封闭房间。从封闭建筑脱身时，出口选择和动身前的时间占主导 [@kobes-2010-evacuation]。当你单独和另一个人在一起时，看守很薄 [@cohen-felson-1979-routine-activity]。
+
+这份书目没有电梯专项的犯罪试验。街头规则仍然适用：对不安采取行动，朝人走，求助，不要去更孤立的地方 [@protectuk-bluebook-away] [@kahneman-klein-2009-intuitive-expertise]。
+
+## 实际要点
+
+等下一趟电梯是平常的事。如果你已经在里面，情况变了，警报和下一个公共楼层就是工具。告诉工作人员，或拨打当地紧急电话，并说出建筑和楼层 [@us-911gov]。
+
+%%sources
+- kobes-2010-evacuation
+- cohen-felson-1979-routine-activity
+- protectuk-bluebook-away
+- kahneman-klein-2009-intuitive-expertise
+- us-911gov

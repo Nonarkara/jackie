@@ -1,0 +1,29 @@
+%%front
+title: The first two seconds
+say: Move.
+do:
+- Pick the nearest exit you already noticed.
+- Start moving. Do not wait for a perfect plan.
+- Head toward people and light.
+run: The first action is movement, not argument.
+%%back
+## Why the first seconds are short
+
+As a threat comes closer, defensive behaviour shifts toward dread and lower confidence of escape [@mobbs-2007-when-fear-near]. The defence cascade runs from arousal to freeze to flight or fight, and then to immobility if escape fails [@kozlowska-2015-defense-cascade]. Freezing is an active preparation for action, not a character flaw [@roelofs-2017-freeze-for-action].
+
+Acute stress impairs working memory [@shields-2016-stress-executive]. A pre-chosen exit beats a speech.
+
+## What to do
+
+Exit choice and pre-movement time shape evacuation from buildings [@kobes-2010-evacuation]. Official street guidance is to keep moving and make for a busy area [@protectuk-bluebook-away].
+
+Time may feel slowed afterwards; that is recollection, not extra thinking time in the moment [@stetson-2007-time].
+
+%%sources
+- mobbs-2007-when-fear-near
+- kozlowska-2015-defense-cascade
+- roelofs-2017-freeze-for-action
+- shields-2016-stress-executive
+- kobes-2010-evacuation
+- protectuk-bluebook-away
+- stetson-2007-time

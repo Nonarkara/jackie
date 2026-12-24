@@ -1,0 +1,31 @@
+%%front
+title: Why this tab exists
+say: I am allowed to leave.
+do:
+- Treat unease as a reason to move, not as rudeness.
+- Remember that most sexual violence is by someone known, not only by a stranger.
+- Use the other tabs too. Escape, help, and aftercare are not gendered skills.
+run: This tab adds what the data say about women. It does not replace the rest of the book.
+%%back
+## Why a separate tab
+
+WHO's prevalence synthesis estimated that 27% of ever-partnered women aged 15–49 have experienced physical and/or sexual intimate partner violence, and that almost 1 in 3 women aged 15 and over have experienced intimate partner violence or non-partner sexual violence [@who-2021-prevalence] [@sardinha-2022-global]. In the US NISVS 2010, 1 in 5 women reported having been raped in their lifetime [@black-2011-nisvs].
+
+Most female rape victims report an intimate partner or acquaintance, not a stranger [@black-2011-nisvs] [@krebs-2007-csa]. A manual that only taught stranger-danger would miss the larger pattern.
+
+## What the evidence says about resistance
+
+A randomised programme cut first-year university women's one-year completed-rape risk from 9.8% to 5.2% [@senn-2015-resistance-rct]. Forceful resistance was associated with avoiding rape [@ullman-knight-1993-resistance]. Brief knowledge campaigns did not show the same behavioural effects [@degue-2014-prevention-review].
+
+## Limits
+
+Almost all of this research is North American, British, or Australian. Read the numbers as patterns.
+
+%%sources
+- who-2021-prevalence
+- sardinha-2022-global
+- black-2011-nisvs
+- krebs-2007-csa
+- senn-2015-resistance-rct
+- ullman-knight-1993-resistance
+- degue-2014-prevention-review

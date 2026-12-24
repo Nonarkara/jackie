@@ -1,0 +1,25 @@
+%%front
+title: 증거: 무엇을 남길 것인가
+say: 이것을 기록하고 싶습니다.
+do:
+- 안전하면 옷, 메시지, 부상 사진을 남긴다.
+- 시간, 장소, 무슨 말이 오갔고 무슨 일이 있었는지 적는다.
+- 법의학 검진을 원할 수 있으면, 무엇을 씻지 말아야 하는지 임상의에게 묻는다.
+run: 기억은 흐려진다. 메모와 물건은 더 오래 남는다.
+%%back
+## 왜 남기는가
+
+의료·법의학 검진 지침은 성폭행 뒤의 부상을 기록하고 증거를 모으기 위해 있다 [@usdoj-2024-national-protocol] [@who-2003-medico-legal]. 목 졸림 사건은 부상이 제대로 기록되지 않으면 기소가 더 어렵다. 많은 피해자는 눈에 보이는 자국이 없다 [@strack-2001-300-cases-legal] [@sharman-2023-nfs-prosecution].
+
+미행당한 뒤의 경찰 안내는 인상착의와 상황을 말하라는 것이다 [@protectuk-public-area]. 같은 습관이 어떤 공격 뒤에도 도움이 된다. 무엇을 입었는지, 어느 쪽으로 갔는지, 누가 또 보았는지.
+
+## 한계
+
+증거를 남기는 것은 선택이다. 돌봄이 먼저다. 옷을 보존하려고 PEP나 응급 치료를 미루지 않는다. 신고에 관한 법은 다르다. 이 카드는 법률 자문이 아니다.
+
+%%sources
+- usdoj-2024-national-protocol
+- who-2003-medico-legal
+- strack-2001-300-cases-legal
+- sharman-2023-nfs-prosecution
+- protectuk-public-area

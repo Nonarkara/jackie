@@ -1,0 +1,25 @@
+%%front
+title: 엘리베이터에서
+say: 다음 것을 타겠습니다.
+do:
+- 엘리베이터를 함께 타고 싶지 않으면 기다린다. 타야 할 의무는 없다.
+- 버튼 옆에 선다. 비상벨과 문 열림 버튼을 알아 둔다.
+- 누가 가로막거나 엘리베이터가 이상하게 멈추면, 비상벨을 누르고, 소리치고, 처음 안전한 층에서 내린다.
+run: 사람이 있는 로비가 출구다. 조용한 층까지 타고 가지 않는다.
+%%back
+## 엘리베이터가 다른 이유
+
+엘리베이터는 출구가 적은 작고 닫힌 방이다. 닫힌 건물에서의 탈출은 출구 선택과 움직이기 전의 시간이 좌우한다 [@kobes-2010-evacuation]. 다른 한 사람과 둘만 있으면 감시가 얇다 [@cohen-felson-1979-routine-activity].
+
+이 문헌 목록에는 엘리베이터에 특정한 범죄 시험이 없다. 거리 규칙은 그대로 적용된다. 불편함에 행동하고, 사람 쪽으로 움직이고, 도움을 청하고, 더 고립된 곳으로 가지 않는다 [@protectuk-bluebook-away] [@kahneman-klein-2009-intuitive-expertise].
+
+## 실제적인 점
+
+다음 엘리베이터를 기다리는 것은 평범하다. 이미 안에 있고 상황이 바뀌면, 비상벨과 다음 공공 층이 도구다. 직원에게 말하거나 현지 긴급 번호로 전화하고, 건물과 층을 말한다 [@us-911gov].
+
+%%sources
+- kobes-2010-evacuation
+- cohen-felson-1979-routine-activity
+- protectuk-bluebook-away
+- kahneman-klein-2009-intuitive-expertise
+- us-911gov

@@ -1,0 +1,33 @@
+%%front
+title: สิบนาทีแรกหลังเหตุ
+say: ตอนนี้ฉันปลอดภัยแล้ว ฉันต้องการความช่วยเหลือ
+do:
+- ไปหาคนและโทรศัพท์ โทรฉุกเฉินถ้ามีใครบาดเจ็บหนัก หรือผู้ทำร้ายอาจกลับมา
+- ห้ามเลือดที่ไหลมากด้วยการกดตรงแรง ๆ
+- ตรวจการหายใจ การบาดเจ็บที่ศีรษะ และว่ามีใครถูกบีบคอหรือไม่
+run: ความปลอดภัย เลือด ทางเดินหายใจ แล้วจึงโทร
+%%back
+## ลำดับงาน
+
+การดูแลผู้บาดเจ็บตอนนี้วางเลือดออกวิกฤตไว้ก่อน [@acs-2025-atls11] [@jacobs-2013-hartford-consensus] ประมาณ 90.9% ของการตายในสนามรบที่อาจรอดได้ในชุดหนึ่งมาจากเลือดออก [@eastridge-2012-death-battlefield] การกดตรง การอุดแผล และการรัดห้ามเลือดเมื่อจำเป็น คือการกระทำของคนทั่วไป [@jacobs-2015-hartford-consensus-iii] [@pons-jacobs-nd-stop-the-bleed]
+
+บอกสถานที่ก่อนเมื่อโทรฉุกเฉิน [@us-911gov] ถ้าคุณโทรเองไม่ได้ ให้ขอคนใกล้ ๆ [@jp-moj-110-119]
+
+## สิ่งอื่นที่ควรสังเกต
+
+การบาดเจ็บที่ศีรษะอาจแย่ลงในหลายชั่วโมง [@nice-2023-ng232-head-injury] [@orr-2024-tbi-biomechanics] การบีบคอมักไม่ทิ้งรอย [@strack-2001-300-cases-legal] ภาวะช็อกอาจตามหลังการเสียเลือด [@cannon-2018-hemorrhagic-shock]
+
+นี่คือการปฐมพยาบาล ไม่ใช่การรักษาในโรงพยาบาล
+
+%%sources
+- acs-2025-atls11
+- jacobs-2013-hartford-consensus
+- eastridge-2012-death-battlefield
+- jacobs-2015-hartford-consensus-iii
+- pons-jacobs-nd-stop-the-bleed
+- us-911gov
+- jp-moj-110-119
+- nice-2023-ng232-head-injury
+- orr-2024-tbi-biomechanics
+- strack-2001-300-cases-legal
+- cannon-2018-hemorrhagic-shock

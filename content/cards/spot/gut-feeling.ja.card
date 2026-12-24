@@ -1,0 +1,30 @@
+%%front
+title: 直感：本当に役立つこと
+say: これは嫌です。去ります。
+do:
+- 恐怖は、事実を探し動くための合図として扱う。
+- 実際に見たこと、聞いたことを言葉にする。
+- 去ることがまだ普通のうちに去る。
+run: 行く前に、完全な説明は要らない。
+%%back
+## その感覚は何のためか
+
+感情はリスクの判断を変え、冷静な評価が遅れても行動を起こしうる [@loewenstein-2001-risk-feelings]。英国の公式な路上案内は、尾行されていると思ったら直感を信じて行動せよ、と述べている [@protectuk-bluebook-away]。
+
+## そうではないもの
+
+直感は、検証済みの脅威探知機ではない。直感的な熟達が信頼できるのは、予測でき、フィードバックがある環境だけである。自信と正確さは同じではない [@kahneman-klein-2009-intuitive-expertise]。*The Gift of Fear* は、直感を生存の信号だと論じる。実務家の本であり、結果を測った試験ではない [@de-becker-1997-gift-of-fear]。
+
+人が嘘を見抜ける正確さは約54%で、当て推量とほぼ変わらない。行動の手がかりが弱いからだ [@bond-depaulo-2006-deception]。顔への印象は100ミリ秒で形成される。それは速度であって、正確さではない [@willis-todorov-2006-first-impressions]。
+
+## どう使うか
+
+その感覚を、見始めるきっかけにする。手、距離、出口、他の人。場面が落ち着かなければ去る。危険を証明できるまで待たない。
+
+%%sources
+- loewenstein-2001-risk-feelings
+- protectuk-bluebook-away
+- kahneman-klein-2009-intuitive-expertise
+- de-becker-1997-gift-of-fear
+- bond-depaulo-2006-deception
+- willis-todorov-2006-first-impressions

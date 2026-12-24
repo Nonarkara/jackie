@@ -1,0 +1,28 @@
+%%front
+title: What a hidden weapon looks like
+say: I see your hands. I am leaving.
+do:
+- Watch hands, waistband, bag, and whether one arm stays pinned.
+- Do not grab for a suspected weapon.
+- If a weapon is shown, create distance and get to people.
+run: A weapon in the hand changes what resistance costs.
+%%back
+## What can be seen
+
+Trained officers look at the hands and the weapon [@vickers-lewinski-2012]. That is a looking habit, not a guarantee. You cannot reliably detect a hidden weapon from clothing or manner.
+
+## What changes if a weapon is present
+
+In 274 rape cases, women who fought back forcefully were more likely to avoid rape; forceful fighting was associated with more physical injury when a weapon was present; screaming or fleeing when a weapon was present was associated with less severe sexual abuse [@ullman-knight-1993-resistance]. There is no single script.
+
+Across 27,595 personal-contact crimes, self-protection reduced injury and loss compared with not resisting; injury after resistance was uncommon and usually minor [@tark-kleck-2004-resisting]. Weapon presence is the caveat on that pattern [@ullman-knight-1993-resistance].
+
+## What not to claim
+
+This card does not teach you to spot a concealed firearm by a walk or a glance. No demographic profile identifies a violent person [@silver-2018-pre-attack].
+
+%%sources
+- vickers-lewinski-2012
+- ullman-knight-1993-resistance
+- tark-kleck-2004-resisting
+- silver-2018-pre-attack

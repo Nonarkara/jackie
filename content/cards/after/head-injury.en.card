@@ -1,0 +1,27 @@
+%%front
+title: Head injury and concussion
+say: They hit my head. I need to be checked.
+do:
+- Call emergency services if there is confusion, vomiting, a seizure, unequal pupils, or worsening headache.
+- Do not leave a person with a head injury alone to "sleep it off".
+- Keep the neck still if a serious injury is possible, and wait for help.
+run: A head injury can worsen after the blow.
+%%back
+## Why it is not a simple knockout
+
+Traumatic brain injury starts with mechanical injury and continues with secondary processes over time [@orr-2024-tbi-biomechanics] [@meaney-2014-tbi-mechanics]. Diffuse axonal injury is not a benign reversible knockout [@mesfin-2025-dai]. Epidural and subdural haematomas can declare themselves later [@aromatario-2021-hematoma].
+
+NICE NG232 is the current UK guideline for head-injury assessment and early management [@nice-2023-ng232-head-injury]. The Canadian CT Head Rule lists high-risk findings that need imaging [@stiell-2001-canadian-ct-head-rule]. Mild TBI criteria exclude "mild" if loss of consciousness is prolonged or GCS is low [@silverberg-2023-acrm-mtbi].
+
+## What to do
+
+Get medical assessment. Do not drive yourself if you are confused. Alcohol and head injury together hide deterioration.
+
+%%sources
+- orr-2024-tbi-biomechanics
+- meaney-2014-tbi-mechanics
+- mesfin-2025-dai
+- aromatario-2021-hematoma
+- nice-2023-ng232-head-injury
+- stiell-2001-canadian-ct-head-rule
+- silverberg-2023-acrm-mtbi

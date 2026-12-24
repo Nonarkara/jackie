@@ -1,0 +1,33 @@
+%%front
+title: 直後の十分間
+say: いまは安全です。助けが必要です。
+do:
+- 人と電話のところへ行く。誰かがひどく傷ついている、または攻撃者が戻るかもしれないなら、緊急通報する。
+- しっかりした直接圧迫で、重い出血を止める。
+- 呼吸、頭部外傷、誰かが首を絞められたかを確かめる。
+run: 安全、出血、気道、それから通報。
+%%back
+## 仕事の順序
+
+外傷ケアはいま、致命的な出血を最初に置く [@acs-2025-atls11] [@jacobs-2013-hartford-consensus]。ある集積では、戦場で生存しえた死の約90.9%が出血によるものだった [@eastridge-2012-death-battlefield]。直接圧迫、詰め物、必要なときの止血帯が、一般の人の行動である [@jacobs-2015-hartford-consensus-iii] [@pons-jacobs-nd-stop-the-bleed]。
+
+緊急通報では、まず場所を伝える [@us-911gov]。自分で電話できないなら、近くの人に頼む [@jp-moj-110-119]。
+
+## ほかに気づくこと
+
+頭部外傷は、数時間かけて悪化しうる [@nice-2023-ng232-head-injury] [@orr-2024-tbi-biomechanics]。首絞めは、しばしば痕を残さない [@strack-2001-300-cases-legal]。出血のあとにショックが続きうる [@cannon-2018-hemorrhagic-shock]。
+
+これは応急手当であり、病院のケアではない。
+
+%%sources
+- acs-2025-atls11
+- jacobs-2013-hartford-consensus
+- eastridge-2012-death-battlefield
+- jacobs-2015-hartford-consensus-iii
+- pons-jacobs-nd-stop-the-bleed
+- us-911gov
+- jp-moj-110-119
+- nice-2023-ng232-head-injury
+- orr-2024-tbi-biomechanics
+- strack-2001-300-cases-legal
+- cannon-2018-hemorrhagic-shock

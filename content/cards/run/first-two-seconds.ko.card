@@ -1,0 +1,29 @@
+%%front
+title: 처음 2초
+say: 움직입니다.
+do:
+- 이미 봐 둔 가장 가까운 출구를 고른다.
+- 움직이기 시작한다. 완벽한 계획을 기다리지 않는다.
+- 사람과 불 쪽으로 간다.
+run: 첫 행동은 움직임이다. 말다툼이 아니다.
+%%back
+## 처음 몇 초가 짧은 이유
+
+위협이 가까워질수록 방어 행동은 공포와, 빠져나갈 수 있다는 낮은 확신 쪽으로 옮겨 간다 [@mobbs-2007-when-fear-near]. 방어 연쇄는 각성에서 얼어붙음으로, 도망이나 싸움으로, 그리고 탈출이 실패하면 부동으로 이어진다 [@kozlowska-2015-defense-cascade]. 얼어붙음은 행동을 위한 능동적 준비이지, 성격의 결함이 아니다 [@roelofs-2017-freeze-for-action].
+
+급성 스트레스는 작업 기억을 떨어뜨린다 [@shields-2016-stress-executive]. 미리 고른 출구가 연설보다 낫다.
+
+## 할 일
+
+출구 선택과 움직이기 전의 시간은 건물에서의 대피를 좌우한다 [@kobes-2010-evacuation]. 공식 거리 안내는 계속 움직이고 붐비는 곳으로 가라는 것이다 [@protectuk-bluebook-away].
+
+나중에 시간이 느려진 것처럼 느껴질 수 있다. 그것은 회상이지, 그 순간에 생각할 시간이 더 있었다는 뜻이 아니다 [@stetson-2007-time].
+
+%%sources
+- mobbs-2007-when-fear-near
+- kozlowska-2015-defense-cascade
+- roelofs-2017-freeze-for-action
+- shields-2016-stress-executive
+- kobes-2010-evacuation
+- protectuk-bluebook-away
+- stetson-2007-time

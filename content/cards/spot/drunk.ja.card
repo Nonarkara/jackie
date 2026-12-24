@@ -1,0 +1,31 @@
+%%front
+title: 酔った人を読む
+say: これには付き合いません。
+do:
+- 行動を見る。声の大きさ、距離の詰まり、つかむ、行く手をふさぐ。
+- 酔いをさまさせようとしたり、議論に勝とうとしたりしない。
+- 店員、人混み、明るい通りの方へ去る。
+run: 酒は攻撃の可能性を上げる。最初の道具は距離である。
+%%back
+## 酒がすること
+
+実験では、アルコールが攻撃を引き起こすことが示されている。30件の研究のレビューがその効果を見つけた [@bushman-1990-alcohol-aggression]。アルコールと暴力の関連は、親密な相手への暴力を含むメタ分析でも現れる [@duke-2018-meta-meta] [@foran-2008-alcohol-ipv]。
+
+公共の場での飲酒は、酒だけの問題ではない。許可を受けた店23軒の観察では、暴力は酒そのものだけでなく、場の設定と店の運営の仕方に結びついていた [@homel-1992-public-drinking] [@graham-homel-2008-raising-bar]。
+
+性的被害の少なくとも半数にアルコールが関わり、大量の機会飲酒は、大学生の女性における意識を奪われた強姦の近接した危険因子である [@testa-2009-alcohol-vulnerability] [@abbey-2002-alcohol-assault]。酔っていたことは、飲んでいた人へ責任を移さない。
+
+## それでもできないこと
+
+酔っていても酔っていなくても、顔から危険は読めない [@silver-2018-pre-attack] [@willis-todorov-2006-first-impressions]。何が行われているかを見る。
+
+%%sources
+- bushman-1990-alcohol-aggression
+- duke-2018-meta-meta
+- foran-2008-alcohol-ipv
+- homel-1992-public-drinking
+- graham-homel-2008-raising-bar
+- testa-2009-alcohol-vulnerability
+- abbey-2002-alcohol-assault
+- silver-2018-pre-attack
+- willis-todorov-2006-first-impressions

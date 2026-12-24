@@ -1,0 +1,28 @@
+%%front
+title: After a sexual assault: care and time limits
+say: I need care after an assault.
+do:
+- Go to emergency or a sexual-assault service as soon as you can.
+- Ask about HIV PEP within 72 hours, and emergency contraception.
+- You can get medical care even if you are not ready to report to police.
+run: Hours matter for some treatments. Go now.
+%%back
+## Time limits that are real
+
+HIV PEP: start as soon as possible, ideally within 24 hours, no later than 72 hours; 28 days of treatment [@who-2024-hiv-pep] [@tanner-2025-cdc-npep]. Emergency contraception should be offered [@acog-2015-emergency-contraception]. STI care follows current treatment guidelines [@workowski-2021-cdc-sti] [@who-2021-sti-guidelines].
+
+Forensic examination protocols exist; the US national protocol is one example [@usdoj-2024-national-protocol]. WHO protocols cover humanitarian settings [@who-2020-rape-ipv-clinical-management]. Local rules on evidence windows differ. Ask the service.
+
+## Mind and body
+
+Sexual assault is associated with later PTSD and suicidality [@dworkin-2017-sa-psychopathology]. Care includes injury, infection, pregnancy risk, and psychological support.
+
+%%sources
+- who-2024-hiv-pep
+- tanner-2025-cdc-npep
+- acog-2015-emergency-contraception
+- workowski-2021-cdc-sti
+- who-2021-sti-guidelines
+- usdoj-2024-national-protocol
+- who-2020-rape-ipv-clinical-management
+- dworkin-2017-sa-psychopathology

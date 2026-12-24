@@ -1,0 +1,23 @@
+%%front
+title: The rule: strike, then move
+say: Move.
+do:
+- One committed strike to a vulnerable point.
+- Turn toward the exit you already chose.
+- Run to people. Do not stay to see the result.
+run: Strike. Then the exit.
+%%back
+## Why the second half matters
+
+If you stay, you are still in range. Exit choice decides whether you get out [@kobes-2010-evacuation]. Stress narrows thinking, so the rule has to be short [@shields-2016-stress-executive].
+
+Fleeing was associated with rape avoidance [@zoucha-jensen-coyne-1993-resistance]. The strike is only useful if it opens that flight.
+
+## Limits
+
+This rule is practice. It is not a finding that one blow always stops an attacker. Anatomy sources describe how these regions injure; they do not give a knockout rate for a street strike.
+
+%%sources
+- kobes-2010-evacuation
+- shields-2016-stress-executive
+- zoucha-jensen-coyne-1993-resistance

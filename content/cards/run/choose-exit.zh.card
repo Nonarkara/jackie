@@ -1,0 +1,28 @@
+%%front
+title: 在需要之前先选好出口
+when: 进入车厢、商店、酒吧或车站时，看一眼出路。
+say: 我往那边走。
+do:
+- 记下两条出路，不要只记一条。
+- 优先选通向人、工作人员或有灯街道的出口。
+- 如果必须赶紧离开，走你最熟的路线。
+run: 如果担心，就待在一群人附近。
+practice: 你走进车站大厅。一个出口通向安静的侧街。另一个通向有工作人员的售票厅。你把哪一边记作出路？
+practice_answer: 我记下有工作人员的售票厅，那里有人。
+practice_alt: 一名女子望向车站里有工作人员的门口。
+%%back
+## 为什么要早选
+
+在建筑疏散中，出口选择和动身前的时间是核心 [@kobes-2010-evacuation]。急性压力会损害工作记忆，所以你已经看见的出口，才是你用得上的出口 [@shields-2016-stress-executive]。
+
+ProtectUK 的蓝皮书写：前往人多的地方；去会有其他人的公共场所；走灯光明亮、人多的街道和你最熟的路线；如果担心，就待在一群人附近 [@protectuk-bluebook-away]。上门拜访简报点名警察局、购物区或医院 [@protectuk-public-area]。
+
+## 局限
+
+这张卡片讲的是选择出路。它并不声称每一个有工作人员的地方都安全。靠近时再看一眼那个地方。
+
+%%sources
+- kobes-2010-evacuation
+- shields-2016-stress-executive
+- protectuk-bluebook-away
+- protectuk-public-area

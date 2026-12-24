@@ -1,0 +1,27 @@
+%%front
+title: Throat and airway
+say: Let go.
+do:
+- If you must strike the throat, do it to break a hold, then leave.
+- Do not keep striking a person who is already down.
+- Get medical help if anyone was choked or hit in the neck.
+run: The airway is not a target for punishment. It is a last way to get free.
+%%back
+## Why the throat is dangerous
+
+Of 4,134 US laryngeal trauma patients, 85.9% were blunt; thyroid cartilage fracture occurred in 72.1%; voice change in 41.3%; respiratory distress in 16.0% [@moroco-2023-laryngeal-fx]. Acute external laryngeal injury can threaten life [@schaefer-2014-laryngeal-trauma]. Hyoid fracture can compromise the airway [@levine-2006-hyoid].
+
+Neck pressure can also affect the carotid arteries. Dissection is a recognised cause of stroke [@debette-2009-cad] [@biller-2014-aha]. Delayed carotid injury after strangulation is documented [@clarot-2005-delayed-carotid-dissection].
+
+## The legal line
+
+Force that threatens life is judged more strictly. Human-rights standards treat lethal force as a last resort against imminent death or serious injury [@intl-2019-hrc-gc36]. Use a throat strike only to get free when lesser means have failed or cannot be used, then leave.
+
+%%sources
+- moroco-2023-laryngeal-fx
+- schaefer-2014-laryngeal-trauma
+- levine-2006-hyoid
+- debette-2009-cad
+- biller-2014-aha
+- clarot-2005-delayed-carotid-dissection
+- intl-2019-hrc-gc36

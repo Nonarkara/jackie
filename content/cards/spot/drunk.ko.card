@@ -1,0 +1,31 @@
+%%front
+title: 취한 사람을 읽을 때
+say: 이 자리에 머물지 않겠습니다.
+do:
+- 행동을 본다. 목소리 크기, 거리 좁히기, 붙잡기, 가로막기.
+- 술을 깨우려 하거나 말싸움에서 이기려 하지 않는다.
+- 직원, 군중, 또는 불이 켜진 거리 쪽으로 떠난다.
+run: 술은 공격 가능성을 높인다. 거리가 첫 도구다.
+%%back
+## 술이 하는 일
+
+실험에서 술은 공격을 일으킨다는 것이 밝혀졌고, 연구 30건을 검토한 결과 그 효과가 확인되었다 [@bushman-1990-alcohol-aggression]. 술과 폭력의 연관은 친밀한 파트너 폭력을 포함한 메타분석들에서 나타난다 [@duke-2018-meta-meta] [@foran-2008-alcohol-ipv].
+
+공공장소의 음주는 술만의 문제가 아니다. 허가된 업소 23곳을 관찰한 결과, 폭력은 술 자체만이 아니라 장소와 업소 운영 방식과 연결되어 있었다 [@homel-1992-public-drinking] [@graham-homel-2008-raising-bar].
+
+성폭력 피해 사건의 적어도 절반은 술과 관련되고, 폭음은 대학생 여성의 무력화 강간에 가까운 위험 요인이다 [@testa-2009-alcohol-vulnerability] [@abbey-2002-alcohol-assault]. 취했다고 해서 책임이 마신 사람에게 넘어가지는 않는다.
+
+## 그래도 할 수 없는 일
+
+취했든 맨정신이든, 얼굴에서 위험을 읽을 수는 없다 [@silver-2018-pre-attack] [@willis-todorov-2006-first-impressions]. 무엇을 하고 있는지 본다.
+
+%%sources
+- bushman-1990-alcohol-aggression
+- duke-2018-meta-meta
+- foran-2008-alcohol-ipv
+- homel-1992-public-drinking
+- graham-homel-2008-raising-bar
+- testa-2009-alcohol-vulnerability
+- abbey-2002-alcohol-assault
+- silver-2018-pre-attack
+- willis-todorov-2006-first-impressions

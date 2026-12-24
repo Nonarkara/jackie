@@ -1,0 +1,30 @@
+%%front
+title: 第一夜
+say: 天黑前做好庇护所。
+do:
+- 趁还能看见，做完庇护所和水。
+- 穿上干衣服或隔热层。离开湿地。
+- 准备好灯和信号。除非地点在涨水，否则不要夜里在林中走。
+run: 夜晚是用来活到早晨，不是用来赶路。
+%%back
+## 为什么第一夜要紧
+
+黑暗会拿走导航。白天没有线索时，人已经会绕圈 [@souman-2009]。生存心理学把士气和日常当作活下去的一部分 [@leach-1994] [@leach-2016]。
+
+低体温护理从停止失热开始 [@dow-2019-wms-hypothermia]。在潮湿的热带，那意味着干燥的隔热层和屋顶。
+
+## 黄昏时做什么
+
+处理水。只吃你已经信得过的食物。不要在黑暗中采蘑菇：泰国的蘑菇致死，是因为认错了种类 [@somrithipol-2022] [@parnmen-2016]。用灯留意蛇 [@who-snakebites-2016]。
+
+如果听得见雷声，闪电就在范围内；待在庇护所里 [@nws-lightning]。
+
+%%sources
+- souman-2009
+- leach-1994
+- leach-2016
+- dow-2019-wms-hypothermia
+- somrithipol-2022
+- parnmen-2016
+- who-snakebites-2016
+- nws-lightning

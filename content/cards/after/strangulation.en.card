@@ -1,0 +1,27 @@
+%%front
+title: Strangulation: why no marks means nothing
+say: I was choked. I need to be examined.
+do:
+- Get emergency care even if the neck looks normal.
+- Tell the clinician about voice change, trouble swallowing, breathing difficulty, or blacking out.
+- Treat strangling in a relationship as a homicide-risk warning, not as a private matter.
+run: No bruise does not mean no injury.
+%%back
+## No marks
+
+About half of strangulation victims have no visible injury [@strack-2001-300-cases-legal]. In one clinical series, 23.5% had no detectable neck injury [@parekh-2025-nfs]. The 2024 FFLM guideline says lack of visible injury must not decide whether to image [@white-2024-fflm-nfs-guideline].
+
+Symptoms can include neck pain, breathlessness, and dizziness; laryngeal injury may be present [@linton-2024-nfs-ent]. Delayed carotid dissection can follow manual strangulation [@clarot-2005-delayed-carotid-dissection].
+
+## Why it is an emergency of another kind
+
+Prior non-fatal strangulation is associated with later attempted and completed homicide, with odds ratios around 7 [@glass-2008-nfs-homicide-risk]. Non-fatal strangulation is more common when intimate partner violence is present [@zilkens-2016-nfs-sexual-assault].
+
+%%sources
+- strack-2001-300-cases-legal
+- parekh-2025-nfs
+- white-2024-fflm-nfs-guideline
+- linton-2024-nfs-ent
+- clarot-2005-delayed-carotid-dissection
+- glass-2008-nfs-homicide-risk
+- zilkens-2016-nfs-sexual-assault

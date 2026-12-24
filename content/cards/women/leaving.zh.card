@@ -1,0 +1,27 @@
+%%front
+title: 离开施暴的伴侣：最安全的时机
+say: 我要走了。不要跟着我。
+do:
+- 如果会抬高危险，就不要向伤害你的人宣布离开计划。
+- 如果能不拖延地做到，带上证件、手机和能打电话的办法。
+- 去找人、找服务或找紧急帮助。不要再留下谈一次。
+run: 分开可能是危险的那一小时。先计划出口，然后走。
+%%back
+## 为什么离开并不自动安全
+
+与控制型伴侣疏远，是与亲密伴侣杀害女性相关的因素之一 [@campbell-2003-femicide]。跟踪骚扰常常在关系结束后继续 [@tjaden-thoennes-1998-stalking] [@douglas-dutton-2001-stalking]。
+
+那并不意味着留下。那意味着带着帮助离开，而不是带着一段讲话。告诉外面的人。用人多的地方。如果被跟踪或被威胁，打急救电话 [@protectuk-public-area] [@us-911gov]。
+
+## 法律可能做什么
+
+法律各不相同。有些地方有保护令；这张卡片并不把它们全部列出。为了在虐待中活下来而使用武力的女性，常常碰上为其他打斗建立的法律标准 [@intl-2022-mcpherson-women-selfdefence] [@ca-1990-lavallee]。安全之后，再寻求当地建议。
+
+%%sources
+- campbell-2003-femicide
+- tjaden-thoennes-1998-stalking
+- douglas-dutton-2001-stalking
+- protectuk-public-area
+- us-911gov
+- intl-2022-mcpherson-women-selfdefence
+- ca-1990-lavallee

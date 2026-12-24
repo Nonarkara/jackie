@@ -1,0 +1,27 @@
+%%front
+title: 목 졸림: 자국이 없어도 아무 일 없는 것이 아닌 이유
+say: 목이 졸렸습니다. 검사를 받아야 합니다.
+do:
+- 목이 정상으로 보여도 응급 진료를 받는다.
+- 목소리 변화, 삼키기 어려움, 숨쉬기 어려움, 또는 의식을 잃은 일을 임상의에게 말한다.
+- 관계 안의 목 졸림을 사적인 일이 아니라 살인 위험의 경고로 본다.
+run: 멍이 없다고 해서 부상이 없는 것은 아니다.
+%%back
+## 자국이 없다
+
+목 졸림 피해자의 약 절반은 눈에 보이는 부상이 없다 [@strack-2001-300-cases-legal]. 한 임상 모음에서 23.5%는 검출할 수 있는 목 부상이 없었다 [@parekh-2025-nfs]. 2024년 FFLM 지침은 눈에 보이는 부상이 없다고 해서 영상 검사 여부가 정해져서는 안 된다고 한다 [@white-2024-fflm-nfs-guideline].
+
+증상에는 목 통증, 숨참, 어지러움이 있을 수 있고, 후두 손상이 있을 수 있다 [@linton-2024-nfs-ent]. 손으로 목을 조른 뒤에 지연된 경동맥 박리가 올 수 있다 [@clarot-2005-delayed-carotid-dissection].
+
+## 다른 종류의 비상인 이유
+
+이전의 비치명적 목 졸림은 이후의 미수 살인과 완성 살인과 연결되며, 오즈비는 약 7이다 [@glass-2008-nfs-homicide-risk]. 비치명적 목 졸림은 친밀한 파트너 폭력이 있을 때 더 흔하다 [@zilkens-2016-nfs-sexual-assault].
+
+%%sources
+- strack-2001-300-cases-legal
+- parekh-2025-nfs
+- white-2024-fflm-nfs-guideline
+- linton-2024-nfs-ent
+- clarot-2005-delayed-carotid-dissection
+- glass-2008-nfs-homicide-risk
+- zilkens-2016-nfs-sexual-assault

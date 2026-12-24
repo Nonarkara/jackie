@@ -1,0 +1,33 @@
+%%front
+title: 다른 무엇보다 먼저 세 가지 질문
+say: 빠져나갈 길이 필요하고, 사람들이 필요합니다.
+do:
+- 지금 무슨 일이 벌어지고 있는가. 성격에 대한 짐작이 아니라, 행동으로 본다.
+- 다른 사람들이 볼 수 있는 가장 가까운 출구는 어디인가.
+- 가까이에서 이름을 대고 부를 수 있는 사람은 누구인가.
+run: 답이 하나라도 분명하지 않으면, 다시 살피면서 사람 쪽으로 움직인다.
+%%back
+## 왜 세 가지 질문인가
+
+상황 인식은 장면에 무엇이 있는지 보고, 그것을 이해하고, 다음에 무엇이 일어날지 내다보는 일이다 [@endsley-1995-situation-awareness]. 급성 스트레스는 작업 기억과 인지적 유연성을 떨어뜨리므로, 그 순간에는 긴 분석보다 짧은 목록이 낫다 [@shields-2016-stress-executive].
+
+첫 질문은 주의를 행동에 붙잡아 둔다. 공인에 대한 공격은 알아볼 수 있는 과정의 끝이었지, 아무 데서나 갑자기 떨어진 일이 아니었다 [@fein-vossekuil-1999-assassination]. 살인과 폭행 159건의 다툼은 모욕, 영향력, 위협, 그리고 힘으로 진행되었다 [@felson-steadman-1983-situational].
+
+둘째 질문은 출구에 관한 것이다. 출구 선택과 움직이기 전의 시간은 건물 대피에서 중심이 된다 [@kobes-2010-evacuation]. 공식 거리 안내는 계속 움직이고 붐비는 곳으로 가라는 것이다 [@protectuk-bluebook-away].
+
+셋째 질문은 도움에 관한 것이다. 촬영된 공공장소 갈등 219건에서, 90%의 경우에 적어도 한 명의 구경꾼이 개입했다 [@philpot-2020-cctv]. 그래도 한 사람을 지목하는 편이 군중에게 소리치는 것보다 낫다. 집단이 커지면 책임이 흩어질 수 있기 때문이다 [@darley-latane-1968].
+
+## 한계
+
+이 세 가지 질문은 이 매뉴얼의 연습이다. 검증된 선별 도구가 아니다. 두려움은 살피고 떠나라는 계기지, 증거가 아니다 [@kahneman-klein-2009-intuitive-expertise].
+
+%%sources
+- endsley-1995-situation-awareness
+- shields-2016-stress-executive
+- fein-vossekuil-1999-assassination
+- felson-steadman-1983-situational
+- kobes-2010-evacuation
+- protectuk-bluebook-away
+- philpot-2020-cctv
+- darley-latane-1968
+- kahneman-klein-2009-intuitive-expertise

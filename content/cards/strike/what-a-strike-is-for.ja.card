@@ -1,0 +1,29 @@
+%%front
+title: 打つことの目的
+say: やめて。去ります。
+do:
+- 逃げられないときだけ打つ。
+- 弱い一点を、一度、強く狙う。
+- それから動く。打撃は終わりではない。
+run: 打撃は数秒を買う。数秒は走るためにある。
+%%back
+## 目的
+
+打撃は、逃げ道がふさがれたときの脱出のためにある。人身接触を伴う犯罪27,595件では、自己防衛は抵抗しない場合と比べて負傷と損失を減らした [@tark-kleck-2004-resisting]。力ずくの抵抗は、強姦の回避と結びついていた [@ullman-knight-1993-resistance] [@zoucha-jensen-coyne-1993-resistance]。ある研究では、反撃はその後の加害者の暴力を増やさなかった [@ullman-1998-escalate]。
+
+4回のセッションからなる抵抗プログラムは、大学1年の女性の強姦完遂を減らした [@senn-2015-resistance-rct]。カードを読むことは、その訓練ではない [@degue-2014-prevention-review]。
+
+## 打撃ではないもの
+
+勝負でも、罰でも、残る理由でもない。武器がすでに手にあるとき、力ずくの抵抗は負傷の増加と結びついていた [@ullman-knight-1993-resistance]。
+
+どこまでの力が許されるかは、いる場所の法が決める。タイでは、適法な防衛は合理的で相当でなければならない [@th-1956-cc-s68]。他の場所は、それぞれの基準を使う。法的な線のカードを見よ。
+
+%%sources
+- tark-kleck-2004-resisting
+- ullman-knight-1993-resistance
+- zoucha-jensen-coyne-1993-resistance
+- ullman-1998-escalate
+- senn-2015-resistance-rct
+- degue-2014-prevention-review
+- th-1956-cc-s68

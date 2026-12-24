@@ -1,0 +1,32 @@
+%%front
+title: 当对方先开口
+say: 我帮不了。我要走了。
+do:
+- 如果能安全地继续走，就继续走。
+- 不要跟对方去第二个地方。
+- 如果谈话变成威胁，或空隙在缩小，就离开并告诉别人。
+run: 对方开口了，并不等于你有义务留下。
+%%back
+## 为什么开头的谈话要紧
+
+许多争端按可辨认的顺序升级：攻击身份、试图施压、威胁，然后动手 [@felson-steadman-1983-situational]。趁还只是说话就离开，就是那个窗口。
+
+性犯罪者的决定，受受害者和情境线索影响；猎取过程被描述为一连串选择，而不是一次冲动 [@beauregard-2007-hunting] [@beauregard-leclerc-2007]。那是对犯罪者决策的描述，不是你总能看见的剧本。
+
+## 不要做什么
+
+不要试图从神态里抓住谎言。准确率约为 54% [@bond-depaulo-2006-deception]。不要去对峙你认为正在跟踪你的人 [@protectuk-public-area]。
+
+降级训练有一些证据显示轻微到中等的改善，但几乎所有评估的质量都成问题 [@engel-2020-deescalation-review]。这张卡片并不声称某一句话能让袭击者平静下来。
+
+## 关于那句话
+
+“我帮不了。我要走了。”是练习用语，好让离开更容易说出口。研究支持的是在顺序走完之前离开。
+
+%%sources
+- felson-steadman-1983-situational
+- beauregard-2007-hunting
+- beauregard-leclerc-2007
+- bond-depaulo-2006-deception
+- protectuk-public-area
+- engel-2020-deescalation-review

@@ -26,4 +26,4 @@ The second: you cannot judge danger by appearance. No validated profile identifi
 
 ## The panic page
 
-The five actions on the panic page are a summary. Each one is a card in this manual, with its evidence attached.
+The three actions on the panic page are a summary: move away if you can, ask someone nearby for help, and call the local emergency service. Cards still marked planned on the home index are titles only; they are not linked.

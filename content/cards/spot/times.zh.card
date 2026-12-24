@@ -1,0 +1,26 @@
+%%front
+title: 暴力集中在何时
+say: 天晚了，也很静。我要换路线。
+do:
+- 把空着的时段当作看守变少了，不要当作能预测某个人的时钟。
+- 优先走有灯、你熟悉的路线。
+- 如果场所正在散场、火气也上来了，趁门口还没挤成一团就离开。
+run: 黑暗和酒会改变场面。它们指认不出袭击者。
+%%back
+## 文献实际支持什么
+
+这份书目并没有给出一个普遍的钟点，说暴力从那时“开始”。它支持的是情境：犯罪跟随日常活动 [@cohen-felson-1979-routine-activity]；公共饮酒中的暴力与持证场所及其经营方式有关 [@homel-1992-public-drinking]；改善路灯降低了犯罪 [@farrington-2002-lighting]。
+
+实验表明酒精会引起攻击 [@bushman-1990-alcohol-aggression]。打烊和街道变空，会改变谁在场、谁在看。
+
+## 不要编造什么
+
+不要把夜晚当作陌生人会袭击的证明。英国警方指引中，公共场所的陌生人暴力只占已记录犯罪的一小部分 [@protectuk-bluebook-away]。女性报告的性暴力，多数来自伴侣或熟人 [@black-2011-nisvs]。把时间当作选择更好路线的线索，不要当作画像。
+
+%%sources
+- cohen-felson-1979-routine-activity
+- homel-1992-public-drinking
+- farrington-2002-lighting
+- bushman-1990-alcohol-aggression
+- protectuk-bluebook-away
+- black-2011-nisvs

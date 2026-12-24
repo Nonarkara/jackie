@@ -1,0 +1,31 @@
+%%front
+title: Reading a drunk person
+say: I am not staying for this.
+do:
+- Watch the behaviour: volume, closing distance, grabbing, blocking.
+- Do not try to sober them up or win the argument.
+- Leave toward staff, a crowd, or a lit street.
+run: Alcohol raises the chance of aggression. Distance is the first tool.
+%%back
+## What alcohol does
+
+Alcohol has been shown to cause aggression in experiments; a review of 30 studies found that effect [@bushman-1990-alcohol-aggression]. Alcohol–violence associations appear across meta-analyses, including intimate partner violence [@duke-2018-meta-meta] [@foran-2008-alcohol-ipv].
+
+Public drinking is not only an alcohol problem: observations in 23 licensed premises found violence tied to the setting and the way venues were run, not only to drink itself [@homel-1992-public-drinking] [@graham-homel-2008-raising-bar].
+
+At least half of sexual victimisation incidents involve alcohol, and heavy episodic drinking is a proximal risk factor for incapacitated rape among college women [@testa-2009-alcohol-vulnerability] [@abbey-2002-alcohol-assault]. Intoxication does not transfer responsibility onto the person who was drinking.
+
+## What you still cannot do
+
+You cannot read danger from a face, drunk or sober [@silver-2018-pre-attack] [@willis-todorov-2006-first-impressions]. Watch what is being done.
+
+%%sources
+- bushman-1990-alcohol-aggression
+- duke-2018-meta-meta
+- foran-2008-alcohol-ipv
+- homel-1992-public-drinking
+- graham-homel-2008-raising-bar
+- testa-2009-alcohol-vulnerability
+- abbey-2002-alcohol-assault
+- silver-2018-pre-attack
+- willis-todorov-2006-first-impressions

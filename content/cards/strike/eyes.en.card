@@ -1,0 +1,27 @@
+%%front
+title: Eyes
+say: Get off.
+do:
+- If you must strike, drive fingers or a thumb toward the eyes.
+- Do not stay to look at the result.
+- Turn and run.
+run: Vision lost is time gained. Use the time to leave.
+%%back
+## Why the eyes
+
+The eye is a closed globe under pressure. Globe rupture occurs when force, impact energy, wall stress, and intraocular pressure pass a threshold [@wang-2023-open-globe-biomech]. Open-globe injury needs eye protection and specialist repair to prevent blindness and infection [@pelletier-2023-open-globe] [@blanch-2024-open-globe]. Traumatic hyphema can raise pressure and threaten sight [@walton-2002-hyphema] [@woreta-2023-hyphema-cochrane].
+
+Those sources describe injury after trauma. They are why a strike to the eyes can interrupt an attack. They are not a how-to for causing permanent harm, and they are not medical advice for the person who was struck — that person needs care.
+
+## After you strike
+
+Leave. If you caused the injury while defending yourself, the law still asks whether the force was necessary and proportionate [@th-1956-cc-s68] [@uk-2008-cjia-s76].
+
+%%sources
+- wang-2023-open-globe-biomech
+- pelletier-2023-open-globe
+- blanch-2024-open-globe
+- walton-2002-hyphema
+- woreta-2023-hyphema-cochrane
+- th-1956-cc-s68
+- uk-2008-cjia-s76

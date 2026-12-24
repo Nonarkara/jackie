@@ -1,0 +1,25 @@
+%%front
+title: Signalling and rescue
+say: I am staying where I can be found.
+do:
+- Stay put if people know your route, unless the site is unsafe.
+- Signal with contrast: bright cloth, a whistle, a fire's smoke by day, light at night.
+- If you have a 406 MHz beacon, activate it and leave it on.
+run: Being found beats walking in circles.
+%%back
+## Stay where searchers look
+
+Lost-person behaviour differs by terrain, age, and category, and search planning uses that [@koester-2008]. Without a directional cue, people walk in circles [@souman-2009]. Moving without leaving a mark makes you harder to find.
+
+## Signals that are recognised
+
+COLREGS Annex IV lists distress signals including SOS, Mayday, a red flare, orange smoke, a square flag with a ball, arms slowly raised and lowered, an EPIRB, and a white light flashing 50–70 times a minute [@colregs-annex-iv]. 406 MHz beacons encode GPS to about 100 metres and need a charged battery; personal beacons need manual activation [@noaa-sarsat].
+
+Wilderness search-and-rescue medical direction has its own guideline [@wms-sar-2024].
+
+%%sources
+- koester-2008
+- souman-2009
+- colregs-annex-iv
+- noaa-sarsat
+- wms-sar-2024

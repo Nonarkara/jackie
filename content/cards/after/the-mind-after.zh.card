@@ -1,0 +1,31 @@
+%%front
+title: 事后的心
+say: 我并不好。我需要支持。
+do:
+- 告诉一个你信任的人发生了什么。
+- 如果失眠、恐惧或麻木持续超过几周，寻求临床帮助。
+- 不要接受被迫的一次谈话式汇报，当作唯一的帮助。
+run: 许多人会恢复。如果你没有，帮助是存在的。
+%%back
+## 什么是常见的
+
+相当一部分经历创伤的人表现出韧性，而不是慢性疾病 [@bonanno-2004-resilience]。有先前创伤、感到生命受威胁、解离，以及社会支持低时，创伤后应激障碍的风险更高 [@brewins-2000-risk]。性侵与之后的精神病理相关，尤其是创伤后应激障碍和自杀倾向 [@dworkin-2017-sa-psychopathology]。强奸后的强直性不动，预示之后的创伤后应激障碍和抑郁 [@moller-2017-tonic-immobility]。
+
+## 什么有帮助
+
+聚焦创伤的认知行为治疗和眼动脱敏与再加工，对慢性创伤后应激障碍证据最强 [@bisson-2007-ptsd]。单次心理汇报不能预防创伤后应激障碍，也不应强制 [@rose-2002-debriefing]。早期多次帮助，主要针对已经有症状的人 [@roberts-2009-early]。心理急救是支持框架，不是经过证明的治疗 [@dietljens-2014-pfa-evidence] [@who-2011-pfa]。
+
+NICE 和 VA/DoD 发布了创伤后应激障碍指南 [@nice-2018-ng116-ptsd] [@usdva-2023-ptsd-cpg]。
+
+%%sources
+- bonanno-2004-resilience
+- brewins-2000-risk
+- dworkin-2017-sa-psychopathology
+- moller-2017-tonic-immobility
+- bisson-2007-ptsd
+- rose-2002-debriefing
+- roberts-2009-early
+- dietljens-2014-pfa-evidence
+- who-2011-pfa
+- nice-2018-ng116-ptsd
+- usdva-2023-ptsd-cpg

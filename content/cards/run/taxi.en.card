@@ -1,0 +1,26 @@
+%%front
+title: In a taxi or ride-share
+say: Stop here. I am getting out.
+do:
+- Check the plate, the name, and the route before you get in.
+- Sit where you can reach a door. Share the trip with someone you trust.
+- If the route changes or you feel unsafe, ask to stop in a busy lit place and get out.
+run: A public doorway is better than staying in a moving car.
+%%back
+## Why this card exists
+
+This bibliography does not contain a trial of taxi-escape techniques. It does support the same street rules: trust a feeling enough to act, keep moving toward people, and do not go home if you think you are being targeted [@protectuk-bluebook-away] [@protectuk-public-area]. Crime concentrates where guardianship is thin [@cohen-felson-1979-routine-activity].
+
+A vehicle removes bystanders. Your job is to restore them: stop where there are people, lights, and a door you can use.
+
+## What to do
+
+Share the trip details. If you need to leave, pick a busy place — a shop, station, or hospital — not a dark shortcut [@protectuk-public-area]. Call the local emergency number if you cannot get out safely. Give the location first [@us-911gov].
+
+The line on the front is practice wording.
+
+%%sources
+- protectuk-bluebook-away
+- protectuk-public-area
+- cohen-felson-1979-routine-activity
+- us-911gov

@@ -1,0 +1,29 @@
+%%front
+title: 当危险就在家里
+say: 我需要帮助。我在这里不安全。
+do:
+- 把持械威胁、掐颈，以及家里有枪，当作紧急信号。
+- 告诉房子外面的一个人正在发生什么。
+- 如果能安全离开，就去找人，并打急救电话。
+run: 家并不自动就是安全的地方。
+%%back
+## 什么会抬高致命风险
+
+在亲密伴侣杀害女性的研究中，家里有枪、先前的持械威胁、家里有继子女，以及与控制型伴侣疏远，与更高风险相关 [@campbell-2003-femicide] [@campbell-2009-danger-assessment]。先前的非致命掐颈与之后的杀人相关：未遂杀人的比值比约为 6.70，既遂杀人约为 7.48 [@glass-2008-nfs-homicide-risk]。
+
+强制控制是一种支配模式，不只是一份淤青清单 [@stark-2007-coercive-control] [@johnson-2008-typology]。
+
+## 为什么离开很难
+
+风险工具的预测能力只是中等 [@messing-2013-ipv-risk]。你不必拿到完美分数才去求助。如果你正处于即时危险中，拨打当地紧急电话，并先报地点 [@us-911gov]。
+
+这张卡片不是每一户人家的安全计划。如果有孩子在场，除了紧急帮助，也要寻求专门帮助。
+
+%%sources
+- campbell-2003-femicide
+- campbell-2009-danger-assessment
+- glass-2008-nfs-homicide-risk
+- stark-2007-coercive-control
+- johnson-2008-typology
+- messing-2013-ipv-risk
+- us-911gov

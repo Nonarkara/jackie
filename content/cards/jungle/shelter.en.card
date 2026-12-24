@@ -1,0 +1,28 @@
+%%front
+title: Shelter: the simplest thing that works
+say: Get dry. Get off the ground.
+do:
+- Get out of rain and wind before dark.
+- Put insulation between you and wet ground.
+- Keep the shelter small enough to hold heat, and off a flood path.
+run: Wet plus wind is a hypothermia problem, even in the tropics.
+%%back
+## Why shelter comes early
+
+Army survival manuals treat shelter as a core skill, including tropical chapters [@atp-3-50.21-2018] [@fm-3-05.70-2002]. The older field manual lists shelters among its chapters; the later manual is the active doctrine. Civilian wilderness medicine treats exposure as a clinical problem, not a camping preference [@schimelpfenig-2021] [@auerbach-2017].
+
+Accidental hypothermia has out-of-hospital evaluation and treatment guidance [@dow-2019-wms-hypothermia]. Wet clothing and ground contact steal heat.
+
+## Simplest that works
+
+A roof that sheds rain, a dry layer under the body, and a site above rising water. Do not camp in a dry streambed. Six inches of fast water can knock an adult down [@nws-tadd].
+
+This card does not prescribe a named shelter design from memory. Use what the site allows: a rock overhang that is not a flood chute, a poncho, a debris roof.
+
+%%sources
+- atp-3-50.21-2018
+- fm-3-05.70-2002
+- schimelpfenig-2021
+- auerbach-2017
+- dow-2019-wms-hypothermia
+- nws-tadd

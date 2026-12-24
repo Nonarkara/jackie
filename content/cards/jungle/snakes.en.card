@@ -1,0 +1,27 @@
+%%front
+title: Snakes
+say: Stop. Back away. Do not touch it.
+do:
+- Watch where you put hands and feet. Use a light at night.
+- Do not pick up a snake, even a dead one.
+- If bitten, keep still, immobilise the limb, and get to hospital.
+run: Distance is the prevention. Hospital is the treatment.
+%%back
+## Medically important snakes in this region
+
+WHO SEARO names medically important species for South-East Asia, including *Bungarus candidus*, *Naja kaouthia*, *N. siamensis*, *Calloselasma rhodostoma*, *Trimeresurus albolabris*, and *Daboia siamensis* [@who-snakebites-2016]. Field guides exist for the reptiles of Thailand and South-East Asia [@chan-ard-2015] [@das-2015]. You do not need to identify the snake to start first aid. Do not delay transport to hunt it.
+
+## What not to do
+
+WHO guidance forbids incision, suction, black stones, and tight arterial tourniquets [@who-snakebites-2016] [@warrell-2010]. Pressure immobilisation is for neurotoxic bites without local swelling, and walking defeats it [@who-snakebites-2016] [@howarth-1994]. Laypeople should immobilise and transfer [@avau-2016-snakebite-first-aid].
+
+Antivenom is the only specific treatment [@gutierrez-2017].
+
+%%sources
+- who-snakebites-2016
+- chan-ard-2015
+- das-2015
+- warrell-2010
+- howarth-1994
+- avau-2016-snakebite-first-aid
+- gutierrez-2017

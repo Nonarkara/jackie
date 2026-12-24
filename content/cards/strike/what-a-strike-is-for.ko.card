@@ -1,0 +1,29 @@
+%%front
+title: 일격은 무엇을 위한 것인가
+say: 멈추십시오. 떠나겠습니다.
+do:
+- 빠져나갈 수 없을 때만 친다.
+- 약한 곳을 한 번, 세게 노린다.
+- 그다음 움직인다. 일격이 끝이 아니다.
+run: 일격은 몇 초를 벌어 준다. 몇 초는 뛰는 데 쓴다.
+%%back
+## 목적
+
+일격은 탈출이 막혔을 때 탈출을 위한 것이다. 대인 접촉 범죄 27,595건에서, 자기 보호는 저항하지 않은 경우에 비해 부상과 손실을 줄였다 [@tark-kleck-2004-resisting]. 힘으로 하는 저항은 강간을 피하는 것과 연결되었다 [@ullman-knight-1993-resistance] [@zoucha-jensen-coyne-1993-resistance]. 한 연구에서 맞서 싸운 것이 이후의 가해자 폭력을 늘리지는 않았다 [@ullman-1998-escalate].
+
+네 회기의 저항 프로그램은 대학 1학년 여성의 완성 강간을 줄였다 [@senn-2015-resistance-rct]. 카드를 읽는 것은 그 훈련이 아니다 [@degue-2014-prevention-review].
+
+## 일격이 아닌 것
+
+대결도, 벌도, 머물 이유도 아니다. 무기가 이미 손에 있으면, 힘으로 싸우는 것은 더 많은 부상과 연결되었다 [@ullman-knight-1993-resistance].
+
+어디에 있느냐의 법이 허용되는 힘의 크기를 정한다. 태국에서는 적법한 방어가 합리적이고 비례해야 한다 [@th-1956-cc-s68]. 다른 곳은 각자의 기준을 쓴다. 법적 한계 카드를 본다.
+
+%%sources
+- tark-kleck-2004-resisting
+- ullman-knight-1993-resistance
+- zoucha-jensen-coyne-1993-resistance
+- ullman-1998-escalate
+- senn-2015-resistance-rct
+- degue-2014-prevention-review
+- th-1956-cc-s68

@@ -1,0 +1,26 @@
+%%front
+title: When violence concentrates
+say: It is late and quiet. I am changing route.
+do:
+- Treat empty hours as a change in guardianship, not as a clock that predicts a person.
+- Prefer lit streets and routes you know.
+- If a venue is emptying and tempers are up, leave before the crush at the door.
+run: Darkness and drink change the scene. They do not identify an attacker.
+%%back
+## What the literature actually supports
+
+This bibliography does not give a universal hour at which violence "starts". What it does support is situational: crime follows routine activities [@cohen-felson-1979-routine-activity]; public drinking violence is tied to licensed premises and how they are run [@homel-1992-public-drinking]; improved street lighting reduced crime [@farrington-2002-lighting].
+
+Alcohol causes aggression in experiments [@bushman-1990-alcohol-aggression]. Closing time and emptying streets change who is present and who is watching.
+
+## What not to invent
+
+Do not treat night as proof that a stranger will attack. Violent stranger crime in public is a small share of recorded crime in UK police guidance [@protectuk-bluebook-away]. Most sexual violence reported by women is by a partner or acquaintance [@black-2011-nisvs]. Use time as a cue to choose a better route, not as a profile.
+
+%%sources
+- cohen-felson-1979-routine-activity
+- homel-1992-public-drinking
+- farrington-2002-lighting
+- bushman-1990-alcohol-aggression
+- protectuk-bluebook-away
+- black-2011-nisvs

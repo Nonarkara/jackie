@@ -1,0 +1,26 @@
+%%front
+title: When to call an emergency number, and what to say
+say: I am at [place]. I need help. [What happened].
+do:
+- Call the emergency service for where you are. Use the directory if you need the number.
+- Give the address or a landmark first, then what happened.
+- Stay on the line and follow the call taker's instructions.
+practice: Imagine you are at the main entrance of a place you can name. Say your first sentence to the call taker aloud.
+practice_answer: I am at the main entrance of [place]. I need help.
+practice_alt: A woman speaks on a phone beside a building entrance.
+%%back
+## When to call
+
+Call if someone is badly hurt, if an attack is happening or about to happen, if you were choked, or if you cannot get to safety. The US National 911 Program asks callers to be ready with the location, a callback number, and what happened [@us-911gov]. Use the service for your location. Numbers for several jurisdictions are on the emergency directory, each tied to an official source.
+
+If you cannot call yourself, ask someone nearby [@jp-moj-110-119]. UK guidance after being followed is to call the police and give descriptions [@protectuk-public-area] [@protectuk-bluebook-away].
+
+## What to say
+
+Location first. Then the emergency. Then answer questions. The line on the front is practice wording.
+
+%%sources
+- us-911gov
+- jp-moj-110-119
+- protectuk-public-area
+- protectuk-bluebook-away

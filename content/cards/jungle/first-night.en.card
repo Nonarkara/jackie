@@ -1,0 +1,30 @@
+%%front
+title: The first night
+say: Shelter before dark.
+do:
+- Finish shelter and water while you can still see.
+- Get dry clothes or insulation on. Stay off wet ground.
+- Keep a light and a signal ready. Do not walk the forest at night unless the site is flooding.
+run: Night is for staying alive until morning, not for covering distance.
+%%back
+## Why the first night matters
+
+Dark removes navigation. People already circle without a cue in daylight [@souman-2009]. Survival psychology treats morale and routine as part of staying alive [@leach-1994] [@leach-2016].
+
+Hypothermia care starts with stopping heat loss [@dow-2019-wms-hypothermia]. In the wet tropics that means dry insulation and a roof.
+
+## What to do at dusk
+
+Treat water. Eat only food you already trust. Do not forage mushrooms in the dark: Thai mushroom deaths are driven by misidentification [@somrithipol-2022] [@parnmen-2016]. Watch for snakes with a light [@who-snakebites-2016].
+
+If thunder is audible, lightning is in range; stay sheltered [@nws-lightning].
+
+%%sources
+- souman-2009
+- leach-1994
+- leach-2016
+- dow-2019-wms-hypothermia
+- somrithipol-2022
+- parnmen-2016
+- who-snakebites-2016
+- nws-lightning

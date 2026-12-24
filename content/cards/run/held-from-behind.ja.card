@@ -1,0 +1,30 @@
+%%front
+title: 後ろから抱きつかれたら
+say: 助けて。離して。
+do:
+- 体重を落とす。重くして、運ばれにくくする。
+- 腕が押さえられていたら、膝、足の甲、または股間を打つ。
+- 拘束が緩んだらすぐに、人の方へ走る。
+run: 自由になる。それから行く。戦いを終わらせるために振り返らない。
+%%back
+## 実践であり、実践と書いてある
+
+体重を落とし、近い標的を打ち、走る、というのがこの手引書の緊急ページの順序である。技法の試験から出た発見ではなく、実践である。存在する研究が支えるのは、自由になって去ることだ。逃走と力ずくの抵抗は、強姦の回避と結びついていた [@ullman-knight-1993-resistance] [@zoucha-jensen-coyne-1993-resistance]。
+
+## なぜそれらの標的か
+
+膝は、ねじれと打撃で予測できる壊れ方をする関節である。脱臼は血管損傷の危険がある [@wharton-2026-knee-dislocation] [@stannard-2020-popliteal]。股間は神経が密である。鈍的な精巣外傷は精巣を破裂させうる [@dalton-2016-scrotal] [@mucunguzi-2025-rupture]。そこへの短い一撃は、走れるように拘束を緩めるためのものであり、罰ではない。
+
+## その後
+
+首を絞められた、または首を押さえられたなら、痕が見えなくても医療を受ける [@strack-2001-300-cases-legal] [@white-2024-fflm-nfs-guideline]。
+
+%%sources
+- ullman-knight-1993-resistance
+- zoucha-jensen-coyne-1993-resistance
+- wharton-2026-knee-dislocation
+- stannard-2020-popliteal
+- dalton-2016-scrotal
+- mucunguzi-2025-rupture
+- strack-2001-300-cases-legal
+- white-2024-fflm-nfs-guideline

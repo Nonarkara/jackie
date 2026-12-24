@@ -1,0 +1,28 @@
+%%front
+title: 性侵之后：医疗与时限
+say: 我在遭受侵害之后需要照料。
+do:
+- 尽快去急诊或性侵服务机构。
+- 在 72 小时内询问 HIV 暴露后预防，以及紧急避孕。
+- 即使你还没准备好向警方报案，也可以得到医疗照料。
+run: 有些治疗，小时数要紧。现在就去。
+%%back
+## 真实存在的时限
+
+HIV 暴露后预防：尽快开始，最好在 24 小时内，最迟不超过 72 小时；治疗 28 天 [@who-2024-hiv-pep] [@tanner-2025-cdc-npep]。应提供紧急避孕 [@acog-2015-emergency-contraception]。性传播感染的照料遵循现行治疗指南 [@workowski-2021-cdc-sti] [@who-2021-sti-guidelines]。
+
+法医检查有方案；美国国家方案是其中一个例子 [@usdoj-2024-national-protocol]。世卫组织方案涵盖人道环境 [@who-2020-rape-ipv-clinical-management]。各地关于证据时限的规则不同。问服务机构。
+
+## 心与身体
+
+性侵与之后的创伤后应激障碍和自杀倾向相关 [@dworkin-2017-sa-psychopathology]。照料包括伤情、感染、怀孕风险和心理支持。
+
+%%sources
+- who-2024-hiv-pep
+- tanner-2025-cdc-npep
+- acog-2015-emergency-contraception
+- workowski-2021-cdc-sti
+- who-2021-sti-guidelines
+- usdoj-2024-national-protocol
+- who-2020-rape-ipv-clinical-management
+- dworkin-2017-sa-psychopathology

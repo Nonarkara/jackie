@@ -1,0 +1,31 @@
+%%front
+title: ヘビに咬まれたら：すること・してはいけないこと
+say: ヘビに咬まれました。病院が必要です。
+do:
+- その人を動かさない。咬まれた肢を固定する。
+- 腫れが始まる前に、指輪ときつい輪を外す。
+- 病院へ行く。切らない、吸わない、冷やさない、きつい止血帯を巻かない。
+run: 治療は抗毒素。民間の応急手当は時間を無駄にし、害を与える。
+%%back
+## すること
+
+WHO SEARO：肢を固定し、圧迫パッドを使い、ケアへ行く [@who-snakebites-2016] [@who-2016-snakebite-guidelines]。系統的レビューは、圧迫固定が支える証拠のある唯一の技法だが、一般の人には難しいと見つけた。実際の助言は、固定して搬送し、止血帯を避けることである [@avau-2016-snakebite-first-aid]。圧迫固定は、腫れのない神経毒の咬傷向けである [@who-snakebites-2016] [@anzcor-9.4.8]。ANZCORは、エラピド（コブラ科など）の咬傷向けの技法を記述する。10分以上歩くと、包帯の効果は失われる [@howarth-1994]。
+
+## してはいけないこと
+
+切開、吸引、黒い石、きつい動脈の止血帯は有害である [@who-snakebites-2016] [@warrell-2005-adder-exotic-snakes] [@warrell-2010]。抗毒素が、唯一の特異的治療である [@gutierrez-2017]。ヘビ咬傷の毒は、年に数万の死を引き起こす [@who-2026-snakebite-fact-sheet]。
+
+北米のマムシ類向けの案内を、他の種や地域に写してはならない [@wms-pitviper-2026] [@brandehoff-2026-wms-pitviper-update]。
+
+%%sources
+- who-snakebites-2016
+- who-2016-snakebite-guidelines
+- avau-2016-snakebite-first-aid
+- anzcor-9.4.8
+- howarth-1994
+- warrell-2005-adder-exotic-snakes
+- warrell-2010
+- gutierrez-2017
+- who-2026-snakebite-fact-sheet
+- wms-pitviper-2026
+- brandehoff-2026-wms-pitviper-update

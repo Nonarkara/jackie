@@ -1,0 +1,28 @@
+%%front
+title: 如果你僵住了
+say: 我僵住了。那不是同意。
+do:
+- 如果现在能动，就朝人和帮助移动。
+- 告诉临床人员或倡导者你的身体做了什么。僵住很常见。
+- 不要让任何人，包括你自己，把不动当作同意。
+run: 活下来才是重点。僵住是身体的反应。
+%%back
+## 僵住是什么
+
+防御级联从唤起，到僵住，到逃跑或打斗；逃脱失败时，再到强直或瘫软的不动 [@kozlowska-2015-defense-cascade]。僵住是一种主动的、被刹住的行动准备，不是被动崩溃 [@roelofs-2017-freeze-for-action]。
+
+在强奸后接受评估的 298 名女性中，70% 报告显著的强直性不动，48% 报告极度不动。不动与之后的创伤后应激障碍和重度抑郁相关 [@moller-2017-tonic-immobility]。
+
+## 它不是什么
+
+不动不是同意。文献写得很明确：僵住或不反抗并不意味着同意 [@moller-2017-tonic-immobility] [@marx-2008-tonic]。
+
+如果你僵住了，你仍然应得医疗照料；如果你想要，也可以采集证据；事后也需要心理上的帮助 [@who-2020-rape-ipv-clinical-management] [@bisson-2007-ptsd]。
+
+%%sources
+- kozlowska-2015-defense-cascade
+- roelofs-2017-freeze-for-action
+- moller-2017-tonic-immobility
+- marx-2008-tonic
+- who-2020-rape-ipv-clinical-management
+- bisson-2007-ptsd

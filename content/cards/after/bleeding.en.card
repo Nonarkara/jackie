@@ -1,0 +1,29 @@
+%%front
+title: Bleeding: direct pressure
+say: Press here. Keep pressing.
+do:
+- Press hard on the wound with a cloth or your hand. Do not keep lifting to look.
+- If blood soaks through, add more cloth on top. Do not remove the first layer.
+- If a limb is bleeding heavily and pressure is not enough, use a tourniquet if you have one and know how.
+run: Call emergency services. Keep pressing until they take over.
+%%back
+## Why pressure
+
+Immediate direct pressure is a core first action for external bleeding [@jacobs-2013-hartford-consensus] [@hewett-brumberg-2024-aha-arc-first-aid] [@singletary-2020-ilcor-first-aid]. Lay responders should be able to compress, pack, and tourniquet [@pons-jacobs-nd-stop-the-bleed].
+
+In major limb trauma, no prehospital tourniquet was associated with higher death from haemorrhagic shock [@scerbo-2017-trauma-center-too-late]. Emergency tourniquet use was not associated with limb loss attributable to the tourniquet in one series [@kragh-2009-survival-tourniquet]. A prehospital guideline recommends early tourniquet use for life-threatening extremity bleeding [@bulger-2014-acs-cot-hemorrhage].
+
+## Limits
+
+A tourniquet is for life-threatening limb bleeding, not for a scrape. Training improves skills; evidence that lay training improves patient outcomes is still limited [@kendall-2025-first-aid-training-cochrane] [@nichols-2022-stop-the-bleed-review].
+
+%%sources
+- jacobs-2013-hartford-consensus
+- hewett-brumberg-2024-aha-arc-first-aid
+- singletary-2020-ilcor-first-aid
+- pons-jacobs-nd-stop-the-bleed
+- scerbo-2017-trauma-center-too-late
+- kragh-2009-survival-tourniquet
+- bulger-2014-acs-cot-hemorrhage
+- kendall-2025-first-aid-training-cochrane
+- nichols-2022-stop-the-bleed-review

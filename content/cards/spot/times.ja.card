@@ -1,0 +1,26 @@
+%%front
+title: 暴力はいつの時間に集中するか
+say: 遅くて静かです。道を変えます。
+do:
+- 人のいない時間は、人を予言する時計ではなく、見張り役の変化として扱う。
+- 明るい通りと、知っている道を選ぶ。
+- 店が空き始め、気が立っているなら、扉の混雑の前に去る。
+run: 暗さと酒は場面を変える。攻撃者を特定はしない。
+%%back
+## 文献が実際に支えること
+
+この文献一覧は、暴力が「始まる」普遍的な時刻を与えない。支えるのは状況である。犯罪は日常活動に従う [@cohen-felson-1979-routine-activity]。公共の飲酒に伴う暴力は、許可を受けた店と、その運営の仕方に結びつく [@homel-1992-public-drinking]。街灯の改善は犯罪を減らした [@farrington-2002-lighting]。
+
+アルコールは実験で攻撃を引き起こす [@bushman-1990-alcohol-aggression]。閉店時刻と空いていく通りは、誰がそこにいて、誰が見ているかを変える。
+
+## 作り出してはいけないこと
+
+夜を、見知らぬ人が襲う証拠として扱わない。公共の場所での見知らぬ人による暴力犯罪は、英国警察の案内では記録された犯罪の小さな割合である [@protectuk-bluebook-away]。女性が報告する性暴力の多くは、相手か知人による [@black-2011-nisvs]。時間は、よりよい道を選ぶ手がかりとして使い、プロファイルとしては使わない。
+
+%%sources
+- cohen-felson-1979-routine-activity
+- homel-1992-public-drinking
+- farrington-2002-lighting
+- bushman-1990-alcohol-aggression
+- protectuk-bluebook-away
+- black-2011-nisvs

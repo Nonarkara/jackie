@@ -1,0 +1,27 @@
+%%front
+title: Finding water
+say: I will treat any water I find.
+do:
+- Look downhill, in drainages, and where plants are greener.
+- Collect rain in a clean container if you can.
+- Do not drink untreated stream water because it looks clear.
+run: Finding water is half the job. Making it safe is the other half.
+%%back
+## Where water is
+
+Survival manuals cover water procurement as a core skill [@atp-3-50.21-2018] [@wiseman-2014]. The Army manual lists water procurement among its chapters. This card does not invent plant-water tricks that the bibliography did not verify.
+
+## Why clear water is not safe
+
+Guidelines recommend treating surface water in rural and austere settings [@wms-water-2024] [@who-gdwq-2022]. Clear or fast-flowing water is not shown to be safe. Household water-quality interventions reduce diarrhoea [@clasen-2015].
+
+Leptospirosis is largely water-borne in the Asia-Pacific and outbreaks follow floods [@who-wer-lepto-2011] [@who-leptospirosis-2009]. Do not wade and drink from the same flood water if you can avoid it.
+
+%%sources
+- atp-3-50.21-2018
+- wiseman-2014
+- wms-water-2024
+- who-gdwq-2022
+- clasen-2015
+- who-wer-lepto-2011
+- who-leptospirosis-2009

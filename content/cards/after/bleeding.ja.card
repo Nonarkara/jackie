@@ -1,0 +1,29 @@
+%%front
+title: 出血：直接圧迫
+say: ここを押して。押し続けて。
+do:
+- 布か手で、傷を強く押す。見るために持ち上げ続けない。
+- 血が染み出したら、上から布を足す。最初の層は外さない。
+- 肢からひどく出血し、圧迫だけでは足りないなら、止血帯があり使い方を知っているときは使う。
+run: 緊急通報する。引き継がれるまで押し続ける。
+%%back
+## なぜ圧迫か
+
+すぐの直接圧迫は、外出血に対する中心の最初の行動である [@jacobs-2013-hartford-consensus] [@hewett-brumberg-2024-aha-arc-first-aid] [@singletary-2020-ilcor-first-aid]。一般の対応者は、圧迫し、詰め、止血帯を使えるべきである [@pons-jacobs-nd-stop-the-bleed]。
+
+大きな肢の外傷では、病院前の止血帯がなかったことは、出血性ショックによる死亡の増加と結びついていた [@scerbo-2017-trauma-center-too-late]。ある集積では、緊急の止血帯使用は、止血帯に帰せられる肢の喪失と結びついていなかった [@kragh-2009-survival-tourniquet]。病院前の指針は、命に関わる四肢の出血に、早い止血帯の使用を勧める [@bulger-2014-acs-cot-hemorrhage]。
+
+## 限界
+
+止血帯は、命に関わる肢の出血のためであり、擦り傷のためではない。訓練は技能を上げる。一般の人の訓練が患者の結果を改善する証拠は、なお限られている [@kendall-2025-first-aid-training-cochrane] [@nichols-2022-stop-the-bleed-review]。
+
+%%sources
+- jacobs-2013-hartford-consensus
+- hewett-brumberg-2024-aha-arc-first-aid
+- singletary-2020-ilcor-first-aid
+- pons-jacobs-nd-stop-the-bleed
+- scerbo-2017-trauma-center-too-late
+- kragh-2009-survival-tourniquet
+- bulger-2014-acs-cot-hemorrhage
+- kendall-2025-first-aid-training-cochrane
+- nichols-2022-stop-the-bleed-review

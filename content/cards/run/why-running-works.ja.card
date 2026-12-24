@@ -1,0 +1,29 @@
+%%front
+title: なぜ逃げる方が勝るのか
+say: 去ります。
+do:
+- 人、扉、明かりの方へ走る。
+- 勝つために残らない。
+- 逃げられないときだけ戦う。
+run: 一撃で買う数秒は、走るためにある。
+%%back
+## 目的は逃げること
+
+人身接触を伴う犯罪27,595件では、自己防衛は抵抗しない場合と比べて負傷と損失を減らした [@tark-kleck-2004-resisting]。力ずくの抵抗と逃走は、強姦の回避と結びついていた [@zoucha-jensen-coyne-1993-resistance] [@ullman-knight-1993-resistance]。ある警察記録の研究では、抵抗はその後の加害者の暴力を増やさなかった [@ullman-1998-escalate]。
+
+無作為化された抵抗プログラムは、大学1年の女性の1年以内の強姦完遂リスクを9.8%から5.2%に下げた [@senn-2015-resistance-rct]。それは技能訓練であり、このカードを読むだけで足りる、という約束ではない [@degue-2014-prevention-review]。
+
+## 残って戦わない理由
+
+戦うことは、届く距離に自分を置く。走ることは、その距離を変える。全力疾走の速さは地面への力で決まり、映画のような「脚の速さ」では決まらない [@weyand-2010-limits]。速くある必要はない。始めること、そして助けの方へ走ることが必要だ。
+
+武器がすでに手にあるとき、力ずくの抵抗は負傷の増加と結びついていた [@ullman-knight-1993-resistance]。そのときは、距離と逃走がより重要になる。
+
+%%sources
+- tark-kleck-2004-resisting
+- zoucha-jensen-coyne-1993-resistance
+- ullman-knight-1993-resistance
+- ullman-1998-escalate
+- senn-2015-resistance-rct
+- degue-2014-prevention-review
+- weyand-2010-limits

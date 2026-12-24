@@ -1,0 +1,33 @@
+%%front
+title: 事后的头十分钟
+say: 我现在安全了。我需要帮助。
+do:
+- 去找人和电话。如果有人伤得很重，或袭击者可能回来，打急救电话。
+- 用稳而直接的按压止住大量出血。
+- 检查呼吸、头部受伤，以及是否有人被掐过。
+run: 先安全，再出血，再气道，然后打电话。
+%%back
+## 工作顺序
+
+创伤救治现在把灾难性出血放在第一位 [@acs-2025-atls11] [@jacobs-2013-hartford-consensus]。在一个系列中，约 90.9% 本可存活的战场死亡来自出血 [@eastridge-2012-death-battlefield]。直接按压、填塞，以及必要时使用止血带，是普通人的动作 [@jacobs-2015-hartford-consensus-iii] [@pons-jacobs-nd-stop-the-bleed]。
+
+急救电话先报地点 [@us-911gov]。如果你打不了，请附近的人打 [@jp-moj-110-119]。
+
+## 还要注意什么
+
+头部受伤可在数小时内加重 [@nice-2023-ng232-head-injury] [@orr-2024-tbi-biomechanics]。掐颈常常不留痕迹 [@strack-2001-300-cases-legal]。失血之后可能出现休克 [@cannon-2018-hemorrhagic-shock]。
+
+这是急救，不是医院治疗。
+
+%%sources
+- acs-2025-atls11
+- jacobs-2013-hartford-consensus
+- eastridge-2012-death-battlefield
+- jacobs-2015-hartford-consensus-iii
+- pons-jacobs-nd-stop-the-bleed
+- us-911gov
+- jp-moj-110-119
+- nice-2023-ng232-head-injury
+- orr-2024-tbi-biomechanics
+- strack-2001-300-cases-legal
+- cannon-2018-hemorrhagic-shock

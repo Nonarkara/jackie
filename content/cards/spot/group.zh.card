@@ -1,0 +1,25 @@
+%%front
+title: 团伙：同伙与望风
+say: 我要走了。我去找工作人员。
+do:
+- 数清楚谁和谁一起，谁在盯着出口。
+- 不要走进一群正在收紧空间的人中间。
+- 朝其他人走，不要钻进更安静的角落。
+run: 一群人可以围上来。去门口、柜台或人群那里。
+%%back
+## 为什么一群人会改变场面
+
+当受害者能认出袭击者、没有同伙、且受害者是男性时，袭击者更可能杀人——有些杀人是策略性的，不只是发泄 [@felson-messner-1996-to-kill]。一个望风的人或第二个人，会改变第一个人能做什么。
+
+犯罪集中在目标和缺失的看守者碰到一起的地方 [@cohen-felson-1979-routine-activity]。一群人占住出口，就是看守发生了变化。
+
+## 来自其他人的帮助
+
+人越多，任何一个旁观者出手的可能越低 [@darley-latane-1968]。在危险的紧急情况中，旁观者效应更小，甚至不出现 [@fischer-2011-bystander-meta]。在 219 起被拍下的公共冲突中，介入是常态 [@philpot-2020-cctv]。朝不属于那一群的人走，并点名其中一个人。
+
+%%sources
+- felson-messner-1996-to-kill
+- cohen-felson-1979-routine-activity
+- darley-latane-1968
+- fischer-2011-bystander-meta
+- philpot-2020-cctv

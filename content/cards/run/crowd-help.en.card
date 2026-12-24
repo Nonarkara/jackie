@@ -1,0 +1,32 @@
+%%front
+title: Making a crowd act
+say: You — in the blue jacket. Call emergency services. I am being followed.
+do:
+- Pick one person. Use a detail they can hear.
+- Ask for one action: call, walk with you, or get staff.
+- Give the location if they will call.
+run: Stay with people until help arrives or you are in a staffed place.
+practice: Rehearse asking a nearby shop worker to call for help. What would you say first?
+practice_answer: You — please call emergency services. I am being followed.
+practice_alt: A woman speaks to a shop worker across a counter.
+%%back
+## Crowds do help
+
+In 219 real public conflicts on CCTV, at least one bystander intervened in 90% of conflicts [@philpot-2020-cctv]. Bystanders are more likely to help in-group strangers, and group size can encourage as well as inhibit intervention [@levine-crowther-2008]. The bystander effect is smaller in dangerous emergencies [@fischer-2011-bystander-meta].
+
+The classic finding remains: more witnesses can mean less personal responsibility [@darley-latane-1968]. That is why you name one person.
+
+## What to ask
+
+ProtectUK says to tell people what is happening and not to be afraid to ask strangers for help [@protectuk-bluebook-away] [@protectuk-public-area]. Japan’s official guidance says to ask someone nearby if you cannot make the emergency call yourself [@jp-moj-110-119].
+
+The line on the front is practice wording.
+
+%%sources
+- philpot-2020-cctv
+- levine-crowther-2008
+- fischer-2011-bystander-meta
+- darley-latane-1968
+- protectuk-bluebook-away
+- protectuk-public-area
+- jp-moj-110-119

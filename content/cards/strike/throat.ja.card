@@ -1,0 +1,27 @@
+%%front
+title: 喉と気道
+say: 離して。
+do:
+- 喉を打たなければならないなら、拘束を崩すために打ち、それから去る。
+- すでに倒れている人を打ち続けない。
+- 誰かが首を絞められた、または首を打たれたなら、医療の助けを得る。
+run: 気道は罰の標的ではない。自由になる最後の手段である。
+%%back
+## なぜ喉は危険か
+
+米国の喉頭外傷患者4,134人のうち、85.9%は鈍的だった。甲状軟骨骨折は72.1%、声の変化は41.3%、呼吸困難は16.0%に起きた [@moroco-2023-laryngeal-fx]。急性の外因性喉頭損傷は命を脅かしうる [@schaefer-2014-laryngeal-trauma]。舌骨骨折は気道を損ないうる [@levine-2006-hyoid]。
+
+首への圧は頸動脈にも影響しうる。解離は脳卒中の認められた原因である [@debette-2009-cad] [@biller-2014-aha]。絞殺のあとの遅発性の頸動脈損傷も記録されている [@clarot-2005-delayed-carotid-dissection]。
+
+## 法的な線
+
+命を脅かす力は、より厳しく判断される。人権の基準は、差し迫った死や重い傷害に対する最後の手段として、致死的な力を扱う [@intl-2019-hrc-gc36]。より軽い手段が失敗した、または使えないときに、自由になるためだけに喉を打ち、それから去る。
+
+%%sources
+- moroco-2023-laryngeal-fx
+- schaefer-2014-laryngeal-trauma
+- levine-2006-hyoid
+- debette-2009-cad
+- biller-2014-aha
+- clarot-2005-delayed-carotid-dissection
+- intl-2019-hrc-gc36

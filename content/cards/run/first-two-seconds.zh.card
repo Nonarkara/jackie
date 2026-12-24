@@ -1,0 +1,29 @@
+%%front
+title: 最初的两秒
+say: 动。
+do:
+- 选你已经注意到的最近出口。
+- 开始动。不要等一个完美计划。
+- 朝有人和有光的地方去。
+run: 第一个动作是移动，不是争辩。
+%%back
+## 为什么最初几秒很短
+
+威胁靠近时，防御行为会转向恐惧，以及对能否逃脱的信心下降 [@mobbs-2007-when-fear-near]。防御级联从唤起，到僵住，到逃跑或打斗；如果逃脱失败，再到无法动弹 [@kozlowska-2015-defense-cascade]。僵住是为行动做的主动准备，不是性格缺陷 [@roelofs-2017-freeze-for-action]。
+
+急性压力会损害工作记忆 [@shields-2016-stress-executive]。事先选好的出口，胜过一段讲话。
+
+## 做什么
+
+出口选择和动身前的时间，会影响从建筑中疏散 [@kobes-2010-evacuation]。官方街头指引是：继续走，前往人多的地方 [@protectuk-bluebook-away]。
+
+事后时间可能感觉变慢；那是回忆，不是当时多出来的思考时间 [@stetson-2007-time]。
+
+%%sources
+- mobbs-2007-when-fear-near
+- kozlowska-2015-defense-cascade
+- roelofs-2017-freeze-for-action
+- shields-2016-stress-executive
+- kobes-2010-evacuation
+- protectuk-bluebook-away
+- stetson-2007-time

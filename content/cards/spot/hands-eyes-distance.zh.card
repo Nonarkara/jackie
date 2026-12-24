@@ -1,0 +1,29 @@
+%%front
+title: 手、眼神、距离
+say: 别靠近。我要走了。
+do:
+- 先看手。
+- 看你们之间的空隙是否在缩小。
+- 如果威胁之后空隙在缩小，就离开。
+run: 距离就是时间。时间是用来离开的。
+%%back
+## 手
+
+精英警员在最后注视中，有 71% 盯着袭击者的武器或手；新手最高只有 34% [@vickers-lewinski-2012]。那是威胁之下受过训练的看的方式，并不等于每一件藏起来的武器都能看见。
+
+当武器已经在对方手里时，反抗的模式会改变：用力打斗与更多受伤相关，尖叫或逃跑则与较轻的性侵害相关 [@ullman-knight-1993-resistance]。
+
+## 距离与顺序
+
+在 159 起杀人与伤害案件中，争端按攻击身份、施压、威胁、然后肢体暴力的顺序推进 [@felson-steadman-1983-situational]。威胁之后再靠近一步，就是这个顺序的一部分。情境觉察，就是注意到这个变化，并预判下一步 [@endsley-1995-situation-awareness]。
+
+## 眼神
+
+看着一个人，不等于读懂他。测谎接近猜的水平 [@bond-depaulo-2006-deception]。看注意力和手往哪里去。不要试图从一道目光里诊断性格。
+
+%%sources
+- vickers-lewinski-2012
+- ullman-knight-1993-resistance
+- felson-steadman-1983-situational
+- endsley-1995-situation-awareness
+- bond-depaulo-2006-deception

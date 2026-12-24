@@ -1,0 +1,32 @@
+%%front
+title: 군중이 움직이게 하기
+say: 거기, 파란 재킷 입은 분. 긴급 기관에 전화해 주세요. 누가 저를 따라오고 있습니다.
+do:
+- 한 사람을 고른다. 그 사람이 들을 수 있는 특징을 쓴다.
+- 한 가지 행동을 부탁한다. 전화, 함께 걷기, 또는 직원 부르기.
+- 전화를 걸어 줄 것이면 위치를 알려 준다.
+run: 도움이 오거나 직원이 있는 곳에 들어갈 때까지 사람들과 함께 있는다.
+practice: 근처 가게 직원에게 도움을 청하는 말을 연습한다. 먼저 뭐라고 말하겠는가?
+practice_answer: 거기, 긴급 기관에 전화해 주세요. 누가 저를 따라오고 있습니다.
+practice_alt: 한 여성이 계산대 너머의 가게 직원에게 말을 건다.
+%%back
+## 군중은 돕는다
+
+CCTV에 찍힌 실제 공공장소 갈등 219건에서, 90%의 갈등에 적어도 한 명의 구경꾼이 개입했다 [@philpot-2020-cctv]. 구경꾼은 같은 집단의 낯선 사람을 더 잘 돕고, 집단의 크기는 개입을 막기도 하고 북돋우기도 한다 [@levine-crowther-2008]. 위험한 비상 상황에서는 방관자 효과가 더 작다 [@fischer-2011-bystander-meta].
+
+고전적 발견은 그대로다. 목격자가 많으면 개인 책임이 줄어들 수 있다 [@darley-latane-1968]. 그래서 한 사람을 지목한다.
+
+## 무엇을 부탁할 것인가
+
+ProtectUK는 무슨 일이 일어나는지 사람들에게 말하고, 낯선 사람에게 도움을 청하는 것을 두려워하지 말라고 한다 [@protectuk-bluebook-away] [@protectuk-public-area]. 일본의 공식 안내는 스스로 긴급 전화를 걸 수 없으면 근처 사람에게 부탁하라고 한다 [@jp-moj-110-119].
+
+앞면의 문장은 연습용 표현이다.
+
+%%sources
+- philpot-2020-cctv
+- levine-crowther-2008
+- fischer-2011-bystander-meta
+- darley-latane-1968
+- protectuk-bluebook-away
+- protectuk-public-area
+- jp-moj-110-119

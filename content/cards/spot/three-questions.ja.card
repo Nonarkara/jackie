@@ -1,0 +1,33 @@
+%%front
+title: 何よりも先に三つの質問
+say: 逃げ道が必要です。人も必要です。
+do:
+- 何が起きているか。性格の推測ではなく、行動で見る。
+- 他の人から見える、いちばん近い出口はどこか。
+- 近くで、名前を呼んで頼める人は誰か。
+run: どれかがはっきりしなければ、もう一度見ながら人の方へ動く。
+%%back
+## なぜ三つの質問か
+
+状況認識とは、場面にあるものを捉え、それを理解し、次に何が起きるかを見通すことである [@endsley-1995-situation-awareness]。急性のストレスは作業記憶と認知の柔軟さを損なうので、その場では長い分析より短いリストの方が勝る [@shields-2016-stress-executive]。
+
+最初の質問は、注意を行動に向ける。公人への攻撃は、どこからともなく来る一撃ではなく、追跡できる過程の終点だった [@fein-vossekuil-1999-assassination]。殺人と暴行159件の争いは、侮辱、影響力の行使、脅し、そして力、という順で進んだ [@felson-steadman-1983-situational]。
+
+二つ目の質問は出口についてである。建物からの避難では、出口の選択と動き出すまでの時間が中心になる [@kobes-2010-evacuation]。公式の路上案内は、動き続け、人の多い場所へ向かうことだ [@protectuk-bluebook-away]。
+
+三つ目の質問は助けについてである。撮影された公共の衝突219件では、90%の事例で少なくとも一人の傍観者が介入した [@philpot-2020-cctv]。それでも、群衆に叫ぶより一人を名指しする方が勝る。人数が多いと責任が分散しうるからだ [@darley-latane-1968]。
+
+## 限界
+
+この三つの質問は、この手引書のための実践である。検証済みの選別用具ではない。恐怖は見て去るための合図であって、証拠ではない [@kahneman-klein-2009-intuitive-expertise]。
+
+%%sources
+- endsley-1995-situation-awareness
+- shields-2016-stress-executive
+- fein-vossekuil-1999-assassination
+- felson-steadman-1983-situational
+- kobes-2010-evacuation
+- protectuk-bluebook-away
+- philpot-2020-cctv
+- darley-latane-1968
+- kahneman-klein-2009-intuitive-expertise

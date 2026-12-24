@@ -1,0 +1,28 @@
+%%front
+title: 필요하기 전에 출구를 고르기
+when: 객차, 가게, 술집, 역에 들어갈 때, 나가는 길을 한 번 본다.
+say: 저쪽으로 가겠습니다.
+do:
+- 출구를 하나가 아니라 두 개 봐 둔다.
+- 사람, 직원, 또는 불이 켜진 거리로 이어지는 출구를 고른다.
+- 급히 떠나야 하면 가장 잘 아는 길을 쓴다.
+run: 걱정되면 사람들 무리 근처에 머문다.
+practice: 역 대합실에 들어선다. 한쪽 출구는 조용한 옆길로 이어진다. 다른 쪽은 직원이 있는 매표홀로 이어진다. 어느 쪽을 나가는 길로 봐 두는가?
+practice_answer: 사람이 있는 직원 매표홀을 봐 둡니다.
+practice_alt: 한 여성이 역에서 직원이 있는 출입구 쪽을 바라본다.
+%%back
+## 일찍 고르는 이유
+
+출구 선택과 움직이기 전의 시간은 건물 대피에서 중심이 된다 [@kobes-2010-evacuation]. 급성 스트레스는 작업 기억을 떨어뜨리므로, 이미 본 출구가 쓸 수 있는 출구다 [@shields-2016-stress-executive].
+
+ProtectUK의 Blue Book은 붐비는 곳으로 가라고 하고, 다른 사람이 있을 공공장소로 향하라고 하고, 밝고 붐비는 길과 가장 잘 아는 길을 쓰라고 하고, 걱정되면 사람들 무리 근처에 머물라고 한다 [@protectuk-bluebook-away]. 선거 운동원 안내는 경찰서, 쇼핑 구역, 또는 병원을 든다 [@protectuk-public-area].
+
+## 한계
+
+이 카드는 나가는 길을 고르는 일에 관한 것이다. 직원이 있는 곳이 모두 안전하다는 주장이 아니다. 다가가면서 그곳을 확인한다.
+
+%%sources
+- kobes-2010-evacuation
+- shields-2016-stress-executive
+- protectuk-bluebook-away
+- protectuk-public-area

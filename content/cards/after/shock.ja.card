@@ -1,0 +1,26 @@
+%%front
+title: ショック
+say: 青白く、冷たく、混乱しています。今すぐ電話を。
+do:
+- 緊急通報する。
+- 出血を止める。安全なら、その人を横にする。
+- 上着か毛布で温かく保つ。食べ物も飲み物も与えない。
+run: 出血のあとのショックは、時間との勝負の緊急事態である。
+%%back
+## ここでのショックとは何か
+
+出血性ショックは、時間との勝負である。出血の制御が遅れると、低体温、アシドーシス、凝固の破綻につながる [@cannon-2018-hemorrhagic-shock]。治療は循環血液量と循環を目指す。それでも出血は止めなければならない [@gutierrez-2004-hemorrhagic-shock] [@fecher-2021-hemorrhagic-shock]。
+
+失神は同じものではない。血管迷走神経性失神は、心拍出と血管の緊張が反射で落ちることである [@jardine-2018-vasovagal] [@adkisson-2017-reflex-syncope]。外傷のあとは、臨床家が違うと言うまで、より悪い可能性を想定する。
+
+## 応急手当
+
+まず出血を止める [@acs-2025-atls11]。その人を温かく保つ。電話する。崩れかけているショックの人を、「空気を吸わせる」ために座らせない。
+
+%%sources
+- cannon-2018-hemorrhagic-shock
+- gutierrez-2004-hemorrhagic-shock
+- fecher-2021-hemorrhagic-shock
+- jardine-2018-vasovagal
+- adkisson-2017-reflex-syncope
+- acs-2025-atls11

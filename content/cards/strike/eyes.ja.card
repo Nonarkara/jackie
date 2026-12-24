@@ -1,0 +1,27 @@
+%%front
+title: 目
+say: どいて。
+do:
+- 打たなければならないなら、指か親指を目へ押し込む。
+- 結果を見るために残らない。
+- 向きを変えて走る。
+run: 見えなくなれば、時間が稼げる。その時間で去る。
+%%back
+## なぜ目か
+
+眼は、圧のかかった閉じた球体である。力、衝撃エネルギー、壁の応力、眼圧が閾値を超えると、眼球破裂が起きる [@wang-2023-open-globe-biomech]。開放性眼外傷は、失明と感染を防ぐために、眼の保護と専門の修復を要する [@pelletier-2023-open-globe] [@blanch-2024-open-globe]。外傷性前房出血は圧を上げ、視力を脅かしうる [@walton-2002-hyphema] [@woreta-2023-hyphema-cochrane]。
+
+これらの出典は、外傷のあとの損傷を記述する。目への打撃が攻撃を中断しうる理由である。永久の害を与える手順書ではなく、打たれた人への医療助言でもない。その人にはケアが必要である。
+
+## 打ったあと
+
+去る。自己防衛のなかでその損傷を与えたとしても、法はなお、その力が必要で相当だったかを問う [@th-1956-cc-s68] [@uk-2008-cjia-s76]。
+
+%%sources
+- wang-2023-open-globe-biomech
+- pelletier-2023-open-globe
+- blanch-2024-open-globe
+- walton-2002-hyphema
+- woreta-2023-hyphema-cochrane
+- th-1956-cc-s68
+- uk-2008-cjia-s76

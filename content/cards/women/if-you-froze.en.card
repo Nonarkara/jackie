@@ -1,0 +1,28 @@
+%%front
+title: If you froze
+say: I froze. That was not consent.
+do:
+- If you can move now, move toward people and help.
+- Tell a clinician or advocate what your body did. Freezing is common.
+- Do not let anyone, including yourself, treat stillness as agreement.
+run: Survival is the point. A freeze is a body response.
+%%back
+## What freezing is
+
+The defence cascade runs from arousal to freeze to flight or fight, then to tonic or collapsed immobility when escape fails [@kozlowska-2015-defense-cascade]. Freezing is an active, braked preparation for action, not passive collapse [@roelofs-2017-freeze-for-action].
+
+Among 298 women assessed after rape, 70% reported significant tonic immobility and 48% extreme immobility. Immobility was associated with later PTSD and severe depression [@moller-2017-tonic-immobility].
+
+## What it is not
+
+Stillness is not consent. The literature is explicit that freezing or not resisting does not mean agreement [@moller-2017-tonic-immobility] [@marx-2008-tonic].
+
+If you froze, you still deserve medical care, evidence collection if you want it, and help for the mind afterwards [@who-2020-rape-ipv-clinical-management] [@bisson-2007-ptsd].
+
+%%sources
+- kozlowska-2015-defense-cascade
+- roelofs-2017-freeze-for-action
+- moller-2017-tonic-immobility
+- marx-2008-tonic
+- who-2020-rape-ipv-clinical-management
+- bisson-2007-ptsd

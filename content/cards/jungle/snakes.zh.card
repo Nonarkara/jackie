@@ -1,0 +1,27 @@
+%%front
+title: 蛇
+say: 停下。退后。不要碰它。
+do:
+- 看清手脚放在哪里。夜里用灯。
+- 不要捡蛇，即使是死蛇。
+- 如果被咬，保持不动，固定伤肢，并去医院。
+run: 距离是预防。医院是治疗。
+%%back
+## 本地区有医学意义的蛇
+
+世卫组织东南亚区域办事处列出了东南亚有医学意义的物种，包括 *Bungarus candidus*、*Naja kaouthia*、*N. siamensis*、*Calloselasma rhodostoma*、*Trimeresurus albolabris* 和 *Daboia siamensis* [@who-snakebites-2016]。泰国和东南亚的爬行动物有野外图鉴 [@chan-ard-2015] [@das-2015]。开始急救不必先认出是哪一种蛇。不要为了找蛇而耽误转运。
+
+## 不要做什么
+
+世卫组织指引禁止切开、吸吮、黑石和过紧的动脉止血带 [@who-snakebites-2016] [@warrell-2010]。加压固定用于没有局部肿胀的神经毒性咬伤，走路会让它失效 [@who-snakebites-2016] [@howarth-1994]。普通人应固定并转运 [@avau-2016-snakebite-first-aid]。
+
+抗蛇毒血清是唯一的特效治疗 [@gutierrez-2017]。
+
+%%sources
+- who-snakebites-2016
+- chan-ard-2015
+- das-2015
+- warrell-2010
+- howarth-1994
+- avau-2016-snakebite-first-aid
+- gutierrez-2017

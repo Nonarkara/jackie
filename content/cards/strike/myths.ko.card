@@ -1,0 +1,31 @@
+%%front
+title: 통하지 않는 것
+say: 떠나겠습니다.
+do:
+- 주먹을 주고받으려고 머물지 않는다.
+- 급소 신화나 영화의 기절에 기대지 않는다.
+- 맞서 싸우면 언제나 더 나빠진다고, 또는 언제나 통한다고 단정하지 않는다.
+run: 떠난다. 신화는 필요한 몇 초를 낭비한다.
+%%back
+## 문헌이 뒷받침하지 않는 신화
+
+**"맞서 싸우면 강간이 언제나 더 나빠진다."** 힘으로 싸우는 것은 강간을 피하는 것과 연결되었다. 한 연구에서 저항이 이후의 가해자 폭력을 늘리지는 않았다 [@ullman-knight-1993-resistance] [@ullman-1998-escalate] [@zoucha-jensen-coyne-1993-resistance]. 단서: 손에 든 무기는 부상 양상을 바꾼다 [@ullman-knight-1993-resistance].
+
+**"따르는 것이 안전한 기본값이다."** 27,595건에서 자기 보호는 저항하지 않은 경우에 비해 부상과 손실을 줄였다 [@tark-kleck-2004-resisting].
+
+**"몸짓으로 포식자를 읽을 수 있다."** 거짓말 탐지는 약 54%다 [@bond-depaulo-2006-deception]. 총격범을 가리키는 인구학적 프로필은 없다 [@silver-2018-pre-attack].
+
+**"한 가지 기술이 모든 공격을 끝낸다."** 해부학 자료는 부상을 기술한다. 거리에서의 기절률은 주지 않는다. 통증은 단순한 스위치가 아니다 [@chen-2023-pain].
+
+**"이 매뉴얼을 읽으면 몸이 훈련된다."** 짧은 정보 프로그램은 성폭력 행동을 바꾸지 않는다. 시험 증거가 있는 개입은 기술 훈련이다 [@degue-2014-prevention-review] [@senn-2015-resistance-rct].
+
+%%sources
+- ullman-knight-1993-resistance
+- ullman-1998-escalate
+- zoucha-jensen-coyne-1993-resistance
+- tark-kleck-2004-resisting
+- bond-depaulo-2006-deception
+- silver-2018-pre-attack
+- chen-2023-pain
+- degue-2014-prevention-review
+- senn-2015-resistance-rct

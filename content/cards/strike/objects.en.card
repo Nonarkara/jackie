@@ -1,0 +1,26 @@
+%%front
+title: Objects of opportunity: pen, keys, bag, torch
+say: Stay back.
+do:
+- Use what is already in your hand: keys, a pen, a torch, a bag.
+- Strike a vulnerable point, or swing the bag as a barrier.
+- Drop the object if it slows your run, unless you still need the barrier.
+run: The object is a tool for seconds. Then the exit.
+%%back
+## Why ordinary objects
+
+You will not have a designed weapon. You may have keys, a pen, a phone torch, or a bag. The goal is the same as an empty-hand strike: interrupt, then leave [@tark-kleck-2004-resisting].
+
+A torch in the eyes buys a moment. A bag makes distance. Keys in a fist make a small hard point for a close strike. None of this is a martial art.
+
+## Law
+
+An object can raise the legal stakes. UK law restricts carrying knives and offensive weapons in public [@uk-1988-cja-s139] [@uk-1953-prevention-crime-s1] [@uk-2026-cps-knife-weapons]. Using an everyday object in the moment of an attack is a different question from carrying a weapon. The law where you are decides. Force still has to be necessary and proportionate [@uk-2008-cjia-s76] [@th-1956-cc-s68].
+
+%%sources
+- tark-kleck-2004-resisting
+- uk-1988-cja-s139
+- uk-1953-prevention-crime-s1
+- uk-2026-cps-knife-weapons
+- uk-2008-cjia-s76
+- th-1956-cc-s68

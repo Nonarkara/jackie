@@ -1,0 +1,29 @@
+%%front
+title: 싸우는 것보다 뛰는 것이 나은 이유
+say: 떠나겠습니다.
+do:
+- 사람, 문, 불 쪽으로 뛴다.
+- 이기려고 머물지 않는다.
+- 빠져나갈 수 없을 때만 싸운다.
+run: 일격이 벌어 준 몇 초는 뛰는 데 쓴다.
+%%back
+## 목표는 탈출이다
+
+대인 접촉 범죄 27,595건에서, 자기 보호는 저항하지 않은 경우에 비해 부상과 손실을 줄였다 [@tark-kleck-2004-resisting]. 힘으로 저항하는 것과 도망치는 것은 강간을 피하는 것과 연결되었다 [@zoucha-jensen-coyne-1993-resistance] [@ullman-knight-1993-resistance]. 한 경찰 보고 연구에서, 저항이 이후의 가해자 폭력을 늘리지는 않았다 [@ullman-1998-escalate].
+
+무작위 저항 프로그램은 대학 1학년 여성의 1년 완성 강간 위험을 9.8%에서 5.2%로 낮췄다 [@senn-2015-resistance-rct]. 그것은 기술 훈련이지, 이 카드를 읽는 것만으로 충분하다는 약속이 아니다 [@degue-2014-prevention-review].
+
+## 남아서 싸우지 않는 이유
+
+싸우면 사거리 안에 남는다. 뛰면 거리가 바뀐다. 전력 질주 속도는 영화가 말하는 "다리 속도"가 아니라 지면을 미는 힘에 제한된다 [@weyand-2010-limits]. 빠를 필요는 없다. 시작하고, 도움 쪽으로 뛰면 된다.
+
+무기가 이미 손에 있으면, 힘으로 싸우는 것은 더 많은 부상과 연결되었다 [@ullman-knight-1993-resistance]. 그때는 거리와 도망이 더 중요하다.
+
+%%sources
+- tark-kleck-2004-resisting
+- zoucha-jensen-coyne-1993-resistance
+- ullman-knight-1993-resistance
+- ullman-1998-escalate
+- senn-2015-resistance-rct
+- degue-2014-prevention-review
+- weyand-2010-limits

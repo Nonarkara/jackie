@@ -1,0 +1,26 @@
+%%front
+title: Making water safe
+say: Boil it if I can.
+do:
+- Bring water to a rolling boil for 1 minute, or 3 minutes above 6,500 feet.
+- If you cannot boil, use a method that covers both parasites and viruses, not one that covers only one.
+- Store treated water in a clean closed container.
+run: Untreated jungle water is a diarrhoea and infection risk.
+%%back
+## Boiling
+
+CDC backcountry guidance: boiling is the most reliable field method; rolling boil for 1 minute, 3 minutes above 6,500 feet [@cdc-backcountry-water-2009] [@cdc-2026-make-water-safe]. Boiling kills pathogens but leaves no residual disinfectant, so cooled water can be re-contaminated [@wms-water-2024].
+
+## What filters and tablets miss
+
+Halogens are not reliable against Cryptosporidium. Microfilters are not reliable against enteric viruses [@wms-water-2024] [@cdc-backcountry-water-2009]. One tablet is not "any water made safe".
+
+WHO drinking-water guidelines are the global quality standard [@who-gdwq-2022] [@who-2022-gdwq]. The 2024 Wilderness Medical Society guideline strongly recommends treating water in low- and middle-income rural areas and austere travel [@wms-water-2024] [@backer-2024-wms-water].
+
+%%sources
+- cdc-backcountry-water-2009
+- cdc-2026-make-water-safe
+- wms-water-2024
+- who-gdwq-2022
+- who-2022-gdwq
+- backer-2024-wms-water

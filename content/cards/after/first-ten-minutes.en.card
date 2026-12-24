@@ -1,0 +1,33 @@
+%%front
+title: The first ten minutes after
+say: I am safe now. I need help.
+do:
+- Get to people and a phone. Call emergency services if anyone is badly hurt or the attacker may return.
+- Stop heavy bleeding with firm direct pressure.
+- Check breathing, head injury, and whether anyone was choked.
+run: Safety, bleeding, airway, then the call.
+%%back
+## Order of work
+
+Trauma care now puts catastrophic bleeding first [@acs-2025-atls11] [@jacobs-2013-hartford-consensus]. About 90.9% of potentially survivable battlefield deaths in one series were from haemorrhage [@eastridge-2012-death-battlefield]. Direct pressure, packing, and a tourniquet when needed are the lay actions [@jacobs-2015-hartford-consensus-iii] [@pons-jacobs-nd-stop-the-bleed].
+
+Give the location first on the emergency call [@us-911gov]. If you cannot call, ask someone nearby [@jp-moj-110-119].
+
+## What else to notice
+
+Head injury can worsen over hours [@nice-2023-ng232-head-injury] [@orr-2024-tbi-biomechanics]. Strangulation often leaves no marks [@strack-2001-300-cases-legal]. Shock can follow blood loss [@cannon-2018-hemorrhagic-shock].
+
+This is first aid, not hospital care.
+
+%%sources
+- acs-2025-atls11
+- jacobs-2013-hartford-consensus
+- eastridge-2012-death-battlefield
+- jacobs-2015-hartford-consensus-iii
+- pons-jacobs-nd-stop-the-bleed
+- us-911gov
+- jp-moj-110-119
+- nice-2023-ng232-head-injury
+- orr-2024-tbi-biomechanics
+- strack-2001-300-cases-legal
+- cannon-2018-hemorrhagic-shock

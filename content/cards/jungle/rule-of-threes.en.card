@@ -1,0 +1,26 @@
+%%front
+title: The rule of threes
+say: Stop. Shelter and water first.
+do:
+- Protect airway and stop heavy bleeding first.
+- Get out of wind, rain, and cold before you wander.
+- Treat every found water source. Do not wait for thirst to decide.
+run: Priorities beat slogans. Stay put if people will look for you.
+%%back
+## What the mnemonic is
+
+"Three minutes without air, three hours without shelter, three days without water, three weeks without food" is a teaching mnemonic. This bibliography found no peer-reviewed experimental basis for those numbers as physiological limits. Survival times vary with weather, injury, and the person.
+
+## What to do instead
+
+Army survival doctrine still orders the work: immediate threats, shelter, water, then food and signalling [@atp-3-50.21-2018] [@fm-3-05.70-2002]. Those manuals list shelters, water procurement, and signalling as core chapters. Treat surface water in austere settings [@wms-water-2024]. Hypothermia is a medical emergency in the wet tropics as well as in cold air [@dow-2019-wms-hypothermia].
+
+If you are lost, staying put is often better than walking in circles. People without a directional cue walk in circles, typically under 20 metres across [@souman-2009]. Search planning uses lost-person behaviour [@koester-2008].
+
+%%sources
+- atp-3-50.21-2018
+- fm-3-05.70-2002
+- wms-water-2024
+- dow-2019-wms-hypothermia
+- souman-2009
+- koester-2008

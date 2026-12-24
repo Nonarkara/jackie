@@ -1,0 +1,26 @@
+%%front
+title: 休克
+say: 对方脸色发白、发冷、意识混乱。现在就打。
+do:
+- 打急救电话。
+- 止住出血。如果安全，让对方躺下。
+- 用外套或毯子保暖。不要给食物或饮料。
+run: 出血后的休克，是争分夺秒的急症。
+%%back
+## 这里说的休克是什么
+
+失血性休克争分夺秒。出血控制延误会导致低体温、酸中毒和凝血失败 [@cannon-2018-hemorrhagic-shock]。治疗针对血容量和循环；出血仍然必须止住 [@gutierrez-2004-hemorrhagic-shock] [@fecher-2021-hemorrhagic-shock]。
+
+晕厥不是同一回事。血管迷走性晕厥是心输出和血管张力的反射性下降 [@jardine-2018-vasovagal] [@adkisson-2017-reflex-syncope]。创伤后，在临床人员另作说明之前，按更坏的可能来处理。
+
+## 急救
+
+先止住出血 [@acs-2025-atls11]。给对方保暖。打电话。如果对方正在倒下，不要把休克的人扶起来“透口气”。
+
+%%sources
+- cannon-2018-hemorrhagic-shock
+- gutierrez-2004-hemorrhagic-shock
+- fecher-2021-hemorrhagic-shock
+- jardine-2018-vasovagal
+- adkisson-2017-reflex-syncope
+- acs-2025-atls11

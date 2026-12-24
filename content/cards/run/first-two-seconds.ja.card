@@ -1,0 +1,29 @@
+%%front
+title: 最初の二秒
+say: 動く。
+do:
+- すでに見ておいた、いちばん近い出口を選ぶ。
+- 動き始める。完璧な計画を待たない。
+- 人と明かりの方へ向かう。
+run: 最初の行動は移動である。議論ではない。
+%%back
+## 最初の数秒が短い理由
+
+脅威が近づくにつれ、防御行動は恐れと、逃げ切れるという自信の低下へ移る [@mobbs-2007-when-fear-near]。防御の連鎖は、覚醒から凍りつき、逃走か闘争へ進み、逃げられなければ不動へ至る [@kozlowska-2015-defense-cascade]。凍りつきは行動への能動的な準備であり、性格の欠陥ではない [@roelofs-2017-freeze-for-action]。
+
+急性のストレスは作業記憶を損なう [@shields-2016-stress-executive]。あらかじめ選んだ出口は、演説に勝る。
+
+## すること
+
+出口の選択と動き出すまでの時間は、建物からの避難を形づくる [@kobes-2010-evacuation]。公式の路上案内は、動き続け、人の多い場所へ向かうことだ [@protectuk-bluebook-away]。
+
+あとから時間が遅く感じられることがある。それは回想であり、その場で考える時間が余分にあった、という意味ではない [@stetson-2007-time]。
+
+%%sources
+- mobbs-2007-when-fear-near
+- kozlowska-2015-defense-cascade
+- roelofs-2017-freeze-for-action
+- shields-2016-stress-executive
+- kobes-2010-evacuation
+- protectuk-bluebook-away
+- stetson-2007-time

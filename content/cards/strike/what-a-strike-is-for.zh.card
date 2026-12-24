@@ -1,0 +1,29 @@
+%%front
+title: 击打是为了什么
+say: 停。我要走了。
+do:
+- 只有逃不掉时才打。
+- 对准脆弱部位，一下，用力。
+- 然后移动。击打不是结束。
+run: 一击换来几秒。这几秒是用来跑的。
+%%back
+## 目的
+
+击打是为了在脱身被堵住时脱身。在 27,595 起人身接触类犯罪中，自我保护相比不反抗，降低了受伤和损失 [@tark-kleck-2004-resisting]。用力反抗与避免被强奸相关 [@ullman-knight-1993-resistance] [@zoucha-jensen-coyne-1993-resistance]。在一项研究中，还击并没有增加对方之后的暴力 [@ullman-1998-escalate]。
+
+一项四课时的抵抗课程，降低了大一女生被强奸得逞的比例 [@senn-2015-resistance-rct]。读一张卡片，不是那种训练 [@degue-2014-prevention-review]。
+
+## 击打不是什么
+
+它不是比赛，不是惩罚，也不是留下来的理由。当武器已经在手里时，用力打斗与更多受伤相关 [@ullman-knight-1993-resistance]。
+
+你所在地的法律决定允许多少武力。在泰国，合法防卫必须合理且相称 [@th-1956-cc-s68]。其他地方用各自的标准。见法律红线那张卡片。
+
+%%sources
+- tark-kleck-2004-resisting
+- ullman-knight-1993-resistance
+- zoucha-jensen-coyne-1993-resistance
+- ullman-1998-escalate
+- senn-2015-resistance-rct
+- degue-2014-prevention-review
+- th-1956-cc-s68

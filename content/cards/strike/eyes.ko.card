@@ -1,0 +1,27 @@
+%%front
+title: 눈
+say: 떨어지십시오.
+do:
+- 쳐야 하면 손가락이나 엄지를 눈 쪽으로 밀어 넣는다.
+- 결과를 보려고 머물지 않는다.
+- 몸을 돌려 뛴다.
+run: 시야를 잃으면 시간이 생긴다. 그 시간으로 떠난다.
+%%back
+## 왜 눈인가
+
+눈은 압력이 걸린 닫힌 구체다. 힘, 충격 에너지, 벽의 응력, 안압이 문턱을 넘으면 안구 파열이 일어난다 [@wang-2023-open-globe-biomech]. 개방성 안구 손상은 실명과 감염을 막기 위해 눈 보호와 전문 수복이 필요하다 [@pelletier-2023-open-globe] [@blanch-2024-open-globe]. 외상성 전방 출혈은 압력을 높이고 시력을 위협할 수 있다 [@walton-2002-hyphema] [@woreta-2023-hyphema-cochrane].
+
+그 자료들은 외상 뒤의 부상을 기술한다. 눈을 치는 일격이 공격을 끊을 수 있는 이유다. 영구 손상을 입히는 방법이 아니고, 맞은 사람에 대한 의료 조언도 아니다. 그 사람은 진료가 필요하다.
+
+## 친 다음
+
+떠난다. 자신을 지키다 부상을 입혔다면, 법은 여전히 그 힘이 필요했고 비례했는지를 묻는다 [@th-1956-cc-s68] [@uk-2008-cjia-s76].
+
+%%sources
+- wang-2023-open-globe-biomech
+- pelletier-2023-open-globe
+- blanch-2024-open-globe
+- walton-2002-hyphema
+- woreta-2023-hyphema-cochrane
+- th-1956-cc-s68
+- uk-2008-cjia-s76

@@ -1,0 +1,28 @@
+%%front
+title: The aftermath: medical care and evidence
+say: I need a sexual-assault medical examination.
+do:
+- Get to emergency or specialist care as soon as you can.
+- Ask about HIV PEP, emergency contraception, and injury care.
+- If you may want forensic evidence, try not to wash, change clothes, or drink before you are advised.
+run: Care first. Evidence if you want it. You can seek care even if you will not report today.
+%%back
+## Time-sensitive care
+
+HIV post-exposure prophylaxis should start as soon as possible, ideally within 24 hours and no later than 72 hours, as a 28-day course [@who-2024-hiv-pep] [@tanner-2025-cdc-npep]. Emergency contraception should be offered after unprotected sexual exposure, including assault [@acog-2015-emergency-contraception]. The estimated pregnancy rate per rape among women aged 12–45 is 5.0% [@holmes-1996-rape-related-pregnancy].
+
+WHO clinical protocols cover care after rape and intimate partner violence [@who-2020-rape-ipv-clinical-management]. The US Department of Justice publishes a national protocol for sexual assault medical-forensic examinations [@usdoj-2024-national-protocol]. Local systems differ; ask the clinician what applies where you are.
+
+## Strangling
+
+If you were choked, say so. About half of strangulation victims have no visible neck injury [@strack-2001-300-cases-legal]. Lack of marks must not decide whether imaging is done [@white-2024-fflm-nfs-guideline].
+
+%%sources
+- who-2024-hiv-pep
+- tanner-2025-cdc-npep
+- acog-2015-emergency-contraception
+- holmes-1996-rape-related-pregnancy
+- who-2020-rape-ipv-clinical-management
+- usdoj-2024-national-protocol
+- strack-2001-300-cases-legal
+- white-2024-fflm-nfs-guideline

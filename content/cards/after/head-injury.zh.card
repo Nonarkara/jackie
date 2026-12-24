@@ -1,0 +1,27 @@
+%%front
+title: 头部受伤与脑震荡
+say: 他们打了我的头。我需要检查。
+do:
+- 如果出现意识混乱、呕吐、抽搐、瞳孔不等大，或头痛加重，打急救电话。
+- 不要让头部受伤的人独自“睡一觉就好”。
+- 如果可能有严重损伤，保持颈部不动，并等待帮助。
+run: 头部受伤可以在挨打之后加重。
+%%back
+## 为什么这不是简单的击倒
+
+创伤性脑损伤从机械损伤开始，并随时间继续继发过程 [@orr-2024-tbi-biomechanics] [@meaney-2014-tbi-mechanics]。弥漫性轴索损伤不是良性、可逆的击倒 [@mesfin-2025-dai]。硬膜外和硬膜下血肿可以稍后才显现 [@aromatario-2021-hematoma]。
+
+NICE NG232 是英国现行的头部损伤评估和早期处理指南 [@nice-2023-ng232-head-injury]。加拿大头部 CT 规则列出需要影像检查的高风险发现 [@stiell-2001-canadian-ct-head-rule]。轻度创伤性脑损伤的标准规定：如果意识丧失时间长，或 GCS 低，就不能算“轻度” [@silverberg-2023-acrm-mtbi]。
+
+## 做什么
+
+去做医学评估。如果你意识混乱，不要自己开车。酒精和头部受伤叠在一起，会掩盖恶化。
+
+%%sources
+- orr-2024-tbi-biomechanics
+- meaney-2014-tbi-mechanics
+- mesfin-2025-dai
+- aromatario-2021-hematoma
+- nice-2023-ng232-head-injury
+- stiell-2001-canadian-ct-head-rule
+- silverberg-2023-acrm-mtbi

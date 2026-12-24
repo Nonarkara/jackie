@@ -1,0 +1,29 @@
+%%front
+title: Hands, eyes, distance
+say: Stay back. I am leaving.
+do:
+- Look at the hands first.
+- Watch whether the gap between you is closing.
+- If the gap closes after a threat, leave.
+run: Distance is time. Time is for leaving.
+%%back
+## Hands
+
+Elite officers fixated on the assailant's weapon or hand in 71% of their final fixations, against a high of 34% for rookies [@vickers-lewinski-2012]. That is a trained looking pattern under threat, not a claim that every hidden weapon is visible.
+
+When a weapon is already in the offender's hand, the resistance pattern changes: forceful fighting was associated with more injury, and screaming or fleeing with less severe sexual abuse [@ullman-knight-1993-resistance].
+
+## Distance and the sequence
+
+In 159 homicide and assault incidents, disputes moved through identity attack, influence, threat, then physical violence [@felson-steadman-1983-situational]. A step closer after a threat is part of that sequence. Situation awareness is noticing that change and projecting the next step [@endsley-1995-situation-awareness].
+
+## Eyes
+
+Looking at someone is not the same as reading them. Lie detection sits near chance [@bond-depaulo-2006-deception]. Watch where attention and hands go. Do not try to diagnose character from a stare.
+
+%%sources
+- vickers-lewinski-2012
+- ullman-knight-1993-resistance
+- felson-steadman-1983-situational
+- endsley-1995-situation-awareness
+- bond-depaulo-2006-deception

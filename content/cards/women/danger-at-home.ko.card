@@ -1,0 +1,29 @@
+%%front
+title: 위험이 집에 있을 때
+say: 도움이 필요합니다. 여기는 안전하지 않습니다.
+do:
+- 무기를 든 위협, 목 졸림, 집 안의 총을 비상 신호로 본다.
+- 집 밖의 한 사람에게 무슨 일이 일어나는지 말한다.
+- 안전하게 떠날 수 있으면 사람에게 가고 긴급 기관에 전화한다.
+run: 집이 자동으로 안전한 곳은 아니다.
+%%back
+## 치명적 위험을 높이는 것
+
+친밀한 파트너에 의한 여성 살해 연구에서, 집 안의 총, 이전의 무기 위협, 집 안의 의붓자식, 통제하는 파트너와의 별거는 더 높은 위험과 연결되었다 [@campbell-2003-femicide] [@campbell-2009-danger-assessment]. 이전의 비치명적 목 졸림은 이후의 살인과 연결되었다. 미수 살인의 오즈비는 약 6.70, 완성 살인은 7.48이었다 [@glass-2008-nfs-homicide-risk].
+
+강제적 통제는 멍의 목록만이 아니라 지배의 양상이다 [@stark-2007-coercive-control] [@johnson-2008-typology].
+
+## 떠나는 일이 어려운 이유
+
+위험 도구의 예측력은 완만하다 [@messing-2013-ipv-risk]. 도움을 청하기 위해 완벽한 점수가 필요하지 않다. 당장 위험하면 현지 긴급 번호로 전화하고, 위치를 먼저 말한다 [@us-911gov].
+
+이 카드는 모든 가정의 안전 계획이 아니다. 아이가 있으면 비상 도움과 함께 전문 도움도 받는다.
+
+%%sources
+- campbell-2003-femicide
+- campbell-2009-danger-assessment
+- glass-2008-nfs-homicide-risk
+- stark-2007-coercive-control
+- johnson-2008-typology
+- messing-2013-ipv-risk
+- us-911gov

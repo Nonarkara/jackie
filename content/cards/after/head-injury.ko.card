@@ -1,0 +1,27 @@
+%%front
+title: 머리 부상과 뇌진탕
+say: 머리를 맞았습니다. 검사를 받아야 합니다.
+do:
+- 혼란, 구토, 발작, 동공 크기 차이, 또는 나빠지는 두통이 있으면 긴급 기관에 전화한다.
+- 머리 부상이 있는 사람을 "자서 낫게" 혼자 두지 않는다.
+- 심한 부상이 가능하면 목을 움직이지 않게 하고 도움을 기다린다.
+run: 머리 부상은 맞은 뒤에 나빠질 수 있다.
+%%back
+## 단순한 기절이 아닌 이유
+
+외상성 뇌손상은 기계적 손상으로 시작하고, 시간에 따라 이차 과정으로 이어진다 [@orr-2024-tbi-biomechanics] [@meaney-2014-tbi-mechanics]. 미만성 축삭 손상은 양성이고 되돌릴 수 있는 기절이 아니다 [@mesfin-2025-dai]. 경막외 혈종과 경막하 혈종은 나중에 드러날 수 있다 [@aromatario-2021-hematoma].
+
+NICE NG232는 머리 부상 평가와 초기 관리에 대한 현재 영국 지침이다 [@nice-2023-ng232-head-injury]. 캐나다 CT 두부 규칙은 영상이 필요한 고위험 소견을 나열한다 [@stiell-2001-canadian-ct-head-rule]. 경미한 TBI 기준은 의식 소실이 길거나 GCS가 낮으면 "경미"에서 제외한다 [@silverberg-2023-acrm-mtbi].
+
+## 할 일
+
+의료 평가를 받는다. 혼란스러우면 스스로 운전하지 않는다. 술과 머리 부상이 함께 있으면 악화가 가려진다.
+
+%%sources
+- orr-2024-tbi-biomechanics
+- meaney-2014-tbi-mechanics
+- mesfin-2025-dai
+- aromatario-2021-hematoma
+- nice-2023-ng232-head-injury
+- stiell-2001-canadian-ct-head-rule
+- silverberg-2023-acrm-mtbi
