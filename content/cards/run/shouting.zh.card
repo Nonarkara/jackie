@@ -1,0 +1,29 @@
+%%front
+title: 该喊什么，为什么
+say: 着火了。救命。报警。
+do:
+- 喊一个人们认得的具体词：着火了、救命，或当地的紧急服务。
+- 如果可以，指向一个人。
+- 一边喊一边继续走。
+run: 声音带来注意。注意是得到帮助的机会。
+%%back
+## 为什么要喊
+
+在 219 起被拍下的公共冲突中，90% 的案件至少有一名旁观者介入 [@philpot-2020-cctv]。旁观者从不帮忙，这个旧印象并不是监控画面所显示的。在危险的紧急情况中，旁观者效应更小，甚至不出现 [@fischer-2011-bystander-meta]。
+
+人越多，责任仍可能被摊开 [@darley-latane-1968]。具体的喊声，加上指向一个人的请求，是给一个人一份差事。
+
+## 这些话是什么
+
+正面的话是练习。英国指引说：告诉别人正在发生什么，不要害怕向陌生人求助 [@protectuk-bluebook-away] [@protectuk-public-area]。日本出入国在留管理厅建议：如果你自己打不了电话，就请附近的人帮忙 [@jp-moj-110-119]。
+
+在一项病例系列中，有武器时尖叫或逃跑，与较轻的性侵害相关 [@ullman-knight-1993-resistance]。那不是保证。它是不要保持沉默的理由。
+
+%%sources
+- philpot-2020-cctv
+- fischer-2011-bystander-meta
+- darley-latane-1968
+- protectuk-bluebook-away
+- protectuk-public-area
+- jp-moj-110-119
+- ullman-knight-1993-resistance

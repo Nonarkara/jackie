@@ -1,0 +1,32 @@
+%%front
+title: 상대가 먼저 말을 걸 때
+say: 도와드릴 수 없습니다. 가겠습니다.
+do:
+- 안전하게 할 수 있으면 계속 걷는다.
+- 따라가서 두 번째 장소로 가지 않는다.
+- 말이 위협이나 줄어드는 거리로 바뀌면, 떠나고 누군가에게 알린다.
+run: 대화는 머물러야 할 의무가 아니다.
+%%back
+## 처음의 말이 중요한 이유
+
+많은 다툼은 알아볼 수 있는 순서로 고조된다. 정체성에 대한 공격, 영향력을 행사하려는 시도, 위협, 그리고 힘 [@felson-steadman-1983-situational]. 아직 말일 때 떠나는 것이 틈이다.
+
+성범죄자의 결정은 피해자와 상황의 단서에 좌우된다. 사냥 과정은 한 번의 충동이 아니라 선택의 연속으로 기술된다 [@beauregard-2007-hunting] [@beauregard-leclerc-2007]. 그것은 가해자의 의사결정을 기술한 것이지, 언제나 볼 수 있는 대본이 아니다.
+
+## 하지 말 것
+
+태도에서 거짓말을 잡아내려 하지 않는다. 정확도는 약 54%다 [@bond-depaulo-2006-deception]. 미행한다고 생각하는 사람과 맞서지 않는다 [@protectuk-public-area].
+
+갈등 완화 훈련에는 약간에서 중간 정도의 개선을 보인 증거가 일부 있으나, 거의 모든 평가는 질이 의심스러웠다 [@engel-2020-deescalation-review]. 이 카드는 특정 문장이 가해자를 진정시킨다고 주장하지 않는다.
+
+## 그 문장에 대하여
+
+"도와드릴 수 없습니다. 가겠습니다."는 떠나는 일을 말하기 쉽게 하는 연습용 문장이다. 연구가 뒷받침하는 것은 순서가 끝나기 전에 떠나는 것이다.
+
+%%sources
+- felson-steadman-1983-situational
+- beauregard-2007-hunting
+- beauregard-leclerc-2007
+- bond-depaulo-2006-deception
+- protectuk-public-area
+- engel-2020-deescalation-review

@@ -1,0 +1,31 @@
+%%front
+title: What does not work
+say: I am leaving.
+do:
+- Do not stay to trade blows.
+- Do not rely on a pressure-point myth or a movie knockout.
+- Do not assume fighting back always makes it worse — or always works.
+run: Leave. Myths waste the seconds you need.
+%%back
+## Myths the literature does not support
+
+**"Fighting back always makes rape worse."** Forceful fighting was associated with avoiding rape; resistance did not increase later offender violence in one study [@ullman-knight-1993-resistance] [@ullman-1998-escalate] [@zoucha-jensen-coyne-1993-resistance]. Caveat: a weapon in the hand changes the injury pattern [@ullman-knight-1993-resistance].
+
+**"Compliance is the safe default."** Across 27,595 incidents, self-protection reduced injury and loss compared with not resisting [@tark-kleck-2004-resisting].
+
+**"You can read a predator by body language."** Lie detection is about 54% [@bond-depaulo-2006-deception]. No demographic profile identifies a shooter [@silver-2018-pre-attack].
+
+**"A single technique ends every attack."** Anatomy sources describe injury. They do not give a street knockout rate. Pain is not a simple switch [@chen-2023-pain].
+
+**"Reading this manual trains the body."** Brief information programmes do not change sexually violent behaviour; skills training is the intervention with trial evidence [@degue-2014-prevention-review] [@senn-2015-resistance-rct].
+
+%%sources
+- ullman-knight-1993-resistance
+- ullman-1998-escalate
+- zoucha-jensen-coyne-1993-resistance
+- tark-kleck-2004-resisting
+- bond-depaulo-2006-deception
+- silver-2018-pre-attack
+- chen-2023-pain
+- degue-2014-prevention-review
+- senn-2015-resistance-rct

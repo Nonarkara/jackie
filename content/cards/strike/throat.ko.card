@@ -1,0 +1,27 @@
+%%front
+title: 목과 기도
+say: 놓으십시오.
+do:
+- 목을 쳐야 하면, 붙잡힘을 끊기 위해 치고 떠난다.
+- 이미 쓰러진 사람을 계속 치지 않는다.
+- 누구든 목이 졸리거나 목을 맞았으면 의료 도움을 받는다.
+run: 기도는 벌하기 위한 표적이 아니다. 풀려나는 마지막 길이다.
+%%back
+## 목이 위험한 이유
+
+미국 후두 외상 환자 4,134명 중 85.9%가 둔상이었다. 갑상 연골 골절은 72.1%, 목소리 변화는 41.3%, 호흡 곤란은 16.0%에서 일어났다 [@moroco-2023-laryngeal-fx]. 급성 외부 후두 손상은 생명을 위협할 수 있다 [@schaefer-2014-laryngeal-trauma]. 설골 골절은 기도를 막을 수 있다 [@levine-2006-hyoid].
+
+목의 압력은 경동맥에도 영향을 줄 수 있다. 박리는 뇌졸중의 알려진 원인이다 [@debette-2009-cad] [@biller-2014-aha]. 목 졸림 뒤의 지연된 경동맥 손상이 기록되어 있다 [@clarot-2005-delayed-carotid-dissection].
+
+## 법적 한계
+
+생명을 위협하는 힘은 더 엄격하게 판단된다. 인권 기준은 임박한 죽음이나 중상에 대한 최후 수단으로만 치명적 힘을 다룬다 [@intl-2019-hrc-gc36]. 더 약한 수단이 실패했거나 쓸 수 없을 때, 풀려나기 위해서만 목을 치고, 그다음 떠난다.
+
+%%sources
+- moroco-2023-laryngeal-fx
+- schaefer-2014-laryngeal-trauma
+- levine-2006-hyoid
+- debette-2009-cad
+- biller-2014-aha
+- clarot-2005-delayed-carotid-dissection
+- intl-2019-hrc-gc36

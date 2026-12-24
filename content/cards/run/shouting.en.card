@@ -1,0 +1,29 @@
+%%front
+title: What to shout, and why
+say: Fire. Help. Call the police.
+do:
+- Shout a specific word people recognise: fire, help, or the local emergency service.
+- Point at one person if you can.
+- Keep moving while you shout.
+run: Noise brings attention. Attention is a chance to get help.
+%%back
+## Why shout
+
+In 219 filmed public conflicts, at least one bystander intervened in 90% of cases [@philpot-2020-cctv]. The old picture that bystanders never help is not what the CCTV showed. In dangerous emergencies the bystander effect is smaller or absent [@fischer-2011-bystander-meta].
+
+Larger groups can still spread responsibility [@darley-latane-1968]. A specific shout, and a pointed request, gives one person a job.
+
+## What the words are
+
+The words on the front are practice. UK guidance says to tell people what is happening and not to be afraid to ask strangers for help [@protectuk-bluebook-away] [@protectuk-public-area]. Japan's Immigration Services Agency advises asking someone nearby for help if you cannot call yourself [@jp-moj-110-119].
+
+Screaming or fleeing when a weapon was present was associated with less severe sexual abuse in one case series [@ullman-knight-1993-resistance]. That is not a promise. It is a reason not to stay silent.
+
+%%sources
+- philpot-2020-cctv
+- fischer-2011-bystander-meta
+- darley-latane-1968
+- protectuk-bluebook-away
+- protectuk-public-area
+- jp-moj-110-119
+- ullman-knight-1993-resistance

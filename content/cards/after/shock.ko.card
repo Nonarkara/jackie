@@ -1,0 +1,26 @@
+%%front
+title: 쇼크
+say: 창백하고, 차갑고, 혼란스럽습니다. 지금 전화하십시오.
+do:
+- 긴급 기관에 전화한다.
+- 출혈을 멈춘다. 안전하면 사람을 눕힌다.
+- 외투나 담요로 따뜻하게 한다. 음식이나 음료를 주지 않는다.
+run: 출혈 뒤의 쇼크는 시간이 급한 비상이다.
+%%back
+## 여기서 쇼크가 무엇인가
+
+출혈성 쇼크는 시간이 급하다. 출혈 조절이 늦으면 저체온, 산증, 응고 실패로 이어진다 [@cannon-2018-hemorrhagic-shock]. 치료는 용적과 순환을 목표로 한다. 출혈은 그래도 멈춰야 한다 [@gutierrez-2004-hemorrhagic-shock] [@fecher-2021-hemorrhagic-shock].
+
+실신은 같은 것이 아니다. 미주신경성 실신은 심박출과 혈관 긴장의 반사적 저하다 [@jardine-2018-vasovagal] [@adkisson-2017-reflex-syncope]. 외상 뒤에는 임상의가 아니라고 할 때까지 더 나쁜 가능성을 가정한다.
+
+## 응급처치
+
+출혈을 먼저 멈춘다 [@acs-2025-atls11]. 사람을 따뜻하게 한다. 전화한다. 쓰러지고 있는 쇼크 환자를 "바람 쐬게" 앉히지 않는다.
+
+%%sources
+- cannon-2018-hemorrhagic-shock
+- gutierrez-2004-hemorrhagic-shock
+- fecher-2021-hemorrhagic-shock
+- jardine-2018-vasovagal
+- adkisson-2017-reflex-syncope
+- acs-2025-atls11

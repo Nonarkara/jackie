@@ -1,0 +1,32 @@
+%%front
+title: 让围观的人真的出手
+say: 你——穿蓝外套的。请打急救电话。有人在跟我。
+do:
+- 选定一个人。用对方听得见的细节。
+- 只求一件事：打电话、陪你走，或去叫工作人员。
+- 如果对方要打电话，告诉他地点。
+run: 和人待在一起，直到帮助到来，或你到了有工作人员的地方。
+practice: 练习请附近的店员打电话求助。你第一句会说什么？
+practice_answer: 你——请打急救电话。有人在跟我。
+practice_alt: 一名女子隔着柜台对店员说话。
+%%back
+## 人群确实会帮忙
+
+在 219 起监控拍下的真实公共冲突中，90% 的冲突至少有一名旁观者介入 [@philpot-2020-cctv]。旁观者更可能帮助同群体的陌生人；群体规模既能促进介入，也能抑制介入 [@levine-crowther-2008]。在危险的紧急情况中，旁观者效应更小 [@fischer-2011-bystander-meta]。
+
+经典发现仍然成立：目击者越多，个人责任感可能越低 [@darley-latane-1968]。所以你要点名一个人。
+
+## 求什么
+
+ProtectUK 说：告诉别人正在发生什么，不要害怕向陌生人求助 [@protectuk-bluebook-away] [@protectuk-public-area]。日本官方指引说：如果你自己打不了紧急电话，就请附近的人帮忙 [@jp-moj-110-119]。
+
+正面那句话是练习用语。
+
+%%sources
+- philpot-2020-cctv
+- levine-crowther-2008
+- fischer-2011-bystander-meta
+- darley-latane-1968
+- protectuk-bluebook-away
+- protectuk-public-area
+- jp-moj-110-119

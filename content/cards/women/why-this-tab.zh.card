@@ -1,0 +1,31 @@
+%%front
+title: 为什么要有这一栏
+say: 我可以离开。
+do:
+- 把不安当作挪开的理由，不要当作失礼。
+- 记住：多数性暴力来自认识的人，不只来自陌生人。
+- 其他栏目也要用。脱身、求助和事后照料，不是按性别划分的技能。
+run: 这一栏补充数据对女性怎么说。它不代替这本书的其余部分。
+%%back
+## 为什么单独一栏
+
+世卫组织的患病率综合估计：15–49 岁曾有伴侣的女性中，27% 经历过身体和/或性方面的亲密伴侣暴力；15 岁及以上女性中，几乎每 3 人就有 1 人经历过亲密伴侣暴力或非伴侣性暴力 [@who-2021-prevalence] [@sardinha-2022-global]。在美国 2010 年 NISVS 中，每 5 名女性就有 1 名报告一生中曾被强奸 [@black-2011-nisvs]。
+
+多数女性强奸受害者报告的是亲密伴侣或熟人，不是陌生人 [@black-2011-nisvs] [@krebs-2007-csa]。一本只教陌生人危险的手册，会错过更大的模式。
+
+## 证据对反抗怎么说
+
+一项随机课程把大一女生一年内被强奸得逞的风险从 9.8% 降到 5.2% [@senn-2015-resistance-rct]。用力反抗与避免被强奸相关 [@ullman-knight-1993-resistance]。简短的知识宣传没有显示出同样的行为效果 [@degue-2014-prevention-review]。
+
+## 局限
+
+这些研究几乎全部来自北美、英国或澳大利亚。把数字当作模式来读。
+
+%%sources
+- who-2021-prevalence
+- sardinha-2022-global
+- black-2011-nisvs
+- krebs-2007-csa
+- senn-2015-resistance-rct
+- ullman-knight-1993-resistance
+- degue-2014-prevention-review

@@ -1,0 +1,36 @@
+%%front
+title: The legal line: force that is proportionate
+say: I am leaving.
+do:
+- Leave if you can. Force is for when you cannot.
+- Use only what you need to get free.
+- Stop when the attack stops. Then get help.
+run: Escape is easier to justify than a continued fight.
+%%back
+## The common core
+
+Places differ, but the reviewed laws share a core: force must answer an imminent unlawful threat, and it must not go beyond what is needed.
+
+- Thailand: Criminal Code section 68 is lawful self-defence; section 69 is excessive defence. Section 67 is necessity, not self-defence [@th-1956-cc-s68] [@th-1956-cc-s69] [@th-1956-cc-s67].
+- United Kingdom: force is judged on the circumstances as the person believed them; retreat is a factor, not a duty; ordinary cases use a proportionate test [@uk-2008-cjia-s76] [@uk-1971-palmer].
+- Japan: an act unavoidably done against imminent unlawful infringement is not punishable; excess may still be reduced [@jp-1907-penal-code-art36].
+- Korea: reasonable grounds are required; excess may be mitigated [@kr-2023-criminal-act-art21].
+- China: justifiable defence stops a present unlawful attack; obvious excess can still bring liability [@cn-1997-criminal-law-art20].
+- United States: state law varies. The Model Penal Code uses immediate necessity and limits deadly force [@us-1962-mpc-304]. Florida has no duty to retreat in stated circumstances, but force must still be reasonably believed necessary [@us-2026-fl-776012].
+
+## Limits
+
+This is information, not legal advice. Women who use force, including against partners, often meet doctrine built around public fights between men [@intl-2022-mcpherson-women-selfdefence].
+
+%%sources
+- th-1956-cc-s68
+- th-1956-cc-s69
+- th-1956-cc-s67
+- uk-2008-cjia-s76
+- uk-1971-palmer
+- jp-1907-penal-code-art36
+- kr-2023-criminal-act-art21
+- cn-1997-criminal-law-art20
+- us-1962-mpc-304
+- us-2026-fl-776012
+- intl-2022-mcpherson-women-selfdefence

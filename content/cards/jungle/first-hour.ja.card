@@ -1,0 +1,29 @@
+%%front
+title: 最初の一時間：止まり・息をし・見る
+say: 止まる。見る。さまよわない。
+do:
+- 座る。ゆっくり息をする。安全な水があるなら飲む。
+- けがを確かめる。重い出血を止める。
+- 避難、水、合図を探す。まだ長い歩きを始めない。
+run: 最初の一時間は、問題を大きくしないためにある。
+%%back
+## なぜ止まるか
+
+パニックは、ほとんどの緊急事態のまずい記述である。人はしばしば助け合い、行動する [@quarantelli-1954-panic] [@drury-2009-solidarity]。それでも、手がかりなく歩く迷った人は、円を描きやすい [@souman-2009]。生存の心理学は、最初の判断を決定的だと扱う [@leach-1994] [@gonzales-2003]。
+
+ゆっくりした呼吸は生理的な覚醒を下げうる。恐怖を魔法のように消すわけではない [@laborde-2022-slow-breathing] [@balban-2023-breathwork]。考えるために使い、それから行動する。
+
+## 見ること
+
+けが、天候、残りの明るさ、水、誰かが経路を知っているかを記す。動くなら、あとで合図、ビーコン、または書いたメモで救助者に伝える [@wms-sar-2024] [@noaa-sarsat]。
+
+%%sources
+- quarantelli-1954-panic
+- drury-2009-solidarity
+- souman-2009
+- leach-1994
+- gonzales-2003
+- laborde-2022-slow-breathing
+- balban-2023-breathwork
+- wms-sar-2024
+- noaa-sarsat

@@ -1,0 +1,27 @@
+%%front
+title: If your wrist is grabbed
+say: Let go.
+do:
+- Shout. Pull toward the thumb side of the grip, where the fingers meet.
+- Drop your weight and turn your body, rather than wrestling arm against arm.
+- As soon as the grip breaks, run to people.
+run: The grab is not the fight. The exit is.
+%%back
+## What this card is
+
+The actions on the front are practice for this manual. This bibliography does not contain a trial of a named wrist-release technique. What it does support is resistance and escape: forceful physical resistance and fleeing were associated with rape avoidance [@zoucha-jensen-coyne-1993-resistance] [@ullman-knight-1993-resistance], and self-protection reduced injury and loss across 27,595 incidents [@tark-kleck-2004-resisting].
+
+## Why shout and leave
+
+Bystanders intervened in most filmed public conflicts [@philpot-2020-cctv]. Stress impairs fine control and working memory [@shields-2016-stress-executive], so the movement has to be simple: break the line of the grip, shout, go.
+
+Finger and hand injuries are common in trauma care and can cost function if untreated [@ramponi-2015-pip] [@mcdaniel-2023-phalanx]. That is a reason to get free and leave, not a reason to stay and trade grips.
+
+%%sources
+- zoucha-jensen-coyne-1993-resistance
+- ullman-knight-1993-resistance
+- tark-kleck-2004-resisting
+- philpot-2020-cctv
+- shields-2016-stress-executive
+- ramponi-2015-pip
+- mcdaniel-2023-phalanx

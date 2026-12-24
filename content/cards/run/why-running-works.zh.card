@@ -1,0 +1,29 @@
+%%front
+title: 为什么逃比打好
+say: 我要走了。
+do:
+- 朝人、门和光跑。
+- 不要留下来求赢。
+- 只有逃不掉时才打。
+run: 一击换来的几秒，是用来跑的。
+%%back
+## 目标是脱身
+
+在 27,595 起人身接触类犯罪中，自我保护相比不反抗，降低了受伤和损失 [@tark-kleck-2004-resisting]。用力反抗和逃跑与避免被强奸相关 [@zoucha-jensen-coyne-1993-resistance] [@ullman-knight-1993-resistance]。在一项警方报案研究中，反抗并没有增加对方之后的暴力 [@ullman-1998-escalate]。
+
+一项随机对照的抵抗课程，把大一女生一年内被强奸得逞的风险从 9.8% 降到 5.2% [@senn-2015-resistance-rct]。那是技能训练，并不保证读这张卡片就够了 [@degue-2014-prevention-review]。
+
+## 为什么不要留下来打
+
+打斗让你留在对方够得着的范围。跑步改变这个范围。冲刺速度受地面反作用力限制，不是电影里那种“腿速” [@weyand-2010-limits]。你不必很快。你需要开始，并且朝求助的方向跑。
+
+当武器已经在手里时，用力打斗与更多受伤相关 [@ullman-knight-1993-resistance]。那时距离和逃跑更要紧。
+
+%%sources
+- tark-kleck-2004-resisting
+- zoucha-jensen-coyne-1993-resistance
+- ullman-knight-1993-resistance
+- ullman-1998-escalate
+- senn-2015-resistance-rct
+- degue-2014-prevention-review
+- weyand-2010-limits

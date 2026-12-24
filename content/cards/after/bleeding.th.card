@@ -1,0 +1,29 @@
+%%front
+title: เลือดออก: กดแผลโดยตรง
+say: กดตรงนี้ กดค้างไว้
+do:
+- กดแผลแรง ๆ ด้วยผ้าหรือมือ อย่ายกขึ้นดูบ่อย ๆ
+- ถ้าเลือดซึมผ่าน ให้เพิ่มผ้าทับ อย่าเอาชั้นแรกออก
+- ถ้าแขนหรือขาเลือดออกมากและการกดไม่พอ ให้ใช้สายรัดห้ามเลือดถ้ามีและรู้วิธีใช้
+run: โทรฉุกเฉิน กดค้างไว้จนกว่าเจ้าหน้าที่จะรับช่วง
+%%back
+## ทำไมต้องกด
+
+การกดตรงทันทีเป็นการกระทำแรกหลักสำหรับเลือดออกภายนอก [@jacobs-2013-hartford-consensus] [@hewett-brumberg-2024-aha-arc-first-aid] [@singletary-2020-ilcor-first-aid] ผู้ช่วยเหลือทั่วไปควรทำได้ทั้งการกด การอุดแผล และการรัดห้ามเลือด [@pons-jacobs-nd-stop-the-bleed]
+
+ในการบาดเจ็บแขนขาอย่างหนัก การไม่มีสายรัดห้ามเลือดก่อนถึงโรงพยาบาลสัมพันธ์กับการตายจากภาวะช็อกเหตุเสียเลือดที่สูงขึ้น [@scerbo-2017-trauma-center-too-late] การใช้สายรัดห้ามเลือดฉุกเฉินไม่สัมพันธ์กับการเสียแขนขาที่เกิดจากสายรัดในชุดหนึ่ง [@kragh-2009-survival-tourniquet] แนวทางก่อนถึงโรงพยาบาลแนะนำให้ใช้สายรัดห้ามเลือดเร็วสำหรับการเลือดออกที่แขนขาที่คุกคามชีวิต [@bulger-2014-acs-cot-hemorrhage]
+
+## ข้อจำกัด
+
+สายรัดห้ามเลือดมีไว้สำหรับเลือดออกที่แขนขาที่คุกคามชีวิต ไม่ใช่แผลถลอก การฝึกทำให้ทักษะดีขึ้น หลักฐานว่าการฝึกคนทั่วไปทำให้ผลลัพธ์ของผู้ป่วยดีขึ้นยังมีจำกัด [@kendall-2025-first-aid-training-cochrane] [@nichols-2022-stop-the-bleed-review]
+
+%%sources
+- jacobs-2013-hartford-consensus
+- hewett-brumberg-2024-aha-arc-first-aid
+- singletary-2020-ilcor-first-aid
+- pons-jacobs-nd-stop-the-bleed
+- scerbo-2017-trauma-center-too-late
+- kragh-2009-survival-tourniquet
+- bulger-2014-acs-cot-hemorrhage
+- kendall-2025-first-aid-training-cochrane
+- nichols-2022-stop-the-bleed-review

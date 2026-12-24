@@ -1,0 +1,30 @@
+%%front
+title: 뒤에서 붙잡혔을 때
+say: 도와주세요. 놓으십시오.
+do:
+- 체중을 떨어뜨린다. 무겁고 들어 올리기 어렵게 만든다.
+- 팔이 묶여 있으면 무릎, 발등, 또는 사타구니를 친다.
+- 붙잡힘이 느슨해지는 즉시 사람 쪽으로 뛴다.
+run: 풀려난다. 그다음 간다. 싸움을 끝내려고 돌아서지 않는다.
+%%back
+## 연습이라고 표시된 연습
+
+체중을 떨어뜨리고, 가까운 급소를 치고, 뛰는 것은 이 매뉴얼의 비상 페이지 순서다. 그것은 연습이지, 기술 시험에서 나온 결과가 아니다. 있는 연구는 풀려나서 떠나는 일을 뒷받침한다. 도망과 힘으로 하는 저항은 강간을 피하는 것과 연결되었다 [@ullman-knight-1993-resistance] [@zoucha-jensen-coyne-1993-resistance].
+
+## 왜 그 급소인가
+
+무릎은 비틀림과 타격 아래에서 예측 가능한 방식으로 무너지는 관절이다. 탈구는 혈관 손상의 위험이 있다 [@wharton-2026-knee-dislocation] [@stannard-2020-popliteal]. 사타구니는 신경이 많이 분포한다. 둔한 고환 외상은 고환을 파열시킬 수 있다 [@dalton-2016-scrotal] [@mucunguzi-2025-rupture]. 그곳의 짧은 일격은 붙잡힘을 느슨하게 해서 뛸 수 있게 하려는 것이지, 벌하려는 것이 아니다.
+
+## 그다음
+
+목이 졸리거나 목이 붙잡혔으면, 자국이 보이지 않아도 진료를 받는다 [@strack-2001-300-cases-legal] [@white-2024-fflm-nfs-guideline].
+
+%%sources
+- ullman-knight-1993-resistance
+- zoucha-jensen-coyne-1993-resistance
+- wharton-2026-knee-dislocation
+- stannard-2020-popliteal
+- dalton-2016-scrotal
+- mucunguzi-2025-rupture
+- strack-2001-300-cases-legal
+- white-2024-fflm-nfs-guideline

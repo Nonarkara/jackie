@@ -411,7 +411,10 @@ body.is-card { padding-bottom: var(--strip); }
 [hidden] { display: none !important; }
 @media (max-width: 1023px) {
   .can-flip:not(.is-flipped) .notes, .can-flip.is-flipped .card { display: none; }
-  html:has(body.is-card) { scroll-padding-top: 56px; scroll-padding-bottom: 64px; }
+  html:has(body.is-card) { scroll-padding-top: 56px; scroll-padding-bottom: 72px; }
+  /* Keep the notebook's last controls above the fixed phone strip, so a
+     source-return link is not left half under the chrome. */
+  .notes { padding-bottom: calc(var(--strip) + var(--s4)); }
   .strip a, .strip button { padding-inline: var(--s2); }
   /* Give enlarged prompt text room without shrinking the reader's type. */
   .practice-plate { width: min(100%, clamp(152px, 288px - 4rem, 224px)); }
@@ -496,7 +499,10 @@ body.is-card { padding-bottom: var(--strip); }
 .tabrow-label { font-weight: 700; }
 .tabrow-sum { color: var(--muted); font-size: var(--t-meta); }
 .tabrow-count { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; }
-.tabrow-first { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3) 0 0; margin-right: var(--s1); font-size: var(--t-meta); color: var(--ink); }
+.tabrow-first { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0 var(--s3) 0 0; margin-right: var(--s1); font-size: var(--t-meta); color: var(--ink); }
+.tabrow-cards { display: flex; flex-wrap: wrap; gap: 0 var(--s2); padding: 0 0 var(--s3); }
+.tabrow-planned { display: inline-flex; align-items: baseline; min-height: 44px; padding: var(--s2) var(--s3) var(--s2) 0; font-size: var(--t-meta); color: var(--muted); }
+.tabrow-flag { margin-left: var(--s1); font-size: var(--t-meta); color: var(--muted); }
 
 .foot, .foot-home { display: flex; flex-wrap: wrap; gap: var(--s4); padding: var(--s4) var(--s3); border-top: 1px solid var(--rule); font-size: var(--t-meta); }
 .preview-note { flex-basis: 100%; margin: 0; color: var(--muted); }
@@ -543,12 +549,22 @@ body.is-card { padding-bottom: var(--strip); }
 .pstep-n { font-size: var(--t-title); font-weight: 700; color: var(--coral-ink); font-variant-numeric: tabular-nums; line-height: 1.25; }
 .pstep-t { font-size: var(--t-title); line-height: 1.25; }
 .pstep:first-child .pstep-t { font-weight: 700; }
+/* Thai, Japanese and Korean wrap the three panic steps onto extra lines at
+   320×700. Tightening the step padding keeps the page on one screen without
+   shrinking the panic type. */
+@media (max-height: 720px) {
+  .is-panic .panic:not(.directory) { padding: var(--s2); }
+  .panic-title { margin-bottom: var(--s1); }
+  .pstep { padding: var(--s2) 0; }
+  .directory-link { margin-bottom: var(--s2); }
+  .panic-foot { padding-top: var(--s1); }
+}
 .panic-run {
   font-size: var(--t-title);
   color: var(--teal);
   font-weight: 600;
-  border-left: 4px solid var(--teal);
-  padding-left: var(--s3);
+  /* A left rule on the way-out line is a coloured side bar. The teal itself
+     already marks the way out; the type does the rest. */
   margin-bottom: var(--s3);
 }
 
@@ -574,29 +590,37 @@ body.is-card { padding-bottom: var(--strip); }
 .pbox-hint { margin: 0; font-size: var(--t-meta); color: var(--muted); }
 .pbtn-copy { margin-top: var(--s2); }
 
-/* Seven jurisdictions in four columns leave three on the last row, never one
-   alone. Four columns cannot hold a country name once the reader enlarges the
-   text — "Thaila/nd", "United Kingd/om" — so below 16em the count drops to two
-   and the seventh spans the row. The test is the width of the page measured in
-   its own type, not in pixels: doubling the text leaves the window exactly as
-   wide as it was, and only the em count notices. The container is the page,
-   set in the 18px body size, so 16em is 288px — the switch therefore also fires
-   at 320px, where four columns would be 66px wide. Measured across the five
-   languages: four columns at 390, 768, 1024 and 1440 at normal size; two
-   columns at 320, and at 390 from 125% text upward. No chip splits a Latin
-   word at any of those. Thai still wraps United Kingdom across two lines at
-   390, which is ordinary Thai line breaking — the script has no word spaces —
-   and not a broken word. */
+/* Seven jurisdictions. Four columns leave an empty fourth cell on the second
+   row, so the last three chips share that row and fill it. Four columns cannot
+   hold a country name once the reader enlarges the text — "Thaila/nd", "United
+   Kingd/om" — so below 16em the count drops to two and the seventh spans the
+   row. The test is the width of the page measured in its own type, not in
+   pixels: doubling the text leaves the window exactly as wide as it was, and
+   only the em count notices. The container is the page, set in the 18px body
+   size, so 16em is 288px — the switch therefore also fires at 320px, where four
+   columns would be 66px wide. Measured across the five languages: four columns
+   at 390, 768, 1024 and 1440 at normal size; two columns at 320, and at 390
+   from 125% text upward. No chip splits a Latin word at any of those. Thai
+   still wraps United Kingdom across two lines at 390, which is ordinary Thai
+   line breaking — the script has no word spaces — and not a broken word. */
 .panic.directory { container-type: inline-size; }
 .directory .jump {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: var(--s2);
   margin: var(--s2) 0 var(--s3);
 }
-.directory .jump a { padding: var(--s1); text-align: center; line-height: 1.2; }
+.directory .jump a {
+  grid-column: span 3;
+  padding: var(--s1);
+  text-align: center;
+  line-height: 1.2;
+}
+.directory .jump a:nth-child(n+5) { grid-column: span 4; }
 @container (max-width: 16em) {
   .directory .jump { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .directory .jump a,
+  .directory .jump a:nth-child(n+5) { grid-column: span 1; }
   .directory .jump a:last-child { grid-column: 1 / -1; }
 }
 .ecountries, .enums { list-style: none; padding: 0; margin: 0; }

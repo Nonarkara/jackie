@@ -1,0 +1,27 @@
+%%front
+title: 手腕被抓住时
+say: 放开。
+do:
+- 喊。朝拇指那一侧、手指交会的地方抽。
+- 沉下重心并转身，不要用胳膊硬拧胳膊。
+- 抓握一松开，就跑向人。
+run: 被抓住不是这场打斗。出口才是。
+%%back
+## 这张卡片是什么
+
+正面的动作是本手册的练习。这份书目里没有针对某一种具名手腕解脱技术的试验。它支持的是反抗和脱身：用力的身体反抗和逃跑与避免被强奸相关 [@zoucha-jensen-coyne-1993-resistance] [@ullman-knight-1993-resistance]；在 27,595 起事件中，自我保护降低了受伤和损失 [@tark-kleck-2004-resisting]。
+
+## 为什么要喊、要离开
+
+在大多数被拍下的公共冲突中，旁观者介入了 [@philpot-2020-cctv]。压力会损害精细控制和工作记忆 [@shields-2016-stress-executive]，所以动作必须简单：打断抓握的方向，喊，走。
+
+手指和手的损伤在创伤救治中常见，不处理可能损失功能 [@ramponi-2015-pip] [@mcdaniel-2023-phalanx]。那是挣脱并离开的理由，不是留下来比谁抓得更紧的理由。
+
+%%sources
+- zoucha-jensen-coyne-1993-resistance
+- ullman-knight-1993-resistance
+- tark-kleck-2004-resisting
+- philpot-2020-cctv
+- shields-2016-stress-executive
+- ramponi-2015-pip
+- mcdaniel-2023-phalanx

@@ -1,0 +1,28 @@
+%%front
+title: 그다음: 의료와 증거
+say: 성폭행 의료 검진이 필요합니다.
+do:
+- 할 수 있는 한 빨리 응급 또는 전문 진료로 간다.
+- HIV PEP, 응급 피임, 부상 치료를 묻는다.
+- 법의학 증거를 원할 수 있으면, 안내를 받기 전에 씻거나, 옷을 바꾸거나, 마시지 않으려 한다.
+run: 돌봄이 먼저다. 증거는 원할 때. 오늘 신고하지 않아도 진료를 받을 수 있다.
+%%back
+## 시간이 중요한 돌봄
+
+HIV 노출 후 예방은 가능한 한 빨리, 이상적으로는 24시간 안에, 늦어도 72시간 안에 시작해야 하며, 28일 과정이다 [@who-2024-hiv-pep] [@tanner-2025-cdc-npep]. 응급 피임은 폭행을 포함한 보호되지 않은 성적 노출 뒤에 제공되어야 한다 [@acog-2015-emergency-contraception]. 12–45세 여성의 강간 1건당 추정 임신율은 5.0%다 [@holmes-1996-rape-related-pregnancy].
+
+WHO 임상 지침은 강간과 친밀한 파트너 폭력 뒤의 돌봄을 다룬다 [@who-2020-rape-ipv-clinical-management]. 미국 법무부는 성폭행 의료·법의학 검진의 국가 지침을 낸다 [@usdoj-2024-national-protocol]. 현지 체계는 다르다. 어디에 있느냐에 무엇이 적용되는지 임상의에게 묻는다.
+
+## 목 졸림
+
+목이 졸렸으면 그렇게 말한다. 목 졸림 피해자의 약 절반은 눈에 보이는 목 부상이 없다 [@strack-2001-300-cases-legal]. 자국이 없다고 해서 영상 검사 여부가 정해져서는 안 된다 [@white-2024-fflm-nfs-guideline].
+
+%%sources
+- who-2024-hiv-pep
+- tanner-2025-cdc-npep
+- acog-2015-emergency-contraception
+- holmes-1996-rape-related-pregnancy
+- who-2020-rape-ipv-clinical-management
+- usdoj-2024-national-protocol
+- strack-2001-300-cases-legal
+- white-2024-fflm-nfs-guideline

@@ -1,0 +1,30 @@
+%%front
+title: 这里的常态是什么
+say: 这里不对劲。我先换个位置。
+do:
+- 先记住这个地方平常是什么样。
+- 看人们在做什么，而不是看他们像谁。
+- 节奏一变，趁还来得及，先挪开。
+run: 朝有人和有光的地方走，不要往更空的地方钻。
+%%back
+## 看什么
+
+犯罪并不是均匀分布的。日常活动、可能的目标和缺失的看守者碰到一起时，犯罪就会集中 [@cohen-felson-1979-routine-activity]。公交站犯罪集中在具有某些环境特征的站点，而不是每一个站点 [@loukaitou-sideris-1999-bus-stop]。对犯罪的恐惧也会集中在与视野、藏身和逃离有关的热点 [@nasar-fisher-1993-hotspots]。
+
+有用的技能是情境觉察：看见场景里有什么，理解它意味着什么，并预判下一步 [@endsley-1995-situation-awareness]。这是在读场所和其中的行为，不是在读脸。
+
+## 读不出来的东西
+
+你无法靠外表从人群里挑出危险的人。FBI 对 63 名主动枪手的研究，没有发现任何可以指认他们的人口学特征 [@silver-2018-pre-attack]。对一张脸的印象在 100 毫秒内形成，给更多时间也几乎不变。那衡量的是速度，不是准确度 [@willis-todorov-2006-first-impressions]。
+
+## 关于那句话
+
+“这里不对劲。我先换个位置。”是练习用语。研究支持的是察觉场景变了然后离开。它并不支持任何一句话能结束对峙。
+
+%%sources
+- cohen-felson-1979-routine-activity
+- loukaitou-sideris-1999-bus-stop
+- nasar-fisher-1993-hotspots
+- endsley-1995-situation-awareness
+- silver-2018-pre-attack
+- willis-todorov-2006-first-impressions

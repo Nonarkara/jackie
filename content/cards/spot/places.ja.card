@@ -1,0 +1,34 @@
+%%front
+title: 暴力はどこに集中するか
+say: 人から見える場所へ移動します。
+do:
+- 人のいない縁を見る。孤立した停留所、閉まった店、死角の角。
+- 見通しがあり、他の人がいて、出口が見える道を選ぶ。
+- 公共交通では、係員かカメラと、他の乗客がいる場所にいる。
+run: 見張り役から離れるのではなく、見張り役の方へ動く。
+%%back
+## 人の種類ではなく、場所
+
+日常活動理論は、日常の動き、適した対象、見張り役の不在が重なる場所に犯罪を置く [@cohen-felson-1979-routine-activity]。犯罪はホットスポットにも集中する。少数の場所が、事件の大きな割合を占める [@sherman-1989-hot-spots] [@weisburd-2015-law-crime-concentration]。
+
+バス停の犯罪は、特定の環境属性がある停留所に集まる [@loukaitou-sideris-1999-bus-stop]。国際的なレビューは、公共交通における女性と女の子へのセクシュアルハラスメントと暴行が広く、過小報告され、混雑と孤立に形づくられていることを見つけた [@gekoski-2017-public-transport]。
+
+犯罪への恐れは、見通し、隠れ場所、逃げ道が悪い場所に集まる [@nasar-fisher-1993-hotspots] [@fisher-nasar-1992-prospect]。
+
+## 限界
+
+公共の場所の防犯カメラは、実験地域で犯罪を控えめな16%減らした [@welsh-2009-cctv]。照明の改善も、メタ分析で犯罪を減らした [@farrington-2002-lighting]。どちらも、悪い場面から去ることの代わりにはならない。
+
+女性への性暴力の多くは、暗い場所の見知らぬ人ではなく、知っている人による [@black-2011-nisvs]。それでも、路上と交通機関での遭遇では、場所は意味を持つ。
+
+%%sources
+- cohen-felson-1979-routine-activity
+- sherman-1989-hot-spots
+- weisburd-2015-law-crime-concentration
+- loukaitou-sideris-1999-bus-stop
+- gekoski-2017-public-transport
+- nasar-fisher-1993-hotspots
+- fisher-nasar-1992-prospect
+- welsh-2009-cctv
+- farrington-2002-lighting
+- black-2011-nisvs

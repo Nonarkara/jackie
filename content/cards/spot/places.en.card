@@ -1,0 +1,34 @@
+%%front
+title: Where violence concentrates
+say: I am moving to where people can see me.
+do:
+- Notice empty edges: isolated stops, closed shops, blind corners.
+- Prefer routes with prospect, other people, and a visible exit.
+- On public transport, stay where staff or cameras and other passengers are.
+run: Move toward guardianship, not away from it.
+%%back
+## Places, not types of people
+
+Routine activity theory locates crime where everyday movement, a suitable target, and a missing guardian meet [@cohen-felson-1979-routine-activity]. Crime also concentrates in hot spots; a small share of places accounts for a large share of events [@sherman-1989-hot-spots] [@weisburd-2015-law-crime-concentration].
+
+Bus-stop crime clusters at stops with particular environmental attributes [@loukaitou-sideris-1999-bus-stop]. An international review found sexual harassment and assault against women and girls on public transport to be widespread, under-reported, and shaped by crowding and isolation [@gekoski-2017-public-transport].
+
+Fear of crime clusters where prospect, refuge, and escape are poor [@nasar-fisher-1993-hotspots] [@fisher-nasar-1992-prospect].
+
+## Limits
+
+CCTV in public areas produced a modest 16% reduction in crime in experimental areas [@welsh-2009-cctv]. Lighting improvements also reduced crime in a meta-analysis [@farrington-2002-lighting]. Neither replaces leaving a bad scene.
+
+Most sexual violence against women is by someone known, not a stranger in a dark place [@black-2011-nisvs]. Place still matters for street and transport encounters.
+
+%%sources
+- cohen-felson-1979-routine-activity
+- sherman-1989-hot-spots
+- weisburd-2015-law-crime-concentration
+- loukaitou-sideris-1999-bus-stop
+- gekoski-2017-public-transport
+- nasar-fisher-1993-hotspots
+- fisher-nasar-1992-prospect
+- welsh-2009-cctv
+- farrington-2002-lighting
+- black-2011-nisvs

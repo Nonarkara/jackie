@@ -1,0 +1,31 @@
+%%front
+title: 뱀에 물렸을 때: 할 일과 절대 하지 말아야 할 일
+say: 뱀에 물렸습니다. 병원이 필요합니다.
+do:
+- 사람을 가만히 둔다. 물린 팔다리를 움직이지 않게 한다.
+- 붓기 전에 반지와 꽉 끼는 띠를 뺀다.
+- 병원으로 간다. 자르거나, 빨거나, 얼음을 대거나, 꽉 조이는 지혈대를 매지 않는다.
+run: 항독소가 치료다. 민간 응급처치는 시간을 버리고 해를 끼친다.
+%%back
+## 할 일
+
+WHO SEARO: 팔다리를 고정하고, 압박 패드를 쓰고, 진료로 간다 [@who-snakebites-2016] [@who-2016-snakebite-guidelines]. 체계적 검토는 압박 고정이 뒷받침 증거가 있는 유일한 기술이지만 일반인에게는 어렵다고 보았다. 실제적인 안내는 고정하고 이송하며, 지혈대를 피하라는 것이다 [@avau-2016-snakebite-first-aid]. 압박 고정은 붓기가 없는 신경독 물림을 위한 것이다 [@who-snakebites-2016] [@anzcor-9.4.8]. ANZCOR는 코브라과 물림에 대한 기술을 기술한다. 10분 이상 걸으면 붕대의 효과가 없어진다 [@howarth-1994].
+
+## 절대 하지 말아야 할 일
+
+절개, 흡인, 검은 돌, 꽉 조이는 동맥 지혈대는 해롭다 [@who-snakebites-2016] [@warrell-2005-adder-exotic-snakes] [@warrell-2010]. 항독소가 유일한 특이 치료다 [@gutierrez-2017]. 뱀 물림 중독은 해마다 수만 명의 죽음을 일으킨다 [@who-2026-snakebite-fact-sheet].
+
+북미 살무사 안내는 다른 종이나 지역에 그대로 옮겨서는 안 된다 [@wms-pitviper-2026] [@brandehoff-2026-wms-pitviper-update].
+
+%%sources
+- who-snakebites-2016
+- who-2016-snakebite-guidelines
+- avau-2016-snakebite-first-aid
+- anzcor-9.4.8
+- howarth-1994
+- warrell-2005-adder-exotic-snakes
+- warrell-2010
+- gutierrez-2017
+- who-2026-snakebite-fact-sheet
+- wms-pitviper-2026
+- brandehoff-2026-wms-pitviper-update

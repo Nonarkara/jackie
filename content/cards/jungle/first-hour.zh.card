@@ -1,0 +1,29 @@
+%%front
+title: 第一小时：停、呼吸、看
+say: 停下。看。不要乱走。
+do:
+- 坐下。慢慢呼吸。如果有安全的水，就喝。
+- 检查伤情。止住大量出血。
+- 找庇护所、水和信号。先不要开始长途步行。
+run: 第一小时是用来不把问题弄得更大。
+%%back
+## 为什么要停
+
+多数紧急情况里，人们会互相帮助，而不是一味恐慌 [@quarantelli-1954-panic] [@drury-2009-solidarity]。没有方向线索时，人会绕圈走 [@souman-2009]。最初的决定很关键 [@leach-1994] [@gonzales-2003]。
+
+慢呼吸能降低唤起，但抹不掉恐惧 [@laborde-2022-slow-breathing] [@balban-2023-breathwork]。
+
+## 看
+
+记下伤情、天气、光线、水和路线。若要移动，留下信号或便条 [@wms-sar-2024] [@noaa-sarsat]。
+
+%%sources
+- quarantelli-1954-panic
+- drury-2009-solidarity
+- souman-2009
+- leach-1994
+- gonzales-2003
+- laborde-2022-slow-breathing
+- balban-2023-breathwork
+- wms-sar-2024
+- noaa-sarsat

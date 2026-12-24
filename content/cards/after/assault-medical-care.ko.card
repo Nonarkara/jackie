@@ -1,0 +1,28 @@
+%%front
+title: 성폭행 뒤: 돌봄과 시간 제한
+say: 폭행 뒤에 돌봄이 필요합니다.
+do:
+- 할 수 있는 한 빨리 응급 또는 성폭행 서비스로 간다.
+- 72시간 안의 HIV PEP와 응급 피임을 묻는다.
+- 경찰에 신고할 준비가 되지 않아도 의료를 받을 수 있다.
+run: 일부 치료는 시간이 중요하다. 지금 간다.
+%%back
+## 실제인 시간 제한
+
+HIV PEP: 가능한 한 빨리, 이상적으로는 24시간 안에, 늦어도 72시간 안에 시작한다. 28일 치료다 [@who-2024-hiv-pep] [@tanner-2025-cdc-npep]. 응급 피임이 제공되어야 한다 [@acog-2015-emergency-contraception]. 성매개감염 돌봄은 현재 치료 지침을 따른다 [@workowski-2021-cdc-sti] [@who-2021-sti-guidelines].
+
+법의학 검진 지침이 있다. 미국 국가 지침이 한 예다 [@usdoj-2024-national-protocol]. WHO 지침은 인도적 현장을 다룬다 [@who-2020-rape-ipv-clinical-management]. 증거 기한에 대한 현지 규칙은 다르다. 서비스에 묻는다.
+
+## 마음과 몸
+
+성폭행은 이후의 PTSD와 자살 위험과 연결된다 [@dworkin-2017-sa-psychopathology]. 돌봄에는 부상, 감염, 임신 위험, 심리적 지원이 포함된다.
+
+%%sources
+- who-2024-hiv-pep
+- tanner-2025-cdc-npep
+- acog-2015-emergency-contraception
+- workowski-2021-cdc-sti
+- who-2021-sti-guidelines
+- usdoj-2024-national-protocol
+- who-2020-rape-ipv-clinical-management
+- dworkin-2017-sa-psychopathology

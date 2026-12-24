@@ -1,0 +1,32 @@
+%%front
+title: 周囲の人を動かす
+say: そこの青い上着の人。緊急通報してください。つけられています。
+do:
+- 一人を選ぶ。相手が聞ける細部を使う。
+- 一つの行動を頼む。通報する、一緒に歩く、係員を呼ぶ。
+- 通報してくれるなら、場所を伝える。
+run: 助けが来るか、係員のいる場所に着くまで、人と一緒にいる。
+practice: 近くの店員に助けの通報を頼む練習をする。最初に何と言うか。
+practice_answer: すみません、緊急通報をお願いします。つけられています。
+practice_alt: カウンター越しに店員に話しかける女性。
+%%back
+## 群衆は助ける
+
+防犯カメラに映った実際の公共の衝突219件では、90%の衝突で少なくとも一人の傍観者が介入した [@philpot-2020-cctv]。傍観者は、同じ集団の見知らぬ人を助けやすく、集団の大きさは介入を促すことも抑えることもある [@levine-crowther-2008]。危険な緊急時には、傍観者効果は小さい [@fischer-2011-bystander-meta]。
+
+古典的な発見は残る。目撃者が多いほど、個人の責任は小さくなりうる [@darley-latane-1968]。だから一人を名指しする。
+
+## 何を頼むか
+
+ProtectUKは、何が起きているかを人に伝え、見知らぬ人に助けを求めることを恐れないよう述べている [@protectuk-bluebook-away] [@protectuk-public-area]。日本の公式案内は、自分で緊急通報できないときは近くの人に頼むよう述べている [@jp-moj-110-119]。
+
+表の言葉は、練習用の表現である。
+
+%%sources
+- philpot-2020-cctv
+- levine-crowther-2008
+- fischer-2011-bystander-meta
+- darley-latane-1968
+- protectuk-bluebook-away
+- protectuk-public-area
+- jp-moj-110-119

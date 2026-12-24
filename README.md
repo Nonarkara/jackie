@@ -2,15 +2,17 @@
 
 A pocket manual for getting out of trouble.
 
-The four-card preview covers noticing when to leave, choosing an exit,
-asking for help, and making an emergency call. It includes an urgent-help
-page and a jurisdiction-based emergency directory in English, ไทย, 中文,
-日本語, and 한국어. The work in progress is preserved in the full outline
-and manuscripts.
+This build publishes the written cards of the manual: reading a situation,
+getting away, striking only to escape, situations that apply to women,
+jungle survival, and care afterwards. It includes an urgent-help page and a
+jurisdiction-based emergency directory in English, ไทย, 中文, 日本語, and
+한국어. Cards that are still only titles stay on the home index as planned,
+without links.
 
-The notebook on each preview card explains the supporting guidance and
+The notebook on each written card explains the supporting evidence and
 links to its source. Emergency directory entries show the source and review
-date. The preview awaits fluent language review before public launch.
+date. The Thai, Chinese, Japanese, and Korean text still awaits fluent
+language review before public launch.
 
 For Chef Jackie Liang.
 
@@ -83,10 +85,10 @@ An attack is usually the end of a process, not the start of one … [@fein-vosse
 cannot ship without its source.
 
 To propose a card, add its title to `content/outline.json` and put the
-manuscript in `content/cards/`. For the preview, include the approved route
-in `content/preview/cards.json` and provide complete versions in all five
-languages in `content/preview/cards/`. The preview derives its tabs, counts,
-navigation, and sources from that list.
+manuscript in `content/cards/`. A card ships when its outline status is
+`ready` and all five language files exist. The build derives tabs, counts,
+navigation, and sources from those ready cards. `content/preview/` keeps the
+earlier four-card review copy.
 
 ## The research
 

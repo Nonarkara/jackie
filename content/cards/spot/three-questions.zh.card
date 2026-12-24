@@ -1,0 +1,33 @@
+%%front
+title: 先问自己三个问题
+say: 我需要一条出路，也需要有人在。
+do:
+- 正在发生什么？看动作，不要猜对方是什么样的人。
+- 最近一条别人也能看见的出路在哪里？
+- 附近有谁，我能点名去问？
+run: 哪一条答不清楚，就边再看边往有人的地方走。
+%%back
+## 为什么是三个问题
+
+情境觉察，是看见场景里有什么、理解它、并预判下一步 [@endsley-1995-situation-awareness]。急性压力会损害工作记忆和认知灵活性，所以当下用一份短清单，胜过做一次长分析 [@shields-2016-stress-executive]。
+
+第一个问题，是把注意力留在行为上。针对公众人物的袭击，是一段可辨识过程的终点，不是凭空砸下来的 [@fein-vossekuil-1999-assassination]。在 159 起杀人与伤害案件中，争端按羞辱、施压、威胁、然后动手的顺序推进 [@felson-steadman-1983-situational]。
+
+第二个问题，是关于出口。在建筑疏散中，出口选择和动身前的时间是核心 [@kobes-2010-evacuation]。官方街头指引是：继续走，前往人多的地方 [@protectuk-bluebook-away]。
+
+第三个问题，是关于求助。在 219 起被拍下的公共冲突中，90% 的案件至少有一名旁观者介入 [@philpot-2020-cctv]。点名一个人，仍然胜过对一群人喊，因为人越多，责任越容易被摊开 [@darley-latane-1968]。
+
+## 局限
+
+这三个问题是本手册的练习。它们不是经过验证的筛查工具。恐惧是去看、去离开的提示，不是证明 [@kahneman-klein-2009-intuitive-expertise]。
+
+%%sources
+- endsley-1995-situation-awareness
+- shields-2016-stress-executive
+- fein-vossekuil-1999-assassination
+- felson-steadman-1983-situational
+- kobes-2010-evacuation
+- protectuk-bluebook-away
+- philpot-2020-cctv
+- darley-latane-1968
+- kahneman-klein-2009-intuitive-expertise

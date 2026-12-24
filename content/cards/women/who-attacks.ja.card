@@ -1,0 +1,34 @@
+%%front
+title: データは誰が加害者だと言っているか
+say: 誰にも、付き合う義務はありません。
+do:
+- 路地の見知らぬ人、というプロファイルを探さない。害の多くは、それより近い。
+- 知っている人からのものも含め、行動と圧力を見る。
+- 他の人から孤立させる状況から去る。
+run: 知っていることは、安全を意味しない。
+%%back
+## 関係であって、衣装ではない
+
+女性の強姦被害者の多くは、親密な相手か知人を報告する [@black-2011-nisvs] [@krebs-2007-csa]。ストーカー行為の多くは知っている人によるもので、しばしば元の親密な相手である [@tjaden-thoennes-1998-stalking] [@mullen-1999-stalkers]。米国では、現在または元の相手にストーキングされた女性の81%が、その相手から身体的暴行も受けていた [@tjaden-thoennes-1998-stalking]。
+
+UNODCは、2022年に約48,800人の女性と女の子が、親密な相手または他の家族によって殺されたと報告した [@unodc-2023-homicide]。
+
+## 加害者の性別
+
+各国を通じて、殺人の容疑者と暴力で収監される人の大多数は男性である [@unodc-2019-global-homicide] [@steffensmeier-allan-1996-gender-crime]。タイでは2023年1月1日時点で、性犯罪で収容されていた受刑者の96.6%が男性だった [@thai-doc-2023-rt103]。それは人口のパターンである。すべての男性を脅威として扱う許可ではなく、女性が決して加害しない、という意味でもない。
+
+## できないこと
+
+外見で危険な人を特定することはできない [@silver-2018-pre-attack]。孤立、脅し、武器、首絞めを見る。以前の致死に至らない首絞めは、その後の殺人リスクの強い指標である [@glass-2008-nfs-homicide-risk]。
+
+%%sources
+- black-2011-nisvs
+- krebs-2007-csa
+- tjaden-thoennes-1998-stalking
+- mullen-1999-stalkers
+- unodc-2023-homicide
+- unodc-2019-global-homicide
+- steffensmeier-allan-1996-gender-crime
+- thai-doc-2023-rt103
+- silver-2018-pre-attack
+- glass-2008-nfs-homicide-risk

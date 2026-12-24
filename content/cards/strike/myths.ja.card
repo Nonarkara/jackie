@@ -1,0 +1,31 @@
+%%front
+title: 効かないこと
+say: 去ります。
+do:
+- 打ち合うために残らない。
+- 急所の神話や、映画のノックアウトに頼らない。
+- 反撃はいつも悪化させる、とも、いつも効く、とも決めつけない。
+run: 去る。神話は、必要な数秒を無駄にする。
+%%back
+## 文献が支えない神話
+
+**「反撃はいつも強姦を悪化させる。」** 力ずくの抵抗は強姦の回避と結びつき、ある研究では抵抗はその後の加害者の暴力を増やさなかった [@ullman-knight-1993-resistance] [@ullman-1998-escalate] [@zoucha-jensen-coyne-1993-resistance]。留保：手の中の武器は、負傷の型を変える [@ullman-knight-1993-resistance]。
+
+**「従うことが安全な初期設定である。」** 27,595件では、自己防衛は抵抗しない場合と比べて負傷と損失を減らした [@tark-kleck-2004-resisting]。
+
+**「捕食者はボディランゲージで読める。」** 嘘の見抜きは約54%である [@bond-depaulo-2006-deception]。銃乱射犯を特定できる人口統計的プロファイルはない [@silver-2018-pre-attack]。
+
+**「一つの技法がすべての攻撃を終わらせる。」** 解剖の出典は損傷を記述する。路上のノックアウト率は与えない。痛みは単純なスイッチではない [@chen-2023-pain]。
+
+**「この手引書を読めば身体が訓練される。」** 短い情報プログラムは性的に暴力的な行動を変えない。試験の証拠がある介入は技能訓練である [@degue-2014-prevention-review] [@senn-2015-resistance-rct]。
+
+%%sources
+- ullman-knight-1993-resistance
+- ullman-1998-escalate
+- zoucha-jensen-coyne-1993-resistance
+- tark-kleck-2004-resisting
+- bond-depaulo-2006-deception
+- silver-2018-pre-attack
+- chen-2023-pain
+- degue-2014-prevention-review
+- senn-2015-resistance-rct

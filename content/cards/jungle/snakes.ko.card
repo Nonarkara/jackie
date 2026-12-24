@@ -1,0 +1,27 @@
+%%front
+title: 뱀
+say: 멈춥니다. 물러납니다. 만지지 않습니다.
+do:
+- 손과 발을 어디에 두는지 본다. 밤에는 불을 쓴다.
+- 죽은 뱀이라도 집어 들지 않는다.
+- 물리면 가만히 있고, 팔다리를 고정하고, 병원으로 간다.
+run: 거리가 예방이다. 병원이 치료다.
+%%back
+## 이 지역의 의학적으로 중요한 뱀
+
+WHO SEARO는 동남아시아의 의학적으로 중요한 종을 든다. *Bungarus candidus*, *Naja kaouthia*, *N. siamensis*, *Calloselasma rhodostoma*, *Trimeresurus albolabris*, *Daboia siamensis*를 포함한다 [@who-snakebites-2016]. 태국과 동남아시아 파충류 도감이 있다 [@chan-ard-2015] [@das-2015]. 응급처치를 시작하기 위해 뱀을 식별할 필요는 없다. 뱀을 찾느라 이송을 미루지 않는다.
+
+## 하지 말아야 할 일
+
+WHO 안내는 절개, 흡인, 검은 돌, 꽉 조이는 동맥 지혈대를 금지한다 [@who-snakebites-2016] [@warrell-2010]. 압박 고정은 국소 붓기가 없는 신경독 물림을 위한 것이고, 걸으면 효과가 없어진다 [@who-snakebites-2016] [@howarth-1994]. 일반인은 고정하고 이송해야 한다 [@avau-2016-snakebite-first-aid].
+
+항독소가 유일한 특이 치료다 [@gutierrez-2017].
+
+%%sources
+- who-snakebites-2016
+- chan-ard-2015
+- das-2015
+- warrell-2010
+- howarth-1994
+- avau-2016-snakebite-first-aid
+- gutierrez-2017

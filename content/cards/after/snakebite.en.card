@@ -1,0 +1,31 @@
+%%front
+title: Snakebite: what to do and what never to do
+say: Snakebite. We need a hospital.
+do:
+- Keep the person still. Immobilise the bitten limb.
+- Remove rings and tight bands before swelling starts.
+- Get to hospital. Do not cut, suck, ice, or tie a tight tourniquet.
+run: Antivenom is the treatment. Folk first aid wastes time and harms.
+%%back
+## Do
+
+WHO SEARO: immobilise the limb, use a pressure pad, get to care [@who-snakebites-2016] [@who-2016-snakebite-guidelines]. A systematic review found pressure immobilisation is the only technique with supporting evidence, but it is hard for laypeople; the practical advice is immobilise and transfer, and avoid tourniquets [@avau-2016-snakebite-first-aid]. Pressure immobilisation is for neurotoxic bites without swelling [@who-snakebites-2016] [@anzcor-9.4.8]. ANZCOR describes the technique for elapid bites. Walking for 10 minutes or more defeats the bandage [@howarth-1994].
+
+## Never
+
+Incision, suction, black stones, and tight arterial tourniquets are harmful [@who-snakebites-2016] [@warrell-2005-adder-exotic-snakes] [@warrell-2010]. Antivenom is the only specific treatment [@gutierrez-2017]. Snakebite envenoming causes tens of thousands of deaths a year [@who-2026-snakebite-fact-sheet].
+
+North American pit-viper guidance must not be copied onto other species or regions [@wms-pitviper-2026] [@brandehoff-2026-wms-pitviper-update].
+
+%%sources
+- who-snakebites-2016
+- who-2016-snakebite-guidelines
+- avau-2016-snakebite-first-aid
+- anzcor-9.4.8
+- howarth-1994
+- warrell-2005-adder-exotic-snakes
+- warrell-2010
+- gutierrez-2017
+- who-2026-snakebite-fact-sheet
+- wms-pitviper-2026
+- brandehoff-2026-wms-pitviper-update

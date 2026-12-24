@@ -1,0 +1,28 @@
+%%front
+title: Choosing the exit before you need it
+when: On entering a carriage, shop, bar, or station, look once for the way out.
+say: I am going that way.
+do:
+- Note two ways out, not one.
+- Prefer the exit that leads to people, staff, or a lit street.
+- Use the route you know best if you must leave in a hurry.
+run: Stay near a group of people if you are worried.
+practice: You enter a station concourse. One exit leads to a quiet side street. Another leads to a staffed ticket hall. Which way do you note as your way out?
+practice_answer: I note the staffed ticket hall, where there are people.
+practice_alt: A woman looks toward a staffed doorway in a station.
+%%back
+## Why choose early
+
+Exit choice and the time before movement are central in building evacuation [@kobes-2010-evacuation]. Acute stress impairs working memory, so the exit you already saw is the one you can use [@shields-2016-stress-executive].
+
+ProtectUK's Blue Book says to make for a busy area, to head to a public place where there will be other people, to use well-lit busy streets and the route you know best, and to stay near a group of people if worried [@protectuk-bluebook-away]. The canvasser briefing names a police station, shopping area, or hospital [@protectuk-public-area].
+
+## Limits
+
+This card is about choosing a way out. It is not a claim that every staffed place is safe. Check the place as you approach.
+
+%%sources
+- kobes-2010-evacuation
+- shields-2016-stress-executive
+- protectuk-bluebook-away
+- protectuk-public-area

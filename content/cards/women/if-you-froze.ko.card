@@ -1,0 +1,28 @@
+%%front
+title: 얼어붙었다면
+say: 나는 얼어붙었습니다. 그것은 동의가 아니었습니다.
+do:
+- 지금 움직일 수 있으면 사람과 도움 쪽으로 움직인다.
+- 몸이 한 일을 임상의나 지원가에게 말한다. 얼어붙음은 흔하다.
+- 누구든, 나 자신을 포함해, 가만히 있는 것을 동의로 보게 두지 않는다.
+run: 살아남는 것이 핵심이다. 얼어붙음은 몸의 반응이다.
+%%back
+## 얼어붙음이 무엇인가
+
+방어 연쇄는 각성에서 얼어붙음으로, 도망이나 싸움으로, 그리고 탈출이 실패하면 긴장성 또는 허탈성 부동으로 이어진다 [@kozlowska-2015-defense-cascade]. 얼어붙음은 행동이 제동된 능동적 준비이지, 수동적 붕괴가 아니다 [@roelofs-2017-freeze-for-action].
+
+강간 뒤 평가받은 여성 298명 중 70%가 상당한 긴장성 부동을, 48%가 극심한 부동을 보고했다. 부동은 이후의 PTSD와 심한 우울과 연결되었다 [@moller-2017-tonic-immobility].
+
+## 그것이 아닌 것
+
+가만히 있는 것은 동의가 아니다. 문헌은 얼어붙거나 저항하지 않은 것이 동의를 뜻하지 않는다고 분명히 적는다 [@moller-2017-tonic-immobility] [@marx-2008-tonic].
+
+얼어붙었어도 의료, 원하면 증거 채취, 그리고 이후의 마음을 위한 도움을 받을 자격이 있다 [@who-2020-rape-ipv-clinical-management] [@bisson-2007-ptsd].
+
+%%sources
+- kozlowska-2015-defense-cascade
+- roelofs-2017-freeze-for-action
+- moller-2017-tonic-immobility
+- marx-2008-tonic
+- who-2020-rape-ipv-clinical-management
+- bisson-2007-ptsd

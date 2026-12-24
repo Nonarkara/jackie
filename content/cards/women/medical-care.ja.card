@@ -1,0 +1,28 @@
+%%front
+title: その後：医療と証拠
+say: 性的暴行の医学的検査が必要です。
+do:
+- できるだけ早く、救急か専門のケアへ行く。
+- HIVの曝露後予防、緊急避妊、けがのケアについて尋ねる。
+- 法医の証拠を望むかもしれないなら、助言を受けるまで、洗ったり、着替えたり、飲んだりしないよう努める。
+run: まずケア。証拠は望むなら。今日は届け出なくても、ケアは求められる。
+%%back
+## 時間がものを言うケア
+
+HIVの曝露後予防は、できるだけ早く、理想は24時間以内、遅くとも72時間以内に始め、28日間のコースとする [@who-2024-hiv-pep] [@tanner-2025-cdc-npep]。緊急避妊は、暴行を含む、防護のない性的曝露のあとに提供されるべきである [@acog-2015-emergency-contraception]。12–45歳の女性における強姦1件あたりの推定妊娠率は5.0%である [@holmes-1996-rape-related-pregnancy]。
+
+WHOの臨床手順は、強姦と親密な相手からの暴力のあとのケアを扱う [@who-2020-rape-ipv-clinical-management]。米国司法省は、性的暴行の医学・法医検査の全国手順を公表している [@usdoj-2024-national-protocol]。地域の仕組みは異なる。いる場所で何が当てはまるかを、臨床家に尋ねる。
+
+## 首絞め
+
+首を絞められたなら、そう言う。首絞めの被害者の約半数には、目に見える首の損傷がない [@strack-2001-300-cases-legal]。痕がないことは、画像検査をするかどうかの判断材料にしてはならない [@white-2024-fflm-nfs-guideline]。
+
+%%sources
+- who-2024-hiv-pep
+- tanner-2025-cdc-npep
+- acog-2015-emergency-contraception
+- holmes-1996-rape-related-pregnancy
+- who-2020-rape-ipv-clinical-management
+- usdoj-2024-national-protocol
+- strack-2001-300-cases-legal
+- white-2024-fflm-nfs-guideline

@@ -1,0 +1,25 @@
+%%front
+title: The group: pack and lookout
+say: I am leaving. I am going to staff.
+do:
+- Count who is with whom, and who is watching the exits.
+- Do not walk into the middle of a group that is closing space.
+- Move toward other people, not into a quieter corner.
+run: A group can surround. Get to a door, a counter, or a crowd.
+%%back
+## Why a group changes the scene
+
+Assailants are more likely to kill when victims can identify them, when there are no accomplices, and when victims are male — some killings are tactical, not only expressive [@felson-messner-1996-to-kill]. A lookout or a second person changes what the first person can do.
+
+Crime concentrates where a target and a missing guardian meet [@cohen-felson-1979-routine-activity]. A group that occupies the exit is a change in guardianship.
+
+## Help from other people
+
+Larger groups can reduce the chance that any one bystander helps [@darley-latane-1968]. In dangerous emergencies the bystander effect is smaller or absent [@fischer-2011-bystander-meta]. In 219 filmed public conflicts, intervention was the norm [@philpot-2020-cctv]. Move toward people who are not part of the group, and name one of them.
+
+%%sources
+- felson-messner-1996-to-kill
+- cohen-felson-1979-routine-activity
+- darley-latane-1968
+- fischer-2011-bystander-meta
+- philpot-2020-cctv

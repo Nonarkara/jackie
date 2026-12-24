@@ -1,0 +1,31 @@
+%%front
+title: その後の心
+say: 大丈夫ではありません。支えが必要です。
+do:
+- 信頼できる一人に、何が起きたかを伝える。
+- 眠れない、怖い、感覚が鈍い、が数週間以上続くなら、臨床の助けを求める。
+- 強制された一回きりのデブリーフィングを、唯一の助けとして受け入れない。
+run: 多くの人は回復する。そうでないなら、助けはある。
+%%back
+## よくあること
+
+トラウマにさらされた人のかなりの割合は、慢性の病ではなく、レジリエンスを示す [@bonanno-2004-resilience]。PTSDのリスクは、以前のトラウマ、命の危険を感じたこと、解離、社会的支えの乏しさで高くなる [@brewins-2000-risk]。性的暴行は、その後の精神病理、とくにPTSDと自殺念慮・自殺行動と結びつく [@dworkin-2017-sa-psychopathology]。強姦のあとの緊張性不動は、その後のPTSDと抑うつを予測する [@moller-2017-tonic-immobility]。
+
+## 助けになること
+
+トラウマに焦点を当てた認知行動療法とEMDRは、慢性PTSDについて最も強い証拠を持つ [@bisson-2007-ptsd]。一回きりの心理的デブリーフィングはPTSDを防がず、義務にしてはならない [@rose-2002-debriefing]。早い複数回の助けは、主にすでに症状がある人のためである [@roberts-2009-early]。心理的応急処置は支えの枠組みであり、実証された治療ではない [@dietljens-2014-pfa-evidence] [@who-2011-pfa]。
+
+NICEとVA/DoDは、PTSDの指針を公表している [@nice-2018-ng116-ptsd] [@usdva-2023-ptsd-cpg]。
+
+%%sources
+- bonanno-2004-resilience
+- brewins-2000-risk
+- dworkin-2017-sa-psychopathology
+- moller-2017-tonic-immobility
+- bisson-2007-ptsd
+- rose-2002-debriefing
+- roberts-2009-early
+- dietljens-2014-pfa-evidence
+- who-2011-pfa
+- nice-2018-ng116-ptsd
+- usdva-2023-ptsd-cpg

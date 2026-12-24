@@ -1,0 +1,30 @@
+%%front
+title: 从背后被抱住时
+say: 救命。放开。
+do:
+- 沉下重心。让自己变重，难以被拖走。
+- 如果手臂被按住，打膝盖、脚背或腹股沟。
+- 抱持一松，就朝人跑。
+run: 先挣脱。然后走。不要回头把架打完。
+%%back
+## 练习，并标明是练习
+
+沉下重心、打近处目标、然后跑，是本手册紧急页上的顺序。它是练习，不是某项技术试验的结论。现有研究支持的是挣脱并离开：逃跑和用力反抗与避免被强奸相关 [@ullman-knight-1993-resistance] [@zoucha-jensen-coyne-1993-resistance]。
+
+## 为什么是这些目标
+
+膝盖是关节，在扭转和打击下会按可预期的方式失效；脱位有损伤血管的风险 [@wharton-2026-knee-dislocation] [@stannard-2020-popliteal]。腹股沟神经分布很密；钝性睾丸创伤可导致睾丸破裂 [@dalton-2016-scrotal] [@mucunguzi-2025-rupture]。那里的短促一击，是为了松开抱持好让你跑，不是为了惩罚。
+
+## 之后
+
+如果你被掐过或脖子被按住，即使看不见伤痕，也要就医 [@strack-2001-300-cases-legal] [@white-2024-fflm-nfs-guideline]。
+
+%%sources
+- ullman-knight-1993-resistance
+- zoucha-jensen-coyne-1993-resistance
+- wharton-2026-knee-dislocation
+- stannard-2020-popliteal
+- dalton-2016-scrotal
+- mucunguzi-2025-rupture
+- strack-2001-300-cases-legal
+- white-2024-fflm-nfs-guideline

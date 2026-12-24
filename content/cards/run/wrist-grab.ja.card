@@ -1,0 +1,27 @@
+%%front
+title: 手首をつかまれたら
+say: 離して。
+do:
+- 叫ぶ。つかみの親指側、指が合うところへ引く。
+- 腕と腕で組み合うのではなく、体重を落として体を回す。
+- つかみが外れたらすぐに、人の方へ走る。
+run: つかみは戦いではない。出口である。
+%%back
+## このカードは何か
+
+表の行動は、この手引書のための実践である。この文献一覧には、名指しされた手首外しの技法の試験はない。支えるのは抵抗と逃走である。力ずくの身体的抵抗と逃走は強姦の回避と結びつき [@zoucha-jensen-coyne-1993-resistance] [@ullman-knight-1993-resistance]、自己防衛は27,595件で負傷と損失を減らした [@tark-kleck-2004-resisting]。
+
+## なぜ叫び、去るか
+
+撮影された公共の衝突の多くで、傍観者は介入した [@philpot-2020-cctv]。ストレスは細かい制御と作業記憶を損なう [@shields-2016-stress-executive]。だから動きは単純でなければならない。つかみの線を崩し、叫び、行く。
+
+指と手のけがは外傷診療で多く、治療しなければ機能を失いうる [@ramponi-2015-pip] [@mcdaniel-2023-phalanx]。それは自由になって去る理由であり、残ってつかみ合う理由ではない。
+
+%%sources
+- zoucha-jensen-coyne-1993-resistance
+- ullman-knight-1993-resistance
+- tark-kleck-2004-resisting
+- philpot-2020-cctv
+- shields-2016-stress-executive
+- ramponi-2015-pip
+- mcdaniel-2023-phalanx

@@ -1,0 +1,29 @@
+%%front
+title: 出血：直接按压
+say: 按这里。一直按。
+do:
+- 用布或手用力按住伤口。不要反复掀开看。
+- 如果血浸透了，在上面再加布。不要拿掉第一层。
+- 如果肢体大量出血、按压不够，而你有止血带并且会用，就用止血带。
+run: 打急救电话。一直按，直到他们接手。
+%%back
+## 为什么要按
+
+立即直接按压，是处理外部出血的核心第一步 [@jacobs-2013-hartford-consensus] [@hewett-brumberg-2024-aha-arc-first-aid] [@singletary-2020-ilcor-first-aid]。普通人应能压迫、填塞和使用止血带 [@pons-jacobs-nd-stop-the-bleed]。
+
+在严重肢体创伤中，院前没有使用止血带，与失血性休克导致的更高死亡相关 [@scerbo-2017-trauma-center-too-late]。在一个系列中，紧急使用止血带并未与可归因于止血带的肢体丧失相关 [@kragh-2009-survival-tourniquet]。一项院前指南建议，对危及生命的肢体出血尽早使用止血带 [@bulger-2014-acs-cot-hemorrhage]。
+
+## 局限
+
+止血带用于危及生命的肢体出血，不是用于擦伤。训练能提高技能；普通人训练能改善患者结局的证据仍然有限 [@kendall-2025-first-aid-training-cochrane] [@nichols-2022-stop-the-bleed-review]。
+
+%%sources
+- jacobs-2013-hartford-consensus
+- hewett-brumberg-2024-aha-arc-first-aid
+- singletary-2020-ilcor-first-aid
+- pons-jacobs-nd-stop-the-bleed
+- scerbo-2017-trauma-center-too-late
+- kragh-2009-survival-tourniquet
+- bulger-2014-acs-cot-hemorrhage
+- kendall-2025-first-aid-training-cochrane
+- nichols-2022-stop-the-bleed-review

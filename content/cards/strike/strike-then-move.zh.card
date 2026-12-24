@@ -1,0 +1,23 @@
+%%front
+title: 规则：打完就走
+say: 动。
+do:
+- 对准脆弱部位，一下打实。
+- 转向你已经选好的出口。
+- 跑向人。不要留下来看结果。
+run: 打。然后出口。
+%%back
+## 为什么后半段要紧
+
+如果你留下，你仍在对方够得着的范围。出口选择决定你能不能出去 [@kobes-2010-evacuation]。压力会收窄思维，所以规则必须短 [@shields-2016-stress-executive]。
+
+逃跑与避免被强奸相关 [@zoucha-jensen-coyne-1993-resistance]。只有当击打开启了那次逃跑，它才有用。
+
+## 局限
+
+这条规则是练习。它不是“一拳总能停住袭击者”的结论。解剖来源描述这些部位如何受伤；它们并不给出街头一击的击倒率。
+
+%%sources
+- kobes-2010-evacuation
+- shields-2016-stress-executive
+- zoucha-jensen-coyne-1993-resistance

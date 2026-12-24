@@ -1,0 +1,31 @@
+%%front
+title: The mind afterwards
+say: I am not all right. I need support.
+do:
+- Tell one trusted person what happened.
+- Seek clinical help if sleep, fear, or numbness last more than a few weeks.
+- Do not accept a forced one-session debrief as the only help.
+run: Many people recover. Help exists if you do not.
+%%back
+## What is common
+
+A substantial share of trauma-exposed people show resilience rather than chronic illness [@bonanno-2004-resilience]. Risk of PTSD is higher with prior trauma, perceived life threat, dissociation, and low social support [@brewins-2000-risk]. Sexual assault is associated with later psychopathology, especially PTSD and suicidality [@dworkin-2017-sa-psychopathology]. Tonic immobility after rape predicts later PTSD and depression [@moller-2017-tonic-immobility].
+
+## What helps
+
+Trauma-focused CBT and EMDR have the strongest evidence for chronic PTSD [@bisson-2007-ptsd]. Single-session psychological debriefing does not prevent PTSD and should not be compulsory [@rose-2002-debriefing]. Early multi-session help is mainly for people who already have symptoms [@roberts-2009-early]. Psychological first aid is a support framework, not a proven treatment [@dietljens-2014-pfa-evidence] [@who-2011-pfa].
+
+NICE and VA/DoD publish PTSD guidelines [@nice-2018-ng116-ptsd] [@usdva-2023-ptsd-cpg].
+
+%%sources
+- bonanno-2004-resilience
+- brewins-2000-risk
+- dworkin-2017-sa-psychopathology
+- moller-2017-tonic-immobility
+- bisson-2007-ptsd
+- rose-2002-debriefing
+- roberts-2009-early
+- dietljens-2014-pfa-evidence
+- who-2011-pfa
+- nice-2018-ng116-ptsd
+- usdva-2023-ptsd-cpg

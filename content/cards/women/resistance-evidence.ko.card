@@ -1,0 +1,31 @@
+%%front
+title: 성폭행: 저항 증거가 말하는 것
+say: 안 됩니다. 멈추십시오. 도와주세요.
+do:
+- 할 수 있으면 저항한다. 소리치고, 싸우고, 도망친다.
+- 무기가 손에 있으면, 가까이서 싸우는 것보다 소리 지르고 도망치는 편이 더 안전할 수 있다.
+- 믿어지기 위해 다쳐야 할 의무는 없다.
+run: 저항은 빠져나갈 기회다. 가치의 시험이 아니다.
+%%back
+## 연구가 찾은 것
+
+힘으로 맞선 여성은 강간을 피할 가능성이 더 높았다 [@ullman-knight-1993-resistance]. 힘 있는 언어 저항, 신체 저항, 도망은 강간을 피하는 것과 연결되었다. 힘 없는 언어 저항과 저항하지 않음은 강간을 당하는 것과 연결되었다 [@zoucha-jensen-coyne-1993-resistance]. 한 연구에서 힘으로 하는 저항은 이후의 가해자 폭력과 관련이 없었다 [@ullman-1998-escalate].
+
+무작위 프로그램은 1년 시점에 완성 강간을 9.8%에서 5.2%로 줄였다 [@senn-2015-resistance-rct]. 한 대학 수업 연구에서 자기 방어 훈련은 1년 동안의 성폭행 감소와 연결되었다 [@hollander-2014-self-defense].
+
+## 무기에 대한 단서
+
+무기가 있을 때, 힘으로 싸우는 것은 더 많은 부상과 연결되었고, 소리 지르거나 도망치는 것은 덜 심한 성적 학대와 연결되었다 [@ullman-knight-1993-resistance]. 하나의 대본은 없다.
+
+## 저항이 아닌 것
+
+얼어붙음은 흔하다. 강간 뒤 평가받은 여성 298명 중 48%가 극심한 긴장성 부동을 보고했다 [@moller-2017-tonic-immobility]. 얼어붙음은 동의가 아니다 [@kozlowska-2015-defense-cascade].
+
+%%sources
+- ullman-knight-1993-resistance
+- zoucha-jensen-coyne-1993-resistance
+- ullman-1998-escalate
+- senn-2015-resistance-rct
+- hollander-2014-self-defense
+- moller-2017-tonic-immobility
+- kozlowska-2015-defense-cascade

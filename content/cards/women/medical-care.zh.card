@@ -1,0 +1,28 @@
+%%front
+title: 事后：医疗与证据
+say: 我需要做性侵医学检查。
+do:
+- 尽快去急诊或专科。
+- 询问 HIV 暴露后预防、紧急避孕和伤情处理。
+- 如果你可能想要法医证据，在得到建议之前，尽量不要清洗、换衣服或喝东西。
+run: 先照料。证据是你想要时才取。即使今天不报案，你也可以寻求照料。
+%%back
+## 有时限的照料
+
+HIV 暴露后预防应尽快开始，最好在 24 小时内，最迟不超过 72 小时，疗程 28 天 [@who-2024-hiv-pep] [@tanner-2025-cdc-npep]。无保护的性暴露之后，包括性侵，应提供紧急避孕 [@acog-2015-emergency-contraception]。12–45 岁女性每次强奸的估计怀孕率为 5.0% [@holmes-1996-rape-related-pregnancy]。
+
+世卫组织临床方案涵盖强奸和亲密伴侣暴力之后的照料 [@who-2020-rape-ipv-clinical-management]。美国司法部发布了性侵医学法医检查的国家方案 [@usdoj-2024-national-protocol]。各地系统不同；问临床人员你所在地适用什么。
+
+## 掐颈
+
+如果你被掐过，要说出来。约一半掐颈受害者没有可见的颈部损伤 [@strack-2001-300-cases-legal]。没有伤痕，不得决定是否做影像检查 [@white-2024-fflm-nfs-guideline]。
+
+%%sources
+- who-2024-hiv-pep
+- tanner-2025-cdc-npep
+- acog-2015-emergency-contraception
+- holmes-1996-rape-related-pregnancy
+- who-2020-rape-ipv-clinical-management
+- usdoj-2024-national-protocol
+- strack-2001-300-cases-legal
+- white-2024-fflm-nfs-guideline

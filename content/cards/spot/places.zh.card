@@ -1,0 +1,34 @@
+%%front
+title: 暴力集中在哪里
+say: 我要挪到别人能看见我的地方。
+do:
+- 留意空着的边缘：孤立的站点、打烊的店、看不见的拐角。
+- 优先选择视野开阔、有其他人、出口看得见的路线。
+- 在公共交通上，待在有工作人员或摄像头、也有其他乘客的地方。
+run: 朝有人看守的地方走，不要离开它。
+%%back
+## 看场所，不看哪一类人
+
+日常活动理论把犯罪定位在日常走动、合适目标和缺失的看守者碰到一起的地方 [@cohen-felson-1979-routine-activity]。犯罪也集中在热点；一小部分地点，占了很大一部分事件 [@sherman-1989-hot-spots] [@weisburd-2015-law-crime-concentration]。
+
+公交站犯罪集中在具有某些环境特征的站点 [@loukaitou-sideris-1999-bus-stop]。一项国际综述发现，公共交通上针对妇女和女孩的性骚扰与性侵普遍、报告不足，并受拥挤和孤立影响 [@gekoski-2017-public-transport]。
+
+对犯罪的恐惧，集中在视野、藏身和逃离都差的地方 [@nasar-fisher-1993-hotspots] [@fisher-nasar-1992-prospect]。
+
+## 局限
+
+公共区域的监控摄像头，在实验区域使犯罪温和下降了 16% [@welsh-2009-cctv]。荟萃分析也显示，改善照明能降低犯罪 [@farrington-2002-lighting]。两者都不能代替离开一个糟糕的场面。
+
+针对女性的性暴力，多数来自认识的人，而不是黑暗处的陌生人 [@black-2011-nisvs]。对街头和交通中的遭遇，场所仍然要紧。
+
+%%sources
+- cohen-felson-1979-routine-activity
+- sherman-1989-hot-spots
+- weisburd-2015-law-crime-concentration
+- loukaitou-sideris-1999-bus-stop
+- gekoski-2017-public-transport
+- nasar-fisher-1993-hotspots
+- fisher-nasar-1992-prospect
+- welsh-2009-cctv
+- farrington-2002-lighting
+- black-2011-nisvs

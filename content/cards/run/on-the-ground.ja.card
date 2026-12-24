@@ -1,0 +1,28 @@
+%%front
+title: 地面に倒れたら
+say: 助けて。どいて。
+do:
+- 腕で頭を守る。
+- 誰かが上にいるなら、膝か股間を蹴る。
+- 横向きになり、立ち上がり、走る。
+run: 立ち上がることが出口である。戦うために地面に残らない。
+%%back
+## なぜ起き上がるか
+
+地面は出口を奪う。避難の研究は、外へ出る道を中心の問題として扱う [@kobes-2010-evacuation]。地面では、実際の順序は、頭を守り、すき間を作り、立ち、去ることである。
+
+頭部外傷は、きれいなノックアウトではない。外傷性脳損傷には、一次の機械的損傷と、時間とともに進む二次の過程がある [@orr-2024-tbi-biomechanics] [@meaney-2014-tbi-mechanics]。びまん性軸索損傷は、良性で元に戻るノックアウトではない [@mesfin-2025-dai]。頭を覆う。
+
+## 抵抗
+
+力ずくの抵抗と逃走は、強姦の回避と結びついていた [@ullman-knight-1993-resistance]。大規模な犯罪調査では、自己防衛は抵抗しない場合と比べて負傷を減らした [@tark-kleck-2004-resisting]。武器が手にあるなら、型は変わる [@ullman-knight-1993-resistance]。
+
+ここに挙げる打撃は実践である。解剖の出典は損傷を記述しており、確実な停止ではない。
+
+%%sources
+- kobes-2010-evacuation
+- orr-2024-tbi-biomechanics
+- meaney-2014-tbi-mechanics
+- mesfin-2025-dai
+- ullman-knight-1993-resistance
+- tark-kleck-2004-resisting

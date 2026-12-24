@@ -1,0 +1,29 @@
+%%front
+title: The first hour: stop, breathe, look
+say: Stop. Look. Do not wander.
+do:
+- Sit down. Breathe slowly. Drink if you have safe water.
+- Check injuries. Stop heavy bleeding.
+- Look for shelter, water, and a signal. Do not start a long walk yet.
+run: The first hour is for not making the problem larger.
+%%back
+## Why stop
+
+Panic is a poor description of most emergencies; people often help each other and act [@quarantelli-1954-panic] [@drury-2009-solidarity]. Still, a lost person who walks without a cue tends to circle [@souman-2009]. Survival psychology treats the first decisions as decisive [@leach-1994] [@gonzales-2003].
+
+Slow breathing can lower physiological arousal; it does not magically erase fear [@laborde-2022-slow-breathing] [@balban-2023-breathwork]. Use it to think, then act.
+
+## The look
+
+Note injuries, weather, remaining light, water, and whether anyone knows your route. Tell rescuers later with a signal, a beacon, or a written note if you move [@wms-sar-2024] [@noaa-sarsat].
+
+%%sources
+- quarantelli-1954-panic
+- drury-2009-solidarity
+- souman-2009
+- leach-1994
+- gonzales-2003
+- laborde-2022-slow-breathing
+- balban-2023-breathwork
+- wms-sar-2024
+- noaa-sarsat

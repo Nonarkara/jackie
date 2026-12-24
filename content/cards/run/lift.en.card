@@ -1,0 +1,25 @@
+%%front
+title: In a lift
+say: I will take the next one.
+do:
+- If you do not want to share a lift, wait. There is no duty to enter.
+- Stand by the buttons. Know the alarm and the door-open control.
+- If someone blocks you or the lift stops wrong, press the alarm, shout, and get out at the first safe floor.
+run: A lobby with people is the exit. Do not ride on to a quiet floor.
+%%back
+## Why a lift is different
+
+A lift is a small closed room with few exits. Exit choice and pre-movement time dominate escape from enclosed buildings [@kobes-2010-evacuation]. Guardianship is thin when you are alone with one other person [@cohen-felson-1979-routine-activity].
+
+This bibliography has no lift-specific crime trial. The street rules still apply: act on unease, move toward people, ask for help, do not go to a more isolated place [@protectuk-bluebook-away] [@kahneman-klein-2009-intuitive-expertise].
+
+## Practical points
+
+Waiting for the next lift is ordinary. If you are already inside and the situation turns, the alarm and the next public floor are the tools. Tell staff or call the local emergency number and give the building and floor [@us-911gov].
+
+%%sources
+- kobes-2010-evacuation
+- cohen-felson-1979-routine-activity
+- protectuk-bluebook-away
+- kahneman-klein-2009-intuitive-expertise
+- us-911gov

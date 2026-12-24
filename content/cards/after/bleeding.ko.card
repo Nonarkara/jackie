@@ -1,0 +1,29 @@
+%%front
+title: 출혈: 직접 압박
+say: 여기를 누르십시오. 계속 누르십시오.
+do:
+- 천이나 손으로 상처를 세게 누른다. 보려고 계속 들어 올리지 않는다.
+- 피가 스며 나오면 위에 천을 더 올린다. 첫 층을 떼지 않는다.
+- 팔다리가 심하게 출혈하고 압박으로 부족하면, 지혈대가 있고 쓰는 법을 알면 쓴다.
+run: 긴급 기관에 전화한다. 그들이 넘겨받을 때까지 계속 누른다.
+%%back
+## 왜 압박인가
+
+즉각적인 직접 압박은 외부 출혈의 핵심 첫 행동이다 [@jacobs-2013-hartford-consensus] [@hewett-brumberg-2024-aha-arc-first-aid] [@singletary-2020-ilcor-first-aid]. 일반 구조자는 압박하고, 충전하고, 지혈대를 쓸 수 있어야 한다 [@pons-jacobs-nd-stop-the-bleed].
+
+큰 사지 외상에서, 병원 전 지혈대가 없으면 출혈성 쇼크로 인한 사망이 더 높았다 [@scerbo-2017-trauma-center-too-late]. 한 모음에서 응급 지혈대 사용은 지혈대 탓으로 돌릴 수 있는 사지 손실과 연결되지 않았다 [@kragh-2009-survival-tourniquet]. 병원 전 지침은 생명을 위협하는 사지 출혈에 이른 지혈대 사용을 권한다 [@bulger-2014-acs-cot-hemorrhage].
+
+## 한계
+
+지혈대는 생명을 위협하는 사지 출혈을 위한 것이지, 긁힌 상처를 위한 것이 아니다. 훈련은 기술을 높인다. 일반인 훈련이 환자 결과를 높인다는 증거는 아직 제한적이다 [@kendall-2025-first-aid-training-cochrane] [@nichols-2022-stop-the-bleed-review].
+
+%%sources
+- jacobs-2013-hartford-consensus
+- hewett-brumberg-2024-aha-arc-first-aid
+- singletary-2020-ilcor-first-aid
+- pons-jacobs-nd-stop-the-bleed
+- scerbo-2017-trauma-center-too-late
+- kragh-2009-survival-tourniquet
+- bulger-2014-acs-cot-hemorrhage
+- kendall-2025-first-aid-training-cochrane
+- nichols-2022-stop-the-bleed-review

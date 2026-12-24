@@ -1,0 +1,28 @@
+%%front
+title: 凍りついたら
+say: 凍りつきました。それは同意ではありません。
+do:
+- いま動けるなら、人と助けの方へ動く。
+- 身体がしたことを、臨床家か支援者に伝える。凍りつきはよくある。
+- 自分を含め、誰にも、動かなかったことを同意として扱わせない。
+run: 要点は生き延びること。凍りつきは身体の反応である。
+%%back
+## 凍りつきとは何か
+
+防御の連鎖は、覚醒から凍りつき、逃走か闘争へ進み、逃げられないときは緊張性または虚脱した不動へ至る [@kozlowska-2015-defense-cascade]。凍りつきは、ブレーキのかかった能動的な行動準備であり、受動的な崩れではない [@roelofs-2017-freeze-for-action]。
+
+強姦のあと評価された女性298人のうち、70%が有意な緊張性不動を、48%が極端な不動を報告した。不動は、その後のPTSDと重い抑うつと結びついていた [@moller-2017-tonic-immobility]。
+
+## そうではないもの
+
+動かないことは同意ではない。文献は、凍りつくことや抵抗しないことが同意を意味しない、と明示している [@moller-2017-tonic-immobility] [@marx-2008-tonic]。
+
+凍りついたとしても、医療、望むなら証拠の採取、その後の心への助けを受けるに値する [@who-2020-rape-ipv-clinical-management] [@bisson-2007-ptsd]。
+
+%%sources
+- kozlowska-2015-defense-cascade
+- roelofs-2017-freeze-for-action
+- moller-2017-tonic-immobility
+- marx-2008-tonic
+- who-2020-rape-ipv-clinical-management
+- bisson-2007-ptsd

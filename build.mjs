@@ -232,6 +232,9 @@ function parseBibliography() {
       // The URL is rendered as its own link, so it is taken out of the citation
       // text instead of being printed twice.
       if (url) rest = rest.replace(url, '').replace(/\s{2,}/g, ' ').trim();
+      // The same work can be verified in two domain files. Keep the first
+      // listing so a published key still resolves to one bibliography entry.
+      if (entries.some((e) => e.key === key)) continue;
       entries.push({ key, cite: rest, type: type.trim(), lang: lang.trim(), url, checked: checked.trim(), domain });
     }
   }
@@ -262,9 +265,10 @@ const tabsNav = (tabs, lang, active) =>
     .map((tab) => {
       const cls = tab.id === active ? 'tab is-active' : 'tab';
       const inner = `<span class="tab-label">${esc(t(tab.label, lang))}</span>`;
-      return tab.id === active
-        ? `<span class="${cls}" aria-current="page">${inner}</span>`
-        : `<a class="${cls}" href="${cardHref(lang, cardIndex(tab.id)[0])}">${inner}</a>`;
+      const first = cardIndex(tab.id)[0];
+      if (tab.id === active) return `<span class="${cls}" aria-current="page">${inner}</span>`;
+      if (!first) return `<span class="${cls}">${inner}</span>`;
+      return `<a class="${cls}" href="${cardHref(lang, first)}">${inner}</a>`;
     })
     .join('')}</nav>`;
 
@@ -309,24 +313,26 @@ const PRACTICE_PLATES = {
   'after/emergency-call': 'call',
 };
 const PRACTICE_ART = 'practice-triptych.webp';
-const published = JSON.parse(read(path.join(PREVIEW, 'cards.json')));
-const CARDS = published.map((route) => {
-  const entry = OUTLINE.cards.find((c) => `${c.tab}/${c.slug}` === route);
-  if (!entry) throw new Error(`Unknown preview card: ${route}`);
-  return {
+const cardFile = (tab, slug, lang) => path.join(CONTENT, 'cards', tab, `${slug}.${lang}.card`);
+const cardComplete = (tab, slug) => LANGS.every(({ id }) => exists(cardFile(tab, slug, id)));
+const CARDS = OUTLINE.cards
+  .filter((entry) => entry.status === 'ready' && cardComplete(entry.tab, entry.slug))
+  .map((entry) => ({
     ...entry,
     title: Object.fromEntries(LANGS.map(({ id }) => [id, loadCard(entry.tab, entry.slug, id).front.title])),
-  };
-});
-const TABS = OUTLINE.tabs.filter((tab) => CARDS.some((c) => c.tab === tab.id));
+  }));
+if (!CARDS.length) throw new Error('No ready cards to publish');
+const TABS = OUTLINE.tabs;
 const cardIndex = (tabId) => CARDS.filter((c) => c.tab === tabId);
+const outlineIndex = (tabId) => OUTLINE.cards.filter((c) => c.tab === tabId);
 const cardHref = (lang, c) => `/${lang}/${c.tab}/${c.slug}/`;
+const published = CARDS.map((c) => `${c.tab}/${c.slug}`);
 
 function loadCard(tab, slug, lang) {
-  const file = path.join(PREVIEW, 'cards', tab, `${slug}.${lang}.card`);
+  const file = cardFile(tab, slug, lang);
   const card = parseCard(read(file));
   if (!card.front.title || !card.front.do?.length || !card.back.trim() || !card.sources.length) {
-    throw new Error(`Incomplete preview card: ${tab}/${slug}.${lang}`);
+    throw new Error(`Incomplete card: ${tab}/${slug}.${lang}`);
   }
   if (PRACTICE_PLATES[`${tab}/${slug}`] &&
       (!card.front.practice || !card.front.practice_alt || !(card.front.practice_answer || card.front.say))) {
@@ -340,6 +346,10 @@ for (const { tab, slug } of CARDS) {
   for (const { id } of LANGS) {
     for (const key of loadCard(tab, slug, id).sources) sourceKeys.add(key);
   }
+}
+for (const { id } of LANGS) {
+  const about = read(path.join(CONTENT, 'pages', `about.${id}.md`));
+  for (const [, key] of about.matchAll(/\[@([a-z0-9-]+)\]/gi)) sourceKeys.add(key);
 }
 const BIB = parseBibliography().filter((entry) => sourceKeys.has(entry.key));
 const BIB_BY_KEY = new Map(BIB.map((entry) => [entry.key, entry]));
@@ -503,13 +513,21 @@ function homePage(lang) {
   // The tab label heads its group; it is not a second link to the first card
   // underneath it, because a tab is a filter and not a place.
   const tabBlocks = TABS.map((tab) => {
-    const list = cardIndex(tab.id);
+    const planned = outlineIndex(tab.id);
+    const ready = new Set(cardIndex(tab.id).map((c) => c.slug));
+    const cards = planned.map((c) => {
+      const title = esc(t(c.title, lang));
+      if (ready.has(c.slug)) {
+        return `<a class="tabrow-first" href="${cardHref(lang, c)}">${title}</a>`;
+      }
+      return `<span class="tabrow-planned">${title}<span class="tabrow-flag">${esc(s('plannedLabel'))}</span></span>`;
+    }).join('');
     return `<li class="tabrow">
       <span class="tabrow-link">
         <span class="tabrow-label">${esc(t(tab.label, lang))}</span>
         ${tabSummary(lang, tab) ? `<span class="tabrow-sum">${esc(tabSummary(lang, tab))}</span>` : ''}
       </span>
-      ${list.map((c) => `<a class="tabrow-first" href="${cardHref(lang, c)}">${esc(t(c.title, lang))}</a>`).join('')}
+      <div class="tabrow-cards">${cards}</div>
     </li>`;
   }).join('\n');
 
@@ -611,7 +629,7 @@ ${pageFoot(lang, 'prepare')}`;
 /* ---- panic surface ---- */
 function panicPage(lang) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
-  const card = parseCard(read(path.join(PREVIEW, `panic.${lang}.card`)));
+  const card = parseCard(read(path.join(CONTENT, `panic.${lang}.card`)));
   if (!card.front.title || !card.front.do?.length) throw new Error(`Incomplete panic page: ${lang}`);
   const items = card.front.do.map((step, i) =>
     `<li class="pstep"><span class="pstep-n" aria-hidden="true">${i + 1}</span><span class="pstep-t">${esc(step)}</span></li>`
@@ -731,7 +749,7 @@ ${pageFoot(lang, 'sources')}
 /* ---- long-form pages ---- */
 function prosePage(lang, name) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
-  const src = read(path.join(PREVIEW, `${name}.${lang}.md`));
+  const src = read(path.join(CONTENT, 'pages', `${name}.${lang}.md`));
   const title = (src.match(/^#\s+(.*)$/m) || [])[1] || name;
   const body = `
 <header class="ident">
@@ -885,9 +903,9 @@ function check(urls) {
   // are gone: a tab is a filter and the rail opens its first card.
   const spot = '/en/spot/pre-attack/';
   assert.match(internalLinkProblem('//en/run/', spot, pages), /off-origin/);
-  assert.match(internalLinkProblem('#sources#protectuk-public-area', spot, pages), /fragment/);
+  assert.match(internalLinkProblem('#sources#fein-vossekuil-1999-assassination', spot, pages), /fragment/);
   assert.equal(internalLinkProblem('/en/run/choose-exit/', spot, pages), '');
-  assert.equal(internalLinkProblem('#protectuk-public-area', spot, pages), '');
+  assert.equal(internalLinkProblem('#fein-vossekuil-1999-assassination', spot, pages), '');
 
   for (const [route, { html, ids }] of pages) {
     for (const [id, count] of ids) if (count !== 1) problems.push(`${route} duplicate ID ${id}`);

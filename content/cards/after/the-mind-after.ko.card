@@ -1,0 +1,31 @@
+%%front
+title: 그다음의 마음
+say: 괜찮지 않습니다. 도움이 필요합니다.
+do:
+- 믿는 한 사람에게 무슨 일이 있었는지 말한다.
+- 잠, 두려움, 또는 무감각이 몇 주 넘게 이어지면 임상 도움을 구한다.
+- 강제된 한 번의 디브리핑을 유일한 도움으로 받아들이지 않는다.
+run: 많은 사람이 회복한다. 그렇지 않으면 도움이 있다.
+%%back
+## 흔한 것
+
+외상에 노출된 사람의 상당수는 만성 질환이 아니라 회복력을 보인다 [@bonanno-2004-resilience]. PTSD 위험은 이전 외상, 느낀 생명 위협, 해리, 낮은 사회적 지지에서 더 높다 [@brewins-2000-risk]. 성폭행은 이후의 정신병리, 특히 PTSD와 자살 위험과 연결된다 [@dworkin-2017-sa-psychopathology]. 강간 뒤의 긴장성 부동은 이후의 PTSD와 우울을 예측한다 [@moller-2017-tonic-immobility].
+
+## 도움이 되는 것
+
+외상 초점 인지행동치료와 EMDR은 만성 PTSD에 대해 가장 강한 증거를 가진다 [@bisson-2007-ptsd]. 한 번의 심리 디브리핑은 PTSD를 막지 않으며 의무여서는 안 된다 [@rose-2002-debriefing]. 이른 여러 회기 도움은 주로 이미 증상이 있는 사람을 위한 것이다 [@roberts-2009-early]. 심리적 응급처치는 지원의 틀이지, 입증된 치료가 아니다 [@dietljens-2014-pfa-evidence] [@who-2011-pfa].
+
+NICE와 VA/DoD는 PTSD 지침을 낸다 [@nice-2018-ng116-ptsd] [@usdva-2023-ptsd-cpg].
+
+%%sources
+- bonanno-2004-resilience
+- brewins-2000-risk
+- dworkin-2017-sa-psychopathology
+- moller-2017-tonic-immobility
+- bisson-2007-ptsd
+- rose-2002-debriefing
+- roberts-2009-early
+- dietljens-2014-pfa-evidence
+- who-2011-pfa
+- nice-2018-ng116-ptsd
+- usdva-2023-ptsd-cpg

@@ -1,0 +1,31 @@
+%%front
+title: 蛇咬伤：该做什么、绝不能做什么
+say: 蛇咬了。我们需要医院。
+do:
+- 让伤者保持不动。固定被咬的肢体。
+- 在肿胀开始前，取下戒指和紧的带子。
+- 去医院。不要切开、吸吮、冰敷，或扎过紧的止血带。
+run: 抗蛇毒血清才是治疗。民间急救浪费时间，并且有害。
+%%back
+## 要做
+
+世卫组织东南亚区域办事处：固定肢体，使用加压垫，送去救治 [@who-snakebites-2016] [@who-2016-snakebite-guidelines]。一项系统综述发现，加压固定是唯一有支持证据的技术，但对普通人很难；实际建议是固定并转运，并避免止血带 [@avau-2016-snakebite-first-aid]。加压固定用于没有肿胀的神经毒性咬伤 [@who-snakebites-2016] [@anzcor-9.4.8]。ANZCOR 描述了眼镜蛇科咬伤的这项技术。步行 10 分钟或更久，会使绷带失效 [@howarth-1994]。
+
+## 绝不要
+
+切开、吸吮、黑石和过紧的动脉止血带有害 [@who-snakebites-2016] [@warrell-2005-adder-exotic-snakes] [@warrell-2010]。抗蛇毒血清是唯一的特效治疗 [@gutierrez-2017]。蛇咬伤中毒每年造成数以万计的死亡 [@who-2026-snakebite-fact-sheet]。
+
+北美蝮蛇指引不得照搬到其他物种或地区 [@wms-pitviper-2026] [@brandehoff-2026-wms-pitviper-update]。
+
+%%sources
+- who-snakebites-2016
+- who-2016-snakebite-guidelines
+- avau-2016-snakebite-first-aid
+- anzcor-9.4.8
+- howarth-1994
+- warrell-2005-adder-exotic-snakes
+- warrell-2010
+- gutierrez-2017
+- who-2026-snakebite-fact-sheet
+- wms-pitviper-2026
+- brandehoff-2026-wms-pitviper-update

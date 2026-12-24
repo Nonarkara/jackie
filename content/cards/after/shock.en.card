@@ -1,0 +1,26 @@
+%%front
+title: Shock
+say: They are pale, cold, and confused. Call now.
+do:
+- Call emergency services.
+- Stop bleeding. Lay the person down if it is safe.
+- Keep them warm with a coat or blanket. Do not give food or drink.
+run: Shock after bleeding is a time-critical emergency.
+%%back
+## What shock is here
+
+Haemorrhagic shock is time-critical. Delayed bleeding control leads to hypothermia, acidosis, and clotting failure [@cannon-2018-hemorrhagic-shock]. Treatment aims at volume and circulation; bleeding still has to be stopped [@gutierrez-2004-hemorrhagic-shock] [@fecher-2021-hemorrhagic-shock].
+
+A faint is not the same thing. Vasovagal syncope is a reflex drop in output and vessel tone [@jardine-2018-vasovagal] [@adkisson-2017-reflex-syncope]. After trauma, assume the worse possibility until a clinician says otherwise.
+
+## First aid
+
+Stop bleeding first [@acs-2025-atls11]. Keep the person warm. Call. Do not sit a shocked person up to "get some air" if they are collapsing.
+
+%%sources
+- cannon-2018-hemorrhagic-shock
+- gutierrez-2004-hemorrhagic-shock
+- fecher-2021-hemorrhagic-shock
+- jardine-2018-vasovagal
+- adkisson-2017-reflex-syncope
+- acs-2025-atls11

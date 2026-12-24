@@ -1,0 +1,35 @@
+%%front
+title: What self-defence means where you live
+say: I was defending myself. I want a lawyer.
+do:
+- Get safe and get medical care first.
+- Do not assume another country's rule is yours.
+- Write down what you faced: threat, weapon, chance to leave.
+run: The law is local. Escape is still the first option.
+%%back
+## Local rules, shared core
+
+Thailand: section 68 is lawful self-defence; force must be reasonable; section 69 covers excess [@th-1956-cc-s68] [@th-1956-cc-s69]. Do not cite section 67 as the self-defence rule; that is necessity [@th-1956-cc-s67].
+
+UK: Criminal Justice and Immigration Act 2008 section 76; retreat is a factor; householder cases use a different test from ordinary cases [@uk-2008-cjia-s76] [@uk-2017-ray].
+
+Japan Article 36, Korea Article 21, China Article 20, US state law, Canada section 34, and others each have their own wording [@jp-1907-penal-code-art36] [@kr-2023-criminal-act-art21] [@cn-1997-criminal-law-art20] [@ca-1985-cc-s34] [@us-1962-mpc-304].
+
+Human-rights standards treat private lethal force as a last resort against imminent death or serious injury [@intl-2019-hrc-gc36].
+
+## Limits
+
+This is information, not legal advice. After the event, get advice for the place you are in.
+
+%%sources
+- th-1956-cc-s68
+- th-1956-cc-s69
+- th-1956-cc-s67
+- uk-2008-cjia-s76
+- uk-2017-ray
+- jp-1907-penal-code-art36
+- kr-2023-criminal-act-art21
+- cn-1997-criminal-law-art20
+- ca-1985-cc-s34
+- us-1962-mpc-304
+- intl-2019-hrc-gc36

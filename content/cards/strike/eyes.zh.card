@@ -1,0 +1,27 @@
+%%front
+title: 眼睛
+say: 放开。
+do:
+- 如果必须打，用手指或拇指戳向眼睛。
+- 不要留下来看结果。
+- 转身跑。
+run: 对方看不见，你就有时间。用这段时间离开。
+%%back
+## 为什么是眼睛
+
+眼睛是一个受压的闭合球体。当力、撞击能量、壁应力和眼内压超过阈值时，会发生眼球破裂 [@wang-2023-open-globe-biomech]。开放性眼球损伤需要保护眼睛和专科修复，以防止失明和感染 [@pelletier-2023-open-globe] [@blanch-2024-open-globe]。外伤性前房积血可升高眼压并威胁视力 [@walton-2002-hyphema] [@woreta-2023-hyphema-cochrane]。
+
+这些来源描述的是创伤后的损伤。它们说明为什么打眼睛能打断一次袭击。它们不是造成永久伤害的教程，也不是给被打的人的医疗建议——那个人需要救治。
+
+## 打完之后
+
+离开。如果你是在自卫中造成了损伤，法律仍会问武力是否必要且相称 [@th-1956-cc-s68] [@uk-2008-cjia-s76]。
+
+%%sources
+- wang-2023-open-globe-biomech
+- pelletier-2023-open-globe
+- blanch-2024-open-globe
+- walton-2002-hyphema
+- woreta-2023-hyphema-cochrane
+- th-1956-cc-s68
+- uk-2008-cjia-s76

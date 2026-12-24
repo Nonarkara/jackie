@@ -1,0 +1,23 @@
+%%front
+title: 규칙: 치고, 그다음 움직인다
+say: 움직입니다.
+do:
+- 약한 곳을 한 번, 작정하고 친다.
+- 이미 고른 출구 쪽으로 몸을 돌린다.
+- 사람에게로 뛴다. 결과를 보려고 머물지 않는다.
+run: 친다. 그다음 출구.
+%%back
+## 뒤쪽이 중요한 이유
+
+머물면 여전히 사거리 안에 있다. 출구 선택이 빠져나갈 수 있는지를 정한다 [@kobes-2010-evacuation]. 스트레스는 생각을 좁히므로, 규칙은 짧아야 한다 [@shields-2016-stress-executive].
+
+도망은 강간을 피하는 것과 연결되었다 [@zoucha-jensen-coyne-1993-resistance]. 일격은 그 도망을 열어 줄 때만 쓸모가 있다.
+
+## 한계
+
+이 규칙은 연습이다. 한 방이 언제나 가해자를 멈춘다는 결과가 아니다. 해부학 자료는 이 부위가 어떻게 다치는지를 기술한다. 거리에서의 일격에 대한 기절률은 주지 않는다.
+
+%%sources
+- kobes-2010-evacuation
+- shields-2016-stress-executive
+- zoucha-jensen-coyne-1993-resistance

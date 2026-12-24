@@ -1,0 +1,28 @@
+%%front
+title: If you are on the ground
+say: Help. Get off.
+do:
+- Protect your head with your arms.
+- Kick the knee or groin if someone is over you.
+- Get onto your side, then up, then run.
+run: Standing is the way out. Do not stay on the ground to fight.
+%%back
+## Why get up
+
+The ground removes exits. Evacuation research treats the path out as the central problem [@kobes-2010-evacuation]. On the ground, the practical sequence is protect the head, create a gap, stand, leave.
+
+Head injury is not a clean knockout. Traumatic brain injury has a primary mechanical injury and a secondary process that evolves over time [@orr-2024-tbi-biomechanics] [@meaney-2014-tbi-mechanics]. Diffuse axonal injury is not a benign reversible knockout [@mesfin-2025-dai]. Cover the head.
+
+## Resistance
+
+Forceful resistance and fleeing were associated with avoiding rape [@ullman-knight-1993-resistance]. Self-protection reduced injury compared with not resisting across a large crime survey [@tark-kleck-2004-resisting]. If a weapon is in the hand, the pattern changes [@ullman-knight-1993-resistance].
+
+The strikes named here are practice. The anatomy sources describe injury, not a guaranteed stop.
+
+%%sources
+- kobes-2010-evacuation
+- orr-2024-tbi-biomechanics
+- meaney-2014-tbi-mechanics
+- mesfin-2025-dai
+- ullman-knight-1993-resistance
+- tark-kleck-2004-resisting

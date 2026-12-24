@@ -1,0 +1,26 @@
+%%front
+title: 在出租车或网约车里
+say: 在这里停。我要下车。
+do:
+- 上车前核对车牌、姓名和路线。
+- 坐在够得着车门的位置。把行程分享给一个你信任的人。
+- 如果路线变了，或你觉得不安全，要求在人多、有灯的地方停车，然后下车。
+run: 公共门口，好过留在行驶的车里。
+%%back
+## 为什么有这张卡片
+
+这份书目里没有出租车脱身技术的试验。它支持的仍是同样的街头规则：足够相信一种感觉并采取行动，继续朝人走，如果你觉得自己被盯上，不要回家 [@protectuk-bluebook-away] [@protectuk-public-area]。犯罪集中在看守稀薄的地方 [@cohen-felson-1979-routine-activity]。
+
+车辆会拿走旁观者。你要做的是把他们找回来：停在有人、有灯、有你能用的门的地方。
+
+## 做什么
+
+分享行程细节。如果需要离开，选人多的地方——商店、车站或医院——不要选黑暗的近路 [@protectuk-public-area]。如果你无法安全下车，拨打当地紧急电话。先报地点 [@us-911gov]。
+
+正面那句话是练习用语。
+
+%%sources
+- protectuk-bluebook-away
+- protectuk-public-area
+- cohen-felson-1979-routine-activity
+- us-911gov

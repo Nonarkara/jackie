@@ -1,0 +1,30 @@
+%%front
+title: 反撃の法的現実
+say: 自分を守っていました。
+do:
+- まず安全になる。それから医療を受ける。
+- 新しいうちに、脅しと武器を含め、何が起きたかを書き留める。
+- できるなら、長い警察の聴取の前に、弁護士か支援者を求める。
+run: 生き延びることは犯罪ではない。それでも、その後に法と向き合わなければならない。
+%%back
+## 法理と女性の事案
+
+正当防衛の法理は、公共の暴力についての男性の経験を反映しやすく、性的暴力や親密な暴力には合いにくい [@intl-2022-mcpherson-women-selfdefence]。カナダの法は、虐待を受けた女性の差し迫った危険の感じ方が、見知らぬ人との喧嘩とは異なりうることを認めた [@ca-1990-lavallee]。
+
+米国では、家庭内暴力の義務的逮捕または逮捕優先の方針が、双方逮捕と、正当防衛で行動した女性の逮捕を生んできた [@us-2001-miller-women-arrested] [@us-2007-hirschel-dual-arrest] [@us-2020-bridgett-mandatory-arrest]。
+
+## なお当てはまること
+
+力はなお、差し迫った違法な脅威に応じ、その土地の法が必要と扱う範囲に収まらなければならない [@th-1956-cc-s68] [@uk-2008-cjia-s76] [@intl-2019-hrc-gc36]。できるなら去ることが、なお最初の選択である。
+
+これは情報であり、法律助言ではない。安全になってから、いる場所のための助言を得る。
+
+%%sources
+- intl-2022-mcpherson-women-selfdefence
+- ca-1990-lavallee
+- us-2001-miller-women-arrested
+- us-2007-hirschel-dual-arrest
+- us-2020-bridgett-mandatory-arrest
+- th-1956-cc-s68
+- uk-2008-cjia-s76
+- intl-2019-hrc-gc36

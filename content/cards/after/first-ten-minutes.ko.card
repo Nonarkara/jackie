@@ -1,0 +1,33 @@
+%%front
+title: 그다음 처음 10분
+say: 지금은 안전합니다. 도움이 필요합니다.
+do:
+- 사람과 전화가 있는 곳으로 간다. 누가 크게 다쳤거나 가해자가 돌아올 수 있으면 긴급 기관에 전화한다.
+- 세고 직접적인 압박으로 심한 출혈을 멈춘다.
+- 호흡, 머리 부상, 누가 목이 졸렸는지를 확인한다.
+run: 안전, 출혈, 기도, 그다음 전화.
+%%back
+## 일의 순서
+
+외상 진료는 이제 치명적인 출혈을 먼저 둔다 [@acs-2025-atls11] [@jacobs-2013-hartford-consensus]. 한 모음에서 살릴 수 있었던 전장 사망의 약 90.9%가 출혈이었다 [@eastridge-2012-death-battlefield]. 직접 압박, 충전, 필요할 때의 지혈대는 일반인이 할 수 있는 행동이다 [@jacobs-2015-hartford-consensus-iii] [@pons-jacobs-nd-stop-the-bleed].
+
+긴급 전화에서는 위치를 먼저 말한다 [@us-911gov]. 스스로 전화할 수 없으면 근처 사람에게 부탁한다 [@jp-moj-110-119].
+
+## 그 밖에 볼 것
+
+머리 부상은 몇 시간에 걸쳐 나빠질 수 있다 [@nice-2023-ng232-head-injury] [@orr-2024-tbi-biomechanics]. 목 졸림은 흔히 자국을 남기지 않는다 [@strack-2001-300-cases-legal]. 출혈 뒤에 쇼크가 올 수 있다 [@cannon-2018-hemorrhagic-shock].
+
+이것은 응급처치이지 병원 진료가 아니다.
+
+%%sources
+- acs-2025-atls11
+- jacobs-2013-hartford-consensus
+- eastridge-2012-death-battlefield
+- jacobs-2015-hartford-consensus-iii
+- pons-jacobs-nd-stop-the-bleed
+- us-911gov
+- jp-moj-110-119
+- nice-2023-ng232-head-injury
+- orr-2024-tbi-biomechanics
+- strack-2001-300-cases-legal
+- cannon-2018-hemorrhagic-shock

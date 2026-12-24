@@ -1,0 +1,34 @@
+%%front
+title: 자료가 말하는, 누가 공격하는가
+say: 누구에게도 함께 있어 줄 의무는 없습니다.
+do:
+- 골목의 낯선 사람 프로필을 찾지 않는다. 대부분의 해는 그보다 가깝다.
+- 아는 사람을 포함해 행동과 압박을 본다.
+- 다른 사람으로부터 나를 고립시키는 상황을 떠난다.
+run: 안다고 해서 안전한 것은 아니다.
+%%back
+## 관계가 문제이지, 옷차림이 아니다
+
+여성 강간 피해자의 대부분은 친밀한 파트너나 아는 사람을 보고한다 [@black-2011-nisvs] [@krebs-2007-csa]. 스토킹은 대부분 아는 사람이고, 흔히 전 친밀 관계다 [@tjaden-thoennes-1998-stalking] [@mullen-1999-stalkers]. 미국에서 현재 또는 이전 파트너에게 스토킹을 당한 여성의 81%는 그 파트너에게 신체 폭행도 당했다 [@tjaden-thoennes-1998-stalking].
+
+UNODC는 2022년에 약 48,800명의 여성과 소녀가 친밀한 파트너나 다른 가족에게 살해되었다고 보고했다 [@unodc-2023-homicide].
+
+## 가해자의 성별
+
+여러 나라에서 남성은 살인 피의자와 폭력으로 수감된 사람의 대다수다 [@unodc-2019-global-homicide] [@steffensmeier-allan-1996-gender-crime]. 태국에서 2023년 1월 1일, 성범죄로 수감된 사람의 96.6%가 남성이었다 [@thai-doc-2023-rt103]. 그것은 인구 양상이다. 모든 남성을 위협으로 대하라는 허가가 아니고, 여성이 결코 가해하지 않는다는 뜻도 아니다.
+
+## 할 수 없는 일
+
+겉모습으로 위험한 사람을 가려낼 수는 없다 [@silver-2018-pre-attack]. 고립, 위협, 무기, 목 졸림을 본다. 이전의 비치명적 목 졸림은 이후 살인 위험의 강한 표지다 [@glass-2008-nfs-homicide-risk].
+
+%%sources
+- black-2011-nisvs
+- krebs-2007-csa
+- tjaden-thoennes-1998-stalking
+- mullen-1999-stalkers
+- unodc-2023-homicide
+- unodc-2019-global-homicide
+- steffensmeier-allan-1996-gender-crime
+- thai-doc-2023-rt103
+- silver-2018-pre-attack
+- glass-2008-nfs-homicide-risk

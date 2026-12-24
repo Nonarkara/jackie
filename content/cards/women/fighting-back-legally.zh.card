@@ -1,0 +1,30 @@
+%%front
+title: 还击的法律现实
+say: 我是在自卫。
+do:
+- 先到安全处。然后就医。
+- 趁记忆还清楚，写下发生了什么，包括威胁和武器。
+- 如果可以，在长时间的警方询问之前，先找律师或倡导者。
+run: 活下来不是犯罪。事后仍要面对法律。
+%%back
+## 学说与女性案件
+
+自卫学说常常反映男性在公共暴力中的经验，很难套到性暴力和亲密暴力上 [@intl-2022-mcpherson-women-selfdefence]。加拿大法律已经承认：受虐女性对迫近危险的感知，可以不同于陌生人打斗 [@ca-1990-lavallee]。
+
+在美国，强制逮捕或倾向逮捕的家庭暴力政策，造成了双方都被捕，以及自卫的女性被逮捕 [@us-2001-miller-women-arrested] [@us-2007-hirschel-dual-arrest] [@us-2020-bridgett-mandatory-arrest]。
+
+## 仍然适用的
+
+武力仍须针对迫近的非法威胁，并停留在当地法律视为必要的范围内 [@th-1956-cc-s68] [@uk-2008-cjia-s76] [@intl-2019-hrc-gc36]。能离开，仍然是第一选择。
+
+这是信息，不是法律建议。安全之后，为你所在的地方寻求建议。
+
+%%sources
+- intl-2022-mcpherson-women-selfdefence
+- ca-1990-lavallee
+- us-2001-miller-women-arrested
+- us-2007-hirschel-dual-arrest
+- us-2020-bridgett-mandatory-arrest
+- th-1956-cc-s68
+- uk-2008-cjia-s76
+- intl-2019-hrc-gc36

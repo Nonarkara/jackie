@@ -1,0 +1,27 @@
+%%front
+title: 掐颈：没有伤痕不代表没事
+say: 我被掐过。我需要检查。
+do:
+- 即使脖子看起来正常，也要去急诊。
+- 告诉临床人员：声音改变、吞咽困难、呼吸困难，或曾经昏过去。
+- 把关系中的掐颈当作杀人风险警告，不要当作私事。
+run: 没有淤青，不代表没有损伤。
+%%back
+## 没有痕迹
+
+约一半掐颈受害者没有可见损伤 [@strack-2001-300-cases-legal]。在一个临床系列中，23.5% 没有可检出的颈部损伤 [@parekh-2025-nfs]。2024 年 FFLM 指南说：没有可见损伤，不得决定是否做影像检查 [@white-2024-fflm-nfs-guideline]。
+
+症状可包括颈痛、气短和头晕；可能存在喉部损伤 [@linton-2024-nfs-ent]。手法掐颈之后，可出现延迟的颈动脉夹层 [@clarot-2005-delayed-carotid-dissection]。
+
+## 为什么这是另一种急症
+
+先前的非致命掐颈，与之后的未遂和既遂杀人相关，比值比约为 7 [@glass-2008-nfs-homicide-risk]。有亲密伴侣暴力时，非致命掐颈更常见 [@zilkens-2016-nfs-sexual-assault]。
+
+%%sources
+- strack-2001-300-cases-legal
+- parekh-2025-nfs
+- white-2024-fflm-nfs-guideline
+- linton-2024-nfs-ent
+- clarot-2005-delayed-carotid-dissection
+- glass-2008-nfs-homicide-risk
+- zilkens-2016-nfs-sexual-assault

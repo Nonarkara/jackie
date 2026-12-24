@@ -1,0 +1,28 @@
+%%front
+title: 在公共交通上
+say: 司机。这个人在跟我。我需要帮助。
+do:
+- 坐或站在司机、工作人员或摄像头附近，不要待在空着的末节车厢。
+- 如果有人挤过来、贴上来，或在车厢之间跟着你，就朝人走，并告诉工作人员。
+- 如果能安全下车，就在人多、有工作人员的站点下车。不要把跟踪你的人带回住处。
+run: 出声。说出问题。去找工作人员。
+%%back
+## 研究怎么说
+
+一项国际综述发现，公共交通上针对妇女和女孩的性骚扰与性侵普遍，且报告不足 [@gekoski-2017-public-transport]。公交站犯罪集中在具有某些环境特征的站点，包括孤立和监管差 [@loukaitou-sideris-1999-bus-stop]。
+
+犯罪集中在日常走动和缺失的看守者碰到一起的地方 [@cohen-felson-1979-routine-activity]。夜里空着的车厢就是这种模式。有工作人员的站台则相反。
+
+## 做什么
+
+英国街头指引是：前往人多的地方，告诉别人正在发生什么，如果被跟踪不要回家 [@protectuk-bluebook-away] [@protectuk-public-area]。在火车或公交上，司机或车站工作人员是最近的看守者。朝他们走。
+
+如果你遭到袭击，能下车就在下一个安全、有工作人员的站点下车，请人打急救电话；如果你知道，就说出线路、车站和车厢 [@us-911gov]。
+
+%%sources
+- gekoski-2017-public-transport
+- loukaitou-sideris-1999-bus-stop
+- cohen-felson-1979-routine-activity
+- protectuk-bluebook-away
+- protectuk-public-area
+- us-911gov

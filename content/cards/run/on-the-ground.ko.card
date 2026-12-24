@@ -1,0 +1,28 @@
+%%front
+title: 땅에 쓰러졌을 때
+say: 도와주세요. 떨어지십시오.
+do:
+- 팔로 머리를 보호한다.
+- 누가 위에 있으면 무릎이나 사타구니를 찬다.
+- 옆으로 눕고, 일어나고, 뛴다.
+run: 일어서는 것이 나가는 길이다. 싸우려고 땅에 머물지 않는다.
+%%back
+## 왜 일어나는가
+
+땅은 출구를 없앤다. 대피 연구는 나가는 길을 중심 문제로 본다 [@kobes-2010-evacuation]. 땅에서는 머리를 보호하고, 틈을 만들고, 일어서고, 떠나는 것이 실제적인 순서다.
+
+머리 부상은 깨끗한 기절이 아니다. 외상성 뇌손상에는 일차 기계적 손상과, 시간에 따라 진행되는 이차 과정이 있다 [@orr-2024-tbi-biomechanics] [@meaney-2014-tbi-mechanics]. 미만성 축삭 손상은 양성이고 되돌릴 수 있는 기절이 아니다 [@mesfin-2025-dai]. 머리를 가린다.
+
+## 저항
+
+힘으로 하는 저항과 도망은 강간을 피하는 것과 연결되었다 [@ullman-knight-1993-resistance]. 대규모 범죄 조사에서 자기 보호는 저항하지 않은 경우에 비해 부상을 줄였다 [@tark-kleck-2004-resisting]. 무기가 손에 있으면 양상이 바뀐다 [@ullman-knight-1993-resistance].
+
+여기에 적은 타격은 연습이다. 해부학 자료는 부상을 기술하지, 반드시 멈춘다는 보장을 주지 않는다.
+
+%%sources
+- kobes-2010-evacuation
+- orr-2024-tbi-biomechanics
+- meaney-2014-tbi-mechanics
+- mesfin-2025-dai
+- ullman-knight-1993-resistance
+- tark-kleck-2004-resisting

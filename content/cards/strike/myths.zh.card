@@ -1,0 +1,31 @@
+%%front
+title: 没有用的做法
+say: 我要走了。
+do:
+- 不要留下来对打。
+- 不要指望穴位神话或电影里的一击打倒。
+- 不要假定还击总会更糟——也不要假定总会管用。
+run: 离开。神话会浪费你需要的那几秒。
+%%back
+## 文献并不支持的说法
+
+**“还击总会让强奸更糟。”** 用力打斗与避免被强奸相关；在一项研究中，反抗并没有增加对方之后的暴力 [@ullman-knight-1993-resistance] [@ullman-1998-escalate] [@zoucha-jensen-coyne-1993-resistance]。但书：手里有武器会改变受伤模式 [@ullman-knight-1993-resistance]。
+
+**“顺从是安全的默认。”** 在 27,595 起事件中，自我保护相比不反抗，降低了受伤和损失 [@tark-kleck-2004-resisting]。
+
+**“你能从肢体语言读出捕食者。”** 测谎准确率约为 54% [@bond-depaulo-2006-deception]。没有任何人口学特征能指认枪手 [@silver-2018-pre-attack]。
+
+**“一种技术能结束每一次袭击。”** 解剖来源描述的是损伤。它们并不给出街头击倒率。疼痛不是一个简单开关 [@chen-2023-pain]。
+
+**“读这本手册就能训练身体。”** 简短的信息宣传不会改变性暴力行为；有试验证据的干预是技能训练 [@degue-2014-prevention-review] [@senn-2015-resistance-rct]。
+
+%%sources
+- ullman-knight-1993-resistance
+- ullman-1998-escalate
+- zoucha-jensen-coyne-1993-resistance
+- tark-kleck-2004-resisting
+- bond-depaulo-2006-deception
+- silver-2018-pre-attack
+- chen-2023-pain
+- degue-2014-prevention-review
+- senn-2015-resistance-rct

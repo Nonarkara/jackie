@@ -1,0 +1,27 @@
+%%front
+title: ヘビ
+say: 止まる。下がる。触らない。
+do:
+- 手と足を置く場所を見る。夜は明かりを使う。
+- 死んでいても、ヘビを拾わない。
+- 咬まれたら、動かず、肢を固定し、病院へ行く。
+run: 予防は距離。治療は病院。
+%%back
+## この地域で医学的に重要なヘビ
+
+WHO SEAROは、東南アジアで医学的に重要な種を挙げる。*Bungarus candidus*、*Naja kaouthia*、*N. siamensis*、*Calloselasma rhodostoma*、*Trimeresurus albolabris*、*Daboia siamensis* を含む [@who-snakebites-2016]。タイと東南アジアの爬虫類の図鑑はある [@chan-ard-2015] [@das-2015]。応急手当を始めるのに、ヘビを同定する必要はない。探すために搬送を遅らせない。
+
+## してはいけないこと
+
+WHOの案内は、切開、吸引、黒い石、きつい動脈の止血帯を禁じる [@who-snakebites-2016] [@warrell-2010]。圧迫固定は、局所の腫れがない神経毒の咬傷向けであり、歩くと効果が失われる [@who-snakebites-2016] [@howarth-1994]。一般の人は、固定して搬送する [@avau-2016-snakebite-first-aid]。
+
+抗毒素が、唯一の特異的治療である [@gutierrez-2017]。
+
+%%sources
+- who-snakebites-2016
+- chan-ard-2015
+- das-2015
+- warrell-2010
+- howarth-1994
+- avau-2016-snakebite-first-aid
+- gutierrez-2017

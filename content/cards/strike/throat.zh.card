@@ -1,0 +1,27 @@
+%%front
+title: 喉与气道
+say: 放开。
+do:
+- 如果必须打喉部，是为了挣开抱持，然后离开。
+- 对方已经倒下，就不要继续打。
+- 如果有人被掐或颈部被打，去就医。
+run: 气道不是用来惩罚的目标。它是最后一条挣脱的路。
+%%back
+## 为什么喉部危险
+
+在 4,134 名美国喉外伤患者中，85.9% 为钝性伤；甲状软骨骨折占 72.1%；声音改变占 41.3%；呼吸窘迫占 16.0% [@moroco-2023-laryngeal-fx]。急性外部喉损伤可危及生命 [@schaefer-2014-laryngeal-trauma]。舌骨骨折可损害气道 [@levine-2006-hyoid]。
+
+颈部受压也可影响颈动脉。夹层是公认的卒中原因 [@debette-2009-cad] [@biller-2014-aha]。掐颈后延迟出现的颈动脉损伤已有记载 [@clarot-2005-delayed-carotid-dissection]。
+
+## 法律红线
+
+威胁生命的武力会被更严格地评判。人权标准把致命武力视为针对迫近死亡或严重伤害的最后手段 [@intl-2019-hrc-gc36]。只有在较轻手段已经失败或无法使用时，才用打喉来挣脱，然后离开。
+
+%%sources
+- moroco-2023-laryngeal-fx
+- schaefer-2014-laryngeal-trauma
+- levine-2006-hyoid
+- debette-2009-cad
+- biller-2014-aha
+- clarot-2005-delayed-carotid-dissection
+- intl-2019-hrc-gc36

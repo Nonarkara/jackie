@@ -1,0 +1,28 @@
+%%front
+title: 性的暴行のあと：医療と期限
+say: 暴行のあと、ケアが必要です。
+do:
+- できるだけ早く、救急か性的暴行の支援窓口へ行く。
+- 72時間以内のHIV曝露後予防と、緊急避妊について尋ねる。
+- 警察に届け出る準備がなくても、医療は受けられる。
+run: 一部の治療では、時間がものを言う。今行く。
+%%back
+## 実在する期限
+
+HIVの曝露後予防：できるだけ早く、理想は24時間以内、遅くとも72時間以内に始める。治療は28日 [@who-2024-hiv-pep] [@tanner-2025-cdc-npep]。緊急避妊は提供されるべきである [@acog-2015-emergency-contraception]。性感染症のケアは、現行の治療指針に従う [@workowski-2021-cdc-sti] [@who-2021-sti-guidelines]。
+
+法医検査の手順はある。米国の全国手順はその一例である [@usdoj-2024-national-protocol]。WHOの手順は人道の場を扱う [@who-2020-rape-ipv-clinical-management]。証拠の期限についての地域の規則は異なる。窓口に尋ねる。
+
+## 心と身体
+
+性的暴行は、その後のPTSDと自殺念慮・自殺行動と結びつく [@dworkin-2017-sa-psychopathology]。ケアには、けが、感染、妊娠のリスク、心理的な支えが含まれる。
+
+%%sources
+- who-2024-hiv-pep
+- tanner-2025-cdc-npep
+- acog-2015-emergency-contraception
+- workowski-2021-cdc-sti
+- who-2021-sti-guidelines
+- usdoj-2024-national-protocol
+- who-2020-rape-ipv-clinical-management
+- dworkin-2017-sa-psychopathology

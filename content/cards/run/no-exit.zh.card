@@ -1,0 +1,24 @@
+%%front
+title: 跑不掉时：用物件拉开距离
+say: 别靠近。
+do:
+- 把桌子、门、包或柜台挡在你和对方之间。
+- 手要足够自由，好打开下一扇门。
+- 喊，并朝任何通向人的空隙移动。
+run: 先拉开距离。物件用来换距离。然后离开。
+%%back
+## 为什么用物件
+
+如果逃跑被堵住，下一件有用的事是空间。出口选择仍然要紧：找通向外面的空隙 [@kobes-2010-evacuation]。官方指引是：能走时，继续朝人走 [@protectuk-bluebook-away]。
+
+包、椅子或门是屏障，不是比谁武器更狠。目标仍然是脱身。在人身接触类犯罪中，自我保护相比不反抗，降低了受伤和损失 [@tark-kleck-2004-resisting]。
+
+## 局限
+
+这张卡片不教武器格斗。如果武器已经在对方手里，一项强奸病例系列显示，近距离用力打斗与更多受伤相关 [@ullman-knight-1993-resistance]。优先用屏障、声音，以及第一条打开的路。
+
+%%sources
+- kobes-2010-evacuation
+- protectuk-bluebook-away
+- tark-kleck-2004-resisting
+- ullman-knight-1993-resistance

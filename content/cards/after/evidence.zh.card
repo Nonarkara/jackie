@@ -1,0 +1,25 @@
+%%front
+title: 证据：该保留什么
+say: 我希望这件事被记录下来。
+do:
+- 如果安全，保留衣服、信息和伤情照片。
+- 写下时间、地点，以及说了什么、做了什么。
+- 如果你可能想做法医检查，问临床人员什么不要洗。
+run: 记忆会淡。笔记和物件留得更久。
+%%back
+## 为什么要保留
+
+医学法医检查方案的存在，是为了在性侵之后记录损伤并采集证据 [@usdoj-2024-national-protocol] [@who-2003-medico-legal]。掐颈案件在损伤记录很差时更难起诉；许多受害者没有可见痕迹 [@strack-2001-300-cases-legal] [@sharman-2023-nfs-prosecution]。
+
+被跟踪之后的警方指引是：提供描述和当时情况 [@protectuk-public-area]。任何袭击之后，同样的习惯也有帮助：对方穿什么、往哪边走、还有谁看见了。
+
+## 局限
+
+保留证据是可选的。照料优先。不要为了保住一件衣服而耽误暴露后预防或紧急治疗。报案的法律各不相同。这张卡片不是法律建议。
+
+%%sources
+- usdoj-2024-national-protocol
+- who-2003-medico-legal
+- strack-2001-300-cases-legal
+- sharman-2023-nfs-prosecution
+- protectuk-public-area
