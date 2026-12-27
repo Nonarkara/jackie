@@ -178,6 +178,7 @@ body.is-home {
 .is-home .index-title { margin: 0; font-size: 1.1rem; }
 .is-home .prep-link { color: var(--gold); padding-block: 10px; }
 .is-home .tabrows { max-width: none; }
+.is-home .index > *, .is-home .tabrows > * { background: transparent; }
 .is-home .tabrows, .is-home .tabrow { border-color: var(--line); }
 .is-home .tabrow-first, .is-home .tabrow-sum, .is-home .preview-note { color: #c5d4eb; }
 .is-home .tabrow-link { padding-block: 12px 0; }
@@ -198,7 +199,7 @@ body.is-home {
   .is-home .mission-launch { width: min(100%, 420px); justify-self: center; }
 }
 /* Two legible choices per row when enlarged labels no longer fit four. */
-.is-home .lobby { container-type: inline-size; }
+.is-home .home > .lobby { width: 100%; container-type: inline-size; }
 @container (max-width: 18em) {
   .is-home .mission-picker { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .is-home .mission:has(:checked) .mission-launch { grid-row: 2; }
