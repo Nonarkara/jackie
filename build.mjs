@@ -21,6 +21,7 @@
  */
 
 import assert from 'node:assert/strict';
+import { localizeShopPilot } from './tools/build-shop-pilot.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -396,15 +397,18 @@ const frontHtml = (front, s) => `${front.when ? `<p class="card-when">${esc(fron
 function practiceFlap(front, panel, lang, s) {
   return `<details class="practice" id="practice">
   <summary>${esc(s('practiceLabel'))}</summary>
-  <figure class="practice-plate practice-${panel}">
+  ${panel === 'exit'
+      ? `<figure class="shop-pilot-plate"><img src="/assets/shop-pilot/door.svg" alt="${esc(front.practice_alt)}" loading="lazy"></figure>`
+      : `<figure class="practice-plate practice-${panel}">
     <img src="/assets/figures/${PRACTICE_ART}" width="2172" height="724" loading="lazy" alt="${esc(front.practice_alt)}">
-  </figure>
+  </figure>`}
   <p class="practice-prompt">${esc(front.practice)}</p>
   <details class="practice-answer">
     <summary>${esc(s('practiceReveal'))}</summary>
     <p>${esc(front.practice_answer || front.say)}</p>
     <a class="practice-prep" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
   </details>
+${panel === 'exit' ? `<a class="practice-prep shop-pilot-link" href="/assets/shop-pilot/review${lang === 'en' ? '' : '.' + lang}.html">${esc(s('shopPilotCompare'))}</a>` : ''}
 </details>`;
 }
 
@@ -811,6 +815,7 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
   for (const f of ['styles.css', 'app.js']) {
     if (exists(path.join(SRC, f))) fs.copyFileSync(path.join(SRC, f), path.join(DIST, 'assets', f));
   }
+  localizeShopPilot(ROOT, DIST);
   const fonts = path.join(ROOT, 'assets', 'fonts');
   if (exists(fonts)) {
     ensureDir(path.join(DIST, 'assets', 'fonts'));

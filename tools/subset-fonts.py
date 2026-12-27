@@ -92,6 +92,10 @@ def collect():
         chars = set()
         for html in langdir.rglob("*.html"):
             chars |= set(page_text(html))
+        # The localized illustration comparison lives beside its SVGs.
+        suffix = "" if langdir.name == "en" else "." + langdir.name
+        comparison = DIST / "assets" / "shop-pilot" / f"review{suffix}.html"
+        chars.update(page_text(comparison))
         per_lang[langdir.name] = {c for c in chars if c not in SKIP}
     return per_lang
 

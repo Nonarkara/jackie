@@ -804,3 +804,8 @@ body.is-card { padding-bottom: var(--strip); }
   }
   .prep-row { break-inside: avoid; }
 }
+
+/* The shop view includes the pavement and the worker across the threshold. */
+.shop-pilot-plate { margin: var(--s2) 0; }
+.shop-pilot-plate img { display: block; width: min(100%, 360px); height: auto; max-height: clamp(128px, 280px - 4rem, 216px); object-fit: contain; object-position: left center; }
+@media print { .shop-pilot-link { display: none; } }
