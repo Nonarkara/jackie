@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="{{lang}}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Jackie · {{title}}</title>
+<style>
+@font-face{font-family:Jost;src:url(../fonts/jost.woff2)}
+@font-face{font-family:Thai;src:url(../fonts/prompt-400.woff2)}
+@font-face{font-family:Chinese;src:url(../fonts/notosanssc.woff2)}
+@font-face{font-family:Japanese;src:url(../fonts/notosansjp.woff2)}
+@font-face{font-family:Korean;src:url(../fonts/notosanskr.woff2)}
+:lang(th){--script:Thai}
+:lang(zh){--script:Chinese}
+:lang(ja){--script:Japanese}
+:lang(ko){--script:Korean}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:8px;color:#10182b;background:#fbfaf7;font:1.125rem/1.4 Jost,var(--script,Jost),sans-serif;overflow-wrap:anywhere}
+main{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+article{width:min(390px,100%);display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-content:start;justify-items:start}
+h1,h2,p,figure{margin:0}
+h1,h2{font-size:1.125rem}
+h1{max-width:788px;margin:0 auto 8px;font-size:1.75rem}
+figure,details,button,.answer{border:2px solid currentColor}
+figure{width:100%}
+@media screen{
+ article.playable figure{grid-area:2/1;align-self:start}
+ article.playable figure[hidden]{display:block!important;visibility:hidden}
+}
+img{width:100%;display:block}
+figcaption{padding:8px;border-top:1px solid;font-size:.8125rem}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+button,summary{cursor:pointer;font:inherit;color:inherit;background:inherit;padding:8px;min-height:44px}
+button:hover,summary:hover,button:focus-visible,summary:focus-visible{background:#10182b;color:#fbfaf7}
+button:focus-visible,summary:focus-visible{outline:2px solid #10182b;outline-offset:2px}
+button[aria-disabled=true]{opacity:.55;cursor:default}
+details p,.answer{padding:8px}
+details p{background:#e4572e}
+[hidden]{display:none!important}
+.roles{max-width:788px;margin:8px auto}
+body:has(article:only-child) :is(h1,.roles){max-width:390px}
+.worksheet{display:none}
+@media print{
+ body{print-color-adjust:exact}
+ main{display:block}
+ article{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));break-inside:avoid;margin-bottom:8px}
+ h2,nav,.prompt,details,.answer{grid-column:1/-1}
+ figure[hidden]{display:block!important}
+ .worksheet{grid-column:1/-1;display:grid;gap:4px}
+ .prompt,.answer,details{display:none!important}
+ nav,summary,a{display:none}
+}
+</style>
+<h1>{{title}}</h1>
+<main data-pause="{{pause}}">
+<article data-style="adult"><h2>{{adult}}</h2>
+<figure><img src="door.svg" alt=""><figcaption>{{door}}</figcaption></figure>
+<figure><img src="step.svg" alt=""><figcaption>{{step}}</figcaption></figure>
+<figure><img src="adult.svg" alt=""><figcaption>{{listen}}</figcaption></figure>
+<p class="prompt"><span>{{choose}}</span> <span>{{ask}}</span></p>
+<nav hidden>
+<button data-action="prev">{{previous}}</button>
+<button data-action="play">{{play}}</button>
+<button data-action="next">{{next}}</button>
+<button data-action="reveal">{{reveal}}</button>
+</nav>
+<p class="answer">{{answer}}</p>
+<details class="sample"><summary>{{example}}</summary><p>{{sample}}</p></details>
+<div class="worksheet">
+<p>{{choose}} {{answer}}</p>
+<p>{{ask}} {{sample}}</p>
+</div>
+</article>
+<article data-style="sd"><h2>{{sd}}</h2>
+<figure><img src="door.svg" alt=""><figcaption>{{door}}</figcaption></figure>
+<figure><img src="step.svg" alt=""><figcaption>{{step}}</figcaption></figure>
+<figure><img src="sd.svg" alt=""><figcaption>{{listen}}</figcaption></figure>
+<p class="prompt"><span>{{choose}}</span> <span>{{ask}}</span></p>
+<nav hidden>
+<button data-action="prev">{{previous}}</button>
+<button data-action="play">{{play}}</button>
+<button data-action="next">{{next}}</button>
+<button data-action="reveal">{{reveal}}</button>
+</nav>
+<p class="answer">{{answer}}</p>
+<details class="sample"><summary>{{example}}</summary><p>{{sample}}</p></details>
+<div class="worksheet">
+<p>{{choose}} {{answer}}</p>
+<p>{{ask}} {{sample}}</p>
+</div>
+</article>
+</main>
+<p class="roles">{{roles}}</p>
+<p class="roles"><a href="/{{lang}}/run/choose-exit/">← {{title}}</a></p>
+<script>
+const motion = matchMedia('(prefers-reduced-motion: reduce)')
+const params = new URLSearchParams(location.search)
+const style = params.get('style')
+for (const panel of document.querySelectorAll('article')) {
+  if (['adult','sd'].includes(style) && panel.dataset.style !== style) {
+    panel.remove()
+    continue
+  }
+  const find = selector => panel.querySelector(selector)
+  const figures = [...panel.querySelectorAll('figure')]
+  const prompt = find('.prompt')
+  prompt.setAttribute('aria-live','polite')
+  const answer = find('.answer')
+  const sample = find('details')
+  const {prev,play,next,reveal} = Object.fromEntries(
+    [...panel.querySelectorAll('button')].map(button => [button.dataset.action,button])
+  )
+  panel.classList.add('playable')
+  find('nav').hidden = false
+  const playLabel = play.textContent
+  const pauseLabel = panel.parentElement.dataset.pause
+  const [choose, ask] = [...prompt.children].map(node => node.textContent)
+  let beat = 0
+  let timer
+  function stop() {
+    clearInterval(timer)
+    timer = undefined
+    play.textContent = playLabel
+    play.hidden = motion.matches
+  }
+  function show(index) {
+    beat = index
+    figures.forEach((figure,i) => { figure.hidden = i !== beat })
+    prompt.textContent = beat === 2 ? ask : choose
+    prompt.hidden = beat === 1
+    answer.hidden = true
+    reveal.setAttribute("aria-expanded", false)
+    reveal.hidden = beat !== 0
+    sample.hidden = beat !== 2
+    sample.open = false
+    prev.setAttribute("aria-disabled", beat === 0)
+    next.setAttribute("aria-disabled", beat === 2)
+  }
+  prev.onclick = () => { stop(); if (beat > 0) show(beat-1) }
+  next.onclick = () => { stop(); if (beat < 2) show(beat+1) }
+  reveal.onclick = () => {
+    stop()
+    answer.hidden = !answer.hidden
+    reveal.setAttribute('aria-expanded', !answer.hidden)
+  }
+  play.onclick = () => {
+    if (timer || motion.matches) return stop()
+    show(0)
+    play.textContent = pauseLabel
+    timer = setInterval(() => {
+      show(beat+1)
+      if (beat === 2) stop()
+    },3000)
+  }
+  panel.addEventListener('keydown',event => {
+    if (event.key === 'ArrowLeft' && beat > 0) prev.click()
+    if (event.key === 'ArrowRight' && beat < 2) next.click()
+  })
+  document.addEventListener('pointerdown',event => {
+    if (event.target !== play) stop()
+  })
+  document.addEventListener('keydown',event => {
+    if (event.target !== play || !['Enter',' '].includes(event.key)) stop()
+  })
+  document.addEventListener('visibilitychange',stop)
+  window.addEventListener('pagehide',stop)
+  window.addEventListener('beforeprint',stop)
+  motion.addEventListener('change',stop)
+  stop()
+  show(params.get('beat') === '3' ? 2 : 0)
+}
+</script>
+</html>

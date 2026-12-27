@@ -5,3 +5,4 @@ assets/fonts-src/
 .chrome-*/
 .DS_Store
 image-request.json
+.wrangler/

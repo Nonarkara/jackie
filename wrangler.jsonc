@@ -1,0 +1,7 @@
+{
+  // Static assets only: dist/ is the whole site, there is no Worker script.
+  "name": "jackie",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "jackie.nonarkara.org", "custom_domain": true }]
+}
