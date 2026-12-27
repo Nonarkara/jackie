@@ -21,6 +21,7 @@
  */
 
 import assert from 'node:assert/strict';
+import { gameLobby } from './tools/game-lobby.mjs';
 import { localizeShopPilot } from './tools/build-shop-pilot.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -178,7 +179,7 @@ function parseCard(text) {
       if (kv) {
         key = kv[1];
         const val = kv[2].trim();
-        if (key === 'do') { list = []; front.do = list; if (val) list.push(val); }
+        if (key === 'do' || key === 'practice_frames') { list = []; front[key] = list; if (val) list.push(val); }
         else { front[key] = val; list = null; }
         continue;
       }
@@ -285,6 +286,7 @@ ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
 ${hreflangs.map((h) => `<link rel="alternate" hreflang="${h.lang}" href="${esc(h.href)}">`).join('\n')}
 <link rel="stylesheet" href="/assets/styles.css">
 ${exists(path.join(SRC, 'fonts.css')) ? '<link rel="stylesheet" href="/assets/fonts.css">' : ''}
+${bodyClass === 'is-home' ? '<link rel="stylesheet" href="/assets/lobby.css">' : ''}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 </head>
 <body class="lang-${lang}${activeTab ? ` tab-${activeTab}` : ''}${bodyClass ? ` ${bodyClass}` : ''}"${panic ? ' data-panic="1"' : ''}>
@@ -292,6 +294,7 @@ ${body}
 ${footLangs}
 ${afterFoot}
 <script src="/assets/app.js" defer></script>
+${bodyClass === 'is-home' ? '<script src="/assets/lobby.js" defer></script>' : ''}
 </body>
 </html>
 `;
@@ -304,12 +307,13 @@ const OUTLINE = JSON.parse(read(path.join(CONTENT, 'outline.json')));
 const LANGS = STR.languages;
 const DEFAULT = STR.default;
 const string = (lang, key) => STR.strings[lang][key] ?? STR.strings[DEFAULT][key];
+const rehearsalLabels = JSON.parse(read(path.join(ROOT, 'assets/shop-pilot/copy.json')));
 const PRACTICE_PLATES = {
+  'spot/pre-attack': 'spot',
   'run/choose-exit': 'exit',
   'run/crowd-help': 'help',
   'after/emergency-call': 'call',
 };
-const PRACTICE_ART = 'practice-triptych.webp';
 const published = JSON.parse(read(path.join(PREVIEW, 'cards.json')));
 const CARDS = published.map((route) => {
   const entry = OUTLINE.cards.find((c) => `${c.tab}/${c.slug}` === route);
@@ -330,7 +334,7 @@ function loadCard(tab, slug, lang) {
     throw new Error(`Incomplete preview card: ${tab}/${slug}.${lang}`);
   }
   if (PRACTICE_PLATES[`${tab}/${slug}`] &&
-      (!card.front.practice || !card.front.practice_alt || !(card.front.practice_answer || card.front.say))) {
+      (!card.front.practice || !(card.front.practice_answer || card.front.say))) {
     throw new Error(`Incomplete practice flap: ${tab}/${slug}.${lang}`);
   }
   return card;
@@ -395,20 +399,34 @@ const frontHtml = (front, s) => `${front.when ? `<p class="card-when">${esc(fron
     ${front.run ? `<p class="run"><span class="label">${esc(s('run'))}</span><span class="run-line">${esc(front.run)}</span></p>` : ''}`;
 
 function practiceFlap(front, panel, lang, s) {
-  return `<details class="practice" id="practice">
+  const labels = rehearsalLabels[lang];
+  const captions = panel === 'exit' ? [labels.door, labels.step, labels.listen] : front.practice_frames;
+  if (!Array.isArray(captions) || captions.length !== 3) throw new Error(`Missing rehearsal frames: ${panel}.${lang}`);
+  const images = captions.map((_, i) => `/assets/rehearsals/${panel}-${i + 1}.webp`);
+  return `<details class="practice" id="practice" data-rehearsal="${panel}">
   <summary>${esc(s('practiceLabel'))}</summary>
-  ${panel === 'exit'
-      ? `<figure class="shop-pilot-plate"><img src="/assets/shop-pilot/door.svg" alt="${esc(front.practice_alt)}" loading="lazy"></figure>`
-      : `<figure class="practice-plate practice-${panel}">
-    <img src="/assets/figures/${PRACTICE_ART}" width="2172" height="724" loading="lazy" alt="${esc(front.practice_alt)}">
-  </figure>`}
+  <div class="rehearsal-frames" id="rehearsal-start" aria-live="off">
+    ${images.map((src, i) => `<figure class="rehearsal-frame">
+      <img src="${src}" width="390" height="242" loading="lazy" alt="${i + 1} / 3. ${esc(captions[i])}">
+      <figcaption aria-hidden="true"><span>${i + 1} / 3</span> ${esc(captions[i])}</figcaption>
+    </figure>`).join('')}
+  </div>
+  <div class="rehearsal-controls" hidden>
+    <button type="button" data-frame-prev>${esc(labels.previous)}</button>
+    <button type="button" data-frame-play data-pause="${esc(labels.pause)}">${esc(labels.play)}</button>
+    <button type="button" data-frame-next>${esc(labels.next)}</button>
+  </div>
   <p class="practice-prompt">${esc(front.practice)}</p>
   <details class="practice-answer">
     <summary>${esc(s('practiceReveal'))}</summary>
     <p>${esc(front.practice_answer || front.say)}</p>
     <a class="practice-prep" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
   </details>
-${panel === 'exit' ? `<a class="practice-prep shop-pilot-link" href="/assets/shop-pilot/review${lang === 'en' ? '' : '.' + lang}.html">${esc(s('shopPilotCompare'))}</a>` : ''}
+  <div class="mission-finish" hidden>
+    <button type="button" data-finish>${esc(s('finishRehearsal'))}</button>
+    <span role="status" data-finished hidden>${esc(s('rehearsalComplete'))}</span>
+    <a href="/${lang}/" hidden>${esc(s('chooseMission'))} →</a>
+  </div>
 </details>`;
 }
 
@@ -502,7 +520,11 @@ const tabSummary = (lang, tab) => tab.id === 'after' ? '' : t(tab.summary, lang)
 /* ---- home ---- */
 function homePage(lang) {
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
-  const total = CARDS.length;
+  const lobby = gameLobby({
+    lang, cards: CARDS, plates: PRACTICE_PLATES, href: cardHref, esc,
+    sceneCaption: (card, key) => key === 'exit' ? rehearsalLabels[lang].step
+      : loadCard(card.tab, card.slug, lang).front.practice_frames[1],
+  });
 
   // The tab label heads its group; it is not a second link to the first card
   // underneath it, because a tab is a filter and not a place.
@@ -520,17 +542,11 @@ function homePage(lang) {
   const body = `
 <header class="ident">
   <span class="brand">${esc(s('siteName'))}</span>
-  <span class="ident-count">${total} ${esc(s('cardsLabel'))}</span>
+  <a class="lobby-help" href="/${lang}/panic/">${esc(s('panicCta'))}</a>
   ${langSwitch(LANGS, lang, (l) => `/${l.id}/`)}
 </header>
 <main class="home">
-  <section class="cover">
-    <p class="cover-tag">${esc(s('tagline'))}</p>
-    <h1 class="cover-title">${esc(s('heroHeadline'))}</h1>
-    <p class="cover-lead">${esc(s('heroLead'))}</p>
-    <a class="panic-cta" href="/${lang}/panic/">${esc(s('panicCta'))}</a>
-    <p class="panic-hint">${esc(s('panicHint'))}</p>
-  </section>
+  ${lobby}
   <section class="index">
     <header class="index-head">
       <h2 class="index-title">${esc(s('tabsHeading'))}</h2>
@@ -812,17 +828,25 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
 
   // assets
   ensureDir(path.join(DIST, 'assets'));
-  for (const f of ['styles.css', 'app.js']) {
+  for (const f of ['styles.css', 'app.js', 'lobby.css', 'lobby.js']) {
     if (exists(path.join(SRC, f))) fs.copyFileSync(path.join(SRC, f), path.join(DIST, 'assets', f));
   }
   localizeShopPilot(ROOT, DIST);
+  const rehearsalDir = path.join(DIST, 'assets/rehearsals');
+  ensureDir(rehearsalDir);
+  fs.copyFileSync(path.join(ROOT, 'assets/rehearsals/lobby.webp'), path.join(rehearsalDir, 'lobby.webp'));
+  for (const panel of ['spot', 'exit', 'help', 'call']) {
+    for (let beat = 1; beat <= 3; beat++) {
+      const asset = panel + '-' + beat + '.webp';
+      fs.copyFileSync(path.join(ROOT, 'assets/rehearsals', asset), path.join(rehearsalDir, asset));
+    }
+  }
   const fonts = path.join(ROOT, 'assets', 'fonts');
   if (exists(fonts)) {
     ensureDir(path.join(DIST, 'assets', 'fonts'));
     for (const f of fs.readdirSync(fonts)) fs.copyFileSync(path.join(fonts, f), path.join(DIST, 'assets', 'fonts', f));
   }
   const figures = new Set(CARDS.flatMap((c) => LANGS.map((l) => loadCard(c.tab, c.slug, l.id).front.figure)).filter(Boolean));
-  if (published.some((route) => PRACTICE_PLATES[route])) figures.add(PRACTICE_ART);
   for (const figure of figures) {
     ensureDir(path.join(DIST, 'assets', 'figures'));
     fs.copyFileSync(path.join(ROOT, 'assets', 'figures', figure), path.join(DIST, 'assets', 'figures', figure));

@@ -809,3 +809,63 @@ body.is-card { padding-bottom: var(--strip); }
 .shop-pilot-plate { margin: var(--s2) 0; }
 .shop-pilot-plate img { display: block; width: min(100%, 360px); height: auto; max-height: clamp(128px, 280px - 4rem, 216px); object-fit: contain; object-position: left center; }
 @media print { .shop-pilot-link { display: none; } }
+
+.rehearsal-frames { margin-block: var(--s2); }
+.rehearsal-frame { margin: 0; }
+.rehearsal-frame img { display: block; width: min(100%, 390px); height: auto; max-height: clamp(128px, 288px - 4rem, 228px); object-fit: contain; object-position: left center; }
+.rehearsal-frame figcaption { max-width: 42ch; font-size: .9rem; }
+.rehearsal-frame figcaption span { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rehearsal-controls { display: flex; flex-wrap: wrap; gap: 4px; margin-block: var(--s2); }
+.rehearsal-controls button { background: var(--paper); color: var(--ink); font: inherit; border: 1px solid currentColor; padding: 2px 8px; min-height: 44px; min-width: 44px; cursor: pointer; }
+.rehearsal-controls [aria-disabled="true"] { opacity: .6; cursor: default; }
+.rehearsal-controls [hidden], .rehearsal-controls[hidden], .rehearsal-frame[hidden] { display: none; }
+@media screen {
+  .rehearsal-frames.can-step { display: grid; }
+  .can-step > .rehearsal-frame { grid-area: 1 / 1; }
+  .can-step > .rehearsal-frame[hidden] { display: block !important; visibility: hidden; }
+}
+@media print {
+  .practice::details-content, .practice-answer::details-content { content-visibility: visible; display: block; }
+  .practice > summary, .practice-answer > summary, .practice-prep, .rehearsal-controls { display: none; }
+  .rehearsal-frames { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .rehearsal-frame, .rehearsal-frame[hidden] { display: block !important; break-inside: avoid; }
+  .rehearsal-frame img { width: 100%; }
+}
+
+/* The training surface uses the same gold action and navy HUD as the mission lobby. */
+@media screen {
+  .practice[data-rehearsal] {
+    --hud-ink: #f6f9ff; --hud-line: #577298;
+    box-sizing: border-box; max-width: min(100%, 460px);
+    padding: 0; color: var(--hud-ink); background: #101e36;
+    border: 1px solid var(--hud-line); border-radius: 10px; overflow: clip;
+  }
+  .practice[data-rehearsal] > summary {
+    margin: 0; padding: 8px 12px; color: #ffdb59;
+    background: #101e36; font-weight: 700;
+  }
+  .practice[data-rehearsal][open] > summary { border-bottom: 1px solid var(--hud-line); }
+  .practice .rehearsal-frames { margin: 0; }
+  .rehearsal-frame img {
+    width: 100%; height: auto; max-height: none; aspect-ratio: 8/5;
+    object-fit: cover; object-position: center;
+  }
+  .practice .rehearsal-frame figcaption { max-width: none; color: #eaf1ff; padding: 6px 12px; }
+  .rehearsal-frame figcaption span { color: #ffdb59; margin-inline-end: .3em; font-weight: 700; }
+  .rehearsal-controls { padding-inline: 12px; }
+  .rehearsal-controls button, .mission-finish button {
+    background: #203552; color: #fff; border: 1px solid #7d96b6; border-radius: 5px;
+    font: inherit; cursor: pointer; min-height: 44px; padding: 4px 10px;
+  }
+  .rehearsal-controls [data-frame-play], .mission-finish button {
+    background: linear-gradient(#ffed96, #ffc135); color: #10182b;
+    border-color: #ffe78b; font-weight: 700;
+  }
+  .practice .practice-prompt, .practice .practice-answer, .mission-finish { margin: 8px 12px; }
+  .practice .practice-answer > summary, .practice .practice-prep, .practice .mission-finish a { color: #ffdf69; }
+  .practice .practice-answer p { border-color: #ffdf69; }
+  .mission-finish a { display: inline-flex; align-items: center; min-height: 44px; margin-inline-start: 6px; }
+  .mission-finish [hidden] { display: none; }
+  .practice :is(summary,button,a):focus-visible { outline: 3px solid #ffd242; outline-offset: -3px; }
+}
+@media print { .mission-finish { display: none; } }

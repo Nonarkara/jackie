@@ -111,12 +111,14 @@ is a column rather than a band, so band chrome is 5% of the height.
 
 ## Motion
 
-None. There is no animation in this site except the focus ring, and
-`prefers-reduced-motion` is honoured. A manual that animates is a manual that is
-slower to read.
+Reading and urgent actions stay still. In an illustrated rehearsal the reader may start a sequence once, or advance one frame at a time. Reduced motion uses manual steps.
 
 ## Audit
 
 `node tools/shoot.mjs` captures 390, 1024 and 1440. The builder does not sign
 off on the result; a separate agent runs the Part 4 checklist against the
 screenshots.
+
+## Illustrated rehearsal cards
+
+The practice lobby and rehearsals use the owner’s premium 3D arcade reference. Show movement at adult proportions and use expressive game-character close-ups for a glance, request or response. Carry the same cobalt jacket, gold shoulder bag and loaf-shaped bakery sign through the four scenes. Navy grounds the player controls and gold marks the action. Each practice flap tells one story in three captioned frames. The reader can step through the frames or play them once. Use manual steps for reduced motion and all three stills on paper. Keep the action and the emergency links ahead of the optional rehearsal.
