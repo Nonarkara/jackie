@@ -306,6 +306,8 @@ ${afterFoot}
 const STR = JSON.parse(read(path.join(CONTENT, 'site.json')));
 const OUTLINE = JSON.parse(read(path.join(CONTENT, 'outline.json')));
 const VIDEOS = JSON.parse(read(path.join(CONTENT, 'videos.json'))).videos.filter((video) => video.resolved);
+const AWAY = JSON.parse(read(path.join(CONTENT, 'away.json')));
+if (AWAY.ways.length !== 100) throw new Error(`David vs Goliath needs 100 ways, found ${AWAY.ways.length}`);
 const LANGS = STR.languages;
 const DEFAULT = STR.default;
 const string = (lang, key) => STR.strings[lang][key] ?? STR.strings[DEFAULT][key];
@@ -353,6 +355,7 @@ for (const { id } of LANGS) {
   const about = read(path.join(CONTENT, 'pages', `about.${id}.md`));
   for (const [, key] of about.matchAll(/\[@([a-z0-9-]+)\]/gi)) sourceKeys.add(key);
 }
+for (const way of AWAY.ways) for (const key of way.sources) sourceKeys.add(key);
 const BIB = parseBibliography().filter((entry) => sourceKeys.has(entry.key));
 const BIB_BY_KEY = new Map(BIB.map((entry) => [entry.key, entry]));
 if (BIB.length !== BIB_BY_KEY.size) throw new Error('Duplicate published bibliography keys');
@@ -564,7 +567,8 @@ function homePage(lang) {
   <section class="index">
     <header class="index-head">
       <h2 class="index-title">${esc(s('tabsHeading'))}</h2>
-      <a class="prep-link" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
+      <a class="prep-link" href="/${lang}/away/">${esc(s('awayTitle'))}</a>
+    <a class="prep-link" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
     </header>
     <ul class="tabrows">
 ${tabBlocks}
@@ -795,6 +799,126 @@ ${pageFoot(lang, name)}
   });
 }
 
+/* ---- David vs Goliath ---- */
+const awayHref = (lang, slug) => `/${lang}/away/${slug}/`;
+const awayGroupHref = (lang, id) => `/${lang}/away/g/${id}/`;
+
+function awayIndex(lang) {
+  const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
+  const groups = AWAY.groups.map((group) => {
+    const n = AWAY.ways.filter((way) => way.group === group.id).length;
+    return `<li><a class="away-link" href="${awayGroupHref(lang, group.id)}">${esc(t(group.label, lang))}<span class="away-count">${n}</span></a></li>`;
+  }).join('');
+  const body = `
+<header class="ident">
+  <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
+  <span class="ident-sep" aria-hidden="true">/</span>
+  <span class="ident-tab">${esc(s('awayTitle'))}</span>
+  ${helpLink(lang)}
+  ${langSwitch(LANGS, lang, (l) => `/${l.id}/away/`)}
+</header>
+<main class="page away-index">
+  <h1>${esc(t(AWAY.title, lang))}</h1>
+  <p class="page-lead">${esc(t(AWAY.lead, lang))}</p>
+  <p>${esc(s('awayCaveat'))}</p>
+  <ol class="away-groups">${groups}</ol>
+</main>
+${pageFoot(lang, 'away')}`;
+  return shell({
+    lang, langs: LANGS, tabs: TABS,
+    title: `${t(AWAY.title, lang)} · ${s('siteName')}`,
+    description: t(AWAY.lead, lang),
+    body,
+    canonical: `https://jackie.nonarkara.org/${lang}/away/`,
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org/${l.id}/away/` })),
+    bodyClass: 'is-prose',
+    langHref: (l) => `/${l.id}/away/`,
+  });
+}
+
+function awayGroup(lang, group) {
+  const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
+  const ways = AWAY.ways.filter((way) => way.group === group.id);
+  const list = ways.map((way, i) => `<li><a class="away-link" href="${awayHref(lang, way.slug)}">${esc(t(way.title, lang))}</a></li>`).join('');
+  const body = `
+<header class="ident">
+  <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
+  <span class="ident-sep" aria-hidden="true">/</span>
+  <a class="ident-tab" href="/${lang}/away/">${esc(s('awayTitle'))}</a>
+  ${helpLink(lang)}
+  ${langSwitch(LANGS, lang, (l) => awayGroupHref(l.id, group.id))}
+</header>
+<main class="page">
+  <h1>${esc(t(group.label, lang))}</h1>
+  <figure class="plate"><img src="/assets/figures/away-${esc(group.id)}.svg" width="320" height="180" alt="${esc(s('awayFigure'))}"></figure>
+  <ol class="away-groups">${list}</ol>
+  <p><a class="away-link" href="/${lang}/away/">${esc(s('awayBack'))}</a></p>
+</main>
+${pageFoot(lang, 'away')}`;
+  return shell({
+    lang, langs: LANGS, tabs: TABS,
+    title: `${t(group.label, lang)} · ${s('siteName')}`,
+    description: t(AWAY.lead, lang),
+    body,
+    canonical: `https://jackie.nonarkara.org${awayGroupHref(lang, group.id)}`,
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org${awayGroupHref(l.id, group.id)}` })),
+    bodyClass: 'is-prose',
+    langHref: (l) => awayGroupHref(l.id, group.id),
+  });
+}
+
+function awayWay(lang, way) {
+  const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
+  const idx = AWAY.ways.indexOf(way);
+  const prev = AWAY.ways[idx - 1];
+  const next = AWAY.ways[idx + 1];
+  const citationCounts = new Map();
+  const cites = way.sources.map((key) => `[@${key}]`).join(' ');
+  const why = md(`${t(way.why, lang)} ${cites}`, { cites: way.sources, citationCounts });
+  const group = AWAY.groups.find((item) => item.id === way.group);
+  const body = `
+<header class="ident">
+  <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
+  <span class="ident-sep" aria-hidden="true">/</span>
+  <a class="ident-tab" href="${awayGroupHref(lang, way.group)}">${esc(t(group.label, lang))}</a>
+  <span class="ident-count">${idx + 1} / 100</span>
+  ${helpLink(lang)}
+  ${langSwitch(LANGS, lang, (l) => awayHref(l.id, way.slug))}
+</header>
+<main class="spread" id="spread">
+  <section class="card" id="card" aria-labelledby="card-title">
+    <h1 class="card-title" id="card-title" tabindex="-1">${esc(t(way.title, lang))}</h1>
+    <p class="say"><span class="label">${esc(s('say'))}</span><span class="say-line">${esc(t(way.say, lang))}</span></p>
+    <figure class="plate"><img src="/assets/figures/away-${esc(way.group)}.svg" width="320" height="180" alt="${esc(s('awayFigure'))}"></figure>
+    <div class="do"><span class="label">${esc(s('do'))}</span><ol class="do-list">${way.do[lang].map((step) => `<li>${esc(step)}</li>`).join('')}</ol></div>
+    ${videoBlock(lang, 'away', way.slug, s)}
+  </section>
+  <section class="notes" id="notes" aria-labelledby="notes-title">
+    <h2 class="notes-title" id="notes-title" tabindex="-1">${esc(s('awayWhy'))}</h2>
+    <div class="notes-body">${why}</div>
+    <p class="legal-note">${esc(s('awayCaveat'))}</p>
+    ${sourcesBlock(lang, way.sources, citationCounts)}
+  </section>
+</main>`;
+  const afterFoot = `
+<nav class="strip" aria-label="${esc(s('cardNavigation'))}">
+  ${prev ? `<a class="step step-prev" href="${awayHref(lang, prev.slug)}">${esc(s('prevCard'))}</a>` : '<span class="step step-none"></span>'}
+  <a class="flip" href="#notes-title" data-flip aria-controls="notes"><span data-flip-to-notes>${esc(s('flipToEvidence'))}</span><span data-flip-to-card hidden>${esc(s('flipToCard'))}</span></a>
+  ${next ? `<a class="step step-next" href="${awayHref(lang, next.slug)}">${esc(s('nextCard'))}</a>` : '<span class="step step-none"></span>'}
+</nav>`;
+  return shell({
+    lang, langs: LANGS, tabs: TABS,
+    title: `${t(way.title, lang)} · ${s('siteName')}`,
+    description: t(way.say, lang),
+    body,
+    afterFoot,
+    canonical: `https://jackie.nonarkara.org${awayHref(lang, way.slug)}`,
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org${awayHref(l.id, way.slug)}` })),
+    bodyClass: 'is-card',
+    langHref: (l) => awayHref(l.id, way.slug),
+  });
+}
+
 /* ------------------------------------------------------------------ emit */
 
 function build() {
@@ -809,6 +933,13 @@ function build() {
     writeFile(path.join(DIST, lang, 'sources', 'index.html'), sourcesPage(lang));
     writeFile(path.join(DIST, lang, 'about', 'index.html'), prosePage(lang, 'about'));
     writeFile(path.join(DIST, lang, 'prepare', 'index.html'), prepPage(lang));
+    writeFile(path.join(DIST, lang, 'away', 'index.html'), awayIndex(lang));
+    for (const group of AWAY.groups) {
+      writeFile(path.join(DIST, lang, 'away', 'g', group.id, 'index.html'), awayGroup(lang, group));
+    }
+    for (const way of AWAY.ways) {
+      writeFile(path.join(DIST, lang, 'away', way.slug, 'index.html'), awayWay(lang, way));
+    }
 
     for (const tab of TABS) {
       for (const c of cardIndex(tab.id)) {
@@ -851,6 +982,7 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
     for (const f of fs.readdirSync(fonts)) fs.copyFileSync(path.join(fonts, f), path.join(DIST, 'assets', 'fonts', f));
   }
   const figures = new Set(CARDS.flatMap((c) => LANGS.map((l) => loadCard(c.tab, c.slug, l.id).front.figure)).filter(Boolean));
+  for (const group of AWAY.groups) figures.add(`away-${group.id}.svg`);
   if (published.some((route) => PRACTICE_PLATES[route])) figures.add(PRACTICE_ART);
   for (const figure of figures) {
     ensureDir(path.join(DIST, 'assets', 'figures'));
@@ -945,6 +1077,7 @@ function check(urls) {
   }
 
   const ready = new Set(CARDS.map((card) => `${card.tab}/${card.slug}`));
+  for (const way of AWAY.ways) ready.add(`away/${way.slug}`);
   for (const video of VIDEOS) {
     if (!/^https:\/\//.test(video.source) || !/^https:\/\//.test(video.embed)) {
       problems.push(`Video ${video.id} is missing an https source or embed`);

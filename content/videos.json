@@ -4,7 +4,10 @@
   "videos": [
     {
       "id": "manut-stomp-survival",
-      "cards": ["run/on-the-ground", "after/head-injury"],
+      "cards": [
+        "run/on-the-ground",
+        "after/head-injury"
+      ],
       "provider": "facebook",
       "aspect": "portrait",
       "source": "https://www.facebook.com/reel/2396707524479752/",
@@ -23,7 +26,9 @@
     },
     {
       "id": "acs-stop-the-bleed",
-      "cards": ["after/bleeding"],
+      "cards": [
+        "after/bleeding"
+      ],
       "provider": "youtube",
       "aspect": "landscape",
       "source": "https://www.youtube.com/watch?v=7LEqWoK_aS0",
@@ -41,7 +46,9 @@
     },
     {
       "id": "aha-when-to-call-911",
-      "cards": ["after/emergency-call"],
+      "cards": [
+        "after/emergency-call"
+      ],
       "provider": "youtube",
       "aspect": "landscape",
       "source": "https://www.youtube.com/watch?v=XQJGjSko5V4",
@@ -55,6 +62,89 @@
         "zh": "美国心脏协会关于在美国何时拨打 911 的讲解。这张卡片上的号码是你所在地的急救服务，不一定是 911。",
         "ja": "米国でいつ911に電話するかについての、米国心臓協会の説明。このカードの番号は、いる場所の緊急窓口であり、911とは限らない。",
         "ko": "미국에서 언제 911에 전화하는지에 대한 미국심장협회의 설명. 이 카드의 번호는 현재 위치의 응급 기관이며, 911이 아닐 수 있다."
+      }
+    },
+    {
+      "id": "npcc-run-hide-tell",
+      "cards": [
+        "away/run-to-people",
+        "away/leave-belongings",
+        "away/do-not-film"
+      ],
+      "provider": "youtube",
+      "aspect": "landscape",
+      "source": "https://www.youtube.com/watch?v=QUCW_mk35Xc",
+      "embed": "https://www.youtube-nocookie.com/embed/QUCW_mk35Xc",
+      "uploader": "National Police Chiefs' Council NPCC",
+      "title": "Run, Hide, Tell: Firearms and Weapons Attack",
+      "resolved": true,
+      "caption": {
+        "en": "An official UK police film. If there is a safe route, run. Leave belongings. Do not stop to film. Hide only if you cannot run, then tell police when it is safe. The advice is for a weapons attack; the same order, leave first, fits a smaller person facing a larger threat.",
+        "th": "ภาพยนตร์ตำรวจสหราชอาณาจักรอย่างเป็นทางการ ถ้ามีทางที่ปลอดภัย ให้วิ่ง ทิ้งของ อย่าหยุดถ่าย ซ่อนเมื่อวิ่งไม่ได้ แล้วแจ้งตำรวจเมื่อปลอดภัย คำแนะนำนี้สำหรับเหตุอาวุธ ลำดับเดียวกัน คือออกก่อน ใช้ได้กับคนที่เล็กกว่าเมื่อเจอภัยที่ใหญ่กว่า",
+        "zh": "英国警方的官方影片。有安全路线就跑。留下物品。不要停下来拍摄。跑不了再躲，安全后再报警。这是针对武器袭击的建议；同样的顺序，先离开，也适用于较小的人面对更大的威胁。",
+        "ja": "英国警察の公式映像。安全な道があれば走る。持ち物は置く。撮るために止まらない。走れないときだけ隠れ、安全になってから警察に伝える。武器による攻撃への助言だが、先に離れるという順番は、小さい人が大きな脅威に遭ったときにも合う。",
+        "ko": "영국 경찰의 공식 영상. 안전한 길이 있으면 뛴다. 물건은 두고 간다. 찍으려고 멈추지 않는다. 뛸 수 없을 때만 숨고, 안전해진 뒤 경찰에 알린다. 무기 공격을 위한 안내이지만, 먼저 떠난다는 순서는 더 작은 사람이 더 큰 위협을 만났을 때에도 맞는다."
+      }
+    },
+    {
+      "id": "gmp-attack-alarm",
+      "cards": [
+        "away/alarm-then-run",
+        "away/well-lit-route"
+      ],
+      "provider": "youtube",
+      "aspect": "landscape",
+      "source": "https://www.youtube.com/watch?v=JDxex4sgFEs",
+      "embed": "https://www.youtube-nocookie.com/embed/JDxex4sgFEs",
+      "uploader": "Greater Manchester Police",
+      "title": "60 Second Security - Personal Attack Alarms",
+      "resolved": true,
+      "caption": {
+        "en": "A Greater Manchester Police officer gives short street advice: stay aware, use lit routes, go into a shop or busy place if followed, shout, and use an alarm. He also says to give up property rather than risk injury.",
+        "th": "เจ้าหน้าที่ตำรวจเกรตเตอร์แมนเชสเตอร์ให้คำแนะนำสั้นๆ บนถนน รู้ตัว ใช้ทางที่มีไฟ ถ้าถูกตามให้เข้าร้านหรือที่ที่มีคน ตะโกน และใช้สัญญาณกันตัว เขายังบอกให้ยอมเสียของดีกว่าเสี่ยงบาดเจ็บ",
+        "zh": "大曼彻斯特警察的一名警员给出简短的街头建议：保持警觉，走有灯的路，被跟踪时进入商店或热闹处，呼喊，并使用警报器。他也说宁可交出财物，也不要冒险受伤。",
+        "ja": "グレーター・マンチェスター警察の警察官が短い路上の助言をする。周囲を見る、明るい道を使う、尾行されたら店か人の多い場所へ入る、叫ぶ、警報器を使う。けがの危険より物を渡すとも言う。",
+        "ko": "그레이터맨체스터 경찰관이 짧은 거리 안내를 한다. 주변을 살피고, 밝은 길을 쓰고, 따라오면 가게나 사람 많은 곳으로 들어가고, 외치고, 경보기를 쓴다. 다칠 위험을 감수하느니 물건을 넘기라고도 한다."
+      }
+    },
+    {
+      "id": "ctp-stay-safe-abroad",
+      "cards": [
+        "away/abroad-local-number"
+      ],
+      "provider": "youtube",
+      "aspect": "landscape",
+      "source": "https://www.youtube.com/watch?v=kzcldaLbYPA",
+      "embed": "https://www.youtube-nocookie.com/embed/kzcldaLbYPA",
+      "uploader": "Counter Terrorism Policing",
+      "title": "Stay Safe Abroad I Run, Hide, Tell",
+      "resolved": true,
+      "caption": {
+        "en": "Counter Terrorism Policing repeats Run, Hide, Tell for travel. Run if the route is safe, hide if it is not, and call the police when it is safe. Abroad, the number is the local emergency number, not a number from home.",
+        "th": "ตำรวจต่อต้านการก่อการร้ายทวนคำแนะนำ วิ่ง ซ่อน แจ้ง สำหรับการเดินทาง วิ่งถ้าทางปลอดภัย ซ่อนถ้าไม่ปลอดภัย และโทรตำรวจเมื่อปลอดภัย ต่างประเทศให้ใช้เบอร์ฉุกเฉินท้องถิ่น ไม่ใช่เบอร์จากบ้าน",
+        "zh": "反恐警察把“跑、躲、报警”用于出行。路线安全就跑，不安全就躲，安全后再报警。在国外，号码是当地紧急号码，不是家里的号码。",
+        "ja": "対テロ警察が、旅行向けに走る・隠れる・伝えるを繰り返す。道が安全なら走り、そうでなければ隠れ、安全なときに警察へ電話する。外国では、自宅の番号ではなく現地の緊急番号を使う。",
+        "ko": "대테러 경찰이 여행용으로 뛰기, 숨기, 알리기를 다시 말한다. 길이 안전하면 뛰고, 아니면 숨고, 안전할 때 경찰에 전화한다. 외국에서는 집의 번호가 아니라 현지 긴급 번호를 쓴다."
+      }
+    },
+    {
+      "id": "redcross-bleeding",
+      "cards": [
+        "away/pressure-on-bleeding"
+      ],
+      "provider": "youtube",
+      "aspect": "landscape",
+      "source": "https://www.youtube.com/watch?v=BQRqUxB5pn0",
+      "embed": "https://www.youtube-nocookie.com/embed/BQRqUxB5pn0",
+      "uploader": "British Red Cross",
+      "title": "Helping someone who is bleeding heavily",
+      "resolved": true,
+      "caption": {
+        "en": "A British Red Cross film. Put pressure on the wound, call for an ambulance, and keep pressure on until help arrives.",
+        "th": "ภาพยนตร์ของสภากาชาดอังกฤษ กดแผล โทรเรียกรถพยาบาล และกดต่อไปจนกว่าความช่วยเหลือจะมา",
+        "zh": "英国红十字会的影片。按住伤口，呼叫救护车，并持续按压直到救援到来。",
+        "ja": "英国赤十字の映像。傷を押さえ、救急車を呼び、助けが来るまで押さえ続ける。",
+        "ko": "영국 적십자 영상. 상처를 누르고, 구급차를 부르고, 도움이 올 때까지 계속 누른다."
       }
     }
   ]

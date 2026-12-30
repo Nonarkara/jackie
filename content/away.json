@@ -1,0 +1,5742 @@
+{
+  "title": {
+    "en": "David vs Goliath: 100 ways to get away",
+    "th": "ดาวิดกับโกลิอัท: 100 วิธีเอาตัวรอด",
+    "zh": "大卫对歌利亚：100 种脱身办法",
+    "ja": "ダビデとゴリアテ：逃げるための100の方法",
+    "ko": "다윗과 골리앗: 빠져나가는 100가지 방법"
+  },
+  "lead": {
+    "en": "For a smaller, weaker, or outnumbered person. The aim is to get away safely, not to win a fight.",
+    "th": "สำหรับคนที่ตัวเล็กกว่า อ่อนแอกว่า หรือมีจำนวนน้อยกว่า เป้าหมายคือออกไปอย่างปลอดภัย ไม่ใช่ชนะการต่อสู้",
+    "zh": "给较小、较弱或寡不敌众的人。目标是安全离开，不是打赢。",
+    "ja": "体が小さい、力が弱い、人数が少ない人のため。目的は安全に離れることであり、喧嘩に勝つことではない。",
+    "ko": "더 작거나, 약하거나, 수가 적은 사람을 위한 것이다. 목표는 안전하게 벗어나는 것이지 싸워 이기는 것이 아니다."
+  },
+  "groups": [
+    {
+      "id": "awareness",
+      "label": {
+        "en": "See it early",
+        "th": "เห็นแต่เนิ่น",
+        "zh": "及早察觉",
+        "ja": "早く気づく",
+        "ko": "일찍 알아채기"
+      }
+    },
+    {
+      "id": "boundaries",
+      "label": {
+        "en": "Say it and leave",
+        "th": "พูดแล้วจากไป",
+        "zh": "说清楚然后离开",
+        "ja": "伝えて離れる",
+        "ko": "말하고 떠나기"
+      }
+    },
+    {
+      "id": "distance",
+      "label": {
+        "en": "Make space",
+        "th": "สร้างระยะ",
+        "zh": "拉开距离",
+        "ja": "距離を取る",
+        "ko": "거리 만들기"
+      }
+    },
+    {
+      "id": "place",
+      "label": {
+        "en": "Use the place",
+        "th": "ใช้สถานที่",
+        "zh": "利用环境",
+        "ja": "場所を使う",
+        "ko": "장소 이용하기"
+      }
+    },
+    {
+      "id": "noise",
+      "label": {
+        "en": "Noise and calls",
+        "th": "เสียงและการโทร",
+        "zh": "呼救与报警",
+        "ja": "声と通報",
+        "ko": "소리와 신고"
+      }
+    },
+    {
+      "id": "grabs",
+      "label": {
+        "en": "Break the hold",
+        "th": "หลุดจากการจับ",
+        "zh": "挣脱抓握",
+        "ja": "つかみを外す",
+        "ko": "붙잡힘에서 벗어나기"
+      }
+    },
+    {
+      "id": "ground",
+      "label": {
+        "en": "Get up",
+        "th": "ลุกขึ้น",
+        "zh": "从地上起来",
+        "ja": "起き上がる",
+        "ko": "일어나기"
+      }
+    },
+    {
+      "id": "many",
+      "label": {
+        "en": "Outnumbered",
+        "th": "เมื่อมีคนมากกว่า",
+        "zh": "寡不敌众",
+        "ja": "多勢に無勢",
+        "ko": "수가 밀릴 때"
+      }
+    },
+    {
+      "id": "transit",
+      "label": {
+        "en": "Vehicles and transit",
+        "th": "รถและการเดินทาง",
+        "zh": "车辆与交通",
+        "ja": "車と交通",
+        "ko": "차량과 교통"
+      }
+    },
+    {
+      "id": "women",
+      "label": {
+        "en": "Women",
+        "th": "ผู้หญิง",
+        "zh": "女性",
+        "ja": "女性",
+        "ko": "여성"
+      }
+    },
+    {
+      "id": "jungle",
+      "label": {
+        "en": "Outmatched by the place",
+        "th": "เมื่อสถานที่เหนือกว่า",
+        "zh": "环境比人更强",
+        "ja": "場所に勝てないとき",
+        "ko": "장소가 더 강할 때"
+      }
+    },
+    {
+      "id": "after",
+      "label": {
+        "en": "After",
+        "th": "หลังจากนั้น",
+        "zh": "事后",
+        "ja": "そのあと",
+        "ko": "그 이후"
+      }
+    }
+  ],
+  "ways": [
+    {
+      "slug": "plan-the-way-home",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Plan the way home before you go",
+        "th": "วางแผนทางกลับก่อนออกไป",
+        "zh": "出门前先想好怎么回家",
+        "ja": "出かける前に帰り道を決める",
+        "ko": "나가기 전에 귀가 길을 정한다"
+      },
+      "say": {
+        "en": "I know how I am getting home.",
+        "th": "ฉันรู้ว่าจะกลับอย่างไร",
+        "zh": "我知道自己怎么回去。",
+        "ja": "帰り方は分かっている。",
+        "ko": "나는 어떻게 돌아갈지 안다."
+      },
+      "do": {
+        "en": [
+          "Before you leave, name the route, the last bus or train, and who can meet you.",
+          "Tell one person where you are going and when you expect to be back.",
+          "If the plan fails, go to a staffed place, not a shortcut."
+        ],
+        "th": [
+          "ก่อนออก บอกเส้นทาง รถเที่ยวสุดท้าย และคนที่มารับได้",
+          "บอกคนหนึ่งว่าจะไปไหน และจะกลับเมื่อไร",
+          "ถ้าแผนพัง ให้ไปที่ที่มีเจ้าหน้าที่ ไม่ใช่ทางลัด"
+        ],
+        "zh": [
+          "出发前说清路线、末班车，以及谁能来接。",
+          "告诉一个人你去哪里、预计何时回来。",
+          "计划失败时，去有工作人员的地方，不要抄近路。"
+        ],
+        "ja": [
+          "出る前に、道順、最終のバスや電車、迎えに来られる人を決める。",
+          "行き先と戻る予定時刻を一人に伝える。",
+          "計画が崩れたら、近道ではなく人がいる場所へ行く。"
+        ],
+        "ko": [
+          "나가기 전에 경로, 막차, 마중 올 수 있는 사람을 정한다.",
+          "어디에 가는지와 언제 돌아올지 한 사람에게 알린다.",
+          "계획이 깨지면 지름길이 아니라 직원이 있는 곳으로 간다."
+        ]
+      },
+      "why": {
+        "en": "A smaller person has fewer options once trouble starts. A plan made in daylight is easier than a plan made under stress.",
+        "th": "คนที่เล็กกว่ามีทางเลือกน้อยลงเมื่อเรื่องเริ่มแล้ว แผนที่วางตอนกลางวันง่ายกว่าแผนที่ต้องคิดตอนเครียด",
+        "zh": "较小的人一旦出事，选择会变少。白天定下的计划，比紧张时再想更容易用。",
+        "ja": "小さい人は、事が起きてから選べる手が減る。明るい時間に決めた計画の方が、緊張の中で考えるより使いやすい。",
+        "ko": "더 작은 사람은 일이 시작된 뒤에 선택지가 줄어든다. 밝은 때 세운 계획이 긴장한 뒤에 세우는 계획보다 쓰기 쉽다."
+      }
+    },
+    {
+      "slug": "keep-hands-free",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Keep both hands free",
+        "th": "ให้มือทั้งสองข้างว่าง",
+        "zh": "让两只手空着",
+        "ja": "両手を空けておく",
+        "ko": "두 손을 비워 둔다"
+      },
+      "say": {
+        "en": "I need my hands.",
+        "th": "ฉันต้องใช้มือ",
+        "zh": "我需要用手。",
+        "ja": "手が必要だ。",
+        "ko": "나는 손이 필요하다."
+      },
+      "do": {
+        "en": [
+          "Do not walk with both hands in your pockets or both ears covered.",
+          "Carry the bag so you can drop it and move.",
+          "If you need the phone, stop somewhere lit and busy to use it."
+        ],
+        "th": [
+          "อย่าเดินโดยเอามือทั้งสองข้างไว้ในกระเป๋า หรือปิดหูทั้งสองข้าง",
+          "สะพายกระเป๋าแบบที่ทิ้งแล้วเดินต่อได้",
+          "ถ้าต้องใช้โทรศัพท์ ให้หยุดในที่สว่างและมีคน"
+        ],
+        "zh": [
+          "走路时不要双手插兜，也不要两耳都堵住。",
+          "包要能随时放下并走开。",
+          "必须用手机时，停在明亮、有人的地方再用。"
+        ],
+        "ja": [
+          "両手をポケットに入れたまま、あるいは両耳をふさいだまま歩かない。",
+          "かばんは捨てて動ける持ち方にする。",
+          "電話が必要なら、明るく人のいる場所で止まる。"
+        ],
+        "ko": [
+          "두 손을 주머니에 넣거나 양쪽 귀를 막은 채 걷지 않는다.",
+          "가방은 버리고 움직일 수 있게 멘다.",
+          "전화가 필요하면 밝고 사람이 있는 곳에서 멈춰 쓴다."
+        ]
+      },
+      "why": {
+        "en": "Hands and hearing are how you notice a person closing the gap, and how you leave.",
+        "th": "มือและการได้ยินคือวิธีสังเกตคนที่กำลังเข้าใกล้ และคือวิธีจากไป",
+        "zh": "手和听力用来发现正在靠近的人，也用来离开。",
+        "ja": "手と耳は、近づく人に気づくため、そして離れるために使う。",
+        "ko": "손과 청각은 다가오는 사람을 알아채고 떠나는 데 쓴다."
+      }
+    },
+    {
+      "slug": "well-lit-route",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Use the lit route you already know",
+        "th": "ใช้เส้นทางที่มีไฟและที่คุณรู้จัก",
+        "zh": "走你熟悉的有灯的路",
+        "ja": "知っている明るい道を使う",
+        "ko": "아는 밝은 길을 쓴다"
+      },
+      "say": {
+        "en": "I am staying on the lit road.",
+        "th": "ฉันจะอยู่บนถนนที่มีไฟ",
+        "zh": "我走有灯的路。",
+        "ja": "明るい道を歩く。",
+        "ko": "나는 불 켜진 길로 간다."
+      },
+      "do": {
+        "en": [
+          "Choose the well-lit, busy street over the short dark cut.",
+          "Walk facing oncoming traffic if the pavement is the only path.",
+          "If the lit route is blocked, turn back to people rather than push through the dark."
+        ],
+        "th": [
+          "เลือกถนนที่มีไฟและมีคน แทนทางลัดที่มืด",
+          "ถ้ามีแค่ทางเท้า ให้เดินหันหน้าเข้าหารถที่สวนมา",
+          "ถ้าทางที่มีไฟถูกปิด ให้กลับไปหาคน อย่าฝ่าความมืด"
+        ],
+        "zh": [
+          "选有灯、有人的街，不选又短又黑的近路。",
+          "如果只能走人行道，面向来车走。",
+          "有灯的路被堵住时，回到有人的地方，不要硬闯黑暗。"
+        ],
+        "ja": [
+          "暗く短い近道より、明るく人のいる道を選ぶ。",
+          "歩道しかないなら、対向車に向かって歩く。",
+          "明るい道がふさがれたら、暗がりを押し通らず人のいる方へ戻る。"
+        ],
+        "ko": [
+          "짧고 어두운 지름길보다 밝고 사람 있는 길을 고른다.",
+          "인도가 유일한 길이면 마주 오는 차를 향해 걷는다.",
+          "밝은 길이 막히면 어둠을 밀고 가지 말고 사람이 있는 곳으로 돌아간다."
+        ]
+      },
+      "why": {
+        "en": "Light and witnesses shrink the opportunity. A known route is easier to leave than an unknown one.",
+        "th": "แสงและพยานลดโอกาส เส้นทางที่รู้จักออกง่ายกว่าเส้นทางที่ไม่รู้จัก",
+        "zh": "灯光和目击者会减少机会。熟悉的路比陌生的路更容易离开。",
+        "ja": "明かりと目撃者は機会を減らす。知っている道の方が、知らない道より離れやすい。",
+        "ko": "빛과 목격자는 기회를 줄인다. 아는 길이 모르는 길보다 벗어나기 쉽다."
+      }
+    },
+    {
+      "slug": "avoid-idle-car",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Do not pass a car that is waiting with the engine on",
+        "th": "อย่าเดินผ่านรถที่จอดติดเครื่องรออยู่",
+        "zh": "不要走过一辆开着引擎等人的车",
+        "ja": "エンジンをかけたまま待つ車のそばを通らない",
+        "ko": "시동을 켠 채 기다리는 차 옆을 지나지 않는다"
+      },
+      "say": {
+        "en": "I am not walking past that car.",
+        "th": "ฉันจะไม่เดินผ่านรถคันนั้น",
+        "zh": "我不从那辆车旁边过。",
+        "ja": "あの車のそばは通らない。",
+        "ko": "나는 그 차 옆을 지나지 않는다."
+      },
+      "do": {
+        "en": [
+          "If a car is stopped with people inside and the engine running, give it space.",
+          "Cross or turn back before you are beside the door.",
+          "If a vehicle pulls up alongside you, turn and go the other way."
+        ],
+        "th": [
+          "ถ้ารถจอด มีคนอยู่ข้างใน และเครื่องติด ให้เว้นระยะ",
+          "ข้ามหรือหันกลับก่อนถึงข้างประตู",
+          "ถ้ารถเข้ามาเทียบ ให้หันแล้วไปทางตรงข้าม"
+        ],
+        "zh": [
+          "如果车停着、里面有人、引擎开着，就拉开距离。",
+          "在走到车门旁之前就过马路或回头。",
+          "如果有车突然停到身边，转身往反方向走。"
+        ],
+        "ja": [
+          "人が乗ってエンジンがかかったまま止まっている車には距離を取る。",
+          "ドアの横に来る前に渡るか引き返す。",
+          "車が横に寄ってきたら、向きを変えて反対へ行く。"
+        ],
+        "ko": [
+          "사람이 타고 시동이 걸린 채 선 차는 거리를 둔다.",
+          "문 옆에 닿기 전에 건너거나 돌아선다.",
+          "차가 옆으로 붙으면 돌아서 반대쪽으로 간다."
+        ]
+      },
+      "why": {
+        "en": "A vehicle closes distance faster than you can. Changing direction early is cheaper than a struggle at the door.",
+        "th": "รถปิดระยะได้เร็วกว่าที่คุณหนีได้ การเปลี่ยนทางแต่เนิ่นถูกกว่าการยื้อที่ประตูรถ",
+        "zh": "车缩短距离比你逃跑更快。早点改道，比在车门边挣扎代价更小。",
+        "ja": "車は逃げるより速く距離を詰める。早めに道を変える方が、ドアの前でもみ合うより安い。",
+        "ko": "차는 도망보다 빨리 거리를 좁힌다. 일찍 방향을 바꾸는 편이 문 앞에서 버티는 것보다 낫다."
+      }
+    },
+    {
+      "slug": "no-lift-from-stranger",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Do not get into a stranger's car",
+        "th": "อย่าขึ้นรถคนแปลกหน้า",
+        "zh": "不要上陌生人的车",
+        "ja": "知らない人の車に乗らない",
+        "ko": "모르는 사람의 차에 타지 않는다"
+      },
+      "say": {
+        "en": "No. I will call someone I know.",
+        "th": "ไม่ ฉันจะโทรหาคนที่รู้จัก",
+        "zh": "不。我会打电话给认识的人。",
+        "ja": "乗らない。知っている人に電話する。",
+        "ko": "안 탄다. 아는 사람에게 전화하겠다."
+      },
+      "do": {
+        "en": [
+          "Refuse a lift from someone you do not know, even in rain or if you are late.",
+          "Call a friend or a licensed cab from a lit place.",
+          "If they insist, move toward people and say you are not getting in."
+        ],
+        "th": [
+          "ปฏิเสธการโดยสารจากคนที่ไม่รู้จัก แม้ฝนตกหรือคุณสาย",
+          "โทรหาเพื่อนหรือแท็กซี่ที่มีใบอนุญาต จากที่ที่มีไฟ",
+          "ถ้าเขาเร้า ให้เดินไปหาคนและบอกว่าจะไม่ขึ้น"
+        ],
+        "zh": [
+          "即使下雨或迟到，也不要接受不认识的人的搭车。",
+          "在有灯的地方给朋友或正规出租车打电话。",
+          "如果对方坚持，走向人群并说你不上车。"
+        ],
+        "ja": [
+          "雨でも遅刻でも、よく知らない人の車には乗らない。",
+          "明るい場所から、友人か許可のあるタクシーに電話する。",
+          "しつこくされたら人の方へ行き、乗らないと言う。"
+        ],
+        "ko": [
+          "비가 오거나 늦어도 잘 모르는 사람의 차는 거절한다.",
+          "불 밝은 곳에서 친구나 허가된 택시에 전화한다.",
+          "상대가 고집하면 사람 쪽으로 가서 타지 않겠다고 말한다."
+        ]
+      },
+      "why": {
+        "en": "Once you are inside a vehicle, the exits belong to the driver. Staying out keeps the exit yours.",
+        "th": "เมื่ออยู่ในรถ ทางออกเป็นของคนขับ การไม่ขึ้นทำให้ทางออกยังเป็นของคุณ",
+        "zh": "一旦进了车，出口就在司机手里。不上车，出口还是你的。",
+        "ja": "車に乗ると出口は運転手のものになる。乗らなければ出口は自分に残る。",
+        "ko": "차에 타면 출구는 운전자의 것이 된다. 타지 않으면 출구는 아직 내 것이다."
+      }
+    },
+    {
+      "slug": "notice-closing-gap",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "silver-2018-pre-attack"
+      ],
+      "title": {
+        "en": "Notice when someone keeps closing the gap",
+        "th": "สังเกตเมื่อมีคนคอยลดระยะ",
+        "zh": "注意有人不断靠近",
+        "ja": "距離を詰め続ける人に気づく",
+        "ko": "거리를 계속 좁히는 사람을 알아챈다"
+      },
+      "say": {
+        "en": "You are too close. I am leaving.",
+        "th": "คุณใกล้เกินไป ฉันจะไป",
+        "zh": "你太近了。我要走了。",
+        "ja": "近すぎる。離れる。",
+        "ko": "너무 가깝다. 나는 떠난다."
+      },
+      "do": {
+        "en": [
+          "Watch what the person does: follows, blocks, or steps in again after you move.",
+          "Change direction once and see if they change with you.",
+          "If they do, go to people and say what is happening."
+        ],
+        "th": [
+          "ดูว่าเขาทำอะไร ตาม ขวาง หรือก้าวเข้ามาอีกหลังคุณขยับ",
+          "เปลี่ยนทิศครั้งหนึ่ง แล้วดูว่าเขาเปลี่ยนตามหรือไม่",
+          "ถ้าตาม ให้ไปหาคนและบอกว่าเกิดอะไรขึ้น"
+        ],
+        "zh": [
+          "看对方在做什么：跟随、挡住，或在你移动后又靠近。",
+          "改变一次方向，看对方是否跟着改。",
+          "如果跟着，就走向人群并说出正在发生的事。"
+        ],
+        "ja": [
+          "相手が何をしているかを見る。ついてくる、塞ぐ、動いたあとまた近づく。",
+          "一度方向を変え、相手も変えるかを見る。",
+          "ついてくるなら人のいる方へ行き、何が起きているかを言う。"
+        ],
+        "ko": [
+          "상대가 따라오는지, 막는지, 내가 움직인 뒤 다시 다가오는지 본다.",
+          "한 번 방향을 바꾸고 상대도 따라 바꾸는지 본다.",
+          "따라오면 사람이 있는 곳으로 가서 무슨 일인지 말한다."
+        ]
+      },
+      "why": {
+        "en": "Attacks are often the end of a sequence. The useful moment is while it is still a gap, not a grab.",
+        "th": "การทำร้ายมักเป็นปลายของลำดับ ช่วงที่ใช้ได้คือตอนที่ยังเป็นระยะ ไม่ใช่ตอนถูกจับ",
+        "zh": "攻击常常是一连串动作的末端。有用的时刻是还隔着距离，而不是已经被抓住。",
+        "ja": "攻撃はしばしば一連の動きの終わりにある。使える時は、まだ距離がある時であり、つかまれた後ではない。",
+        "ko": "공격은 흔히 이어진 행동의 끝이다. 쓸모 있는 때는 아직 거리가 있을 때이지, 붙잡힌 뒤가 아니다."
+      }
+    },
+    {
+      "slug": "trust-the-unease",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "If you feel followed, act on it",
+        "th": "ถ้ารู้สึกว่าถูกตาม ให้ลงมือ",
+        "zh": "如果觉得被跟踪，就行动",
+        "ja": "尾行されていると感じたら動く",
+        "ko": "미행당한다고 느끼면 움직인다"
+      },
+      "say": {
+        "en": "I think I am being followed. I am going to people.",
+        "th": "ฉันคิดว่าถูกตาม ฉันจะไปหาคน",
+        "zh": "我觉得有人跟着我。我去找人。",
+        "ja": "尾行されていると思う。人のいる方へ行く。",
+        "ko": "누가 따라오는 것 같다. 사람이 있는 곳으로 간다."
+      },
+      "do": {
+        "en": [
+          "Trust the feeling enough to change what you are doing.",
+          "Cross the road and look back so you can see who is behind you.",
+          "If it continues, keep moving to a busy place and tell someone."
+        ],
+        "th": [
+          "เชื่อความรู้สึกพอที่จะเปลี่ยนสิ่งที่กำลังทำ",
+          "ข้ามถนนแล้วหันกลับ เพื่อดูว่าใครอยู่ข้างหลัง",
+          "ถ้ายังตาม ให้เดินต่อไปที่ที่มีคนและบอกใครสักคน"
+        ],
+        "zh": [
+          "相信这种感觉，足以改变你正在做的事。",
+          "过马路并回头，看清身后是谁。",
+          "如果还在跟着，继续走向热闹的地方并告诉别人。"
+        ],
+        "ja": [
+          "その感覚を信じて、していることを変える。",
+          "道を渡り、振り返って後ろに誰がいるか見る。",
+          "まだ続くなら、人の多い場所へ進み、誰かに言う。"
+        ],
+        "ko": [
+          "그 느낌을 믿고 하던 일을 바꾼다.",
+          "길을 건너 뒤를 돌아 누가 있는지 본다.",
+          "계속되면 사람 많은 곳으로 가서 누군가에게 말한다."
+        ]
+      },
+      "why": {
+        "en": "Waiting to be sure can spend the time you need to leave. Acting early does not require you to confront anyone.",
+        "th": "การรอให้แน่ใจอาจใช้เวลาที่ต้องใช้เพื่อจากไป การลงมือแต่เนิ่นไม่ต้องเผชิญหน้า",
+        "zh": "等到确定，可能会花掉离开所需的时间。早点行动并不要求你去对质。",
+        "ja": "確かめるまで待つと、離れるための時間を使う。早く動くことは、相手に詰め寄ることではない。",
+        "ko": "확실해질 때까지 기다리면 떠날 시간을 쓴다. 일찍 움직이는 것이 맞서는 일은 아니다."
+      }
+    },
+    {
+      "slug": "cash-machine",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "At a cash machine, look before you start",
+        "th": "ที่ตู้เงิน ให้ดูก่อนเริ่ม",
+        "zh": "在取款机前，先看再操作",
+        "ja": "現金機では、始める前に見る",
+        "ko": "현금인출기에서는 시작하기 전에 본다"
+      },
+      "say": {
+        "en": "I am not doing this with someone standing over me.",
+        "th": "ฉันจะไม่ทำรายการขณะมีคนยืนประชิด",
+        "zh": "有人贴着我站时，我不操作。",
+        "ja": "人が密着している間は操作しない。",
+        "ko": "누가 바짝 붙어 있으면 조작하지 않는다."
+      },
+      "do": {
+        "en": [
+          "Check that nobody is loitering close before you use the machine.",
+          "Shield the keypad. Do not count money in the street.",
+          "If someone crowds you, cancel, take the card, and walk to people."
+        ],
+        "th": [
+          "ดูก่อนว่ามีคนวนอยู่ใกล้หรือไม่",
+          "บังแป้นรหัส อย่านับเงินกลางถนน",
+          "ถ้ามีคนเบียด ให้ยกเลิก เก็บบัตร แล้วเดินไปหาคน"
+        ],
+        "zh": [
+          "开始前看附近有没有人徘徊。",
+          "挡住键盘。不要在街上数钱。",
+          "如果有人挤过来，取消、取卡，走向人群。"
+        ],
+        "ja": [
+          "近くに人がうろついていないか先に見る。",
+          "キーを隠す。路上で金を数えない。",
+          "詰め寄られたら取り消し、カードを取り、人の方へ歩く。"
+        ],
+        "ko": [
+          "시작 전에 근처에 서성이는 사람이 있는지 본다.",
+          "키패드를 가린다. 길에서 돈을 세지 않는다.",
+          "누가 밀착하면 취소하고 카드를 빼서 사람 쪽으로 걷는다."
+        ]
+      },
+      "why": {
+        "en": "A machine fixes you in one spot. Leaving before the PIN is safer than arguing after the cash is out.",
+        "th": "ตู้ทำให้คุณอยู่กับที่ การจากไปก่อนกดรหัสปลอดภัยกว่าการเถียงหลังเงินออกมา",
+        "zh": "机器把你固定在一个点。输密码前离开，比钱出来后再争更安全。",
+        "ja": "機械は人を一点に止める。暗証番号の前に離れる方が、現金が出た後に言い合うより安全だ。",
+        "ko": "기계는 사람을 한자리에 묶는다. 비밀번호 전에 떠나는 편이 돈이 나온 뒤 다투는 것보다 안전하다."
+      }
+    },
+    {
+      "slug": "phone-down-in-quiet",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Put the phone down on a quiet street",
+        "th": "บนถนนเงียบ ให้วางโทรศัพท์",
+        "zh": "在安静的街上放下手机",
+        "ja": "静かな道では電話を下ろす",
+        "ko": "조용한 거리에서는 전화를 내린다"
+      },
+      "say": {
+        "en": "I will look up.",
+        "th": "ฉันจะเงยหน้า",
+        "zh": "我会抬起头。",
+        "ja": "顔を上げる。",
+        "ko": "나는 고개를 든다."
+      },
+      "do": {
+        "en": [
+          "On a quiet or dark stretch, pause the call and the headphones.",
+          "Look at doorways, parked cars, and anyone matching your pace.",
+          "Use the phone again when you are with people or indoors."
+        ],
+        "th": [
+          "บนช่วงที่เงียบหรือมืด ให้พักสายและหูฟัง",
+          "ดูประตู รถที่จอด และคนที่เดินจังหวะเดียวกับคุณ",
+          "ใช้โทรศัพท์อีกครั้งเมื่ออยู่กับคนหรือในอาคาร"
+        ],
+        "zh": [
+          "在安静或黑暗的一段路上，暂停通话和耳机。",
+          "看门口、停着的车，以及和你同速的人。",
+          "到了有人的地方或室内再使用手机。"
+        ],
+        "ja": [
+          "静か、または暗い区間では通話とイヤホンを止める。",
+          "入口、止まっている車、同じ速さで歩く人を見る。",
+          "人のいる場所か屋内でまた電話を使う。"
+        ],
+        "ko": [
+          "조용하거나 어두운 구간에서는 통화와 이어폰을 멈춘다.",
+          "출입구, 세워 둔 차, 나와 같은 속도로 걷는 사람을 본다.",
+          "사람이 있거나 실내에 들어간 뒤에 다시 전화를 쓴다."
+        ]
+      },
+      "why": {
+        "en": "A screen takes the eyes you need to see a person approaching from behind.",
+        "th": "หน้าจอแย่งตาที่ต้องใช้มองคนที่เข้ามาจากด้านหลัง",
+        "zh": "屏幕会占去用来发现身后靠近者的眼睛。",
+        "ja": "画面は、後ろから近づく人を見るための目を奪う。",
+        "ko": "화면은 뒤에서 다가오는 사람을 볼 눈을 가져간다."
+      }
+    },
+    {
+      "slug": "tell-someone-the-route",
+      "group": "awareness",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Let one person know the route",
+        "th": "บอกเส้นทางให้คนหนึ่งรู้",
+        "zh": "让一个人知道路线",
+        "ja": "道順を一人に知らせる",
+        "ko": "경로를 한 사람에게 알린다"
+      },
+      "say": {
+        "en": "I will message when I arrive.",
+        "th": "ฉันจะส่งข้อความเมื่อถึง",
+        "zh": "到了我会发消息。",
+        "ja": "着いたら連絡する。",
+        "ko": "도착하면 연락하겠다."
+      },
+      "do": {
+        "en": [
+          "Send the route and the time you expect to arrive.",
+          "If the plan changes, send the new plan.",
+          "If you do not arrive, that person knows to check."
+        ],
+        "th": [
+          "ส่งเส้นทางและเวลาที่คาดว่าจะถึง",
+          "ถ้าแผนเปลี่ยน ให้ส่งแผนใหม่",
+          "ถ้าคุณไม่ถึง คนนั้นรู้ว่าต้องตรวจ"
+        ],
+        "zh": [
+          "把路线和预计到达时间发出去。",
+          "计划变了，就发新计划。",
+          "如果你没有到达，那个人知道该去确认。"
+        ],
+        "ja": [
+          "道順と到着予定を送る。",
+          "計画が変わったら新しい計画を送る。",
+          "着かなければ、その人が確認に動ける。"
+        ],
+        "ko": [
+          "경로와 도착 예정 시각을 보낸다.",
+          "계획이 바뀌면 새 계획을 보낸다.",
+          "도착하지 않으면 그 사람이 확인할 줄 안다."
+        ]
+      },
+      "why": {
+        "en": "A smaller person alone is harder to find. One informed person shortens the time before help starts.",
+        "th": "คนตัวเล็กที่อยู่คนเดียวหายากกว่า คนที่รู้เรื่องหนึ่งคนทำให้ความช่วยเหลือเริ่มเร็วขึ้น",
+        "zh": "较小的人独自一人更难被找到。一个知情的人能缩短求助开始前的时间。",
+        "ja": "小さい人が一人だと見つけにくい。知っている人が一人いれば、助けが始まるまでの時間が短くなる。",
+        "ko": "더 작은 사람이 혼자이면 찾기 어렵다. 알고 있는 한 사람이 도움이 시작되기까지의 시간을 줄인다."
+      }
+    },
+    {
+      "slug": "say-the-boundary-once",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "luckenbill-1977-situated-transaction"
+      ],
+      "title": {
+        "en": "Say the boundary once, then leave",
+        "th": "พูดขอบเขตครั้งเดียว แล้วจากไป",
+        "zh": "界限只说一次，然后离开",
+        "ja": "境界は一度言い、離れる",
+        "ko": "경계는 한 번 말하고 떠난다"
+      },
+      "say": {
+        "en": "Stop. I am going.",
+        "th": "หยุด ฉันจะไป",
+        "zh": "停下。我要走了。",
+        "ja": "やめて。離れる。",
+        "ko": "그만. 나는 간다."
+      },
+      "do": {
+        "en": [
+          "Say one clear sentence: stop, and that you are leaving.",
+          "Do not stay to win the argument.",
+          "Move toward people while you say it."
+        ],
+        "th": [
+          "พูดประโยคเดียวให้ชัด หยุด และบอกว่าคุณกำลังจะไป",
+          "อย่าอยู่เพื่อชนะการเถียง",
+          "เดินไปหาคนขณะพูด"
+        ],
+        "zh": [
+          "清楚说一句：停下，并且你要离开。",
+          "不要留下来争赢这场争吵。",
+          "边说边走向人群。"
+        ],
+        "ja": [
+          "はっきり一文で言う。やめてほしいことと、自分が離れること。",
+          "口論に勝つために残らない。",
+          "言いながら人の方へ動く。"
+        ],
+        "ko": [
+          "한 문장으로 분명히 말한다. 멈추라는 것과 내가 떠난다는 것.",
+          "말다툼에서 이기려고 남지 않는다.",
+          "말하면서 사람 쪽으로 움직인다."
+        ]
+      },
+      "why": {
+        "en": "Many violent encounters grow from a contest of face. Leaving ends the contest. Staying to win it feeds it.",
+        "th": "ความรุนแรงหลายครั้งโตจากการแข่งศักดิ์ศรี การจากไปจบการแข่ง การอยู่เพื่อชนะกลับเลี้ยงมัน",
+        "zh": "许多暴力从面子之争长大。离开能结束争执。留下来争赢，只会喂大它。",
+        "ja": "暴力の多くは面子の争いから大きくなる。離れることが争いを終わらせる。勝つために残ると、それを育てる。",
+        "ko": "많은 폭력은 체면 다툼에서 커진다. 떠나는 것이 다툼을 끝낸다. 이기려고 남으면 그것을 키운다."
+      }
+    },
+    {
+      "slug": "do-not-trade-insults",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "felson-steadman-1983-situational"
+      ],
+      "title": {
+        "en": "Do not trade insults",
+        "th": "อย่าตอบโต้คำดูถูก",
+        "zh": "不要回骂",
+        "ja": "侮辱を言い返さない",
+        "ko": "모욕에 맞받아치지 않는다"
+      },
+      "say": {
+        "en": "I am not doing this.",
+        "th": "ฉันไม่เล่นด้วย",
+        "zh": "我不接这个。",
+        "ja": "相手にしない。",
+        "ko": "나는 받아치지 않는다."
+      },
+      "do": {
+        "en": [
+          "If someone insults you, do not answer with a better insult.",
+          "Turn your body toward an exit.",
+          "Leave even if they call you a coward."
+        ],
+        "th": [
+          "ถ้ามีคนดูถูก อย่าตอบด้วยคำที่เจ็บกว่า",
+          "หันตัวไปทางทางออก",
+          "จากไปแม้เขาจะเรียกว่าขี้ขลาด"
+        ],
+        "zh": [
+          "如果有人侮辱你，不要用更狠的话回敬。",
+          "把身体转向出口。",
+          "即使对方说你胆小，也要离开。"
+        ],
+        "ja": [
+          "侮辱されても、より強い言葉で返さない。",
+          "体を出口の方へ向ける。",
+          "臆病と言われても離れる。"
+        ],
+        "ko": [
+          "누가 모욕해도 더 센 말로 갚지 않는다.",
+          "몸을 출구 쪽으로 돌린다.",
+          "겁쟁이라고 해도 떠난다."
+        ]
+      },
+      "why": {
+        "en": "An insult contest is how a smaller person gets pulled into a fight they cannot finish. The exit is the win.",
+        "th": "การแข่งคำดูถูกดึงคนตัวเล็กเข้าสู่การต่อสู้ที่จบไม่ได้ ทางออกคือชัย",
+        "zh": "骂战会把较小的人拖进一场无法收场的打斗。出口才是赢。",
+        "ja": "侮辱の応酬は、小さい人を終われない喧嘩へ引き込む。出口が勝ちである。",
+        "ko": "모욕 주고받기는 더 작은 사람을 끝낼 수 없는 싸움으로 끌어들인다. 출구가 이김이다."
+      }
+    },
+    {
+      "slug": "hands-visible",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "engel-2020-deescalation-review"
+      ],
+      "title": {
+        "en": "Keep your hands visible and your voice level",
+        "th": "ให้มืออยู่ในสายตา และเสียงเรียบ",
+        "zh": "手要看得见，声音要平稳",
+        "ja": "手を見せ、声を平らにする",
+        "ko": "손은 보이게, 목소리는 고르게"
+      },
+      "say": {
+        "en": "I hear you. I am stepping back.",
+        "th": "ฉันได้ยิน คุณ ฉันจะถอย",
+        "zh": "我听见了。我往后退。",
+        "ja": "聞こえている。下がる。",
+        "ko": "들었다. 나는 물러선다."
+      },
+      "do": {
+        "en": [
+          "Show open hands at your sides, not fists and not a pointed finger.",
+          "Speak slower than the other person.",
+          "Step back as you speak, toward the way out."
+        ],
+        "th": [
+          "เปิดมือไว้ข้างตัว ไม่กำหมัด และไม่ชี้นิ้ว",
+          "พูดช้ากว่าอีกฝ่าย",
+          "ถอยขณะพูด ไปทางทางออก"
+        ],
+        "zh": [
+          "双手放在身侧张开，不握拳，也不指人。",
+          "说得比对方慢。",
+          "边说边朝出口后退。"
+        ],
+        "ja": [
+          "手は体の横で開き、拳にせず、指も差さない。",
+          "相手よりゆっくり話す。",
+          "話しながら出口の方へ下がる。"
+        ],
+        "ko": [
+          "손은 옆에 펴고, 주먹을 쥐거나 손가락질하지 않는다.",
+          "상대보다 천천히 말한다.",
+          "말하면서 출구 쪽으로 물러선다."
+        ]
+      },
+      "why": {
+        "en": "A loud contest rewards the bigger person. A level voice and visible hands lower the chance the moment jumps to contact.",
+        "th": "การแข่งเสียงดังเป็นของคนที่ใหญ่กว่า เสียงเรียบและมือที่เห็นได้ลดโอกาสที่เรื่องจะกลายเป็นการสัมผัส",
+        "zh": "大声对峙对更大的人有利。平稳的声音和看得见的手，能降低事情跳到动手的机会。",
+        "ja": "大声の争いは大きい人に有利だ。平らな声と見える手は、接触へ跳ぶ可能性を下げる。",
+        "ko": "큰 소리 대결은 더 큰 사람에게 유리하다. 고른 목소리와 보이는 손은 접촉으로 넘어갈 가능성을 낮춘다."
+      }
+    },
+    {
+      "slug": "agree-and-exit",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "vecchi-2005-negotiation"
+      ],
+      "title": {
+        "en": "Agree with the feeling, then exit",
+        "th": "รับรู้ความรู้สึก แล้วออก",
+        "zh": "承认对方的情绪，然后离开",
+        "ja": "気持ちは認め、その場を出る",
+        "ko": "감정은 인정하고 나간다"
+      },
+      "say": {
+        "en": "You are angry. I am leaving now.",
+        "th": "คุณโกรธ ฉันจะไปเดี๋ยวนี้",
+        "zh": "你生气了。我现在离开。",
+        "ja": "怒っているね。今離れる。",
+        "ko": "화가 났구나. 나는 지금 떠난다."
+      },
+      "do": {
+        "en": [
+          "Name what you see without arguing the facts.",
+          "Do not lecture, threaten, or diagnose them.",
+          "Leave while the sentence is still short."
+        ],
+        "th": [
+          "บอกสิ่งที่เห็น โดยไม่เถียงข้อเท็จจริง",
+          "อย่าเทศนา ขู่ หรือวินิจฉัยเขา",
+          "จากไปขณะประโยคยังสั้น"
+        ],
+        "zh": [
+          "说出你看到的，不争论事实。",
+          "不要说教、威胁或给对方下判断。",
+          "句子还短的时候就离开。"
+        ],
+        "ja": [
+          "見えていることを言い、事実は争わない。",
+          "説教、脅し、決めつけをしない。",
+          "文がまだ短いうちに離れる。"
+        ],
+        "ko": [
+          "보이는 것을 말하고 사실을 다투지 않는다.",
+          "훈계하거나 위협하거나 단정하지 않는다.",
+          "문장이 아직 짧을 때 떠난다."
+        ]
+      },
+      "why": {
+        "en": "Negotiation research treats listening and a clear exit as safer than a contest. You do not have to settle the dispute to survive it.",
+        "th": "งานเจรจาถือว่าการฟังและทางออกที่ชัดปลอดภัยกว่าการแข่ง คุณไม่ต้องยุติข้อพิพาทเพื่อรอด",
+        "zh": "谈判研究把倾听和清楚的出口看得比对峙更安全。你不必解决争端才能脱身。",
+        "ja": "交渉の研究は、聞くことと明確な出口を争いより安全だと扱う。生き残るために論争を解決する必要はない。",
+        "ko": "협상 연구는 듣기와 분명한 출구를 대결보다 안전하다고 본다. 살아남기 위해 분쟁을 끝낼 필요는 없다."
+      }
+    },
+    {
+      "slug": "no-home-address",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "protectuk-public-area"
+      ],
+      "title": {
+        "en": "If threatened, do not lead them home",
+        "th": "ถ้าถูกขู่ อย่าพากลับบ้าน",
+        "zh": "受到威胁时，不要把人带回住处",
+        "ja": "脅されたら自宅へ連れて行かない",
+        "ko": "위협받으면 집으로 데려가지 않는다"
+      },
+      "say": {
+        "en": "I am going to a public place.",
+        "th": "ฉันจะไปที่สาธารณะ",
+        "zh": "我去公共场所。",
+        "ja": "公共の場所へ行く。",
+        "ko": "나는 공공장소로 간다."
+      },
+      "do": {
+        "en": [
+          "Do not walk to your own door to escape a person who is threatening you.",
+          "Go to a staffed shop, station, or hospital.",
+          "Call the police and follow their directions."
+        ],
+        "th": [
+          "อย่าเดินกลับประตูบ้านตัวเองเพื่อหนีคนที่กำลังขู่",
+          "ไปร้าน สถานี หรือโรงพยาบาลที่มีคน",
+          "โทรหาตำรวจและทำตามที่เขาบอก"
+        ],
+        "zh": [
+          "不要为了躲开威胁你的人而走回自己家门。",
+          "去有人的商店、车站或医院。",
+          "报警并听从指示。"
+        ],
+        "ja": [
+          "脅している人から逃げるために自分の玄関へ歩かない。",
+          "人がいる店、駅、病院へ行く。",
+          "警察に電話し、指示に従う。"
+        ],
+        "ko": [
+          "위협하는 사람을 피하려고 우리 집 문으로 걸어가지 않는다.",
+          "사람이 있는 가게, 역, 병원으로 간다.",
+          "경찰에 전화하고 안내를 따른다."
+        ]
+      },
+      "why": {
+        "en": "Home tells a follower where you live. A public place puts other people between you and them.",
+        "th": "บ้านบอกคนที่ตามว่าคุณอยู่ที่ไหน ที่สาธารณะวางคนอื่นไว้ระหว่างคุณกับเขา",
+        "zh": "回家会告诉跟踪者你住哪里。公共场所把其他人放在你和对方之间。",
+        "ja": "家は、ついてくる人に住所を教える。公共の場所は、自分と相手の間に他人を置く。",
+        "ko": "집은 따라오는 사람에게 사는 곳을 알려 준다. 공공장소는 나와 상대 사이에 다른 사람을 둔다."
+      }
+    },
+    {
+      "slug": "end-the-meeting",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "End a meeting that turns threatening",
+        "th": "จบการพบที่เริ่มขู่",
+        "zh": "会面变得有威胁时就结束它",
+        "ja": "脅しになった面談は終える",
+        "ko": "위협이 된 만남은 끝낸다"
+      },
+      "say": {
+        "en": "This meeting is over. I am leaving.",
+        "th": "การพบนี้จบแล้ว ฉันจะออก",
+        "zh": "这次会面结束了。我要离开。",
+        "ja": "この面談は終わり。出る。",
+        "ko": "이 만남은 끝났다. 나는 나간다."
+      },
+      "do": {
+        "en": [
+          "Sit nearest the door if you can choose.",
+          "If the person becomes aggressive, stop the meeting.",
+          "Create distance, leave, and tell someone responsible."
+        ],
+        "th": [
+          "ถ้านั่งเลือกที่ได้ ให้นั่งใกล้ประตู",
+          "ถ้าอีกฝ่ายก้าวร้าว ให้หยุดการพบ",
+          "สร้างระยะ ออกไป และบอกคนที่รับผิดชอบ"
+        ],
+        "zh": [
+          "如果能选座位，坐在离门最近的位置。",
+          "如果对方变得有攻击性，停止会面。",
+          "拉开距离，离开，并告诉负责人。"
+        ],
+        "ja": [
+          "席を選べるなら、ドアに一番近い席に座る。",
+          "相手が攻撃的になったら面談を止める。",
+          "距離を取り、出て、責任者に伝える。"
+        ],
+        "ko": [
+          "자리를 고를 수 있으면 문에서 가장 가까운 곳에 앉는다.",
+          "상대가 공격적으로 변하면 만남을 멈춘다.",
+          "거리를 두고 나가서 책임자에게 알린다."
+        ]
+      },
+      "why": {
+        "en": "A closed room removes witnesses. Ending the meeting early is safer than hoping the mood passes.",
+        "th": "ห้องปิดตัดพยาน การจบการพบแต่เนิ่นปลอดภัยกว่าการหวังว่าอารมณ์จะผ่าน",
+        "zh": "封闭的房间没有目击者。早点结束会面，比指望情绪过去更安全。",
+        "ja": "閉じた部屋は目撃者を消す。早めに終える方が、気分が収まるのを待つより安全だ。",
+        "ko": "닫힌 방은 목격자를 없앤다. 일찍 끝내는 편이 기분이 가라앉기를 기다리는 것보다 안전하다."
+      }
+    },
+    {
+      "slug": "excuse-to-step-out",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Use a plain excuse to step out",
+        "th": "ใช้ข้ออ้างธรรมดาเพื่อออกไป",
+        "zh": "用平常的理由先出去",
+        "ja": "普通の理由で外に出る",
+        "ko": "평범한 핑계로 밖으로 나간다"
+      },
+      "say": {
+        "en": "I need to step outside for a moment.",
+        "th": "ฉันขอออกไปข้างนอกครู่หนึ่ง",
+        "zh": "我出去一下。",
+        "ja": "少し外に出る。",
+        "ko": "잠깐 밖에 나가겠다."
+      },
+      "do": {
+        "en": [
+          "If you cannot name the danger yet, use an ordinary reason to leave the room.",
+          "Take your phone and your bag.",
+          "Once outside, go to people and do not go back in alone."
+        ],
+        "th": [
+          "ถ้ายังบอกอันตรายไม่ได้ ให้ใช้เหตุผลธรรมดาเพื่อออกจากห้อง",
+          "เอาโทรศัพท์และกระเป๋าไปด้วย",
+          "เมื่อออกแล้ว ให้ไปหาคน และอย่ากลับเข้าไปคนเดียว"
+        ],
+        "zh": [
+          "如果还说不清危险，就用普通理由离开房间。",
+          "带上手机和包。",
+          "出去后走向人群，不要独自回去。"
+        ],
+        "ja": [
+          "危険をまだ言葉にできないなら、普通の理由で部屋を出る。",
+          "電話とかばんを持って出る。",
+          "出たら人の方へ行き、一人で戻らない。"
+        ],
+        "ko": [
+          "위험을 아직 말할 수 없으면 평범한 이유로 방을 나간다.",
+          "전화와 가방을 가져간다.",
+          "나간 뒤에는 사람 쪽으로 가고, 혼자 다시 들어가지 않는다."
+        ]
+      },
+      "why": {
+        "en": "A smaller person does not need a perfect explanation to leave. An ordinary exit is enough.",
+        "th": "คนตัวเล็กไม่ต้องมีคำอธิบายที่สมบูรณ์เพื่อจากไป ทางออกธรรมดาก็พอ",
+        "zh": "较小的人不需要完美的解释才能离开。一个平常的出口就够了。",
+        "ja": "小さい人は、離れるために完璧な説明を必要としない。普通の出口で足りる。",
+        "ko": "더 작은 사람은 떠나기 위해 완벽한 설명이 필요하지 않다. 평범한 출구면 충분하다."
+      }
+    },
+    {
+      "slug": "do-not-go-to-second-place",
+      "group": "boundaries",
+      "tab": "women",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Do not go to a second place with them",
+        "th": "อย่าไปที่ที่สองกับเขา",
+        "zh": "不要跟对方去第二个地方",
+        "ja": "相手と二つ目の場所へ行かない",
+        "ko": "상대와 두 번째 장소로 가지 않는다"
+      },
+      "say": {
+        "en": "I am staying here, where people are.",
+        "th": "ฉันจะอยู่ที่นี่ ที่มีคน",
+        "zh": "我留在这里，这里有人。",
+        "ja": "ここに残る。人がいる。",
+        "ko": "나는 여기, 사람이 있는 곳에 있는다."
+      },
+      "do": {
+        "en": [
+          "If someone wants to move you from a public place to a quieter one, refuse.",
+          "Stay where staff or other people can see you.",
+          "If they block you, say it loudly and ask a specific person for help."
+        ],
+        "th": [
+          "ถ้ามีคนอยากพาคุณจากที่สาธารณะไปที่เงียบกว่า ให้ปฏิเสธ",
+          "อยู่ที่เจ้าหน้าที่หรือคนอื่นมองเห็น",
+          "ถ้าเขาขวาง ให้พูดดังและขอความช่วยเหลือจากคนที่ระบุได้"
+        ],
+        "zh": [
+          "如果有人要把你从公共场所带到更安静的地方，拒绝。",
+          "留在工作人员或其他人看得见的地方。",
+          "如果对方挡住，就大声说，并向一个具体的人求助。"
+        ],
+        "ja": [
+          "公共の場所から静かな場所へ移そうとされたら断る。",
+          "職員や他の人から見える場所に残る。",
+          "塞がれたら大声で言い、特定の人に助けを求める。"
+        ],
+        "ko": [
+          "누가 공공장소에서 더 조용한 곳으로 데려가려 하면 거절한다.",
+          "직원이나 다른 사람이 볼 수 있는 곳에 있는다.",
+          "막으면 크게 말하고 특정한 사람에게 도움을 청한다."
+        ]
+      },
+      "why": {
+        "en": "Isolation is an advantage for the stronger person. Staying in view keeps help possible.",
+        "th": "การแยกตัวเป็นข้อได้เปรียบของคนที่แข็งแรงกว่า การอยู่ในสายตาทำให้ความช่วยเหลือยังเป็นไปได้",
+        "zh": "隔离对更强的人有利。留在视线里，帮助才仍然可能。",
+        "ja": "孤立は強い側の利点だ。見える場所に残れば、助けはまだ可能だ。",
+        "ko": "고립은 더 강한 쪽의 이점이다. 보이는 곳에 있어야 도움이 가능하다."
+      }
+    },
+    {
+      "slug": "name-a-witness",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "philpot-2020-cctv"
+      ],
+      "title": {
+        "en": "Name one person and ask them",
+        "th": "เรียกชื่อคนหนึ่งแล้วขอ",
+        "zh": "点名一个人并开口请求",
+        "ja": "一人を名指しして頼む",
+        "ko": "한 사람을 지목해 부탁한다"
+      },
+      "say": {
+        "en": "You, in the blue shirt. Please stand with me.",
+        "th": "คุณเสื้อน้ำเงิน ช่วยยืนกับฉันหน่อย",
+        "zh": "穿蓝衬衫的那位，请站到我这边。",
+        "ja": "青いシャツの人、そばにいて。",
+        "ko": "파란 셔츠 입은 분, 옆에 있어 주세요."
+      },
+      "do": {
+        "en": [
+          "Pick one person, not the whole crowd.",
+          "Say what you need: stand here, call the police, walk me to the exit.",
+          "Thank them and keep moving to safety."
+        ],
+        "th": [
+          "เลือกคนหนึ่ง ไม่ใช่ทั้งฝูง",
+          "บอกสิ่งที่ต้องการ ยืนตรงนี้ โทรตำรวจ พาไปทางออก",
+          "ขอบคุณแล้วเดินต่อไปที่ปลอดภัย"
+        ],
+        "zh": [
+          "选一个人，不要对整个人群喊。",
+          "说清你需要什么：站在这里、报警、陪我走到出口。",
+          "道谢，并继续走向安全处。"
+        ],
+        "ja": [
+          "群衆全体ではなく、一人を選ぶ。",
+          "必要なことを言う。ここにいて、警察を呼んで、出口まで歩いて。",
+          "礼を言い、安全な方へ進む。"
+        ],
+        "ko": [
+          "무리 전체가 아니라 한 사람을 고른다.",
+          "필요한 것을 말한다. 여기 있어 달라, 경찰을 불러 달라, 출구까지 같이 가 달라.",
+          "고맙다고 하고 안전한 쪽으로 계속 간다."
+        ]
+      },
+      "why": {
+        "en": "A named request is harder to ignore than a general shout. Public conflicts often draw help when someone is asked.",
+        "th": "คำขอที่ระบุคนฟังยากกว่าการตะโกนทั่วไป ความขัดแย้งในที่สาธารณะมักได้ความช่วยเหลือเมื่อมีคนถูกขอ",
+        "zh": "点名的请求比笼统的喊叫更难被忽略。公共冲突在有人被明确请求时，常常会得到帮助。",
+        "ja": "名指しの頼みは、漠然とした叫びより無視されにくい。公共の衝突は、誰かが頼まれたとき助けが入りやすい。",
+        "ko": "지목한 부탁은 막연한 외침보다 무시하기 어렵다. 공공 충돌은 누군가 부탁받았을 때 도움이 오는 경우가 많다."
+      }
+    },
+    {
+      "slug": "leave-property",
+      "group": "boundaries",
+      "tab": "spot",
+      "sources": [
+        "tark-kleck-2004-resisting"
+      ],
+      "title": {
+        "en": "Give up property rather than get hurt",
+        "th": "ยอมเสียของ ดีกว่าบาดเจ็บ",
+        "zh": "宁可交出财物，也不要受伤",
+        "ja": "物は渡して、けがを避ける",
+        "ko": "다치느니 물건을 넘긴다"
+      },
+      "say": {
+        "en": "Take it. I am leaving.",
+        "th": "เอาไป ฉันจะไป",
+        "zh": "拿去。我要走了。",
+        "ja": "持っていけ。離れる。",
+        "ko": "가져가. 나는 간다."
+      },
+      "do": {
+        "en": [
+          "If the demand is for a bag, phone, or money, you can hand it over.",
+          "Do not chase the person or grab the item back.",
+          "Get to safety, then report."
+        ],
+        "th": [
+          "ถ้าเขาต้องการกระเป๋า โทรศัพท์ หรือเงิน คุณส่งให้ได้",
+          "อย่าไล่ตามหรือแย่งของคืน",
+          "ไปที่ปลอดภัย แล้วแจ้ง"
+        ],
+        "zh": [
+          "如果对方要的是包、手机或钱，你可以交出去。",
+          "不要追，也不要抢回来。",
+          "先到安全处，再报告。"
+        ],
+        "ja": [
+          "求められているのがかばん、電話、金なら渡してよい。",
+          "追いかけたり取り返したりしない。",
+          "安全な場所へ行き、それから届け出る。"
+        ],
+        "ko": [
+          "상대가 가방, 전화, 돈을 원하면 넘겨도 된다.",
+          "쫓아가거나 다시 빼앗지 않는다.",
+          "안전한 곳으로 간 뒤 신고한다."
+        ]
+      },
+      "why": {
+        "en": "Property can be replaced. A fight over it spends the smaller person's body. Resistance findings are about harm and escape, not about winning the bag.",
+        "th": "ของเปลี่ยนได้ การสู้เพื่อของใช้ร่างกายของคนตัวเล็ก งานวิจัยเรื่องการต้านทานพูดถึงอันตรายและการหนี ไม่ใช่การชนะกระเป๋า",
+        "zh": "财物可以再买。为它打斗会消耗较小的人的身体。抵抗研究谈的是伤害和逃脱，不是赢回那个包。",
+        "ja": "物は買い直せる。それを巡る争いは小さい人の体を使う。抵抗の研究は危害と逃走の話であり、かばんを取り返す話ではない。",
+        "ko": "물건은 다시 살 수 있다. 그것을 두고 싸우면 더 작은 사람의 몸이 쓰인다. 저항 연구는 피해와 탈출에 관한 것이지, 가방을 되찾는 이야기가 아니다."
+      }
+    },
+    {
+      "slug": "step-off-the-line",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Step off the line they are walking",
+        "th": "ก้าวออกจากเส้นที่เขากำลังเดิน",
+        "zh": "离开对方正走来的那条线",
+        "ja": "向かってくる線から外れる",
+        "ko": "다가오는 선에서 비킨다"
+      },
+      "say": {
+        "en": "I am moving.",
+        "th": "ฉันจะขยับ",
+        "zh": "我让开。",
+        "ja": "動く。",
+        "ko": "나는 움직인다."
+      },
+      "do": {
+        "en": [
+          "If someone is coming straight at you, step to the side, not backward into a wall.",
+          "Keep your eyes on them and your path open.",
+          "Turn toward people as soon as the line is broken."
+        ],
+        "th": [
+          "ถ้ามีคนเดินตรงมา ให้ก้าวข้าง ไม่ใช่ถอยเข้ากำแพง",
+          "ตามองเขา และเปิดทางไว้",
+          "หันไปหาคนทันทีที่เส้นขาด"
+        ],
+        "zh": [
+          "如果有人直直走来，向侧面迈步，不要退到墙上。",
+          "眼睛看着对方，并保持退路畅通。",
+          "线一断开，就转向人群。"
+        ],
+        "ja": [
+          "まっすぐ来られたら、壁へ下がらず横へ一歩出る。",
+          "相手を見つつ、進路を空けておく。",
+          "線が切れたら人の方へ向く。"
+        ],
+        "ko": [
+          "누가 곧장 오면 벽으로 물러서지 말고 옆으로 한 걸음 옮긴다.",
+          "상대를 보면서 갈 길을 열어 둔다.",
+          "선이 끊기면 사람 쪽으로 돈다."
+        ]
+      },
+      "why": {
+        "en": "A straight line is where a bigger person can use reach. A side step buys the first metre.",
+        "th": "เส้นตรงคือที่ที่คนใหญ่ใช้ระยะเอื้อมได้ ก้าวข้างซื้อเมตรแรก",
+        "zh": "直线是更大的人能用上臂展的地方。侧步先买到第一米。",
+        "ja": "直線は大きい人がリーチを使える場所だ。横への一歩が最初の一メートルを買う。",
+        "ko": "직선은 더 큰 사람이 팔 길이를 쓰는 자리다. 옆걸음이 첫 1미터를 산다."
+      }
+    },
+    {
+      "slug": "cross-the-road",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Cross the road and look back",
+        "th": "ข้ามถนนแล้วหันกลับ",
+        "zh": "过马路并回头看",
+        "ja": "道を渡り、振り返る",
+        "ko": "길을 건너고 돌아본다"
+      },
+      "say": {
+        "en": "I am crossing.",
+        "th": "ฉันจะข้าม",
+        "zh": "我过马路。",
+        "ja": "渡る。",
+        "ko": "나는 건넌다."
+      },
+      "do": {
+        "en": [
+          "Cross as confidently as you can.",
+          "Look back to see whether they cross too.",
+          "If they do, keep going to a busy place and tell people."
+        ],
+        "th": [
+          "ข้ามอย่างมั่นใจเท่าที่ทำได้",
+          "หันกลับดูว่าเขาข้ามตามหรือไม่",
+          "ถ้าข้ามตาม ให้ไปต่อที่ที่มีคนและบอกคน"
+        ],
+        "zh": [
+          "尽量从容地过马路。",
+          "回头看对方是否也过来。",
+          "如果过来了，继续走向热闹处并告诉别人。"
+        ],
+        "ja": [
+          "できるだけ落ち着いて渡る。",
+          "振り返り、相手も渡るか見る。",
+          "渡ってきたら人の多い場所へ進み、人に言う。"
+        ],
+        "ko": [
+          "할 수 있는 만큼 침착하게 건넌다.",
+          "돌아보고 상대도 건너는지 본다.",
+          "건너오면 사람 많은 곳으로 가서 알린다."
+        ]
+      },
+      "why": {
+        "en": "A road is a simple test of whether you are being followed, and it adds distance without a confrontation.",
+        "th": "ถนนเป็นการทดสอบง่ายว่าถูกตามหรือไม่ และเพิ่มระยะโดยไม่ต้องเผชิญหน้า",
+        "zh": "马路是检验是否被跟踪的简单办法，而且不必对质就能拉开距离。",
+        "ja": "道は尾行かどうかを見る簡単な試しであり、対峙せずに距離を足す。",
+        "ko": "길은 미행인지 보는 간단한 시험이고, 맞서지 않고도 거리를 늘린다."
+      }
+    },
+    {
+      "slug": "change-pace",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Change pace and see if they match you",
+        "th": "เปลี่ยนจังหวะ แล้วดูว่าเขาตามหรือไม่",
+        "zh": "改变步速，看对方是否跟上",
+        "ja": "速さを変え、相手が合わせるか見る",
+        "ko": "속도를 바꾸고 상대가 맞추는지 본다"
+      },
+      "say": {
+        "en": "I am changing my pace.",
+        "th": "ฉันจะเปลี่ยนจังหวะ",
+        "zh": "我改变步速。",
+        "ja": "速さを変える。",
+        "ko": "나는 속도를 바꾼다."
+      },
+      "do": {
+        "en": [
+          "Slow down or speed up once.",
+          "If the other person matches the change, treat that as information.",
+          "Go into a shop or toward a group."
+        ],
+        "th": [
+          "ช้าลงหรือเร็วขึ้นครั้งหนึ่ง",
+          "ถ้าอีกฝ่ายเปลี่ยนตาม ให้ถือเป็นข้อมูล",
+          "เข้าไปในร้านหรือไปหากลุ่มคน"
+        ],
+        "zh": [
+          "放慢或加快一次。",
+          "如果对方跟着改变，就把这当作信息。",
+          "走进商店或走向一群人。"
+        ],
+        "ja": [
+          "一度、遅くするか速くする。",
+          "相手も変えたら、それを情報として扱う。",
+          "店に入るか、人の群れへ行く。"
+        ],
+        "ko": [
+          "한 번 늦추거나 빠르게 한다.",
+          "상대도 바꾸면 그것을 정보로 본다.",
+          "가게에 들어가거나 사람들 쪽으로 간다."
+        ]
+      },
+      "why": {
+        "en": "Matching pace is a clearer sign than a guess about appearance. It tells you to leave, not to accuse.",
+        "th": "การตามจังหวะเป็นสัญญาณชัดกว่าการเดาจากหน้าตา มันบอกให้จากไป ไม่ใช่ให้กล่าวหา",
+        "zh": "跟上步速比凭外表猜测更清楚。它告诉你该离开，而不是该指责。",
+        "ja": "歩調を合わせることは、外見からの推測よりはっきりした印だ。立ち去れという情報であり、責める理由ではない。",
+        "ko": "걸음을 맞추는 것은 겉모습으로 짐작하는 것보다 분명한 신호다. 떠나라는 정보이지 비난하라는 뜻이 아니다."
+      }
+    },
+    {
+      "slug": "run-to-people",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "philpot-2020-cctv"
+      ],
+      "title": {
+        "en": "Run toward people, not into an empty gap",
+        "th": "วิ่งไปหาคน ไม่ใช่วิ่งเข้าช่องว่าง",
+        "zh": "跑向人群，不要跑进空处",
+        "ja": "空きではなく人の方へ走る",
+        "ko": "빈 곳이 아니라 사람 쪽으로 뛴다"
+      },
+      "say": {
+        "en": "Help. This person is following me.",
+        "th": "ช่วยด้วย คนนี้ตามฉัน",
+        "zh": "救命。这个人在跟着我。",
+        "ja": "助けて。この人がついてくる。",
+        "ko": "도와주세요. 이 사람이 저를 따라옵니다."
+      },
+      "do": {
+        "en": [
+          "If you can run safely, run toward lights and people.",
+          "Shout what is happening, not only a scream.",
+          "Do not stop to see if they are still behind you until you are with others."
+        ],
+        "th": [
+          "ถ้าวิ่งได้อย่างปลอดภัย ให้วิ่งไปทางไฟและคน",
+          "ตะโกนว่าเกิดอะไร ไม่ใช่แค่กรีดร้อง",
+          "อย่าหยุดดูว่าเขายังตามหรือไม่ จนกว่าจะอยู่กับคนอื่น"
+        ],
+        "zh": [
+          "如果能安全地跑，就朝灯光和人群跑。",
+          "喊出正在发生的事，不要只尖叫。",
+          "在和其他人会合之前，不要停下来看对方是否还在后面。"
+        ],
+        "ja": [
+          "安全に走れるなら、明かりと人の方へ走る。",
+          "悲鳴だけでなく、何が起きているかを叫ぶ。",
+          "他の人と一緒になるまで、まだ後ろにいるかを見るために止まらない。"
+        ],
+        "ko": [
+          "안전하게 뛸 수 있으면 불과 사람 쪽으로 뛴다.",
+          "비명만이 아니라 무슨 일인지 외친다.",
+          "다른 사람과 함께하기 전에는 아직 뒤에 있는지 보려고 멈추지 않는다."
+        ]
+      },
+      "why": {
+        "en": "Distance plus witnesses is the smaller person's advantage. An empty shortcut gives the advantage back.",
+        "th": "ระยะบวกพยานคือข้อได้เปรียบของคนตัวเล็ก ทางลัดที่ว่างคืนข้อได้เปรียบนั้น",
+        "zh": "距离加上目击者，是较小的人的优势。空的近路会把这个优势还回去。",
+        "ja": "距離と目撃者は小さい人の利点だ。空いた近道はその利点を返す。",
+        "ko": "거리와 목격자는 더 작은 사람의 이점이다. 빈 지름길은 그 이점을 돌려준다."
+      }
+    },
+    {
+      "slug": "leave-belongings",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "Leave belongings behind",
+        "th": "ทิ้งของไว้",
+        "zh": "把随身物品留下",
+        "ja": "持ち物は置いていく",
+        "ko": "소지품은 두고 간다"
+      },
+      "say": {
+        "en": "I am leaving the bag.",
+        "th": "ฉันจะทิ้งกระเป๋า",
+        "zh": "我把包留下。",
+        "ja": "かばんは置く。",
+        "ko": "가방은 두고 간다."
+      },
+      "do": {
+        "en": [
+          "If you need to run, drop the bag, the shopping, the laptop.",
+          "Do not go back for them.",
+          "Report the loss after you are safe."
+        ],
+        "th": [
+          "ถ้าต้องวิ่ง ให้ทิ้งกระเป๋า ของซื้อ แล็ปท็อป",
+          "อย่ากลับไปเอา",
+          "แจ้งของหายหลังปลอดภัย"
+        ],
+        "zh": [
+          "如果必须跑，就放下包、买的东西、电脑。",
+          "不要回去拿。",
+          "安全后再报告丢失。"
+        ],
+        "ja": [
+          "走る必要があるなら、かばん、買い物、パソコンを置く。",
+          "取りに戻らない。",
+          "安全になってから紛失を届け出る。"
+        ],
+        "ko": [
+          "뛰어야 하면 가방, 산 물건, 노트북을 내려놓는다.",
+          "가지러 돌아가지 않는다.",
+          "안전해진 뒤에 분실을 알린다."
+        ]
+      },
+      "why": {
+        "en": "A bag slows the person who most needs speed. Official run advice is to leave belongings and go.",
+        "th": "กระเป๋าทำให้คนที่ต้องการความเร็วช้าลง คำแนะนำให้วิ่งอย่างเป็นทางการคือทิ้งของแล้วไป",
+        "zh": "包会拖慢最需要速度的人。官方的逃跑建议是留下物品并离开。",
+        "ja": "かばんは、速さが必要な人を遅くする。公式の逃走助言は、持ち物を置いて行くことだ。",
+        "ko": "가방은 속도가 가장 필요한 사람을 늦춘다. 공식적인 도주 안내는 물건을 두고 가라는 것이다."
+      }
+    },
+    {
+      "slug": "do-not-film",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "Do not stop to film",
+        "th": "อย่าหยุดเพื่อถ่ายคลิป",
+        "zh": "不要停下来拍摄",
+        "ja": "撮るために止まらない",
+        "ko": "찍으려고 멈추지 않는다"
+      },
+      "say": {
+        "en": "I am going, not recording.",
+        "th": "ฉันจะไป ไม่ได้จะถ่าย",
+        "zh": "我要离开，不是录像。",
+        "ja": "撮らずに離れる。",
+        "ko": "나는 찍지 않고 떠난다."
+      },
+      "do": {
+        "en": [
+          "If you are in danger, do not stop to take video.",
+          "Move first.",
+          "Write or record details only when you are safe."
+        ],
+        "th": [
+          "ถ้าอยู่ในอันตราย อย่าหยุดถ่ายวิดีโอ",
+          "ขยับก่อน",
+          "จดหรือบันทึกรายละเอียดเมื่อปลอดภัยแล้ว"
+        ],
+        "zh": [
+          "如果身处危险，不要停下来拍视频。",
+          "先移动。",
+          "安全后再写下或记录细节。"
+        ],
+        "ja": [
+          "危険の中では動画を撮るために止まらない。",
+          "先に動く。",
+          "安全になってから細部を書くか記録する。"
+        ],
+        "ko": [
+          "위험 속에서는 영상을 찍으려고 멈추지 않는다.",
+          "먼저 움직인다.",
+          "안전해진 뒤에 세부 내용을 적거나 기록한다."
+        ]
+      },
+      "why": {
+        "en": "Filming keeps you in the place you need to leave. Evidence matters after safety, not instead of it.",
+        "th": "การถ่ายทำให้คุณอยู่ในที่ที่ต้องจากไป หลักฐานสำคัญหลังปลอดภัย ไม่ใช่แทนความปลอดภัย",
+        "zh": "拍摄会把你留在必须离开的地方。证据在安全之后才重要，不能代替安全。",
+        "ja": "撮影は、離れなければならない場所に自分を残す。証拠は安全の後であり、安全の代わりではない。",
+        "ko": "촬영은 떠나야 할 자리에 나를 붙잡아 둔다. 증거는 안전 다음이지, 안전을 대신하지 않는다."
+      }
+    },
+    {
+      "slug": "two-exits",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "kobes-2010-evacuation"
+      ],
+      "title": {
+        "en": "Know two ways out before you need them",
+        "th": "รู้ทางออกสองทางก่อนต้องใช้",
+        "zh": "在需要之前就知道两个出口",
+        "ja": "必要になる前に出口を二つ知る",
+        "ko": "필요해지기 전에 출구 두 곳을 안다"
+      },
+      "say": {
+        "en": "I know the other door.",
+        "th": "ฉันรู้ประตูอีกบาน",
+        "zh": "我知道另一扇门。",
+        "ja": "もう一つのドアを知っている。",
+        "ko": "나는 다른 문을 안다."
+      },
+      "do": {
+        "en": [
+          "When you enter a room or vehicle, notice a second exit.",
+          "Do not sit or stand where one person can block the only door.",
+          "If the first exit closes, use the second."
+        ],
+        "th": [
+          "เมื่อเข้าห้องหรือรถ ให้สังเกตทางออกที่สอง",
+          "อย่านั่งหรือยืนในที่ที่คนเดียวขวางประตูเดียวได้",
+          "ถ้าทางแรกปิด ให้ใช้ทางที่สอง"
+        ],
+        "zh": [
+          "进入房间或车辆时，留意第二个出口。",
+          "不要坐或站在一个人就能堵住唯一门口的位置。",
+          "第一个出口关上时，用第二个。"
+        ],
+        "ja": [
+          "部屋や車に入ったら、二つ目の出口に気づく。",
+          "一人で唯一のドアを塞げる位置に座ったり立ったりしない。",
+          "最初の出口が閉じたら、二つ目を使う。"
+        ],
+        "ko": [
+          "방이나 차에 들어가면 두 번째 출구를 살핀다.",
+          "한 사람이 유일한 문을 막을 수 있는 자리에 앉거나 서지 않는다.",
+          "첫 출구가 닫히면 두 번째를 쓴다."
+        ]
+      },
+      "why": {
+        "en": "Evacuation research treats the path out as the central problem. A second path matters more when you cannot force the first.",
+        "th": "งานอพยพถือว่าทางออกคือปัญหาหลัก ทางที่สองสำคัญกว่าเมื่อคุณบังคับทางแรกไม่ได้",
+        "zh": "疏散研究把出路当作核心问题。当你无法强行打开第一条路时，第二条路更重要。",
+        "ja": "避難の研究は出口を中心の問題とする。最初の道を押し通せないとき、二つ目の道がより大事になる。",
+        "ko": "대피 연구는 나가는 길을 중심 문제로 본다. 첫 길을 억지로 열 수 없을 때 두 번째 길이 더 중요하다."
+      }
+    },
+    {
+      "slug": "door-side-seat",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Sit or stand nearest the door",
+        "th": "นั่งหรือยืนใกล้ประตู",
+        "zh": "坐或站在离门最近的地方",
+        "ja": "ドアに近い席に座る、または立つ",
+        "ko": "문 가까운 곳에 앉거나 선다"
+      },
+      "say": {
+        "en": "I will sit by the door.",
+        "th": "ฉันจะนั่งข้างประตู",
+        "zh": "我坐门边。",
+        "ja": "ドアのそばに座る。",
+        "ko": "나는 문 옆에 앉는다."
+      },
+      "do": {
+        "en": [
+          "In a meeting, taxi wait, or small room, take the place nearest the exit.",
+          "Keep the path to that exit clear of your own bag.",
+          "If the talk turns bad, you are already on the way out."
+        ],
+        "th": [
+          "ในการพบ ตอนรอแท็กซี่ หรือห้องเล็ก ให้เลือกที่ใกล้ทางออก",
+          "อย่าให้กระเป๋าขวางทางไปทางออก",
+          "ถ้าคุยแล้วแย่ คุณอยู่บนทางออกแล้ว"
+        ],
+        "zh": [
+          "在会面、等出租车或小房间里，选离出口最近的位置。",
+          "别让自己的包挡住去出口的路。",
+          "如果谈话变坏，你已经在离开的路上。"
+        ],
+        "ja": [
+          "面談、タクシー待ち、小さな部屋では出口に近い位置を取る。",
+          "自分のかばんで出口への道を塞がない。",
+          "話が悪くなれば、すでに出口側にいる。"
+        ],
+        "ko": [
+          "면담, 택시 대기, 작은 방에서는 출구에 가장 가까운 자리를 잡는다.",
+          "내 가방이 출구 길을 막지 않게 한다.",
+          "대화가 나빠지면 나는 이미 나가는 쪽에 있다."
+        ]
+      },
+      "why": {
+        "en": "The person nearer the door spends less time crossing the room. That time is the smaller person's margin.",
+        "th": "คนที่ใกล้ประตูใช้เวลาน้อยกว่าในการข้ามห้อง เวลานั้นคือระยะของคนตัวเล็ก",
+        "zh": "离门更近的人穿过房间的时间更短。那段时间是较小的人的余量。",
+        "ja": "ドアに近い人は部屋を横切る時間が短い。その時間が小さい人の余裕だ。",
+        "ko": "문에 가까운 사람은 방을 가로지르는 시간이 짧다. 그 시간이 더 작은 사람의 여유다."
+      }
+    },
+    {
+      "slug": "angle-away",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Walk at an angle, not with your back fully turned",
+        "th": "เดินเป็นมุม อย่าหันหลังเต็มตัว",
+        "zh": "斜着走，不要把后背完全转过去",
+        "ja": "背中を全部向けず、斜めに歩く",
+        "ko": "등을 완전히 보이지 말고 비스듬히 걷는다"
+      },
+      "say": {
+        "en": "I am leaving.",
+        "th": "ฉันจะไป",
+        "zh": "我离开。",
+        "ja": "離れる。",
+        "ko": "나는 떠난다."
+      },
+      "do": {
+        "en": [
+          "Turn enough to see the person and the exit.",
+          "Move away on a diagonal so you are not backing into a corner.",
+          "Once you have space, run."
+        ],
+        "th": [
+          "หันพอที่จะเห็นคนและทางออก",
+          "ถอยเป็นแนวทแยง อย่าถอยเข้ามุม",
+          "เมื่อมีระยะแล้ว ให้วิ่ง"
+        ],
+        "zh": [
+          "转身到仍能看见对方和出口。",
+          "斜着离开，不要退进角落。",
+          "有了距离就跑。"
+        ],
+        "ja": [
+          "相手と出口が見える程度に向きを変える。",
+          "角へ下がらず、斜めに離れる。",
+          "距離ができたら走る。"
+        ],
+        "ko": [
+          "상대와 출구가 보일 만큼만 몸을 돌린다.",
+          "구석으로 물러서지 말고 비스듬히 멀어진다.",
+          "거리가 생기면 뛴다."
+        ]
+      },
+      "why": {
+        "en": "A full back-turn hides the next grab. An angle keeps the exit and the threat in view.",
+        "th": "การหันหลังเต็มตัวซ่อนการจับครั้งถัดไป มุมทำให้เห็นทั้งทางออกและภัย",
+        "zh": "完全背对会看不见下一次抓握。斜角能同时看见出口和威胁。",
+        "ja": "完全に背を向けると次のつかみが見えない。斜めなら出口と脅威の両方が見える。",
+        "ko": "완전히 등을 보이면 다음 붙잡힘을 못 본다. 비스듬하면 출구와 위협이 함께 보인다."
+      }
+    },
+    {
+      "slug": "break-contact-then-go",
+      "group": "distance",
+      "tab": "run",
+      "sources": [
+        "tark-kleck-2004-resisting"
+      ],
+      "title": {
+        "en": "The first free second is for leaving",
+        "th": "วินาทีแรกที่หลุดคือวินาทีสำหรับจากไป",
+        "zh": "挣脱后的第一秒用来离开",
+        "ja": "外れた最初の一秒は離れるため",
+        "ko": "풀린 첫 1초는 떠나는 데 쓴다"
+      },
+      "say": {
+        "en": "I am going.",
+        "th": "ฉันจะไป",
+        "zh": "我走了。",
+        "ja": "行く。",
+        "ko": "나는 간다."
+      },
+      "do": {
+        "en": [
+          "If a hold breaks, do not stay to argue or to hit again.",
+          "Turn to the exit and run.",
+          "Shout for help as you go."
+        ],
+        "th": [
+          "ถ้าการจับหลุด อย่าอยู่เพื่อเถียงหรือตีอีก",
+          "หันไปทางออกแล้ววิ่ง",
+          "ตะโกนขอความช่วยเหลือขณะไป"
+        ],
+        "zh": [
+          "如果抓握松开，不要留下来争论或再打。",
+          "转向出口并跑。",
+          "边走边喊人帮忙。"
+        ],
+        "ja": [
+          "つかみが外れたら、言い合うためや打ち返すために残らない。",
+          "出口へ向き、走る。",
+          "行きながら助けを呼ぶ。"
+        ],
+        "ko": [
+          "붙잡힘이 풀리면 따지거나 다시 치려고 남지 않는다.",
+          "출구로 돌아 뛴다.",
+          "가면서 도움을 외친다."
+        ]
+      },
+      "why": {
+        "en": "Self-protection is useful when it creates escape. Staying after you are free gives the stronger person another chance to hold you.",
+        "th": "การป้องกันตัวมีประโยชน์เมื่อมันสร้างการหนี การอยู่ต่อหลังหลุดให้คนที่แข็งแรงกว่าโอกาสจับอีก",
+        "zh": "自我保护在能换来逃脱时才有用。挣脱后还留下，会给更强的人再次抓住的机会。",
+        "ja": "護身は逃げを作るときに役立つ。外れたあとに残ると、強い側にもう一度つかむ機会を渡す。",
+        "ko": "자기 보호는 탈출을 만들 때 쓸모가 있다. 풀린 뒤에도 남으면 더 강한 사람에게 다시 붙잡을 기회를 준다."
+      }
+    },
+    {
+      "slug": "shop-not-alley",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Go into a shop, not down an alley",
+        "th": "เข้าร้าน ไม่ลงซอย",
+        "zh": "进商店，不要进小巷",
+        "ja": "路地ではなく店に入る",
+        "ko": "골목이 아니라 가게로 들어간다"
+      },
+      "say": {
+        "en": "I am going into that shop.",
+        "th": "ฉันจะเข้าร้านนั้น",
+        "zh": "我进那家店。",
+        "ja": "あの店に入る。",
+        "ko": "나는 저 가게로 들어간다."
+      },
+      "do": {
+        "en": [
+          "If you feel threatened, enter a staffed shop, garage, or lobby.",
+          "Tell the staff what is happening.",
+          "Stay until you can leave safely or police arrive."
+        ],
+        "th": [
+          "ถ้ารู้สึกถูกคุกคาม ให้เข้าร้าน ปั๊ม หรือล็อบบี้ที่มีคน",
+          "บอกพนักงานว่าเกิดอะไรขึ้น",
+          "อยู่จนกว่าจะออกได้อย่างปลอดภัยหรือตำรวจมา"
+        ],
+        "zh": [
+          "如果感到受威胁，进入有人的商店、加油站或大堂。",
+          "告诉工作人员发生了什么。",
+          "待到能安全离开或警察到来。"
+        ],
+        "ja": [
+          "脅かされたら、人がいる店、給油所、ロビーに入る。",
+          "店員に何が起きているかを言う。",
+          "安全に出られるか警察が来るまで残る。"
+        ],
+        "ko": [
+          "위협을 느끼면 사람이 있는 가게, 주유소, 로비로 들어간다.",
+          "직원에게 무슨 일인지 말한다.",
+          "안전하게 나가거나 경찰이 올 때까지 있는다."
+        ]
+      },
+      "why": {
+        "en": "A staffed room has witnesses and a phone. An alley has neither.",
+        "th": "ห้องที่มีพนักงานมีพยานและโทรศัพท์ ซอยไม่มีทั้งสองอย่าง",
+        "zh": "有工作人员的房间有目击者和电话。小巷两者都没有。",
+        "ja": "店員のいる部屋には目撃者と電話がある。路地にはどちらもない。",
+        "ko": "직원이 있는 방에는 목격자와 전화가 있다. 골목에는 둘 다 없다."
+      }
+    },
+    {
+      "slug": "busy-not-shortcut",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Take the busy way, not the shortcut",
+        "th": "ใช้ทางที่มีคน ไม่ใช่ทางลัด",
+        "zh": "走热闹的路，不抄近路",
+        "ja": "近道ではなく人のいる道",
+        "ko": "지름길이 아니라 사람 있는 길"
+      },
+      "say": {
+        "en": "I am staying where people are.",
+        "th": "ฉันจะอยู่ที่ที่มีคน",
+        "zh": "我留在有人的地方。",
+        "ja": "人のいる場所に残る。",
+        "ko": "나는 사람이 있는 곳에 있는다."
+      },
+      "do": {
+        "en": [
+          "If a shortcut is empty, do not take it to save a minute.",
+          "Stay on the street with lights and passers-by.",
+          "If you are already in the empty stretch, walk back to the busy one."
+        ],
+        "th": [
+          "ถ้าทางลัดว่าง อย่าใช้เพื่อประหยัดหนึ่งนาที",
+          "อยู่บนถนนที่มีไฟและคนเดินผ่าน",
+          "ถ้าอยู่ในช่วงที่ว่างแล้ว ให้เดินกลับไปทางที่มีคน"
+        ],
+        "zh": [
+          "如果近路是空的，不要为了省一分钟而走。",
+          "留在有灯、有行人的街上。",
+          "如果已经在空路上，走回热闹的路。"
+        ],
+        "ja": [
+          "近道が空いているなら、一分を惜しんで使わない。",
+          "明かりと通行人のいる道に残る。",
+          "すでに空き区間にいるなら、人のいる道へ戻る。"
+        ],
+        "ko": [
+          "지름길이 비어 있으면 1분을 아끼려고 쓰지 않는다.",
+          "불과 지나가는 사람이 있는 길에 있는다.",
+          "이미 빈 구간에 있으면 사람 있는 길로 돌아간다."
+        ]
+      },
+      "why": {
+        "en": "Opportunity needs a victim, a person willing to harm, and a place with no one watching. You can remove the place.",
+        "th": "โอกาสต้องการเหยื่อ คนที่ยอมทำร้าย และที่ที่ไม่มีคนดู คุณตัดที่นั้นได้",
+        "zh": "机会需要受害者、愿意伤害的人，以及没人看见的地方。你可以去掉那个地方。",
+        "ja": "機会には被害者、害を加える人、見ていない場所が要る。場所の方は自分で外せる。",
+        "ko": "기회에는 피해자, 해칠 사람, 보는 이 없는 장소가 필요하다. 장소는 내가 뺄 수 있다."
+      }
+    },
+    {
+      "slug": "barrier-between",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "Put a barrier between you and them",
+        "th": "วางสิ่งกีดขวางระหว่างคุณกับเขา",
+        "zh": "在你和对方之间放一个障碍",
+        "ja": "相手との間に障害を置く",
+        "ko": "나와 상대 사이에 장애물을 둔다"
+      },
+      "say": {
+        "en": "I am putting this door between us.",
+        "th": "ฉันจะเอาประตูนี้คั่น",
+        "zh": "我把这扇门隔在中间。",
+        "ja": "このドアを間に置く。",
+        "ko": "나는 이 문을 사이에 둔다."
+      },
+      "do": {
+        "en": [
+          "A counter, car, locked door, or heavy table can slow a larger person.",
+          "Keep moving so the barrier is not a trap.",
+          "Use the barrier to reach an exit, not to start a fight across it."
+        ],
+        "th": [
+          "เคาน์เตอร์ รถ ประตูที่ล็อก หรือโต๊ะหนัก ทำให้คนที่ใหญ่กว่าช้าลงได้",
+          "ขยับต่อ อย่าให้สิ่งกีดขวางกลายเป็นกับดัก",
+          "ใช้สิ่งกีดขวางเพื่อไปทางออก ไม่ใช่เพื่อเริ่มสู้ข้ามมัน"
+        ],
+        "zh": [
+          "柜台、汽车、锁上的门或沉重的桌子，都能拖慢更大的人。",
+          "继续移动，别让障碍变成陷阱。",
+          "用障碍去接近出口，不要隔着它开打。"
+        ],
+        "ja": [
+          "カウンター、車、鍵のかかったドア、重い机は、大きい人を遅らせられる。",
+          "障害が罠にならないよう動き続ける。",
+          "障害越しに喧嘩を始めず、出口へ向かうために使う。"
+        ],
+        "ko": [
+          "계산대, 차, 잠긴 문, 무거운 탁자는 더 큰 사람을 늦출 수 있다.",
+          "장애물이 덫이 되지 않게 계속 움직인다.",
+          "장애물 너머로 싸움을 시작하지 말고 출구로 가는 데 쓴다."
+        ]
+      },
+      "why": {
+        "en": "A barrier spends the other person's time. Time is what a smaller person needs to leave.",
+        "th": "สิ่งกีดขวางใช้เวลาของอีกฝ่าย เวลาคือสิ่งที่คนตัวเล็กต้องใช้เพื่อจากไป",
+        "zh": "障碍消耗对方的时间。时间正是较小的人离开所需要的。",
+        "ja": "障害は相手の時間を使う。時間は小さい人が離れるために必要なものだ。",
+        "ko": "장애물은 상대의 시간을 쓴다. 시간은 더 작은 사람이 떠나는 데 필요한 것이다."
+      }
+    },
+    {
+      "slug": "lock-and-move-back",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "If you hide, lock the door and move back",
+        "th": "ถ้าซ่อน ให้ล็อกประตูแล้วถอย",
+        "zh": "如果躲藏，锁门并退后",
+        "ja": "隠れるなら鍵をかけ、下がる",
+        "ko": "숨으면 문을 잠그고 물러선다"
+      },
+      "say": {
+        "en": "I am locking this and moving back.",
+        "th": "ฉันจะล็อกแล้วถอย",
+        "zh": "我锁上门并退后。",
+        "ja": "鍵をかけて下がる。",
+        "ko": "나는 잠그고 물러선다."
+      },
+      "do": {
+        "en": [
+          "Lock the door if you can.",
+          "Move away from the door, not against it.",
+          "Silence the phone, including vibrate."
+        ],
+        "th": [
+          "ล็อกประตูถ้าทำได้",
+          "ถอยห่างจากประตู อย่ายืนชิด",
+          "ปิดเสียงโทรศัพท์ รวมถึงการสั่น"
+        ],
+        "zh": [
+          "能锁就锁门。",
+          "离开门边，不要贴着门。",
+          "把手机静音，包括震动。"
+        ],
+        "ja": [
+          "できるならドアに鍵をかける。",
+          "ドアに張りつかず、離れる。",
+          "電話はバイブも含めて消音する。"
+        ],
+        "ko": [
+          "할 수 있으면 문을 잠근다.",
+          "문에 붙지 말고 떨어진다.",
+          "진동까지 포함해 전화를 무음으로 한다."
+        ]
+      },
+      "why": {
+        "en": "A locked door helps only if you are not standing where it opens onto you. Quiet keeps the hiding place from being found.",
+        "th": "ประตูที่ล็อกช่วยได้ก็ต่อเมื่อคุณไม่ยืนตรงที่มันเปิดใส่ตัว ความเงียบทำให้ที่ซ่อนไม่ถูกพบ",
+        "zh": "锁上的门只有在你不站在门打开时会撞到的位置才有用。安静能让藏身处不被发现。",
+        "ja": "鍵は、開いたドアが当たる位置に立っていないときに役立つ。静けさは隠れ場所を見つかりにくくする。",
+        "ko": "잠긴 문은 문이 열릴 때 부딪히는 자리에 서 있지 않을 때 도움이 된다. 조용함은 숨은 곳을 들키지 않게 한다."
+      }
+    },
+    {
+      "slug": "do-not-hide-in-dead-end",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "Do not hide in a dead end",
+        "th": "อย่าซ่อนในทางตัน",
+        "zh": "不要躲进死路",
+        "ja": "行き止まりに隠れない",
+        "ko": "막다른 곳에 숨지 않는다"
+      },
+      "say": {
+        "en": "This corner has no way out.",
+        "th": "มุมนี้ไม่มีทางออก",
+        "zh": "这个角落没有出路。",
+        "ja": "この角に出口はない。",
+        "ko": "이 구석은 나갈 길이 없다."
+      },
+      "do": {
+        "en": [
+          "Choose a hiding place that still has another exit.",
+          "Avoid toilets or cupboards with only one door if you can reach a better place.",
+          "If you are trapped, stay quiet and call only when it is safe."
+        ],
+        "th": [
+          "เลือกที่ซ่อนที่ยังมีทางออกอีกทาง",
+          "ถ้าไปที่ที่ดีกว่าได้ อย่าใช้ห้องน้ำหรือตู้ที่มีประตูเดียว",
+          "ถ้าติด ให้เงียบ และโทรเมื่อปลอดภัย"
+        ],
+        "zh": [
+          "选一个仍有另一个出口的藏身处。",
+          "如果能到更好的地方，不要用只有一扇门的厕所或柜子。",
+          "如果被困，保持安静，安全时再打电话。"
+        ],
+        "ja": [
+          "まだ別の出口がある隠れ場所を選ぶ。",
+          "より良い場所へ行けるなら、ドアが一つのトイレや戸棚は使わない。",
+          "閉じ込められたら静かにし、安全なときに電話する。"
+        ],
+        "ko": [
+          "아직 다른 출구가 있는 숨는 곳을 고른다.",
+          "더 나은 곳으로 갈 수 있으면 문이 하나인 화장실이나 장은 쓰지 않는다.",
+          "갇히면 조용히 있고, 안전할 때 전화한다."
+        ]
+      },
+      "why": {
+        "en": "A dead end turns hiding into capture. An exit behind you keeps hiding from becoming a trap.",
+        "th": "ทางตันเปลี่ยนการซ่อนเป็นการถูกจับ ทางออกข้างหลังทำให้การซ่อนไม่กลายเป็นกับดัก",
+        "zh": "死路会把躲藏变成被抓住。身后还有出口，躲藏才不会变成陷阱。",
+        "ja": "行き止まりは隠れることを捕まることに変える。後ろに出口があれば、隠れ場所は罠にならない。",
+        "ko": "막다른 곳은 숨기를 붙잡힘으로 바꾼다. 뒤에 출구가 있어야 숨는 일이 덫이 되지 않는다."
+      }
+    },
+    {
+      "slug": "stairs-need-rail",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "riener-2002-stairs"
+      ],
+      "title": {
+        "en": "On stairs, use the rail and do not look back every step",
+        "th": "บนบันได ให้จับราว และอย่าหันทุกขั้น",
+        "zh": "在楼梯上扶着扶手，不要每一步都回头",
+        "ja": "階段では手すりを使い、毎段振り返らない",
+        "ko": "계단에서는 난간을 잡고 매 계단 돌아보지 않는다"
+      },
+      "say": {
+        "en": "I am going down and out.",
+        "th": "ฉันจะลงแล้วออก",
+        "zh": "我下楼出去。",
+        "ja": "下りて出る。",
+        "ko": "나는 내려가서 나간다."
+      },
+      "do": {
+        "en": [
+          "Take the stairs if that is the clear exit, one hand on the rail.",
+          "Do not stop on the stairs to argue.",
+          "At the bottom, go to people."
+        ],
+        "th": [
+          "ถ้าบันไดเป็นทางออกที่โล่ง ให้ใช้ โดยมือหนึ่งจับราว",
+          "อย่าหยุดบนบันไดเพื่อเถียง",
+          "ถึงข้างล่างแล้วไปหาคน"
+        ],
+        "zh": [
+          "如果楼梯是畅通的出口，就走楼梯，一只手扶着扶手。",
+          "不要停在楼梯上争论。",
+          "到底后走向人群。"
+        ],
+        "ja": [
+          "階段が開いた出口なら、片手を手すりに置いて使う。",
+          "階段の上で言い合うために止まらない。",
+          "下に着いたら人の方へ行く。"
+        ],
+        "ko": [
+          "계단이 열린 출구이면 한 손을 난간에 두고 쓴다.",
+          "계단에서 따지려고 멈추지 않는다.",
+          "아래에 닿으면 사람 쪽으로 간다."
+        ]
+      },
+      "why": {
+        "en": "Stairs punish a rushed misstep. The rail keeps you moving without turning the exit into a fall.",
+        "th": "บันไดลงโทษการก้าวพลาด ราวทำให้เคลื่อนต่อได้โดยไม่ทำให้ทางออกกลายเป็นการล้ม",
+        "zh": "楼梯会惩罚匆忙的失足。扶手让你继续移动，而不把出口变成跌倒。",
+        "ja": "階段は急いだ踏み外しを罰する。手すりは、出口を転倒に変えずに動き続けるためにある。",
+        "ko": "계단은 서두른 헛디딤을 벌한다. 난간은 출구를 낙상으로 바꾸지 않고 계속 움직이게 한다."
+      }
+    },
+    {
+      "slug": "lift-is-a-small-room",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Do not get into a lift with the person threatening you",
+        "th": "อย่าขึ้นลิฟต์กับคนที่ทำให้คุณไม่สบายใจ",
+        "zh": "不要和让你不安的人一起进电梯",
+        "ja": "不安な人とエレベーターに乗らない",
+        "ko": "불안한 사람과 엘리베이터에 타지 않는다"
+      },
+      "say": {
+        "en": "I will take the next one.",
+        "th": "ฉันจะรอคันถัดไป",
+        "zh": "我等下一趟。",
+        "ja": "次を待つ。",
+        "ko": "나는 다음 것을 기다린다."
+      },
+      "do": {
+        "en": [
+          "If the person making you uneasy is waiting at the lift, do not enter with them.",
+          "Take the stairs if they are lit and open, or wait with other people.",
+          "If you are already inside and feel unsafe, get out at the next floor where people are."
+        ],
+        "th": [
+          "ถ้าคนที่ทำให้ไม่สบายใจรอที่ลิฟต์ อย่าขึ้นไปด้วย",
+          "ใช้บันไดถ้าสว่างและเปิด หรือรอพร้อมคนอื่น",
+          "ถ้าอยู่ข้างในแล้วและไม่ปลอดภัย ให้ออกชั้นถัดไปที่มีคน"
+        ],
+        "zh": [
+          "如果让你不安的人在电梯口等，不要一起进去。",
+          "如果楼梯明亮且开放就走楼梯，或和其他人一起等。",
+          "如果已经在里面且感到不安全，在有人的下一层出去。"
+        ],
+        "ja": [
+          "不安な人がエレベーターで待っているなら、一緒に乗らない。",
+          "階段が明るく開いているなら階段を使うか、他の人と待つ。",
+          "すでに乗っていて危ないなら、人のいる次の階で降りる。"
+        ],
+        "ko": [
+          "불안한 사람이 엘리베이터에서 기다리면 함께 타지 않는다.",
+          "계단이 밝고 열려 있으면 계단을 쓰거나 다른 사람과 기다린다.",
+          "이미 탔고 위험하면 사람이 있는 다음 층에서 내린다."
+        ]
+      },
+      "why": {
+        "en": "A lift is a small room with one door. Sharing it with a threat removes the exit.",
+        "th": "ลิฟต์คือห้องเล็กที่มีประตูเดียว การขึ้นร่วมกับภัยตัดทางออก",
+        "zh": "电梯是只有一扇门的小房间。和威胁同乘会去掉出口。",
+        "ja": "エレベーターはドアが一つの小さな部屋だ。脅威と同じ箱に乗ると出口がなくなる。",
+        "ko": "엘리베이터는 문이 하나인 작은 방이다. 위협과 함께 타면 출구가 사라진다."
+      }
+    },
+    {
+      "slug": "car-park-lights",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "In a car park, walk the lit lane",
+        "th": "ในลานจอด ให้เดินเลนที่มีไฟ",
+        "zh": "在停车场走有灯的通道",
+        "ja": "駐車場では明るい通路を歩く",
+        "ko": "주차장에서는 불 밝은 통로로 걷는다"
+      },
+      "say": {
+        "en": "I am walking where the lights are.",
+        "th": "ฉันจะเดินที่ที่มีไฟ",
+        "zh": "我走有灯的地方。",
+        "ja": "明かりのある所を歩く。",
+        "ko": "나는 불이 있는 곳으로 걷는다."
+      },
+      "do": {
+        "en": [
+          "Avoid isolated corners and rows with no people.",
+          "Have the key ready before you reach the car.",
+          "If someone is waiting by the car, walk back to the entrance and get help."
+        ],
+        "th": [
+          "เลี่ยงมุมเปลี่ยวและแถวที่ไม่มีคน",
+          "เตรียมกุญแจก่อนถึงรถ",
+          "ถ้ามีคนรอที่รถ ให้เดินกลับทางเข้าและขอความช่วยเหลือ"
+        ],
+        "zh": [
+          "避开没人的角落和空排。",
+          "到车之前就把钥匙准备好。",
+          "如果有人在车旁等，走回入口并求助。"
+        ],
+        "ja": [
+          "人のいない角や列を避ける。",
+          "車に着く前に鍵を出しておく。",
+          "車のそばで待っている人がいたら、入口へ戻り助けを求める。"
+        ],
+        "ko": [
+          "사람 없는 구석과 빈 줄을 피한다.",
+          "차에 닿기 전에 열쇠를 준비한다.",
+          "차 옆에 누가 기다리면 입구로 돌아가 도움을 청한다."
+        ]
+      },
+      "why": {
+        "en": "A car park has pillars and empty rows. Light and a ready exit beat searching for keys beside the door.",
+        "th": "ลานจอดมีเสาและแถวว่าง แสงและทางออกที่พร้อมดีกว่าการหากุญแจข้างประตู",
+        "zh": "停车场有柱子和空排。灯光和准备好的出口，比在车门边找钥匙更好。",
+        "ja": "駐車場には柱と空いた列がある。明かりと用意した出口は、ドアの横で鍵を探すよりよい。",
+        "ko": "주차장에는 기둥과 빈 줄이 있다. 빛과 준비된 출구가 문 옆에서 열쇠를 찾는 것보다 낫다."
+      }
+    },
+    {
+      "slug": "keys-ready",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Have the key ready before you reach the door",
+        "th": "เตรียมกุญแจก่อนถึงประตู",
+        "zh": "到门口之前就把钥匙拿好",
+        "ja": "ドアの前に着く前に鍵を出す",
+        "ko": "문에 닿기 전에 열쇠를 준비한다"
+      },
+      "say": {
+        "en": "I have the key.",
+        "th": "ฉันมีกุญแจแล้ว",
+        "zh": "钥匙在我手里。",
+        "ja": "鍵は持っている。",
+        "ko": "열쇠는 가지고 있다."
+      },
+      "do": {
+        "en": [
+          "Take the key or fob out while you are still in the lit area.",
+          "Do not stand at the door searching a bag.",
+          "If someone closes in, leave the door and go back to people."
+        ],
+        "th": [
+          "เอากุญแจหรือคีย์การ์ดออกขณะยังอยู่ในที่ที่มีไฟ",
+          "อย่ายืนที่ประตูแล้วค้นกระเป๋า",
+          "ถ้ามีคนเข้าใกล้ ให้ทิ้งประตูแล้วกลับไปหาคน"
+        ],
+        "zh": [
+          "还在有灯的地方时就把钥匙或门卡拿出来。",
+          "不要站在门口翻包。",
+          "如果有人靠近，离开门口回到人群。"
+        ],
+        "ja": [
+          "まだ明るい場所にいるうちに鍵やカードを出す。",
+          "ドアの前でかばんを探して立たない。",
+          "近づかれたらドアを離れ、人の方へ戻る。"
+        ],
+        "ko": [
+          "아직 밝은 곳에 있을 때 열쇠나 카드를 꺼낸다.",
+          "문 앞에서 가방을 뒤지며 서 있지 않는다.",
+          "누가 다가오면 문을 떠나 사람 쪽으로 돌아간다."
+        ]
+      },
+      "why": {
+        "en": "Fumbling at a door fixes you in place. The smaller person needs that moment for the lock, not for a search.",
+        "th": "การคลำที่ประตูทำให้คุณอยู่กับที่ คนตัวเล็กต้องใช้ช่วงนั้นกับกุญแจ ไม่ใช่กับการค้น",
+        "zh": "在门口摸索会把你固定住。较小的人需要把那一刻用在开锁上，而不是翻找。",
+        "ja": "ドアでの手間取りは人をその場に止める。小さい人はその一瞬を探すことではなく鍵に使う必要がある。",
+        "ko": "문 앞에서 더듬으면 그 자리에 묶인다. 더 작은 사람은 그 순간을 찾는 일이 아니라 열쇠에 써야 한다."
+      }
+    },
+    {
+      "slug": "crowd-edge",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "helbing-mukerji-2012"
+      ],
+      "title": {
+        "en": "In a crush, move to the edge, not against the flow",
+        "th": "ในฝูงที่เบียด ให้ไปขอบ อย่าดันสวน",
+        "zh": "在拥挤中移向边缘，不要逆着人流硬挤",
+        "ja": "群衆では流れに逆らわず端へ",
+        "ko": "인파에서는 흐름을 거스르지 말고 가장자리로"
+      },
+      "say": {
+        "en": "I am moving to the side.",
+        "th": "ฉันจะไปด้านข้าง",
+        "zh": "我往边上走。",
+        "ja": "端へ動く。",
+        "ko": "나는 옆으로 간다."
+      },
+      "do": {
+        "en": [
+          "If a crowd surges, do not push straight against it.",
+          "Move diagonally toward the edge and a side exit.",
+          "Keep your arms in front of your chest so you can breathe."
+        ],
+        "th": [
+          "ถ้าฝูงดัน อย่าดันตรงสวน",
+          "เดินทแยงไปขอบและทางออกด้านข้าง",
+          "ยกแขนไว้หน้าอกเพื่อหายใจได้"
+        ],
+        "zh": [
+          "如果人群涌动，不要正面硬顶。",
+          "斜着移向边缘和侧面出口。",
+          "手臂护在胸前，以便呼吸。"
+        ],
+        "ja": [
+          "群衆が押したら、正面から押し返さない。",
+          "斜めに端と横の出口へ動く。",
+          "呼吸できるよう腕を胸の前に置く。"
+        ],
+        "ko": [
+          "인파가 밀면 정면으로 밀지 않는다.",
+          "비스듬히 가장자리와 옆 출구로 간다.",
+          "숨 쉴 수 있게 팔을 가슴 앞에 둔다."
+        ]
+      },
+      "why": {
+        "en": "Crowd pressure can injure anyone, and a smaller person has less mass to resist it. The edge is the way out.",
+        "th": "แรงฝูงทำร้ายใครก็ได้ และคนตัวเล็กมีมวลน้อยกว่าจะต้าน ขอบคือทางออก",
+        "zh": "人群的压力能伤到任何人，较小的人更没有体重去顶。边缘才是出路。",
+        "ja": "群衆の圧力は誰でも傷つける。小さい人は抗う質量が少ない。端が出口だ。",
+        "ko": "인파의 압력은 누구든 다치게 하고, 더 작은 사람은 버틸 질량이 적다. 가장자리가 나가는 길이다."
+      }
+    },
+    {
+      "slug": "glass-door-staff",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "A glass door with staff behind it is a destination",
+        "th": "ประตูกระจกที่มีพนักงานอยู่หลังคือจุดหมาย",
+        "zh": "有工作人员的玻璃门是目的地",
+        "ja": "職員のいるガラス戸は目的地",
+        "ko": "직원이 있는 유리문은 목적지다"
+      },
+      "say": {
+        "en": "I am going to the desk.",
+        "th": "ฉันจะไปที่เคาน์เตอร์",
+        "zh": "我去柜台。",
+        "ja": "カウンターへ行く。",
+        "ko": "나는 창구로 간다."
+      },
+      "do": {
+        "en": [
+          "Head for a reception, ticket desk, or security desk.",
+          "Say plainly that you are being followed or threatened.",
+          "Stay on the public side of the desk until staff act."
+        ],
+        "th": [
+          "มุ่งไปที่แผนกต้อนรับ เคาน์เตอร์ตั๋ว หรือจุดรักษาความปลอดภัย",
+          "บอกตรงๆ ว่าถูกตามหรือถูกขู่",
+          "อยู่ฝั่งสาธารณะของเคาน์เตอร์จนกว่าพนักงานจะทำ"
+        ],
+        "zh": [
+          "走向前台、售票处或保安台。",
+          "直接说你被跟踪或受到威胁。",
+          "在工作人员行动之前，留在柜台的公共一侧。"
+        ],
+        "ja": [
+          "受付、切符売り場、警備の机へ向かう。",
+          "尾行されている、または脅されているとはっきり言う。",
+          "職員が動くまで、カウンターの客側に残る。"
+        ],
+        "ko": [
+          "안내 데스크, 매표소, 경비 자리로 간다.",
+          "따라오거나 위협받는다고 분명히 말한다.",
+          "직원이 움직일 때까지 창구의 손님 쪽에 있는다."
+        ]
+      },
+      "why": {
+        "en": "Staff are a specific audience. A desk is easier to reach than a vague hope that someone will notice.",
+        "th": "พนักงานคือผู้ฟังที่ระบุได้ เคาน์เตอร์ไปถึงง่ายกว่าความหวังลอยๆ ว่าจะมีคนสังเกต",
+        "zh": "工作人员是明确的对象。柜台比指望有人注意到更容易到达。",
+        "ja": "職員は特定できる相手だ。誰かが気づくという漠然とした望みより、机の方が届きやすい。",
+        "ko": "직원은 특정할 수 있는 상대다. 누가 알아채리라는 막연한 기대보다 창구가 닿기 쉽다."
+      }
+    },
+    {
+      "slug": "do-not-corner-yourself",
+      "group": "place",
+      "tab": "run",
+      "sources": [
+        "kobes-2010-evacuation"
+      ],
+      "title": {
+        "en": "Do not back into a corner",
+        "th": "อย่าถอยเข้ามุม",
+        "zh": "不要退进角落",
+        "ja": "角へ下がらない",
+        "ko": "구석으로 물러서지 않는다"
+      },
+      "say": {
+        "en": "I am keeping the door behind me.",
+        "th": "ฉันจะให้ประตูอยู่ข้างหลัง",
+        "zh": "我让门留在身后。",
+        "ja": "ドアを背中側に残す。",
+        "ko": "나는 문을 뒤에 둔다."
+      },
+      "do": {
+        "en": [
+          "As you step back, check that a wall or furniture is not closing behind you.",
+          "Keep one path open.",
+          "If you are cornered, shout and move along the wall toward the opening."
+        ],
+        "th": [
+          "ขณะถอย ให้ดูว่ากำแพงหรือเฟอร์นิเจอร์ไม่ได้ปิดข้างหลัง",
+          "เปิดทางไว้หนึ่งทาง",
+          "ถ้าถูกต้อน ให้ตะโกนและเลื่อนตามกำแพงไปทางช่อง"
+        ],
+        "zh": [
+          "后退时确认身后没有墙或家具封住。",
+          "留出一条路。",
+          "如果被逼到角落，就喊，并沿着墙移向开口。"
+        ],
+        "ja": [
+          "下がりながら、後ろが壁や家具で閉じていないか見る。",
+          "道を一つ空けておく。",
+          "追い詰められたら叫び、壁に沿って開口へ動く。"
+        ],
+        "ko": [
+          "물러서면서 뒤가 벽이나 가구로 막히지 않았는지 본다.",
+          "길 하나를 열어 둔다.",
+          "몰리면 외치고 벽을 따라 열린 쪽으로 움직인다."
+        ]
+      },
+      "why": {
+        "en": "A corner removes the smaller person's remaining advantage, which is movement.",
+        "th": "มุมตัดข้อได้เปรียบที่เหลือของคนตัวเล็ก ซึ่งคือการเคลื่อนที่",
+        "zh": "角落会去掉较小的人剩下的优势，也就是移动。",
+        "ja": "角は、小さい人に残る利点である動きを消す。",
+        "ko": "구석은 더 작은 사람에게 남은 이점인 움직임을 없앤다."
+      }
+    },
+    {
+      "slug": "specific-shout",
+      "group": "noise",
+      "tab": "run",
+      "sources": [
+        "philpot-2020-cctv"
+      ],
+      "title": {
+        "en": "Shout a specific sentence",
+        "th": "ตะโกนประโยคที่ระบุเรื่อง",
+        "zh": "喊一句具体的话",
+        "ja": "具体的な一文を叫ぶ",
+        "ko": "구체적인 문장을 외친다"
+      },
+      "say": {
+        "en": "Help. This man is attacking me.",
+        "th": "ช่วยด้วย ผู้ชายคนนี้กำลังทำร้ายฉัน",
+        "zh": "救命。这个人在打我。",
+        "ja": "助けて。この人に襲われている。",
+        "ko": "도와주세요. 이 사람이 저를 공격합니다."
+      },
+      "do": {
+        "en": [
+          "Use a short sentence that names the problem.",
+          "Repeat it.",
+          "Point or look at a specific person if you can."
+        ],
+        "th": [
+          "ใช้ประโยคสั้นที่บอกปัญหา",
+          "พูดซ้ำ",
+          "ชี้หรือมองคนที่ระบุได้ถ้าทำได้"
+        ],
+        "zh": [
+          "用一句短话说清问题。",
+          "重复它。",
+          "如果可以，指向或看向一个具体的人。"
+        ],
+        "ja": [
+          "問題を言う短い文を使う。",
+          "繰り返す。",
+          "できるなら特定の人を指すか見る。"
+        ],
+        "ko": [
+          "문제를 말하는 짧은 문장을 쓴다.",
+          "반복한다.",
+          "할 수 있으면 특정한 사람을 가리키거나 본다."
+        ]
+      },
+      "why": {
+        "en": "A specific call tells bystanders what is happening. Filmed public conflicts often draw intervention when the need is clear.",
+        "th": "คำขอที่ระบุบอกพยานว่าเกิดอะไร ความขัดแย้งในที่สาธารณะที่ถูกถ่ายมักได้การเข้าช่วยเมื่อความต้องการชัด",
+        "zh": "具体的呼喊告诉旁观者发生了什么。被拍下的公共冲突在需要很清楚时，常常会有人介入。",
+        "ja": "具体的な呼びかけは、何が起きているかを周囲に伝える。撮影された公共の衝突は、必要がはっきりしているとき介入が起きやすい。",
+        "ko": "구체적인 외침은 주변에 무슨 일인지 알린다. 촬영된 공공 충돌은 필요가 분명할 때 개입이 일어나는 경우가 많다."
+      }
+    },
+    {
+      "slug": "alarm-then-run",
+      "group": "noise",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Sound an alarm, then run",
+        "th": "เปิดสัญญาณ แล้ววิ่ง",
+        "zh": "拉响警报，然后跑",
+        "ja": "警報を鳴らし、走る",
+        "ko": "경보를 울리고 뛴다"
+      },
+      "say": {
+        "en": "I am leaving.",
+        "th": "ฉันจะไป",
+        "zh": "我离开。",
+        "ja": "離れる。",
+        "ko": "나는 떠난다."
+      },
+      "do": {
+        "en": [
+          "If you carry a personal alarm, sound it.",
+          "Use the noise as the moment to move, not as a reason to stand still.",
+          "Keep moving to people."
+        ],
+        "th": [
+          "ถ้ามีสัญญาณกันตัว ให้เปิด",
+          "ใช้เสียงเป็นจังหวะให้ขยับ ไม่ใช่เหตุให้ยืนนิ่ง",
+          "เดินต่อไปหาคน"
+        ],
+        "zh": [
+          "如果带了个人警报器，就拉响。",
+          "把声音当作开始移动的时机，不要因此站着不动。",
+          "继续走向人群。"
+        ],
+        "ja": [
+          "携帯警報器があるなら鳴らす。",
+          "音を、立ち止まる理由ではなく動くきっかけにする。",
+          "人の方へ進み続ける。"
+        ],
+        "ko": [
+          "휴대 경보기가 있으면 울린다.",
+          "소리를 멈춰 설 이유가 아니라 움직일 계기로 쓴다.",
+          "사람 쪽으로 계속 간다."
+        ]
+      },
+      "why": {
+        "en": "Official advice treats an alarm as a way to gain seconds to get away, not as a weapon that ends the attack.",
+        "th": "คำแนะนำอย่างเป็นทางการถือว่าสัญญาณมีไว้ซื้อวินาทีเพื่อหนี ไม่ใช่อาวุธที่จบการทำร้าย",
+        "zh": "官方建议把警报器当作争取几秒逃跑的工具，而不是结束攻击的武器。",
+        "ja": "公式の助言は、警報を攻撃を終わらせる武器ではなく、逃げる数秒を買う手段と扱う。",
+        "ko": "공식 안내는 경보기를 공격을 끝내는 무기가 아니라 도망칠 몇 초를 버는 수단으로 본다."
+      }
+    },
+    {
+      "slug": "call-when-safe",
+      "group": "noise",
+      "tab": "after",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "Call the police when it is safe to speak",
+        "th": "โทรตำรวจเมื่อพูดได้อย่างปลอดภัย",
+        "zh": "能安全说话时再报警",
+        "ja": "安全に話せるときに警察へ電話する",
+        "ko": "안전하게 말할 수 있을 때 경찰에 전화한다"
+      },
+      "say": {
+        "en": "I am safe enough to call.",
+        "th": "ฉันปลอดภัยพอที่จะโทร",
+        "zh": "我已经安全到可以打电话。",
+        "ja": "電話できる安全さだ。",
+        "ko": "전화할 만큼은 안전하다."
+      },
+      "do": {
+        "en": [
+          "If calling would reveal where you are hiding, wait until you can speak safely.",
+          "Then call the local emergency number.",
+          "Say where you are, what happened, and who did it."
+        ],
+        "th": [
+          "ถ้าการโทรจะเปิดที่ซ่อน ให้รอจนกว่าจะพูดได้อย่างปลอดภัย",
+          "แล้วโทรเบอร์ฉุกเฉินของท้องถิ่น",
+          "บอกว่าอยู่ที่ไหน เกิดอะไร และใครทำ"
+        ],
+        "zh": [
+          "如果打电话会暴露藏身之处，就等到能安全说话。",
+          "然后拨打当地紧急号码。",
+          "说清你在哪里、发生了什么、是谁做的。"
+        ],
+        "ja": [
+          "電話が隠れ場所を明かすなら、安全に話せるまで待つ。",
+          "そのあと地域の緊急番号にかける。",
+          "どこにいるか、何が起きたか、誰がしたかを言う。"
+        ],
+        "ko": [
+          "전화가 숨은 곳을 드러내면 안전하게 말할 수 있을 때까지 기다린다.",
+          "그다음 현지 긴급 번호로 전화한다.",
+          "어디에 있는지, 무슨 일이 있었는지, 누가 했는지 말한다."
+        ]
+      },
+      "why": {
+        "en": "A call is for help, not for staying in the open. Official advice is to tell police when it is safe.",
+        "th": "การโทรมีไว้ขอความช่วยเหลือ ไม่ใช่เพื่ออยู่กลางแจ้ง คำแนะนำอย่างเป็นทางการคือแจ้งเมื่อปลอดภัย",
+        "zh": "电话是为了求助，不是为了留在开阔处。官方建议是在安全时告知警察。",
+        "ja": "電話は助けのためであり、開けた場所に残るためではない。公式の助言は、安全なときに警察へ伝えることだ。",
+        "ko": "전화는 도움을 청하기 위한 것이지 열린 곳에 남기 위한 것이 아니다. 공식 안내는 안전할 때 경찰에 알리라는 것이다."
+      }
+    },
+    {
+      "slug": "thailand-191",
+      "group": "noise",
+      "tab": "after",
+      "sources": [
+        "th-gov-emergency-list"
+      ],
+      "title": {
+        "en": "In Thailand, call 191 for police",
+        "th": "ในไทย โทร 191 เมื่อต้องการตำรวจ",
+        "zh": "在泰国，报警打 191",
+        "ja": "タイでは警察は191",
+        "ko": "태국에서는 경찰이 필요하면 191"
+      },
+      "say": {
+        "en": "I need the police. 191.",
+        "th": "ต้องการตำรวจ 191",
+        "zh": "我需要警察。191。",
+        "ja": "警察が必要。191。",
+        "ko": "경찰이 필요하다. 191."
+      },
+      "do": {
+        "en": [
+          "If you are in Thailand and need police, call 191.",
+          "Give the place first, then what happened.",
+          "If you cannot speak Thai, say the place and ask for help, or call 1155 if you are a visitor."
+        ],
+        "th": [
+          "ถ้าอยู่ในไทยและต้องการตำรวจ ให้โทร 191",
+          "บอกสถานที่ก่อน แล้วจึงเล่าเหตุ",
+          "ถ้าพูดไทยไม่ได้ ให้บอกสถานที่และขอความช่วยเหลือ หรือโทร 1155 ถ้าเป็นผู้มาเยือน"
+        ],
+        "zh": [
+          "如果在泰国需要警察，打 191。",
+          "先说地点，再说发生了什么。",
+          "如果不会说泰语，就说出地点并请求帮助；如果是访客，也可以打 1155。"
+        ],
+        "ja": [
+          "タイで警察が必要なら191にかける。",
+          "まず場所を言い、それから何が起きたかを言う。",
+          "タイ語が話せなければ場所を言って助けを求める。訪問者なら1155も使える。"
+        ],
+        "ko": [
+          "태국에서 경찰이 필요하면 191로 전화한다.",
+          "장소를 먼저 말하고 그다음 무슨 일인지 말한다.",
+          "태국어를 못 하면 장소를 말하고 도움을 청한다. 방문객이면 1155도 쓸 수 있다."
+        ]
+      },
+      "why": {
+        "en": "The number has to be the one that works where you are. In Thailand the published police line is 191.",
+        "th": "เบอร์ต้องเป็นเบอร์ที่ใช้ได้ในที่ที่คุณอยู่ ในไทยสายตำรวจที่ประกาศคือ 191",
+        "zh": "号码必须是你所在地能用的。在泰国，公布的警察电话是 191。",
+        "ja": "番号は、いる場所で通じるものでなければならない。タイで公表されている警察の番号は191だ。",
+        "ko": "번호는 지금 있는 곳에서 통하는 것이어야 한다. 태국에서 공표된 경찰 번호는 191이다."
+      }
+    },
+    {
+      "slug": "thailand-1669",
+      "group": "noise",
+      "tab": "after",
+      "sources": [
+        "th-gov-emergency-list"
+      ],
+      "title": {
+        "en": "In Thailand, call 1669 for an ambulance",
+        "th": "ในไทย โทร 1669 เมื่อต้องการรถพยาบาล",
+        "zh": "在泰国，叫救护车打 1669",
+        "ja": "タイでは救急車は1669",
+        "ko": "태국에서는 구급차가 필요하면 1669"
+      },
+      "say": {
+        "en": "I need an ambulance. 1669.",
+        "th": "ต้องการรถพยาบาล 1669",
+        "zh": "我需要救护车。1669。",
+        "ja": "救急車が必要。1669。",
+        "ko": "구급차가 필요하다. 1669."
+      },
+      "do": {
+        "en": [
+          "If someone is badly hurt in Thailand, call 1669.",
+          "Say where you are and what the injury is.",
+          "Keep pressure on heavy bleeding while you wait."
+        ],
+        "th": [
+          "ถ้ามีคนบาดเจ็บหนักในไทย ให้โทร 1669",
+          "บอกว่าอยู่ที่ไหนและบาดเจ็บอย่างไร",
+          "กดแผลที่เลือดออกมากขณะรอ"
+        ],
+        "zh": [
+          "如果在泰国有人受重伤，打 1669。",
+          "说清你在哪里、伤势如何。",
+          "等待时按住大量出血的伤口。"
+        ],
+        "ja": [
+          "タイで重傷の人がいれば1669にかける。",
+          "どこにいるか、どんなけがかを言う。",
+          "待つ間、大量の出血を押さえる。"
+        ],
+        "ko": [
+          "태국에서 누가 크게 다쳤으면 1669로 전화한다.",
+          "어디에 있는지와 어떤 부상인지 말한다.",
+          "기다리는 동안 심한 출혈을 누른다."
+        ]
+      },
+      "why": {
+        "en": "Police and ambulance are different lines. 1669 is the published medical emergency number.",
+        "th": "ตำรวจกับรถพยาบาลเป็นคนละสาย 1669 คือเบอร์ฉุกเฉินทางการแพทย์ที่ประกาศ",
+        "zh": "警察和救护车是不同的线路。1669 是公布的医疗急救号码。",
+        "ja": "警察と救急車は別の番号だ。1669は公表されている医療緊急番号だ。",
+        "ko": "경찰과 구급차는 다른 번호다. 1669는 공표된 의료 응급 번호다."
+      }
+    },
+    {
+      "slug": "abroad-local-number",
+      "group": "noise",
+      "tab": "after",
+      "sources": [
+        "uk-gov-999-112"
+      ],
+      "title": {
+        "en": "Abroad, use that country's emergency number",
+        "th": "ต่างประเทศ ให้ใช้เบอร์ฉุกเฉินของประเทศนั้น",
+        "zh": "在国外，使用那个国家的紧急号码",
+        "ja": "外国ではその国の緊急番号を使う",
+        "ko": "외국에서는 그 나라 긴급 번호를 쓴다"
+      },
+      "say": {
+        "en": "I need the local emergency number.",
+        "th": "ฉันต้องการเบอร์ฉุกเฉินท้องถิ่น",
+        "zh": "我需要当地的紧急号码。",
+        "ja": "現地の緊急番号が必要だ。",
+        "ko": "현지 긴급 번호가 필요하다."
+      },
+      "do": {
+        "en": [
+          "Do not assume 191 or 911 works in every country.",
+          "Use the number on the emergency directory, or ask a local person.",
+          "Say the place first."
+        ],
+        "th": [
+          "อย่าคิดว่า 191 หรือ 911 ใช้ได้ทุกประเทศ",
+          "ใช้เบอร์ในสมุดฉุกเฉิน หรือถามคนท้องถิ่น",
+          "บอกสถานที่ก่อน"
+        ],
+        "zh": [
+          "不要以为 191 或 911 在每个国家都能用。",
+          "使用紧急号码目录上的号码，或询问当地人。",
+          "先说地点。"
+        ],
+        "ja": [
+          "191や911がどの国でも通じると思わない。",
+          "緊急番号の一覧にある番号を使うか、現地の人に聞く。",
+          "まず場所を言う。"
+        ],
+        "ko": [
+          "191이나 911이 모든 나라에서 통한다고 생각하지 않는다.",
+          "긴급 번호 목록의 번호를 쓰거나 현지 사람에게 묻는다.",
+          "장소를 먼저 말한다."
+        ]
+      },
+      "why": {
+        "en": "A wrong number costs time. The directory on this site lists the published numbers by country.",
+        "th": "เบอร์ผิดทำให้เสียเวลา สมุดในเว็บนี้แสดงเบอร์ที่ประกาศตามประเทศ",
+        "zh": "打错号码会浪费时间。本站目录按国家列出公布的号码。",
+        "ja": "違う番号は時間を失う。このサイトの一覧は国ごとの公表番号を載せている。",
+        "ko": "틀린 번호는 시간을 잃게 한다. 이 사이트의 목록은 나라별 공표 번호를 적어 둔다."
+      }
+    },
+    {
+      "slug": "cannot-speak",
+      "group": "noise",
+      "tab": "after",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "If you cannot speak, stay on the line",
+        "th": "ถ้าพูดไม่ได้ ให้อยู่ในสาย",
+        "zh": "如果不能说话，保持通话",
+        "ja": "話せないなら回線を切らない",
+        "ko": "말할 수 없으면 통화를 유지한다"
+      },
+      "say": {
+        "en": "I cannot talk. I am staying on the line.",
+        "th": "ฉันพูดไม่ได้ ฉันจะอยู่ในสาย",
+        "zh": "我不能说话。我保持通话。",
+        "ja": "話せない。回線は切らない。",
+        "ko": "말할 수 없다. 통화는 유지한다."
+      },
+      "do": {
+        "en": [
+          "Call the emergency number even if you cannot speak freely.",
+          "Follow the call handler's instructions.",
+          "Leave the line open if it is safe to do so."
+        ],
+        "th": [
+          "โทรเบอร์ฉุกเฉินแม้พูดได้อย่างอิสระไม่ได้",
+          "ทำตามที่เจ้าหน้าที่สายบอก",
+          "ถ้าปลอดภัย ใหเปิดสายไว้"
+        ],
+        "zh": [
+          "即使不能自由说话，也拨打紧急号码。",
+          "听从接线员的指示。",
+          "如果安全，就保持线路畅通。"
+        ],
+        "ja": [
+          "自由に話せなくても緊急番号にかける。",
+          "受け手の指示に従う。",
+          "安全なら回線を開いたままにする。"
+        ],
+        "ko": [
+          "자유롭게 말할 수 없어도 긴급 번호로 전화한다.",
+          "상담원의 안내를 따른다.",
+          "안전하면 회선을 열어 둔다."
+        ]
+      },
+      "why": {
+        "en": "Official advice covers the case where noise would give you away. The call can still carry location and silence.",
+        "th": "คำแนะนำอย่างเป็นทางการครอบคลุมกรณีที่เสียงจะเปิดเผยตัว สายยังส่งตำแหน่งและความเงียบได้",
+        "zh": "官方建议包括声音会暴露你的情况。通话仍能传递位置和沉默。",
+        "ja": "公式の助言は、音が居場所を明かす場合も含む。通話は位置と沈黙をまだ伝えられる。",
+        "ko": "공식 안내는 소리가 위치를 드러내는 경우도 다룬다. 통화는 위치와 침묵을 여전히 전할 수 있다."
+      }
+    },
+    {
+      "slug": "describe-for-police",
+      "group": "noise",
+      "tab": "after",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "Tell police what, where, and who",
+        "th": "บอกตำรวจว่าอะไร ที่ไหน และใคร",
+        "zh": "告诉警察发生了什么、在哪里、是谁",
+        "ja": "警察に、何が、どこで、誰かを言う",
+        "ko": "경찰에게 무슨 일, 어디, 누구인지 말한다"
+      },
+      "say": {
+        "en": "I can describe what I saw.",
+        "th": "ฉันบรรยายสิ่งที่เห็นได้",
+        "zh": "我能描述我看到的。",
+        "ja": "見たことを説明できる。",
+        "ko": "나는 본 것을 말할 수 있다."
+      },
+      "do": {
+        "en": [
+          "Say what happened and where.",
+          "Say how many people, what they wore, and which way they went.",
+          "Say if anyone is hurt or if a weapon was seen."
+        ],
+        "th": [
+          "บอกว่าเกิดอะไรและที่ไหน",
+          "บอกจำนวนคน เสื้อผ้า และทิศที่ไป",
+          "บอกถ้ามีคนบาดเจ็บหรือเห็นอาวุธ"
+        ],
+        "zh": [
+          "说发生了什么、在哪里。",
+          "说有几个人、穿什么、往哪边走了。",
+          "说是否有人受伤，或是否看见武器。"
+        ],
+        "ja": [
+          "何がどこで起きたかを言う。",
+          "人数、服装、どちらへ行ったかを言う。",
+          "けが人がいるか、武器が見えたかを言う。"
+        ],
+        "ko": [
+          "무슨 일이 어디서 있었는지 말한다.",
+          "몇 명인지, 무엇을 입었는지, 어느 쪽으로 갔는지 말한다.",
+          "다친 사람이 있는지, 무기를 봤는지 말한다."
+        ]
+      },
+      "why": {
+        "en": "A clear report helps police act. It is not a reason to stay and watch.",
+        "th": "รายงานที่ชัดช่วยให้ตำรวจทำได้ ไม่ใช่เหตุให้อยู่ดู",
+        "zh": "清楚的报告帮助警察行动。它不是留下来观看的理由。",
+        "ja": "はっきりした届け出は警察の動きを助ける。残って見物する理由ではない。",
+        "ko": "분명한 신고는 경찰이 움직이는 데 도움이 된다. 남아서 구경할 이유는 아니다."
+      }
+    },
+    {
+      "slug": "wrist-to-thumb",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "ullman-knight-1993-resistance"
+      ],
+      "title": {
+        "en": "If a wrist is grabbed, pull toward the thumb",
+        "th": "ถ้าถูกจับข้อมือ ให้ดึงไปทางนิ้วโป้ง",
+        "zh": "手腕被抓住时，朝拇指一侧拉",
+        "ja": "手首をつかまれたら親指側へ引く",
+        "ko": "손목을 잡히면 엄지 쪽으로 당긴다"
+      },
+      "say": {
+        "en": "Let go.",
+        "th": "ปล่อย",
+        "zh": "放开。",
+        "ja": "離して。",
+        "ko": "놓아."
+      },
+      "do": {
+        "en": [
+          "Shout.",
+          "Pull toward the thumb side, where the fingers meet, and turn your body.",
+          "The moment the grip opens, run to people."
+        ],
+        "th": [
+          "ตะโกน",
+          "ดึงไปทางนิ้วโป้ง ที่นิ้วมาบรรจบ แล้วหมุนตัว",
+          "ทันทีที่มือเปิด ให้วิ่งไปหาคน"
+        ],
+        "zh": [
+          "喊。",
+          "朝拇指一侧、手指相接的地方拉，并转动身体。",
+          "手一松开，就跑向人群。"
+        ],
+        "ja": [
+          "叫ぶ。",
+          "指が合う親指側へ引き、体を回す。",
+          "握りが開いたら人の方へ走る。"
+        ],
+        "ko": [
+          "외친다.",
+          "손가락이 만나는 엄지 쪽으로 당기고 몸을 돌린다.",
+          "손이 열리는 순간 사람 쪽으로 뛴다."
+        ]
+      },
+      "why": {
+        "en": "This is practice for this manual, not a trial of one named release. Resistance and flight are what the studies support. The grab is not the fight.",
+        "th": "นี่คือการฝึกของคู่มือนี้ ไม่ใช่การทดลองท่าใดท่าหนึ่ง งานวิจัยรองรับการต้านและการหนี การจับไม่ใช่การต่อสู้",
+        "zh": "这是本手册的练习，不是对某一个解脱动作的试验。研究支持的是抵抗和逃离。抓握不是一场打斗。",
+        "ja": "これはこの手引きの練習であり、一つの外し方の試験ではない。研究が支えるのは抵抗と逃走だ。つかみは喧嘩ではない。",
+        "ko": "이것은 이 안내서의 연습이지, 한 가지 풀기 동작의 시험이 아니다. 연구가 뒷받침하는 것은 저항과 도주다. 붙잡힘은 싸움이 아니다."
+      }
+    },
+    {
+      "slug": "two-hands-one-grip",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "tark-kleck-2004-resisting"
+      ],
+      "title": {
+        "en": "If both wrists are held, turn the body, do not wrestle",
+        "th": "ถ้าถูกจับทั้งสองข้อมือ ให้หมุนตัว อย่าปล้ำ",
+        "zh": "两只手腕都被抓住时，转身，不要硬掰",
+        "ja": "両手首をつかまれたら、腕比べをせず体を回す",
+        "ko": "두 손목을 잡히면 팔씨름하지 말고 몸을 돌린다"
+      },
+      "say": {
+        "en": "Let go.",
+        "th": "ปล่อย",
+        "zh": "放开。",
+        "ja": "離して。",
+        "ko": "놓아."
+      },
+      "do": {
+        "en": [
+          "Shout and drop your weight.",
+          "Turn so you are not pulling arm against arm.",
+          "When one hand is free, run."
+        ],
+        "th": [
+          "ตะโกนและทิ้งน้ำหนัก",
+          "หมุนตัว อย่าดึงแขนชนแขน",
+          "เมื่อมือหนึ่งหลุด ให้วิ่ง"
+        ],
+        "zh": [
+          "喊，并沉下身体。",
+          "转动身体，不要用胳膊对拉胳膊。",
+          "一只手松开就跑。"
+        ],
+        "ja": [
+          "叫び、体重を落とす。",
+          "腕と腕で引き合わず、体を回す。",
+          "片手が外れたら走る。"
+        ],
+        "ko": [
+          "외치고 체중을 낮춘다.",
+          "팔과 팔로 당기지 말고 몸을 돌린다.",
+          "한 손이 풀리면 뛴다."
+        ]
+      },
+      "why": {
+        "en": "A bigger grip wins a straight pull. Turning uses the whole body. The aim is an opening, then the exit.",
+        "th": "กำที่ใหญ่กว่าชนะการดึงตรง การหมุนใช้ทั้งตัว เป้าคือช่อง แล้วจึงทางออก",
+        "zh": "更大的握力会赢下直线拉扯。转身用的是整个身体。目标是一个空隙，然后是出口。",
+        "ja": "大きい握力は真っすぐな引き合いに勝つ。回ることは体全体を使う。狙いは隙間、そのあと出口だ。",
+        "ko": "더 큰 악력은 곧은 당기기를 이긴다. 돌리기는 몸 전체를 쓴다. 목표는 틈이고, 그다음이 출구다."
+      }
+    },
+    {
+      "slug": "clothing-grab",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "ullman-knight-1993-resistance"
+      ],
+      "title": {
+        "en": "If clothing is grabbed, strip the grip and go",
+        "th": "ถ้าถูกจับเสื้อ ให้หลุดแล้วไป",
+        "zh": "衣服被抓住时，挣开并离开",
+        "ja": "服をつかまれたら外して離れる",
+        "ko": "옷을 잡히면 풀고 떠난다"
+      },
+      "say": {
+        "en": "Let go of me.",
+        "th": "ปล่อยฉัน",
+        "zh": "放开我。",
+        "ja": "離して。",
+        "ko": "나 좀 놓아."
+      },
+      "do": {
+        "en": [
+          "Shout.",
+          "Turn sharply so the cloth slides, or slip the jacket if it comes off.",
+          "Leave the clothing if you must. Run."
+        ],
+        "th": [
+          "ตะโกน",
+          "หมุนแรงให้ผ้าเลื่อน หรือถอดเสื้อถ้าหลุดออก",
+          "ทิ้งเสื้อผ้าถ้าจำเป็น แล้ววิ่ง"
+        ],
+        "zh": [
+          "喊。",
+          "猛地转身让布滑开，或者如果外套能脱就脱掉。",
+          "必要时留下衣服。跑。"
+        ],
+        "ja": [
+          "叫ぶ。",
+          "布が滑るよう鋭く回るか、上着が抜けるなら脱ぐ。",
+          "必要なら服は置いて走る。"
+        ],
+        "ko": [
+          "외친다.",
+          "천이 미끄러지게 세게 돌리거나, 겉옷이 벗겨지면 벗는다.",
+          "필요하면 옷은 두고 뛴다."
+        ]
+      },
+      "why": {
+        "en": "Cloth can be replaced. Staying to keep a jacket keeps you in reach.",
+        "th": "ผ้าเปลี่ยนได้ การอยู่เพื่อรักษาเสื้อทำให้คุณอยู่ในระยะเอื้อม",
+        "zh": "衣服可以再买。为了保住外套而留下，会让你仍在对方够得着的地方。",
+        "ja": "服は買い直せる。上着を守るために残ると、まだ届く距離にいる。",
+        "ko": "옷은 다시 살 수 있다. 겉옷을 지키려고 남으면 아직 손이 닿는 거리에 있다."
+      }
+    },
+    {
+      "slug": "bear-hug-front",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "tark-kleck-2004-resisting"
+      ],
+      "title": {
+        "en": "If hugged from the front, make space and leave",
+        "th": "ถ้าถูกกอดรัดจากด้านหน้า ให้สร้างช่องแล้วจากไป",
+        "zh": "被从正面抱住时，先制造空隙再离开",
+        "ja": "前から抱えられたら隙間を作り離れる",
+        "ko": "앞에서 끌어안기면 틈을 만들고 떠난다"
+      },
+      "say": {
+        "en": "Get off.",
+        "th": "ปล่อย",
+        "zh": "放开。",
+        "ja": "離して。",
+        "ko": "놓아."
+      },
+      "do": {
+        "en": [
+          "Shout. Drop your weight so you are harder to lift.",
+          "Turn your hips and work an arm free.",
+          "As soon as there is a gap, run."
+        ],
+        "th": [
+          "ตะโกน ทิ้งน้ำหนักให้ยกยาก",
+          "หมุนสะโพกและหามือให้หลุด",
+          "ทันทีที่มีช่อง ให้วิ่ง"
+        ],
+        "zh": [
+          "喊。沉下身体，让对方更难把你抱起来。",
+          "转动髋部，设法抽出一只手臂。",
+          "一有空隙就跑。"
+        ],
+        "ja": [
+          "叫ぶ。持ち上げられにくいよう体重を落とす。",
+          "腰を回し、腕を一本外す。",
+          "隙間ができたら走る。"
+        ],
+        "ko": [
+          "외친다. 들어 올리기 어렵게 체중을 낮춘다.",
+          "엉덩이를 돌리고 팔 하나를 뺀다.",
+          "틈이 생기면 뛴다."
+        ]
+      },
+      "why": {
+        "en": "A front hug uses the bigger person's weight. The goal is a gap, not a contest of strength.",
+        "th": "การกอดด้านหน้าใช้น้ำหนักของคนที่ใหญ่กว่า เป้าคือช่อง ไม่ใช่การแข่งแรง",
+        "zh": "正面拥抱用的是更大的人的体重。目标是空隙，不是比力气。",
+        "ja": "前からの抱えは大きい人の体重を使う。狙いは隙間であり、力比べではない。",
+        "ko": "앞에서 끌어안기는 더 큰 사람의 체중을 쓴다. 목표는 틈이지 힘겨루기가 아니다."
+      }
+    },
+    {
+      "slug": "bear-hug-behind",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "ullman-knight-1993-resistance"
+      ],
+      "title": {
+        "en": "If held from behind, drop, turn, and run",
+        "th": "ถ้าถูกจับจากด้านหลัง ให้ทิ้งตัว หมุน แล้ววิ่ง",
+        "zh": "被从后面抱住时，下沉、转身、跑开",
+        "ja": "後ろから抱えられたら、落とし、回り、走る",
+        "ko": "뒤에서 끌어안기면 낮추고 돌고 뛴다"
+      },
+      "say": {
+        "en": "Get off.",
+        "th": "ปล่อย",
+        "zh": "放开。",
+        "ja": "離して。",
+        "ko": "놓아."
+      },
+      "do": {
+        "en": [
+          "Shout. Drop your weight and widen your feet.",
+          "Turn toward the gap under the arms.",
+          "Run as soon as the hold loosens."
+        ],
+        "th": [
+          "ตะโกน ทิ้งน้ำหนักและแยกเท้า",
+          "หมุนไปทางช่องใต้แขน",
+          "วิ่งทันทีที่การจับคลาย"
+        ],
+        "zh": [
+          "喊。沉下身体，把脚分开。",
+          "转向手臂下方的空隙。",
+          "抱握一松就跑。"
+        ],
+        "ja": [
+          "叫ぶ。体重を落とし、足を広げる。",
+          "腕の下の隙間へ回る。",
+          "抱えが緩んだら走る。"
+        ],
+        "ko": [
+          "외친다. 체중을 낮추고 발을 벌린다.",
+          "팔 아래 틈 쪽으로 돈다.",
+          "끌어안기가 느슨해지면 뛴다."
+        ]
+      },
+      "why": {
+        "en": "Being held from behind hides your exit. Dropping and turning is for getting free, not for winning a grapple.",
+        "th": "การถูกจับจากด้านหลังซ่อนทางออก การทิ้งตัวและหมุนมีไว้เพื่อหลุด ไม่ใช่เพื่อชนะการปล้ำ",
+        "zh": "从后面被抱住会挡住出口。下沉和转身是为了挣脱，不是为了赢一场扭打。",
+        "ja": "後ろからの抱えは出口を隠す。落とすことと回ることは外れるためであり、組み打ちに勝つためではない。",
+        "ko": "뒤에서 잡히면 출구가 가려진다. 낮추고 도는 것은 벗어나기 위해서이지 레슬링에서 이기기 위해서가 아니다."
+      }
+    },
+    {
+      "slug": "hair-grab",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "tark-kleck-2004-resisting"
+      ],
+      "title": {
+        "en": "If hair is grabbed, hold the hand and turn in",
+        "th": "ถ้าถูกดึงผม ให้จับมือเขาแล้วหมุนเข้า",
+        "zh": "头发被抓住时，按住对方的手并转向内侧",
+        "ja": "髪をつかまれたら、その手を押さえて内側へ回る",
+        "ko": "머리카락을 잡히면 그 손을 누르고 안쪽으로 돈다"
+      },
+      "say": {
+        "en": "Let go.",
+        "th": "ปล่อย",
+        "zh": "放开。",
+        "ja": "離して。",
+        "ko": "놓아."
+      },
+      "do": {
+        "en": [
+          "Shout. Put your hand on theirs so they cannot pull your head freely.",
+          "Turn in toward them to reduce the pull.",
+          "When the grip slips, run."
+        ],
+        "th": [
+          "ตะโกน วางมือบนมือเขา เพื่อไม่ให้ดึงหัวได้อย่างอิสระ",
+          "หมุนเข้าหาเขาเพื่อลดแรงดึง",
+          "เมื่อมือลื่น ให้วิ่ง"
+        ],
+        "zh": [
+          "喊。把手放在对方手上，让对方不能随意扯你的头。",
+          "转向对方，减轻拉扯。",
+          "手一滑就跑。"
+        ],
+        "ja": [
+          "叫ぶ。相手の手に自分の手を重ね、頭を自由に引かせない。",
+          "引きを弱めるため相手の方へ回る。",
+          "手が滑ったら走る。"
+        ],
+        "ko": [
+          "외친다. 상대 손 위에 내 손을 올려 머리를 마음대로 당기지 못하게 한다.",
+          "당김을 줄이려고 상대 쪽으로 돈다.",
+          "손이 미끄러지면 뛴다."
+        ]
+      },
+      "why": {
+        "en": "A hair grab controls the head. Holding their hand is for stopping that control long enough to get away.",
+        "th": "การดึงผมควบคุมศีรษะ การจับมือเขาคือการหยุดการควบคุมนั้นให้นานพอที่จะหนี",
+        "zh": "抓头发是在控制头部。按住对方的手，是为了停住这种控制，好争取时间离开。",
+        "ja": "髪のつかみは頭を支配する。相手の手を押さえるのは、逃げるまでのあいだその支配を止めるためだ。",
+        "ko": "머리채는 머리를 통제한다. 상대 손을 누르는 것은 도망칠 만큼 그 통제를 멈추기 위해서다."
+      }
+    },
+    {
+      "slug": "one-opening-strike",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "ullman-knight-1993-resistance"
+      ],
+      "title": {
+        "en": "A strike is only to open a gap",
+        "th": "การตีมีไว้เพื่อเปิดช่องเท่านั้น",
+        "zh": "打击只用来打开空隙",
+        "ja": "打つのは隙間を開けるためだけ",
+        "ko": "가격은 틈을 열 때만 쓴다"
+      },
+      "say": {
+        "en": "I am leaving.",
+        "th": "ฉันจะไป",
+        "zh": "我要离开。",
+        "ja": "離れる。",
+        "ko": "나는 떠난다."
+      },
+      "do": {
+        "en": [
+          "If you must strike to get free, use one short action to make an opening.",
+          "Do not stay to trade blows.",
+          "Run as soon as the gap exists."
+        ],
+        "th": [
+          "ถ้าต้องตีเพื่อหลุด ให้ใช้การกระทำสั้นครั้งเดียวเพื่อเปิดช่อง",
+          "อย่าอยู่เพื่อแลกหมัด",
+          "วิ่งทันทีที่มีช่อง"
+        ],
+        "zh": [
+          "如果必须打击才能脱身，就用一次短促的动作打开空隙。",
+          "不要留下来对打。",
+          "空隙一出现就跑。"
+        ],
+        "ja": [
+          "外れるために打つ必要があるなら、隙間を作る短い動作を一度使う。",
+          "打ち合いのために残らない。",
+          "隙間ができたら走る。"
+        ],
+        "ko": [
+          "벗어나려면 쳐야 하면 틈을 만드는 짧은 동작 한 번을 쓴다.",
+          "주먹을 주고받으려고 남지 않는다.",
+          "틈이 생기는 즉시 뛴다."
+        ]
+      },
+      "why": {
+        "en": "Forceful resistance has been associated with escape, and with more injury when a weapon is present. The strike is a door, not a plan to win.",
+        "th": "การต้านอย่างแรงสัมพันธ์กับการหนี และสัมพันธ์กับบาดเจ็บมากขึ้นเมื่อมีอาวุธ การตีคือประตู ไม่ใช่แผนชนะ",
+        "zh": "有力的抵抗与逃脱有关，在有武器时也与更多伤害有关。打击是一扇门，不是取胜的计划。",
+        "ja": "強い抵抗は逃走と関係し、武器があるときはけがの増加とも関係する。打つことは扉であり、勝つ計画ではない。",
+        "ko": "강한 저항은 탈출과 관련되고, 무기가 있을 때는 더 큰 부상과도 관련된다. 가격은 문이지 이기려는 계획이 아니다."
+      }
+    },
+    {
+      "slug": "weapon-changes-choice",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "ullman-knight-1993-resistance"
+      ],
+      "title": {
+        "en": "If a weapon is in the hand, the choice changes",
+        "th": "ถ้ามีอาวุธในมือ ทางเลือกเปลี่ยน",
+        "zh": "手里有武器时，选择会改变",
+        "ja": "武器が手にあれば選択は変わる",
+        "ko": "손에 무기가 있으면 선택이 달라진다"
+      },
+      "say": {
+        "en": "I am not fighting for the weapon.",
+        "th": "ฉันจะไม่แย่งอาวุธ",
+        "zh": "我不去抢武器。",
+        "ja": "武器は奪わない。",
+        "ko": "나는 무기를 빼앗지 않는다."
+      },
+      "do": {
+        "en": [
+          "If you see a weapon, do not grab for it unless you have no other way to survive.",
+          "Create distance, comply with a demand for property, or run if a safe path exists.",
+          "Shout for help."
+        ],
+        "th": [
+          "ถ้าเห็นอาวุธ อย่าแย่ง เว้นแต่ไม่มีทางอื่นที่จะรอด",
+          "สร้างระยะ ยอมตามคำขอเรื่องของ หรือวิ่งถ้ามีทางปลอดภัย",
+          "ตะโกนขอความช่วยเหลือ"
+        ],
+        "zh": [
+          "如果看见武器，除非没有别的活路，否则不要去抢。",
+          "拉开距离，对方要财物就交出，或者有安全路线就跑。",
+          "喊人帮忙。"
+        ],
+        "ja": [
+          "武器が見えたら、生き残る他の道がないとき以外は奪いにいかない。",
+          "距離を取る。物を求められたら渡す。安全な道があれば走る。",
+          "助けを呼ぶ。"
+        ],
+        "ko": [
+          "무기가 보이면 살 다른 길이 없을 때가 아니면 빼앗으려 하지 않는다.",
+          "거리를 두고, 물건을 요구하면 넘기고, 안전한 길이 있으면 뛴다.",
+          "도움을 외친다."
+        ]
+      },
+      "why": {
+        "en": "When a weapon was present, forceful fighting was associated with more injury, and screaming or fleeing with less severe harm. There is no single script.",
+        "th": "เมื่อมีอาวุธ การสู้แรงสัมพันธ์กับบาดเจ็บมากขึ้น และการกรีดหรือหนีสัมพันธ์กับอันตรายที่เบากว่า ไม่มีบทเดียว",
+        "zh": "有武器时，用力打斗与更多伤害有关，尖叫或逃跑与较轻的伤害有关。没有唯一的剧本。",
+        "ja": "武器があるとき、力での争いはけがの増加と、叫びや逃走はより軽い害と関係した。一つの台本はない。",
+        "ko": "무기가 있을 때 힘으로 싸우는 것은 더 큰 부상과, 소리치거나 도망치는 것은 더 가벼운 피해와 관련되었다. 하나의 대본은 없다."
+      }
+    },
+    {
+      "slug": "bite-or-stamp-to-release",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "th-1956-cc-s68"
+      ],
+      "title": {
+        "en": "Use only the force needed to get free",
+        "th": "ใช้แรงเท่าที่ต้องใช้เพื่อหลุด",
+        "zh": "只用挣脱所需的力量",
+        "ja": "外れるのに必要な力だけを使う",
+        "ko": "벗어나는 데 필요한 힘만 쓴다"
+      },
+      "say": {
+        "en": "I am getting free.",
+        "th": "ฉันจะหลุด",
+        "zh": "我要挣脱。",
+        "ja": "外れる。",
+        "ko": "나는 벗어난다."
+      },
+      "do": {
+        "en": [
+          "If a hold will not open, a short stamp or similar action may create the release.",
+          "Stop as soon as you can leave.",
+          "Do not continue once the person is no longer holding you."
+        ],
+        "th": [
+          "ถ้าการจับไม่เปิด การเหยียบสั้นๆ หรือการกระทำคล้ายกันอาจสร้างการหลุด",
+          "หยุดทันทีที่จากไปได้",
+          "อย่าทำต่อเมื่ออีกฝ่ายไม่ได้จับคุณแล้ว"
+        ],
+        "zh": [
+          "如果抓握打不开，一次短促的踩踏或类似动作可能造成松脱。",
+          "一旦能离开就停止。",
+          "对方不再抓住你时，不要继续。"
+        ],
+        "ja": [
+          "つかみが開かないなら、短い踏みつけやそれに近い動作が外れを作ることがある。",
+          "離れられたら止める。",
+          "相手がもうつかんでいないなら続けない。"
+        ],
+        "ko": [
+          "붙잡힘이 열리지 않으면 짧은 밟기나 비슷한 동작이 풀림을 만들 수 있다.",
+          "떠날 수 있게 되면 멈춘다.",
+          "상대가 더 이상 붙잡고 있지 않으면 계속하지 않는다."
+        ]
+      },
+      "why": {
+        "en": "In Thailand, lawful self-defence must be reasonable against imminent unlawful force. Excess can still be punished. Escape is the limit.",
+        "th": "ในไทย การป้องกันตัวที่ชอบด้วยกฎหมายต้องสมเหตุสมผลต่อภัยที่ใกล้จากความรุนแรงที่ผิดกฎหมาย ส่วนเกินยังถูกลงโทษได้ การหนีคือขอบ",
+        "zh": "在泰国，合法自卫必须针对迫近的非法暴力，并且合理。过度仍可能受罚。逃脱就是界限。",
+        "ja": "タイでは適法な正当防衛は、違法な暴力による差し迫った危険に対して相当でなければならない。過剰はなお罰されうる。逃げることが限界だ。",
+        "ko": "태국에서 적법한 정당방위는 불법 폭력의 임박한 위험에 대해 상당해야 한다. 과잉은 여전히 처벌될 수 있다. 탈출이 한계다."
+      }
+    },
+    {
+      "slug": "after-release-no-chase",
+      "group": "grabs",
+      "tab": "strike",
+      "sources": [
+        "th-1956-cc-s69"
+      ],
+      "title": {
+        "en": "Do not chase after you are free",
+        "th": "หลุดแล้วอย่าไล่",
+        "zh": "挣脱后不要追",
+        "ja": "外れたら追いかけない",
+        "ko": "풀린 뒤에는 쫓지 않는다"
+      },
+      "say": {
+        "en": "I am leaving. I am not chasing.",
+        "th": "ฉันจะไป ฉันจะไม่ไล่",
+        "zh": "我离开。我不追。",
+        "ja": "離れる。追いかけない。",
+        "ko": "나는 떠난다. 쫓지 않는다."
+      },
+      "do": {
+        "en": [
+          "Once you are free, go to safety.",
+          "Do not follow the other person to punish them.",
+          "Call police from a safe place."
+        ],
+        "th": [
+          "เมื่อหลุดแล้ว ให้ไปที่ปลอดภัย",
+          "อย่าตามอีกฝ่ายเพื่อลงโทษ",
+          "โทรตำรวจจากที่ปลอดภัย"
+        ],
+        "zh": [
+          "一旦脱身，就去安全的地方。",
+          "不要追上去惩罚对方。",
+          "在安全的地方报警。"
+        ],
+        "ja": [
+          "外れたら安全な場所へ行く。",
+          "罰するために相手を追わない。",
+          "安全な場所から警察に電話する。"
+        ],
+        "ko": [
+          "벗어나면 안전한 곳으로 간다.",
+          "벌주려고 상대를 따라가지 않는다.",
+          "안전한 곳에서 경찰에 전화한다."
+        ]
+      },
+      "why": {
+        "en": "Chasing turns defence into a new fight. Thai law punishes excessive defence. The smaller person's aim was to get away.",
+        "th": "การไล่เปลี่ยนการป้องกันเป็นการต่อสู้ใหม่ กฎหมายไทยลงโทษการป้องกันที่เกิน เป้าของคนตัวเล็กคือการหนี",
+        "zh": "追赶会把防卫变成一场新的打斗。泰国法律惩罚过度防卫。较小的人的目标是离开。",
+        "ja": "追うことは防衛を新しい喧嘩に変える。タイの法は過剰な防衛を罰する。小さい人の狙いは離れることだった。",
+        "ko": "쫓는 일은 방어를 새 싸움으로 바꾼다. 태국 법은 과잉 방어를 처벌한다. 더 작은 사람의 목표는 벗어나는 것이었다."
+      }
+    },
+    {
+      "slug": "cover-the-head",
+      "group": "ground",
+      "tab": "run",
+      "sources": [
+        "orr-2024-tbi-biomechanics"
+      ],
+      "title": {
+        "en": "On the ground, cover your head",
+        "th": "เมื่ออยู่บนพื้น ให้ป้องศีรษะ",
+        "zh": "倒地时护住头部",
+        "ja": "地面では頭を守る",
+        "ko": "땅에 있으면 머리를 가린다"
+      },
+      "say": {
+        "en": "Help.",
+        "th": "ช่วยด้วย",
+        "zh": "救命。",
+        "ja": "助けて。",
+        "ko": "도와주세요."
+      },
+      "do": {
+        "en": [
+          "Bring your arms up and cover your head.",
+          "Turn onto your side rather than lying flat and still.",
+          "Look for the moment you can get up."
+        ],
+        "th": [
+          "ยกแขนขึ้นป้องศีรษะ",
+          "พลิกตะแคง อย่านอนราบนิ่ง",
+          "มองหาจังหวะที่จะลุก"
+        ],
+        "zh": [
+          "抬起手臂护住头。",
+          "侧过身，不要平躺不动。",
+          "寻找能站起来的时机。"
+        ],
+        "ja": [
+          "腕を上げて頭を守る。",
+          "平らに寝たままではなく横を向く。",
+          "起き上がれる瞬間を探す。"
+        ],
+        "ko": [
+          "팔을 들어 머리를 가린다.",
+          "평평하게 누워 있지 말고 옆으로 돈다.",
+          "일어날 순간을 찾는다."
+        ]
+      },
+      "why": {
+        "en": "A head injury is not a clean knockout. Covering the head is about staying able to get up, not about winning from the floor.",
+        "th": "การบาดเจ็บที่ศีรษะไม่ใช่การน็อกที่สะอาด การป้องศีรษะมีไว้เพื่อยังลุกได้ ไม่ใช่เพื่อชนะจากพื้น",
+        "zh": "头部受伤不是干净的击倒。护头是为了还能站起来，不是为了在地上取胜。",
+        "ja": "頭部のけがはきれいなノックアウトではない。頭を守るのは、床で勝つためではなく、まだ起きられるようにするためだ。",
+        "ko": "머리 부상은 깔끔한 기절이 아니다. 머리를 가리는 것은 바닥에서 이기기 위해서가 아니라 아직 일어날 수 있게 하기 위해서다."
+      }
+    },
+    {
+      "slug": "legs-toward-threat",
+      "group": "ground",
+      "tab": "run",
+      "sources": [
+        "tark-kleck-2004-resisting"
+      ],
+      "title": {
+        "en": "Keep your legs between you and the person standing",
+        "th": "ให้ขาอยู่ระหว่างคุณกับคนที่ยืน",
+        "zh": "让腿挡在你和站着的人之间",
+        "ja": "立っている人との間に脚を置く",
+        "ko": "서 있는 사람과 나 사이에 다리를 둔다"
+      },
+      "say": {
+        "en": "Get back.",
+        "th": "ถอยไป",
+        "zh": "退后。",
+        "ja": "下がれ。",
+        "ko": "물러서."
+      },
+      "do": {
+        "en": [
+          "Turn so your feet point toward the person over you.",
+          "Use the legs to keep them from closing.",
+          "When they step back, get up and run."
+        ],
+        "th": [
+          "หมุนให้เท้าชี้ไปทางคนที่อยู่เหนือคุณ",
+          "ใช้ขาไม่ให้เขาเข้าใกล้",
+          "เมื่อเขาถอย ให้ลุกแล้ววิ่ง"
+        ],
+        "zh": [
+          "转身，让脚朝向压在你上方的人。",
+          "用腿阻止对方靠近。",
+          "对方后退时，站起来并跑。"
+        ],
+        "ja": [
+          "足が上にいる人を向くように回る。",
+          "脚で近づかせない。",
+          "相手が下がったら起きて走る。"
+        ],
+        "ko": [
+          "발이 위에 있는 사람을 향하게 돈다.",
+          "다리로 다가오지 못하게 한다.",
+          "상대가 물러서면 일어나 뛴다."
+        ]
+      },
+      "why": {
+        "en": "On the ground the smaller person has less reach. The legs are the longest tools left for making space.",
+        "th": "บนพื้นคนตัวเล็กมีระยะเอื้อมน้อยกว่า ขาคือเครื่องมือที่ยาวที่สุดที่เหลือสำหรับสร้างระยะ",
+        "zh": "在地上，较小的人够得更短。腿是剩下最长的、用来拉开距离的工具。",
+        "ja": "地面では小さい人の方が届く距離が短い。脚は距離を作るために残る最も長い道具だ。",
+        "ko": "땅에서는 더 작은 사람의 팔이 더 짧다. 다리는 거리를 만들기 위해 남은 가장 긴 도구다."
+      }
+    },
+    {
+      "slug": "do-not-stay-down",
+      "group": "ground",
+      "tab": "run",
+      "sources": [
+        "kobes-2010-evacuation"
+      ],
+      "title": {
+        "en": "Do not stay on the ground to fight",
+        "th": "อย่าอยู่บนพื้นเพื่อสู้",
+        "zh": "不要留在地上打斗",
+        "ja": "床に残って戦わない",
+        "ko": "땅에서 싸우려고 머물지 않는다"
+      },
+      "say": {
+        "en": "I am getting up.",
+        "th": "ฉันจะลุก",
+        "zh": "我要站起来。",
+        "ja": "起きる。",
+        "ko": "나는 일어난다."
+      },
+      "do": {
+        "en": [
+          "Getting up is the goal.",
+          "Do not wrestle on the floor if a gap to stand appears.",
+          "Once standing, run."
+        ],
+        "th": [
+          "การลุกคือเป้า",
+          "ถ้ามีช่องให้ยืน อย่าปล้ำบนพื้น",
+          "เมื่อยืนแล้ว ให้วิ่ง"
+        ],
+        "zh": [
+          "站起来才是目标。",
+          "如果出现能站起来的空隙，不要在地上扭打。",
+          "站起来后就跑。"
+        ],
+        "ja": [
+          "起きることが目的だ。",
+          "立つ隙間が出たら床で組み合わない。",
+          "立ったら走る。"
+        ],
+        "ko": [
+          "일어나는 것이 목표다.",
+          "설 틈이 생기면 바닥에서 뒤엉키지 않는다.",
+          "서면 뛴다."
+        ]
+      },
+      "why": {
+        "en": "The ground removes exits. Standing restores the path out.",
+        "th": "พื้นตัดทางออก การยืนคืนทางออก",
+        "zh": "地面会去掉出口。站起来才能恢复出路。",
+        "ja": "床は出口を消す。立つことが出口を戻す。",
+        "ko": "땅은 출구를 없앤다. 서는 것이 나가는 길을 되돌린다."
+      }
+    },
+    {
+      "slug": "technical-stand",
+      "group": "ground",
+      "tab": "run",
+      "sources": [
+        "shields-2016-stress-executive"
+      ],
+      "title": {
+        "en": "Stand up with a hand on the ground, then leave",
+        "th": "ลุกโดยมือหนึ่งยันพื้น แล้วจากไป",
+        "zh": "一只手撑地站起来，然后离开",
+        "ja": "片手を床について立ち上がり、離れる",
+        "ko": "한 손을 땅에 짚고 일어나 떠난다"
+      },
+      "say": {
+        "en": "I am up. I am going.",
+        "th": "ฉันลุกแล้ว ฉันจะไป",
+        "zh": "我站起来了。我要走。",
+        "ja": "起きた。行く。",
+        "ko": "일어났다. 간다."
+      },
+      "do": {
+        "en": [
+          "From your side, put one hand on the ground and one foot under you.",
+          "Rise without turning your back first.",
+          "Run."
+        ],
+        "th": [
+          "จากท่าตะแคง วางมือหนึ่งบนพื้นและเท้าหนึ่งใต้ตัว",
+          "ลุกโดยไม่หันหลังก่อน",
+          "วิ่ง"
+        ],
+        "zh": [
+          "从侧卧开始，一只手撑地，一只脚收到身下。",
+          "站起来时先不要背对对方。",
+          "跑。"
+        ],
+        "ja": [
+          "横向きから、片手を床に、片足を体の下に置く。",
+          "先に背を向けずに立ち上がる。",
+          "走る。"
+        ],
+        "ko": [
+          "옆으로 누운 자세에서 한 손은 땅에, 한 발은 몸 아래에 둔다.",
+          "먼저 등을 보이지 않고 일어선다.",
+          "뛴다."
+        ]
+      },
+      "why": {
+        "en": "Stress narrows fine control. A simple stand-up, practised slowly beforehand, is more usable than a complicated move. This is practice, not a proven street formula.",
+        "th": "ความเครียดทำให้การควบคุมละเอียดแคบลง การลุกแบบง่ายที่ฝึกช้าๆ ก่อน ใช้ได้มากกว่าท่าซับซ้อน นี่คือการฝึก ไม่ใช่สูตรที่พิสูจน์บนถนน",
+        "zh": "压力会缩小精细控制。事先慢慢练过的简单起身，比复杂动作更好用。这是练习，不是经过验证的街头公式。",
+        "ja": "ストレスは細かい制御を狭める。前もってゆっくり練習した単純な立ち上がりは、複雑な動きより使いやすい。これは練習であり、路上で証明された公式ではない。",
+        "ko": "스트레스는 세밀한 조절을 좁힌다. 미리 천천히 연습한 단순한 일어서기가 복잡한 동작보다 쓰기 쉽다. 이것은 연습이지 거리에서 증명된 공식이 아니다."
+      }
+    },
+    {
+      "slug": "curl-if-kicks-come",
+      "group": "ground",
+      "tab": "run",
+      "sources": [
+        "orr-2024-tbi-biomechanics"
+      ],
+      "title": {
+        "en": "If kicks come and you cannot rise, protect head and body",
+        "th": "ถ้าถูกเตะและยังลุกไม่ได้ ให้ป้องศีรษะและลำตัว",
+        "zh": "如果被踢且还站不起来，护住头和身体",
+        "ja": "蹴られてまだ起きられないなら頭と体を守る",
+        "ko": "차이고 아직 못 일어나면 머리와 몸을 지킨다"
+      },
+      "say": {
+        "en": "Help. Stop.",
+        "th": "ช่วยด้วย หยุด",
+        "zh": "救命。停下。",
+        "ja": "助けて。やめて。",
+        "ko": "도와주세요. 그만."
+      },
+      "do": {
+        "en": [
+          "Turn to your side, tuck your chin, and cover your head.",
+          "Keep your legs toward the person if you can.",
+          "Shout, and get up the moment there is a gap."
+        ],
+        "th": [
+          "พลิกตะแคง ก้มคาง และป้องศีรษะ",
+          "ถ้าทำได้ ให้ขาหันไปทางคนนั้น",
+          "ตะโกน และลุกทันทีที่มีช่อง"
+        ],
+        "zh": [
+          "侧过身，收下巴，护住头。",
+          "如果可以，让腿朝向对方。",
+          "喊，并在出现空隙时立刻站起来。"
+        ],
+        "ja": [
+          "横を向き、あごを引き、頭を守る。",
+          "できるなら脚を相手の方へ向ける。",
+          "叫び、隙間ができたらすぐ起きる。"
+        ],
+        "ko": [
+          "옆으로 돌고 턱을 당기고 머리를 가린다.",
+          "할 수 있으면 다리를 상대 쪽으로 둔다.",
+          "외치고, 틈이 생기면 바로 일어난다."
+        ]
+      },
+      "why": {
+        "en": "This is damage control when escape is not yet open. It is not a way to win. The next opening is for standing and leaving.",
+        "th": "นี่คือการลดความเสียหายเมื่อยังหนีไม่ได้ ไม่ใช่วิธีชนะ ช่องถัดไปมีไว้สำหรับยืนและจากไป",
+        "zh": "这是在还逃不掉时减少伤害，不是取胜的办法。下一个空隙用来站起来并离开。",
+        "ja": "これはまだ逃げられないときの被害の抑制であり、勝つ方法ではない。次の隙間は立って離れるためにある。",
+        "ko": "이것은 아직 도망칠 수 없을 때 피해를 줄이는 일이지 이기는 방법이 아니다. 다음 틈은 일어서서 떠나는 데 쓴다."
+      }
+    },
+    {
+      "slug": "do-not-grab-the-foot",
+      "group": "ground",
+      "tab": "run",
+      "sources": [
+        "tark-kleck-2004-resisting"
+      ],
+      "title": {
+        "en": "Do not reach up and grab the kicking foot",
+        "th": "อย่ายื่นมือไปจับเท้าที่กำลังเตะ",
+        "zh": "不要伸手去抓正在踢来的脚",
+        "ja": "蹴ってくる足をつかもうと手を伸ばさない",
+        "ko": "차는 발을 잡으려고 손을 뻗지 않는다"
+      },
+      "say": {
+        "en": "I am getting up.",
+        "th": "ฉันจะลุก",
+        "zh": "我要站起来。",
+        "ja": "起きる。",
+        "ko": "나는 일어난다."
+      },
+      "do": {
+        "en": [
+          "Reaching for a foot can pull you flatter and closer.",
+          "Keep your arms for your head and your legs for space.",
+          "Use a gap to stand."
+        ],
+        "th": [
+          "การเอื้อมจับเท้าอาจดึงคุณให้ราบและใกล้ขึ้น",
+          "เก็บแขนไว้ป้องศีรษะ และขาไว้สร้างระยะ",
+          "ใช้ช่องเพื่อยืน"
+        ],
+        "zh": [
+          "伸手抓脚可能把你拉得更平、更近。",
+          "手臂留给护头，腿留给拉开距离。",
+          "利用空隙站起来。"
+        ],
+        "ja": [
+          "足をつかもうとすると、より平らに、より近くへ引かれることがある。",
+          "腕は頭の守りに、脚は距離に使う。",
+          "隙間を使って立つ。"
+        ],
+        "ko": [
+          "발을 잡으려 하면 더 납작하고 더 가깝게 끌려갈 수 있다.",
+          "팔은 머리를 지키는 데, 다리는 거리를 두는 데 쓴다.",
+          "틈을 써서 일어선다."
+        ]
+      },
+      "why": {
+        "en": "A grab from below spends the smaller person's guard. The useful move is the one that gets you upright.",
+        "th": "การจับจากด้านล่างใช้การ์ดของคนตัวเล็ก ท่าที่ใช้ได้คือท่าที่ทำให้คุณยืน",
+        "zh": "从下方去抓会耗掉较小的人的防护。有用的动作是能让你站起来的那个。",
+        "ja": "下からのつかみは小さい人の守りを使う。役立つ動きは、立てるようにする動きだ。",
+        "ko": "아래에서 잡는 일은 더 작은 사람의 방어를 소모한다. 쓸모 있는 동작은 나를 일으켜 세우는 동작이다."
+      }
+    },
+    {
+      "slug": "up-then-hospital",
+      "group": "ground",
+      "tab": "after",
+      "sources": [
+        "orr-2024-tbi-biomechanics"
+      ],
+      "title": {
+        "en": "After you are up, get medical care",
+        "th": "ลุกแล้ว ให้ไปรับการรักษา",
+        "zh": "站起来之后去就医",
+        "ja": "起きたら医療を受ける",
+        "ko": "일어난 뒤에는 진료를 받는다"
+      },
+      "say": {
+        "en": "I need a doctor.",
+        "th": "ฉันต้องพบแพทย์",
+        "zh": "我需要看医生。",
+        "ja": "医者が必要だ。",
+        "ko": "의사가 필요하다."
+      },
+      "do": {
+        "en": [
+          "If you were kicked or hit in the head, do not treat it as nothing.",
+          "Get to a safe place and seek care.",
+          "In Thailand, an ambulance is 1669."
+        ],
+        "th": [
+          "ถ้าถูกเตะหรือตีที่ศีรษะ อย่าถือว่าไม่เป็นไร",
+          "ไปที่ปลอดภัยและหาการรักษา",
+          "ในไทย รถพยาบาลคือ 1669"
+        ],
+        "zh": [
+          "如果头部被踢或被打，不要因为还能站就当作没事。",
+          "到安全的地方并寻求治疗。",
+          "在泰国，救护车是 1669。"
+        ],
+        "ja": [
+          "頭を蹴られたり打たれたりしたら、立てたから大丈夫と思わない。",
+          "安全な場所へ行き、手当てを求める。",
+          "タイでは救急車は1669。"
+        ],
+        "ko": [
+          "머리를 차이거나 맞았으면 섰다고 괜찮다고 여기지 않는다.",
+          "안전한 곳으로 가서 치료를 구한다.",
+          "태국에서 구급차는 1669다."
+        ]
+      },
+      "why": {
+        "en": "Brain injury can worsen after the blow. Getting away includes getting checked.",
+        "th": "การบาดเจ็บสมองอาจแย่ลงหลังถูกกระแทก การหนีรวมถึงการได้รับการตรวจ",
+        "zh": "脑损伤可能在撞击之后加重。逃脱包括接受检查。",
+        "ja": "脳のけがは打撃のあとで悪化しうる。逃げることには診てもらうことも含まれる。",
+        "ko": "뇌 손상은 맞은 뒤에 나빠질 수 있다. 벗어나는 일에는 검사를 받는 것도 포함된다."
+      }
+    },
+    {
+      "slug": "ground-then-people",
+      "group": "ground",
+      "tab": "run",
+      "sources": [
+        "philpot-2020-cctv"
+      ],
+      "title": {
+        "en": "From the ground, shout toward people",
+        "th": "จากพื้น ให้ตะโกนไปทางคน",
+        "zh": "在地上时，朝人群喊",
+        "ja": "地面から人の方へ叫ぶ",
+        "ko": "땅에서 사람 쪽으로 외친다"
+      },
+      "say": {
+        "en": "Help. I am on the ground.",
+        "th": "ช่วยด้วย ฉันอยู่บนพื้น",
+        "zh": "救命。我倒在地上。",
+        "ja": "助けて。倒れている。",
+        "ko": "도와주세요. 저는 땅에 있습니다."
+      },
+      "do": {
+        "en": [
+          "Shout a specific sentence even before you stand.",
+          "Use the shout to draw someone while you get up.",
+          "Move to those people, not back toward the attacker."
+        ],
+        "th": [
+          "ตะโกนประโยคที่ระบุแม้ก่อนลุก",
+          "ใช้เสียงเรียกคนขณะลุก",
+          "ไปหาคนเหล่านั้น ไม่กลับไปหาผู้ทำร้าย"
+        ],
+        "zh": [
+          "即使还没站起来，也喊一句具体的话。",
+          "一边站起来，一边用喊声引人过来。",
+          "走向那些人，不要回到攻击者那边。"
+        ],
+        "ja": [
+          "起きる前でも具体的な一文を叫ぶ。",
+          "起き上がるあいだ、その声で人を呼ぶ。",
+          "攻撃者の方ではなく、その人たちの方へ動く。"
+        ],
+        "ko": [
+          "일어나기 전이라도 구체적인 문장을 외친다.",
+          "일어나는 동안 그 소리로 사람을 부른다.",
+          "가해자 쪽이 아니라 그 사람들 쪽으로 간다."
+        ]
+      },
+      "why": {
+        "en": "Help is more likely when the need is obvious. The ground makes the need obvious. Use that, then leave.",
+        "th": "ความช่วยเหลือมีโอกาสมากขึ้นเมื่อความต้องการชัด พื้นทำให้ความต้องการชัด ใช้มัน แล้วจากไป",
+        "zh": "需要很明显时，帮助更可能出现。倒地会让需要变得明显。利用这一点，然后离开。",
+        "ja": "必要が明らかなとき、助けは起きやすい。地面は必要を明らかにする。それを使い、それから離れる。",
+        "ko": "필요가 분명할 때 도움이 더 잘 온다. 땅은 그 필요를 분명하게 만든다. 그것을 쓰고 떠난다."
+      }
+    },
+    {
+      "slug": "do-not-stand-and-trade",
+      "group": "many",
+      "tab": "run",
+      "sources": [
+        "tark-kleck-2004-resisting"
+      ],
+      "title": {
+        "en": "If you are outnumbered, do not stand and trade",
+        "th": "ถ้าจำนวนน้อยกว่า อย่ายืนแลกหมัด",
+        "zh": "寡不敌众时，不要站着对打",
+        "ja": "多勢なら立って打ち合わない",
+        "ko": "수가 밀리면 서서 주고받지 않는다"
+      },
+      "say": {
+        "en": "I am leaving.",
+        "th": "ฉันจะไป",
+        "zh": "我要离开。",
+        "ja": "離れる。",
+        "ko": "나는 떠난다."
+      },
+      "do": {
+        "en": [
+          "Do not square up to several people.",
+          "Move toward an exit or toward other witnesses.",
+          "Shout as you go."
+        ],
+        "th": [
+          "อย่าตั้งท่าสู้กับหลายคน",
+          "ไปทางออกหรือไปหาพยานคนอื่น",
+          "ตะโกนขณะไป"
+        ],
+        "zh": [
+          "不要摆开架势对付好几个人。",
+          "走向出口或其他目击者。",
+          "边走边喊。"
+        ],
+        "ja": [
+          "複数の相手に構えを取らない。",
+          "出口か他の目撃者の方へ動く。",
+          "行きながら叫ぶ。"
+        ],
+        "ko": [
+          "여러 사람을 상대로 자세를 잡지 않는다.",
+          "출구나 다른 목격자 쪽으로 간다.",
+          "가면서 외친다."
+        ]
+      },
+      "why": {
+        "en": "Numbers multiply reach. The smaller or fewer side does not win by staying in the middle.",
+        "th": "จำนวนเพิ่มระยะเอื้อม ฝ่ายที่เล็กกว่าหรือน้อยกว่าไม่ชนะด้วยการอยู่กลางวง",
+        "zh": "人数会放大触及范围。较小或较少的一方，不会因为留在中间而取胜。",
+        "ja": "人数は届く範囲を増やす。小さい側、少ない側は、真ん中に残っても勝てない。",
+        "ko": "수는 닿는 범위를 늘린다. 더 작거나 적은 쪽은 한가운데 남는다고 이기지 않는다."
+      }
+    },
+    {
+      "slug": "one-exit-not-hero",
+      "group": "many",
+      "tab": "run",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "Take one exit. Do not go back for others unless you can do it safely",
+        "th": "ใช้ทางออกหนึ่งทาง อย่ากลับไปหาคนอื่นถ้าทำอย่างปลอดภัยไม่ได้",
+        "zh": "走一个出口。除非能安全做到，否则不要回去找别人",
+        "ja": "出口は一つ。安全にできないなら他の人のために戻らない",
+        "ko": "출구 하나로 나간다. 안전하게 할 수 없으면 다른 사람 때문에 돌아가지 않는다"
+      },
+      "say": {
+        "en": "I am getting out.",
+        "th": "ฉันจะออก",
+        "zh": "我要出去。",
+        "ja": "出る。",
+        "ko": "나는 나간다."
+      },
+      "do": {
+        "en": [
+          "Leave by the safest route you can see.",
+          "Call others to come with you, but do not let their delay keep you in the danger.",
+          "Tell police who is still inside when you are safe."
+        ],
+        "th": [
+          "ออกทางที่ปลอดภัยที่สุดที่เห็น",
+          "เรียกคนอื่นให้ออกด้วย แต่อย่าให้ความลังเลของเขาค้างคุณไว้",
+          "เมื่อปลอดภัย บอกตำรวจว่าใครยังอยู่ข้างใน"
+        ],
+        "zh": [
+          "从你能看见的最安全路线离开。",
+          "叫其他人一起走，但不要让他们的犹豫把你留在危险里。",
+          "安全后告诉警察谁还在里面。"
+        ],
+        "ja": [
+          "見える最も安全な道で出る。",
+          "他の人にも来るよう言うが、ためらいで危険の中に残らない。",
+          "安全になってから、まだ中にいる人を警察に言う。"
+        ],
+        "ko": [
+          "보이는 가장 안전한 길로 나간다.",
+          "다른 사람에게도 같이 가자고 하되, 그들의 망설임이 나를 위험에 붙잡아 두지 않게 한다.",
+          "안전해진 뒤 누가 아직 안에 있는지 경찰에 말한다."
+        ]
+      },
+      "why": {
+        "en": "Official run advice is to encourage others and not let hesitation stop the escape. A smaller person cannot carry a fight against a group.",
+        "th": "คำแนะนำให้วิ่งอย่างเป็นทางการคือชวนคนอื่น และไม่ให้ความลังเลหยุดการหนี คนตัวเล็กแบกการต่อสู้กับกลุ่มไม่ได้",
+        "zh": "官方的逃跑建议是鼓励他人，并且不让犹豫阻止逃脱。较小的人无法独自对抗一群人。",
+        "ja": "公式の逃走助言は、他の人を促し、ためらいで逃走を止めないことだ。小さい人は集団との喧嘩を一人で背負えない。",
+        "ko": "공식적인 도주 안내는 다른 사람을 격려하되 망설임이 탈출을 막지 않게 하라는 것이다. 더 작은 사람은 무리와의 싸움을 혼자 감당할 수 없다."
+      }
+    },
+    {
+      "slug": "split-is-the-danger",
+      "group": "many",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Do not let a group move you away from people",
+        "th": "อย่าให้กลุ่มพาคุณออกจากสายตาคน",
+        "zh": "不要让一群人把你带离别人的视线",
+        "ja": "集団に人目から離されない",
+        "ko": "무리가 나를 사람들 시야에서 떼어 내지 못하게 한다"
+      },
+      "say": {
+        "en": "I am staying where people can see me.",
+        "th": "ฉันจะอยู่ที่คนมองเห็น",
+        "zh": "我留在别人看得见的地方。",
+        "ja": "見える場所に残る。",
+        "ko": "나는 사람들이 볼 수 있는 곳에 있는다."
+      },
+      "do": {
+        "en": [
+          "If several people try to steer you to a quieter place, stop and refuse.",
+          "Sit or stand where staff can see you.",
+          "Ask one specific person to stay with you."
+        ],
+        "th": [
+          "ถ้าหลายคนพยายามพาคุณไปที่เงียบ ให้หยุดและปฏิเสธ",
+          "นั่งหรือยืนที่เจ้าหน้าที่มองเห็น",
+          "ขอให้คนที่ระบุได้อยู่กับคุณ"
+        ],
+        "zh": [
+          "如果几个人想把你带到更安静的地方，停下来并拒绝。",
+          "坐或站在工作人员看得见的地方。",
+          "请一个具体的人留在你身边。"
+        ],
+        "ja": [
+          "複数人が静かな場所へ動かそうとしたら止まり、断る。",
+          "職員から見える場所に座るか立つ。",
+          "特定の人に一緒にいてほしいと頼む。"
+        ],
+        "ko": [
+          "여러 사람이 더 조용한 곳으로 데려가려 하면 멈추고 거절한다.",
+          "직원이 볼 수 있는 곳에 앉거나 선다.",
+          "특정한 사람에게 옆에 있어 달라고 한다."
+        ]
+      },
+      "why": {
+        "en": "A group can isolate someone who would not be isolated by one person. Staying visible is the defence.",
+        "th": "กลุ่มแยกคนที่คนเดียวแยกไม่ได้ การอยู่ในสายตาคือการป้องกัน",
+        "zh": "一群人能孤立一个本来不会被一个人孤立的人。留在视线里就是防护。",
+        "ja": "集団は、一人では孤立させられない人を孤立させられる。見える場所に残ることが守りだ。",
+        "ko": "무리는 한 사람으로는 고립시키지 못할 사람을 고립시킬 수 있다. 보이는 곳에 있는 것이 방어다."
+      }
+    },
+    {
+      "slug": "friend-walks-you",
+      "group": "many",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Ask one friend to walk you out",
+        "th": "ขอให้เพื่อนคนหนึ่งเดินออกไปกับคุณ",
+        "zh": "请一个朋友陪你走出去",
+        "ja": "友人一人に出口まで歩いてもらう",
+        "ko": "친구 한 명에게 같이 나가 달라고 한다"
+      },
+      "say": {
+        "en": "Walk with me to the exit.",
+        "th": "เดินไปทางออกกับฉัน",
+        "zh": "陪我走到出口。",
+        "ja": "出口まで一緒に歩いて。",
+        "ko": "출구까지 같이 가 줘."
+      },
+      "do": {
+        "en": [
+          "Ask one person, by name if you can.",
+          "Leave together.",
+          "Do not stop outside to finish the argument."
+        ],
+        "th": [
+          "ขอคนหนึ่ง ถ้าได้ให้เรียกชื่อ",
+          "ออกไปด้วยกัน",
+          "อย่าหยุดข้างนอกเพื่อจบการเถียง"
+        ],
+        "zh": [
+          "请一个人，如果可以就叫出名字。",
+          "一起离开。",
+          "不要停在外面把争吵说完。"
+        ],
+        "ja": [
+          "一人に頼む。できるなら名前で。",
+          "一緒に出る。",
+          "外で口論を終わらせるために止まらない。"
+        ],
+        "ko": [
+          "한 사람에게 부탁한다. 할 수 있으면 이름을 부른다.",
+          "함께 나간다.",
+          "밖에서 말다툼을 끝내려고 멈추지 않는다."
+        ]
+      },
+      "why": {
+        "en": "One companion changes the opportunity. The point is to leave, not to gather a crowd for a fight.",
+        "th": "เพื่อนหนึ่งคนเปลี่ยนโอกาส จุดคือจากไป ไม่ใช่รวมฝูงเพื่อสู้",
+        "zh": "一个同伴会改变机会。重点是离开，不是召集一群人去打架。",
+        "ja": "同伴が一人いると機会が変わる。要点は離れることであり、喧嘩のために人を集めることではない。",
+        "ko": "동행 한 명이 기회를 바꾼다. 요점은 떠나는 것이지 싸우려고 무리를 모으는 것이 아니다."
+      }
+    },
+    {
+      "slug": "if-surrounded-talk-and-move",
+      "group": "many",
+      "tab": "run",
+      "sources": [
+        "engel-2020-deescalation-review"
+      ],
+      "title": {
+        "en": "If surrounded, keep talking and keep edging out",
+        "th": "ถ้าถูกห้อม ให้พูดต่อและขยับออก",
+        "zh": "被围住时，继续说话并慢慢往外移",
+        "ja": "囲まれたら話し続け、外へずれる",
+        "ko": "둘러싸이면 말을 이어 가며 밖으로 옮긴다"
+      },
+      "say": {
+        "en": "I do not want trouble. I am leaving.",
+        "th": "ฉันไม่ต้องการเรื่อง ฉันจะไป",
+        "zh": "我不想惹事。我要离开。",
+        "ja": "面倒は要らない。離れる。",
+        "ko": "나는 일을 키우고 싶지 않다. 떠난다."
+      },
+      "do": {
+        "en": [
+          "Keep your voice level.",
+          "Do not insult the group.",
+          "Edge toward the opening rather than standing in the centre."
+        ],
+        "th": [
+          "ให้เสียงเรียบ",
+          "อย่าดูถูกกลุ่ม",
+          "ขยับไปทางช่อง อย่ายืนกลาง"
+        ],
+        "zh": [
+          "保持声音平稳。",
+          "不要侮辱这群人。",
+          "朝开口处挪，不要站在正中间。"
+        ],
+        "ja": [
+          "声を平らに保つ。",
+          "集団を侮辱しない。",
+          "真ん中に立たず、開きの方へずれる。"
+        ],
+        "ko": [
+          "목소리를 고르게 유지한다.",
+          "무리를 모욕하지 않는다.",
+          "한가운데 서지 말고 열린 쪽으로 옮긴다."
+        ]
+      },
+      "why": {
+        "en": "A group contest rewards whoever can escalate. Edging out is how a smaller person leaves without feeding it.",
+        "th": "การแข่งกับกลุ่มให้รางวัลคนที่ทำให้เรื่องแรงขึ้น การขยับออกคือวิธีที่คนตัวเล็กจากไปโดยไม่เลี้ยงเรื่อง",
+        "zh": "和一群人对峙，会奖励那个把事情升级的人。慢慢移出去，是较小的人离开而不把事情喂大的办法。",
+        "ja": "集団との争いは、事を大きくする側に有利だ。外へずれることは、小さい人が事を育てずに離れる方法だ。",
+        "ko": "무리와의 대결은 일을 키우는 쪽에 유리하다. 밖으로 옮기는 것은 더 작은 사람이 일을 키우지 않고 떠나는 방법이다."
+      }
+    },
+    {
+      "slug": "after-group-attack",
+      "group": "many",
+      "tab": "after",
+      "sources": [
+        "th-gov-emergency-list"
+      ],
+      "title": {
+        "en": "After a group attack, get safe and report",
+        "th": "หลังถูกกลุ่มทำร้าย ให้ปลอดภัยแล้วแจ้ง",
+        "zh": "被一群人袭击后，先安全，再报告",
+        "ja": "集団に襲われたあと、安全を確保し届け出る",
+        "ko": "무리에게 공격당한 뒤에는 안전해진 다음 신고한다"
+      },
+      "say": {
+        "en": "I am safe. I am calling.",
+        "th": "ฉันปลอดภัย ฉันจะโทร",
+        "zh": "我安全了。我要打电话。",
+        "ja": "安全だ。電話する。",
+        "ko": "나는 안전하다. 전화한다."
+      },
+      "do": {
+        "en": [
+          "Go to people or a staffed place.",
+          "Call police. In Thailand, 191.",
+          "Seek medical care if you were hit. In Thailand, 1669."
+        ],
+        "th": [
+          "ไปหาคนหรือที่ที่มีเจ้าหน้าที่",
+          "โทรตำรวจ ในไทยคือ 191",
+          "ถ้าถูกตี ให้หาการรักษา ในไทยคือ 1669"
+        ],
+        "zh": [
+          "走向人群或有工作人员的地方。",
+          "报警。在泰国打 191。",
+          "如果被打，寻求医疗。在泰国打 1669。"
+        ],
+        "ja": [
+          "人か職員のいる場所へ行く。",
+          "警察に電話する。タイでは191。",
+          "打たれたら医療を求める。タイでは1669。"
+        ],
+        "ko": [
+          "사람이나 직원이 있는 곳으로 간다.",
+          "경찰에 전화한다. 태국에서는 191.",
+          "맞았으면 치료를 구한다. 태국에서는 1669."
+        ]
+      },
+      "why": {
+        "en": "The incident is not over when the group leaves. Reporting and care are part of getting away.",
+        "th": "เหตุยังไม่จบเมื่อกลุ่มจากไป การแจ้งและการรักษาเป็นส่วนของการหนี",
+        "zh": "那群人离开后，事情并没有结束。报告和治疗是逃脱的一部分。",
+        "ja": "集団が去っても事は終わらない。届け出と手当ては逃げることの一部だ。",
+        "ko": "무리가 떠나도 일은 끝나지 않는다. 신고와 치료는 벗어나는 일의 일부다."
+      }
+    },
+    {
+      "slug": "miss-the-empty-carriage",
+      "group": "transit",
+      "tab": "run",
+      "sources": [
+        "gekoski-2017-public-transport"
+      ],
+      "title": {
+        "en": "On a train, do not choose the empty carriage",
+        "th": "บนรถไฟ อย่าเลือกตู้ที่ว่าง",
+        "zh": "在火车上，不要选空车厢",
+        "ja": "電車では空いた車両を選ばない",
+        "ko": "기차에서는 빈 칸을 고르지 않는다"
+      },
+      "say": {
+        "en": "I am sitting where people are.",
+        "th": "ฉันจะนั่งที่ที่มีคน",
+        "zh": "我坐在有人的地方。",
+        "ja": "人のいる所に座る。",
+        "ko": "나는 사람이 있는 곳에 앉는다."
+      },
+      "do": {
+        "en": [
+          "Choose a carriage with other passengers or near staff.",
+          "Avoid the empty end if it makes you uneasy.",
+          "If someone follows you between carriages, move toward people."
+        ],
+        "th": [
+          "เลือกตู้ที่มีผู้โดยสารอื่นหรือใกล้เจ้าหน้าที่",
+          "เลี่ยงท้ายตู้ที่ว่างถ้าทำให้ไม่สบายใจ",
+          "ถ้ามีคนตามระหว่างตู้ ให้ย้ายไปหาคน"
+        ],
+        "zh": [
+          "选有其他乘客或靠近工作人员的车厢。",
+          "如果空着的一端让你不安，就避开。",
+          "如果有人跟着你换车厢，就移向人群。"
+        ],
+        "ja": [
+          "他の乗客がいるか職員に近い車両を選ぶ。",
+          "空いた端が不安なら避ける。",
+          "車両を移るあいだについてこられたら人の方へ移る。"
+        ],
+        "ko": [
+          "다른 승객이 있거나 직원 가까운 칸을 고른다.",
+          "빈 끝이 불안하면 피한다.",
+          "칸을 옮기는 동안 누가 따라오면 사람 쪽으로 옮긴다."
+        ]
+      },
+      "why": {
+        "en": "Public transport research treats isolation as part of the risk. Other passengers are a smaller person's cover.",
+        "th": "งานวิจัยขนส่งสาธารณะถือว่าการอยู่ลำพังเป็นส่วนของความเสี่ยง ผู้โดยสารคนอื่นคือที่กำบังของคนตัวเล็ก",
+        "zh": "公共交通研究把孤立视为风险的一部分。其他乘客是较小的人的掩护。",
+        "ja": "公共交通の研究は孤立を危険の一部と扱う。他の乗客は小さい人の覆いだ。",
+        "ko": "대중교통 연구는 고립을 위험의 일부로 본다. 다른 승객은 더 작은 사람의 가림막이다."
+      }
+    },
+    {
+      "slug": "bus-stop-light",
+      "group": "transit",
+      "tab": "run",
+      "sources": [
+        "loukaitou-sideris-1999-bus-stop"
+      ],
+      "title": {
+        "en": "Wait for the bus where it is lit",
+        "th": "รอรถเมล์ที่ที่มีไฟ",
+        "zh": "在有灯的地方等公交",
+        "ja": "明かりのある所でバスを待つ",
+        "ko": "불 밝은 곳에서 버스를 기다린다"
+      },
+      "say": {
+        "en": "I am waiting under the light.",
+        "th": "ฉันจะรอใต้ไฟ",
+        "zh": "我在灯下等。",
+        "ja": "明かりの下で待つ。",
+        "ko": "나는 불 아래에서 기다린다."
+      },
+      "do": {
+        "en": [
+          "Stand at the lit, visible part of the stop.",
+          "If the stop feels wrong, wait in a nearby shop and come back when the bus is due.",
+          "Sit near the driver if you can."
+        ],
+        "th": [
+          "ยืนส่วนที่สว่างและมองเห็นของป้าย",
+          "ถ้าป้ายรู้สึกไม่ดี ให้รอในร้านใกล้ๆ แล้วกลับเมื่อรถใกล้มา",
+          "ถ้านั่งได้ ให้นั่งใกล้คนขับ"
+        ],
+        "zh": [
+          "站在站台明亮、看得见的位置。",
+          "如果站台感觉不对，就在附近商店等，车快到时再回来。",
+          "如果可以，坐在司机附近。"
+        ],
+        "ja": [
+          "停留所の明るく見える場所に立つ。",
+          "停留所が不安なら近くの店で待ち、バスが来る頃に戻る。",
+          "できるなら運転手の近くに座る。"
+        ],
+        "ko": [
+          "정류장의 밝고 보이는 곳에 선다.",
+          "정류장이 불안하면 근처 가게에서 기다렸다가 버스가 올 때 돌아온다.",
+          "할 수 있으면 운전사 가까이에 앉는다."
+        ]
+      },
+      "why": {
+        "en": "A stop can be a waiting trap. Light and the driver shorten the time you are alone.",
+        "th": "ป้ายรออาจเป็นกับดัก แสงและคนขับลดเวลาที่คุณอยู่คนเดียว",
+        "zh": "车站可能变成等待的陷阱。灯光和司机能缩短你独自一人的时间。",
+        "ja": "停留所は待つ罠になりうる。明かりと運転手は、一人でいる時間を短くする。",
+        "ko": "정류장은 기다리는 덫이 될 수 있다. 불과 운전사는 혼자 있는 시간을 줄인다."
+      }
+    },
+    {
+      "slug": "taxi-licensed",
+      "group": "transit",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Use a licensed taxi, and check the plate",
+        "th": "ใช้แท็กซี่ที่มีใบอนุญาต และตรวจป้าย",
+        "zh": "乘坐正规出租车，并核对车牌",
+        "ja": "許可のあるタクシーを使い、番号を確かめる",
+        "ko": "허가된 택시를 타고 번호를 확인한다"
+      },
+      "say": {
+        "en": "I booked this car.",
+        "th": "ฉันจองรถคันนี้",
+        "zh": "这辆车是我叫的。",
+        "ja": "この車を呼んだ。",
+        "ko": "나는 이 차를 불렀다."
+      },
+      "do": {
+        "en": [
+          "Use a licensed cab or a known booking, not a stranger's offer.",
+          "Check the plate matches the booking before you get in.",
+          "Sit behind the driver if you can, and share the trip with someone."
+        ],
+        "th": [
+          "ใช้แท็กซี่ที่มีใบอนุญาตหรือการจองที่รู้จัก ไม่ใช่ข้อเสนอของคนแปลกหน้า",
+          "ตรวจว่าป้ายตรงกับการจองก่อนขึ้น",
+          "ถ้านั่งได้ ให้นั่งหลังคนขับ และแชร์การเดินทางกับใครสักคน"
+        ],
+        "zh": [
+          "乘坐正规出租车或已知的预约车，不接受陌生人的邀请。",
+          "上车前核对车牌与预约是否一致。",
+          "如果可以，坐在司机后面，并把行程发给一个人。"
+        ],
+        "ja": [
+          "知らない人の誘いではなく、許可のあるタクシーか知っている予約を使う。",
+          "乗る前に番号が予約と合うか確かめる。",
+          "できるなら運転手の後ろに座り、行程を誰かに送る。"
+        ],
+        "ko": [
+          "모르는 사람의 제안이 아니라 허가된 택시나 아는 예약을 쓴다.",
+          "타기 전에 번호가 예약과 맞는지 확인한다.",
+          "할 수 있으면 운전사 뒤에 앉고, 이동을 누군가에게 알린다."
+        ]
+      },
+      "why": {
+        "en": "An unlicensed car is a closed room with a stranger driving. The check happens before the door shuts.",
+        "th": "รถไม่มีใบอนุญาตคือห้องปิดที่มีคนแปลกหน้าขับ การตรวจเกิดก่อนประตูปิด",
+        "zh": "无证车辆是陌生人驾驶的封闭房间。核对发生在车门关上之前。",
+        "ja": "無許可の車は、知らない人が運転する閉じた部屋だ。確認はドアが閉まる前に行う。",
+        "ko": "무허가 차는 모르는 사람이 운전하는 닫힌 방이다. 확인은 문이 닫히기 전에 한다."
+      }
+    },
+    {
+      "slug": "if-driver-changes-route",
+      "group": "transit",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "If the driver leaves the route, say so and get out where it is safe",
+        "th": "ถ้าคนขับออกนอกเส้นทาง ให้พูดและลงที่ปลอดภัย",
+        "zh": "如果司机偏离路线，说出来，并在安全处下车",
+        "ja": "運転手が道を外れたら言い、安全な所で降りる",
+        "ko": "운전사가 경로를 벗어나면 말하고 안전한 곳에서 내린다"
+      },
+      "say": {
+        "en": "Stop here. This is not the route.",
+        "th": "จอดตรงนี้ นี่ไม่ใช่เส้นทาง",
+        "zh": "在这里停。这不是路线。",
+        "ja": "ここで止めて。この道ではない。",
+        "ko": "여기서 세워. 이 길이 아니다."
+      },
+      "do": {
+        "en": [
+          "Say clearly that the route is wrong.",
+          "Ask to stop at a lit, busy place.",
+          "If you feel in danger, call emergency services and get out when it is safe."
+        ],
+        "th": [
+          "พูดชัดว่าเส้นทางผิด",
+          "ขอให้จอดที่ที่มีไฟและมีคน",
+          "ถ้ารู้สึกอันตราย ให้โทรฉุกเฉินและลงเมื่อปลอดภัย"
+        ],
+        "zh": [
+          "清楚说路线不对。",
+          "要求停在有灯、有人的地方。",
+          "如果感到危险，拨打紧急电话，并在安全时下车。"
+        ],
+        "ja": [
+          "道が違うとはっきり言う。",
+          "明るく人のいる場所で止めるよう頼む。",
+          "危険を感じたら緊急に電話し、安全なときに降りる。"
+        ],
+        "ko": [
+          "경로가 틀렸다고 분명히 말한다.",
+          "불 밝고 사람 있는 곳에 세워 달라고 한다.",
+          "위험하면 긴급 전화를 하고 안전할 때 내린다."
+        ]
+      },
+      "why": {
+        "en": "A moving car removes exits. Naming the problem early, while you can still stop in public, matters more than waiting.",
+        "th": "รถที่กำลังวิ่งตัดทางออก การบอกปัญหาแต่เนิ่น ขณะยังจอดในที่สาธารณะได้ สำคัญกว่ารอ",
+        "zh": "行驶中的车会去掉出口。趁还能在公共场所停下时早点说出问题，比等待更重要。",
+        "ja": "動いている車は出口を消す。まだ公共の場所で止められるうちに早く言うことが、待つより大事だ。",
+        "ko": "움직이는 차는 출구를 없앤다. 아직 공공장소에서 멈출 수 있을 때 일찍 말하는 것이 기다리는 것보다 중요하다."
+      }
+    },
+    {
+      "slug": "do-not-get-in-if-unsure",
+      "group": "transit",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "If the car feels wrong, do not get in",
+        "th": "ถ้ารถรู้สึกผิด อย่าขึ้น",
+        "zh": "如果这辆车不对劲，不要上车",
+        "ja": "車がおかしければ乗らない",
+        "ko": "차가 이상하면 타지 않는다"
+      },
+      "say": {
+        "en": "I am not getting in.",
+        "th": "ฉันจะไม่ขึ้น",
+        "zh": "我不上车。",
+        "ja": "乗らない。",
+        "ko": "나는 타지 않는다."
+      },
+      "do": {
+        "en": [
+          "Trust the mismatch: wrong plate, wrong driver, no booking.",
+          "Step back to the kerb where people are.",
+          "Book again or call someone."
+        ],
+        "th": [
+          "เชื่อความไม่ตรง ป้ายผิด คนขับผิด ไม่มีการจอง",
+          "ถอยไปขอบทางที่ที่มีคน",
+          "จองใหม่หรือโทรหาใครสักคน"
+        ],
+        "zh": [
+          "相信这种不一致：车牌不对、司机不对、没有预约。",
+          "退回路边有人的地方。",
+          "重新叫车或给别人打电话。"
+        ],
+        "ja": [
+          "番号違い、運転手違い、予約なしという食い違いを信じる。",
+          "人のいる縁石へ下がる。",
+          "呼び直すか誰かに電話する。"
+        ],
+        "ko": [
+          "번호가 다르거나, 운전사가 다르거나, 예약이 없는 불일치를 믿는다.",
+          "사람이 있는 길가로 물러선다.",
+          "다시 부르거나 누군가에게 전화한다."
+        ]
+      },
+      "why": {
+        "en": "Refusing before the door closes is easier than escaping after it closes.",
+        "th": "การปฏิเสธก่อนประตูปิดง่ายกว่าการหนีหลังประตูปิด",
+        "zh": "在车门关上之前拒绝，比关上门之后再逃更容易。",
+        "ja": "ドアが閉まる前に断る方が、閉まったあとに逃げるより易しい。",
+        "ko": "문이 닫히기 전에 거절하는 편이 닫힌 뒤에 도망치는 것보다 쉽다."
+      }
+    },
+    {
+      "slug": "platform-edge",
+      "group": "transit",
+      "tab": "run",
+      "sources": [
+        "gekoski-2017-public-transport"
+      ],
+      "title": {
+        "en": "On a platform, stand away from the edge and near people",
+        "th": "บนชานชาลา ยืนห่างขอบและใกล้คน",
+        "zh": "在站台上远离边缘，靠近人群",
+        "ja": "ホームでは端から離れ、人の近くに立つ",
+        "ko": "승강장에서는 가장자리에서 떨어지고 사람 가까이에 선다"
+      },
+      "say": {
+        "en": "I am standing back.",
+        "th": "ฉันจะยืนถอย",
+        "zh": "我往后站。",
+        "ja": "下がって立つ。",
+        "ko": "나는 뒤로 선다."
+      },
+      "do": {
+        "en": [
+          "Keep back from the edge.",
+          "Stand where other passengers or cameras are.",
+          "If someone crowds you, move toward staff or a busier part of the platform."
+        ],
+        "th": [
+          "ยืนห่างขอบ",
+          "ยืนที่ผู้โดยสารอื่นหรือกล้องอยู่",
+          "ถ้ามีคนเบียด ให้ย้ายไปหาเจ้าหน้าที่หรือส่วนที่คนมากกว่า"
+        ],
+        "zh": [
+          "离边缘远一点。",
+          "站在其他乘客或摄像头附近。",
+          "如果有人挤你，移向工作人员或站台更热闹的地方。"
+        ],
+        "ja": [
+          "端から離れる。",
+          "他の乗客かカメラのある所に立つ。",
+          "詰め寄られたら職員か人の多い所へ移る。"
+        ],
+        "ko": [
+          "가장자리에서 떨어진다.",
+          "다른 승객이나 카메라가 있는 곳에 선다.",
+          "누가 밀착하면 직원이나 사람이 더 많은 곳으로 옮긴다."
+        ]
+      },
+      "why": {
+        "en": "The edge is a hazard even without an attacker. Crowding plus the edge is worse for a smaller person.",
+        "th": "ขอบเป็นอันตรายแม้ไม่มีผู้ทำร้าย การเบียดบวกขอบแย่กว่าสำหรับคนตัวเล็ก",
+        "zh": "即使没有攻击者，边缘也是危险。拥挤加上边缘，对较小的人更糟。",
+        "ja": "端は攻撃者がいなくても危険だ。混雑と端が重なると、小さい人にはさらに悪い。",
+        "ko": "가장자리는 가해자가 없어도 위험하다. 붐빔과 가장자리가 겹치면 더 작은 사람에게 더 나쁘다."
+      }
+    },
+    {
+      "slug": "last-service",
+      "group": "transit",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Know the last service before you need it",
+        "th": "รู้เที่ยวสุดท้ายก่อนต้องใช้",
+        "zh": "在需要之前就知道末班车",
+        "ja": "必要になる前に最終便を知る",
+        "ko": "필요해지기 전에 막차를 안다"
+      },
+      "say": {
+        "en": "I know the last train.",
+        "th": "ฉันรู้รถไฟเที่ยวสุดท้าย",
+        "zh": "我知道末班火车。",
+        "ja": "最終電車を知っている。",
+        "ko": "나는 막차를 안다."
+      },
+      "do": {
+        "en": [
+          "Check the last bus or train before you go out.",
+          "If you will miss it, arrange the ride home earlier.",
+          "Do not accept a stranger's lift because the last service has gone."
+        ],
+        "th": [
+          "ตรวจรถเมล์หรือรถไฟเที่ยวสุดท้ายก่อนออกไป",
+          "ถ้าจะไม่ทัน ให้จัดการรถกลับแต่เนิ่น",
+          "อย่ารับรถคนแปลกหน้าเพราะเที่ยวสุดท้ายหมดแล้ว"
+        ],
+        "zh": [
+          "出门前查清末班公交或火车。",
+          "如果会赶不上，就早点安排回家的车。",
+          "不要因为末班车没了就接受陌生人的车。"
+        ],
+        "ja": [
+          "出る前に最終のバスか電車を確かめる。",
+          "間に合わないなら、帰り道を早めに手配する。",
+          "最終がなくなったからといって知らない人の車に乗らない。"
+        ],
+        "ko": [
+          "나가기 전에 막차 버스나 기차를 확인한다.",
+          "놓칠 것 같으면 귀가 차를 일찍 마련한다.",
+          "막차가 끊겼다고 모르는 사람의 차를 타지 않는다."
+        ]
+      },
+      "why": {
+        "en": "A missed last service is when people take unsafe rides. Knowing the time keeps that choice from being forced.",
+        "th": "การพลาดเที่ยวสุดท้ายคือตอนที่คนขึ้นรถที่ไม่ปลอดภัย การรู้เวลาทำให้ตัวเลือกนั้นไม่ถูกบังคับ",
+        "zh": "错过末班车时，人们更容易坐上不安全的车。知道时间，就不会被迫做这个选择。",
+        "ja": "最終に乗り遅れる時が、安全でない車に乗る時だ。時刻を知っていれば、その選択を強いられない。",
+        "ko": "막차를 놓친 때가 안전하지 않은 차를 타는 때다. 시각을 알면 그 선택을 강요받지 않는다."
+      }
+    },
+    {
+      "slug": "share-the-trip",
+      "group": "transit",
+      "tab": "run",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Share the trip details",
+        "th": "แชร์รายละเอียดการเดินทาง",
+        "zh": "把行程告诉别人",
+        "ja": "行程を共有する",
+        "ko": "이동 내용을 공유한다"
+      },
+      "say": {
+        "en": "I am sending you the car and the route.",
+        "th": "ฉันจะส่งรถและเส้นทางให้",
+        "zh": "我把车牌和路线发给你。",
+        "ja": "車と道順を送る。",
+        "ko": "차와 경로를 보내겠다."
+      },
+      "do": {
+        "en": [
+          "Send the plate, the route, or the live trip to one person.",
+          "Message when you arrive.",
+          "If the trip changes, send the change."
+        ],
+        "th": [
+          "ส่งป้าย เส้นทาง หรือการเดินทางสดให้คนหนึ่ง",
+          "ส่งข้อความเมื่อถึง",
+          "ถ้าการเดินทางเปลี่ยน ให้ส่งการเปลี่ยน"
+        ],
+        "zh": [
+          "把车牌、路线或实时行程发给一个人。",
+          "到达时发消息。",
+          "行程变了，就发出变更。"
+        ],
+        "ja": [
+          "番号、道順、または進行中の行程を一人に送る。",
+          "着いたら連絡する。",
+          "行程が変わったら変更を送る。"
+        ],
+        "ko": [
+          "번호, 경로, 또는 실시간 이동을 한 사람에게 보낸다.",
+          "도착하면 연락한다.",
+          "이동이 바뀌면 변경을 보낸다."
+        ]
+      },
+      "why": {
+        "en": "A shared trip means someone else knows where you should be. That is help that starts before you can call.",
+        "th": "การเดินทางที่แชร์หมายความว่ามีคนอื่นรู้ว่าคุณควรอยู่ที่ไหน ความช่วยเหลือนั้นเริ่มก่อนคุณจะโทรได้",
+        "zh": "分享行程意味着还有别人知道你应该在哪里。这种帮助在你能打电话之前就开始了。",
+        "ja": "共有した行程は、他の人があなたのいるべき場所を知っているということだ。その助けは、電話できる前に始まる。",
+        "ko": "공유한 이동은 다른 사람이 내가 있어야 할 곳을 안다는 뜻이다. 그 도움은 내가 전화하기 전에 시작된다."
+      }
+    },
+    {
+      "slug": "most-harm-is-known",
+      "group": "women",
+      "tab": "women",
+      "sources": [
+        "who-2021-prevalence"
+      ],
+      "title": {
+        "en": "Most harm to women is from someone known",
+        "th": "อันตรายต่อผู้หญิงส่วนใหญ่มาจากคนที่รู้จัก",
+        "zh": "对女性的伤害大多来自认识的人",
+        "ja": "女性への害の多くは知っている人から",
+        "ko": "여성에 대한 해악의 대부분은 아는 사람에게서 온다"
+      },
+      "say": {
+        "en": "I can leave a person I know.",
+        "th": "ฉันจากคนที่รู้จักได้",
+        "zh": "我可以离开一个我认识的人。",
+        "ja": "知っている人からも離れられる。",
+        "ko": "나는 아는 사람에게서도 떠날 수 있다."
+      },
+      "do": {
+        "en": [
+          "Do not assume danger only looks like a stranger.",
+          "If a partner or acquaintance threatens you, treat that as real.",
+          "Plan the exit with someone you trust, or with a local service."
+        ],
+        "th": [
+          "อย่าคิดว่าอันตรายมีหน้าตาเป็นคนแปลกหน้าเท่านั้น",
+          "ถ้าคู่หรือคนรู้จักขู่ ให้ถือว่าจริง",
+          "วางแผนทางออกกับคนที่ไว้ใจ หรือกับบริการท้องถิ่น"
+        ],
+        "zh": [
+          "不要以为危险只长着陌生人的样子。",
+          "如果伴侣或熟人威胁你，把这当作真的。",
+          "和信任的人，或当地服务机构，一起计划离开。"
+        ],
+        "ja": [
+          "危険が知らない人の顔だけだと思わない。",
+          "交際相手や知人が脅すなら、それを本当として扱う。",
+          "信頼できる人、または地域の窓口と出口を計画する。"
+        ],
+        "ko": [
+          "위험이 모르는 사람의 얼굴로만 온다고 생각하지 않는다.",
+          "배우자나 아는 사람이 위협하면 그것을 실제로 여긴다.",
+          "믿는 사람이나 현지 기관과 나갈 계획을 세운다."
+        ]
+      },
+      "why": {
+        "en": "Global estimates find that most violence against women is by an intimate partner or someone known. Stranger advice alone misses most of the risk.",
+        "th": "ค่าประมาณทั่วโลกพบว่าความรุนแรงต่อผู้หญิงส่วนใหญ่มาจากคู่หรือคนที่รู้จัก คำแนะนำเรื่องคนแปลกหน้าอย่างเดียวพลาดความเสี่ยงส่วนใหญ่",
+        "zh": "全球估计发现，针对女性的暴力大多来自亲密伴侣或认识的人。只讲陌生人的建议会漏掉大部分风险。",
+        "ja": "世界の推計は、女性への暴力の多くが親密な相手や知人からだと示す。見知らぬ人だけの助言は危険の大半を外す。",
+        "ko": "세계 추정은 여성에 대한 폭력의 대부분이 친밀한 상대나 아는 사람에게서 온다고 본다. 모르는 사람만 다루는 안내는 위험의 대부분을 놓친다."
+      }
+    },
+    {
+      "slug": "leaving-needs-a-plan",
+      "group": "women",
+      "tab": "women",
+      "sources": [
+        "campbell-2009-danger-assessment"
+      ],
+      "title": {
+        "en": "Leaving a violent partner needs a plan, not a dare",
+        "th": "การจากคู่ที่ทำร้ายต้องมีแผน ไม่ใช่การท้า",
+        "zh": "离开施暴的伴侣需要计划，不是赌气",
+        "ja": "暴力のある相手から離れるには計画が要る",
+        "ko": "폭력적인 상대를 떠나는 일에는 계획이 필요하다"
+      },
+      "say": {
+        "en": "I am leaving when I can do it safely.",
+        "th": "ฉันจะจากเมื่อจากได้อย่างปลอดภัย",
+        "zh": "我能安全离开时再离开。",
+        "ja": "安全に離れられるときに離れる。",
+        "ko": "안전하게 떠날 수 있을 때 떠난다."
+      },
+      "do": {
+        "en": [
+          "If it is safe, tell one trusted person.",
+          "Keep documents, money, and a phone where you can reach them.",
+          "Leave at a time the other person is not there, if you can."
+        ],
+        "th": [
+          "ถ้าปลอดภัย บอกคนที่ไว้ใจหนึ่งคน",
+          "เก็บเอกสาร เงิน และโทรศัพท์ในที่ที่หยิบได้",
+          "จากตอนที่อีกฝ่ายไม่อยู่ ถ้าทำได้"
+        ],
+        "zh": [
+          "如果安全，告诉一个信任的人。",
+          "把证件、钱和手机放在拿得到的地方。",
+          "如果可以，在对方不在时离开。"
+        ],
+        "ja": [
+          "安全なら、信頼できる一人に伝える。",
+          "書類、金、電話を取れる場所に置く。",
+          "できるなら相手がいない時に離れる。"
+        ],
+        "ko": [
+          "안전하면 믿는 한 사람에게 말한다.",
+          "서류, 돈, 전화를 꺼낼 수 있는 곳에 둔다.",
+          "할 수 있으면 상대가 없을 때 떠난다."
+        ]
+      },
+      "why": {
+        "en": "Separation can be a high-risk time. A plan is safer than a sudden announcement to the person who is harming you.",
+        "th": "การแยกกันอาจเป็นช่วงเสี่ยงสูง แผนปลอดภัยกว่าการประกาศทันทีต่อคนที่กำลังทำร้าย",
+        "zh": "分开可能是高风险时段。有计划，比突然向正在伤害你的人宣布更安全。",
+        "ja": "別離は危険が高い時期になりうる。計画は、害を加えている人へ突然告げるより安全だ。",
+        "ko": "헤어짐은 위험이 높은 때일 수 있다. 계획은 해치는 사람에게 갑자기 알리는 것보다 안전하다."
+      }
+    },
+    {
+      "slug": "freeze-is-not-consent",
+      "group": "women",
+      "tab": "women",
+      "sources": [
+        "moller-2017-tonic"
+      ],
+      "title": {
+        "en": "Freezing is a fear response, not consent",
+        "th": "การแข็งค้างคือการตอบสนองต่อความกลัว ไม่ใช่ความยินยอม",
+        "zh": "僵住是恐惧反应，不是同意",
+        "ja": "固まることは恐怖の反応であり、同意ではない",
+        "ko": "몸이 굳는 것은 공포 반응이지 동의가 아니다"
+      },
+      "say": {
+        "en": "I froze. That was fear.",
+        "th": "ฉันแข็งค้าง นั่นคือความกลัว",
+        "zh": "我僵住了。那是恐惧。",
+        "ja": "固まった。それは恐怖だ。",
+        "ko": "나는 굳었다. 그것은 공포였다."
+      },
+      "do": {
+        "en": [
+          "If you froze, that does not mean you agreed.",
+          "Get to a safe place.",
+          "Medical care and reporting are still available afterward."
+        ],
+        "th": [
+          "ถ้าคุณแข็งค้าง นั่นไม่ได้แปลว่าคุณยินยอม",
+          "ไปที่ปลอดภัย",
+          "การรักษาและการแจ้งยังทำได้หลังจากนั้น"
+        ],
+        "zh": [
+          "如果你僵住了，这不表示你同意。",
+          "去安全的地方。",
+          "事后仍然可以就医和报告。"
+        ],
+        "ja": [
+          "固まったとしても、同意したことにはならない。",
+          "安全な場所へ行く。",
+          "そのあとでも医療と届け出はできる。"
+        ],
+        "ko": [
+          "몸이 굳었다면 동의한 것이 아니다.",
+          "안전한 곳으로 간다.",
+          "그 뒤에도 진료와 신고는 할 수 있다."
+        ]
+      },
+      "why": {
+        "en": "Tonic immobility is a documented fear response in sexual assault. Blame does not belong on the person who froze.",
+        "th": "การนิ่งจากความกลัวเป็นปฏิกิริยาที่มีบันทึกในการล่วงละเมิดทางเพศ ความผิดไม่ได้อยู่ที่คนที่แข็งค้าง",
+        "zh": "强直性不动是性侵中有记录的恐惧反应。责任不在僵住的人身上。",
+        "ja": "緊張性不動は性暴力で記録されている恐怖反応だ。責は固まった人にはない。",
+        "ko": "긴장성 부동은 성폭력에서 기록된 공포 반응이다. 책임은 굳은 사람에게 있지 않다."
+      }
+    },
+    {
+      "slug": "resistance-can-help",
+      "group": "women",
+      "tab": "women",
+      "sources": [
+        "senn-2015-resistance-rct"
+      ],
+      "title": {
+        "en": "Resistance training is about leaving, not about being fearless",
+        "th": "การฝึกต้านมีไว้เพื่อจากไป ไม่ใช่เพื่อไม่กลัว",
+        "zh": "抵抗训练是为了离开，不是为了无所畏惧",
+        "ja": "抵抗の練習は離れるためであり、恐れないためではない",
+        "ko": "저항 훈련은 떠나기 위한 것이지 두렵지 않기 위한 것이 아니다"
+      },
+      "say": {
+        "en": "I can act.",
+        "th": "ฉันลงมือได้",
+        "zh": "我可以行动。",
+        "ja": "動ける。",
+        "ko": "나는 행동할 수 있다."
+      },
+      "do": {
+        "en": [
+          "Learn a few plain actions: say no, leave, shout, get free.",
+          "Practise them slowly before you need them.",
+          "If a weapon is present, the choice may change."
+        ],
+        "th": [
+          "เรียนการกระทำสั้นๆ ไม่กี่อย่าง ปฏิเสธ จากไป ตะโกน หลุด",
+          "ฝึกช้าๆ ก่อนต้องใช้",
+          "ถ้ามีอาวุธ ทางเลือกอาจเปลี่ยน"
+        ],
+        "zh": [
+          "学会几个简单动作：说不、离开、喊、挣脱。",
+          "在需要之前慢慢练习。",
+          "如果有武器，选择可能改变。"
+        ],
+        "ja": [
+          "短い動作をいくつか覚える。断る、離れる、叫ぶ、外れる。",
+          "必要になる前にゆっくり練習する。",
+          "武器があれば選択は変わりうる。"
+        ],
+        "ko": [
+          "짧은 동작 몇 가지를 익힌다. 거절, 떠나기, 외치기, 벗어나기.",
+          "필요하기 전에 천천히 연습한다.",
+          "무기가 있으면 선택이 달라질 수 있다."
+        ]
+      },
+      "why": {
+        "en": "A randomised trial of a resistance programme found fewer completed rapes in the following year. The aim of that programme was resistance and escape, not a fair fight.",
+        "th": "การทดลองแบบสุ่มของโปรแกรมต้านพบการข่มขืนที่สำเร็จน้อยลงในปีถัดมา เป้าของโปรแกรมนั้นคือการต้านและการหนี ไม่ใช่การต่อสู้ที่เท่ากัน",
+        "zh": "一项抵抗课程的随机试验发现，随后一年完成的强奸更少。那个课程的目标是抵抗和逃脱，不是一场公平的打斗。",
+        "ja": "抵抗プログラムの無作為化試験は、翌年の既遂の強姦が減ったと示した。その目的は抵抗と逃走であり、対等な喧嘩ではない。",
+        "ko": "저항 프로그램의 무작위 시험은 다음 해 완료된 강간이 줄었다고 보았다. 그 프로그램의 목표는 저항과 탈출이지 공정한 싸움이 아니다."
+      }
+    },
+    {
+      "slug": "after-assault-care",
+      "group": "women",
+      "tab": "women",
+      "sources": [
+        "usdoj-2024-national-protocol",
+        "acog-2015-emergency-contraception",
+        "tanner-2025-cdc-npep"
+      ],
+      "title": {
+        "en": "After sexual assault, medical care comes first",
+        "th": "หลังถูกล่วงละเมิดทางเพศ การรักษาต้องมาก่อน",
+        "zh": "性侵之后，医疗优先",
+        "ja": "性暴力のあと、医療が先",
+        "ko": "성폭력 뒤에는 진료가 먼저다"
+      },
+      "say": {
+        "en": "I need medical care.",
+        "th": "ฉันต้องการการรักษา",
+        "zh": "我需要医疗。",
+        "ja": "医療が必要だ。",
+        "ko": "진료가 필요하다."
+      },
+      "do": {
+        "en": [
+          "Get to a safe place.",
+          "Seek medical care as soon as you can, even if you are unsure about reporting.",
+          "Ask about emergency contraception and HIV post-exposure prevention."
+        ],
+        "th": [
+          "ไปที่ปลอดภัย",
+          "หาการรักษาโดยเร็ว แม้ยังไม่แน่ใจเรื่องการแจ้ง",
+          "ถามเรื่องการคุมกำเนิดฉุกเฉินและการป้องกันเอชไอวีหลังสัมผัส"
+        ],
+        "zh": [
+          "去安全的地方。",
+          "尽快就医，即使还不确定要不要报案。",
+          "询问紧急避孕和艾滋病毒暴露后预防。"
+        ],
+        "ja": [
+          "安全な場所へ行く。",
+          "届け出るか迷っていても、できるだけ早く医療を受ける。",
+          "緊急避妊とHIVの曝露後予防について聞く。"
+        ],
+        "ko": [
+          "안전한 곳으로 간다.",
+          "신고할지 확신이 없어도 가능한 한 빨리 진료를 받는다.",
+          "응급 피임과 에이즈 노출 후 예방에 대해 묻는다."
+        ]
+      },
+      "why": {
+        "en": "Assault care includes emergency contraception and HIV prevention that works best when started early. Reporting is a separate decision.",
+        "th": "การดูแลหลังถูกล่วงละเมิดรวมการคุมกำเนิดฉุกเฉิน และการป้องกันเอชไอวีที่ได้ผลดีเมื่อเริ่มเร็ว การแจ้งเป็นการตัดสินใจแยก",
+        "zh": "性侵后的照护包括紧急避孕，以及越早开始越好的艾滋病毒预防。报案是另一项决定。",
+        "ja": "性暴力のあとのケアには緊急避妊と、早く始めるほどよいHIV予防が含まれる。届け出は別の判断だ。",
+        "ko": "성폭력 뒤의 돌봄에는 응급 피임과, 일찍 시작할수록 나은 에이즈 예방이 포함된다. 신고는 별도의 결정이다."
+      }
+    },
+    {
+      "slug": "legal-help-local",
+      "group": "women",
+      "tab": "women",
+      "sources": [
+        "th-1956-cc-s68"
+      ],
+      "title": {
+        "en": "Self-defence law is local",
+        "th": "กฎหมายป้องกันตัวเป็นของท้องถิ่น",
+        "zh": "自卫法律是当地的",
+        "ja": "正当防衛の法は土地のもの",
+        "ko": "정당방위 법은 현지의 것이다"
+      },
+      "say": {
+        "en": "I need advice for this country.",
+        "th": "ฉันต้องการคำแนะนำของประเทศนี้",
+        "zh": "我需要这个国家的建议。",
+        "ja": "この国の助言が必要だ。",
+        "ko": "이 나라의 안내가 필요하다."
+      },
+      "do": {
+        "en": [
+          "Do not assume another country's self-defence rule is yours.",
+          "In Thailand, section 68 requires reasonable force against imminent unlawful violence.",
+          "Get local advice after you are safe."
+        ],
+        "th": [
+          "อย่าคิดว่ากฎป้องกันตัวของประเทศอื่นเป็นของคุณ",
+          "ในไทย มาตรา 68 ต้องการแรงที่สมเหตุสมผลต่อความรุนแรงผิดกฎหมายที่ใกล้เข้ามา",
+          "ขอคำแนะนำท้องถิ่นหลังปลอดภัย"
+        ],
+        "zh": [
+          "不要以为别国的自卫规则就是你的。",
+          "在泰国，第 68 条要求针对迫近的非法暴力使用合理的力量。",
+          "安全之后再寻求当地建议。"
+        ],
+        "ja": [
+          "他国の正当防衛の規則が自分のものだと思わない。",
+          "タイでは第68条が、差し迫った違法な暴力に対する相当な力を求める。",
+          "安全になってから現地の助言を求める。"
+        ],
+        "ko": [
+          "다른 나라의 정당방위 규칙이 내 것이라고 생각하지 않는다.",
+          "태국에서 제68조는 임박한 불법 폭력에 대해 상당한 힘을 요구한다.",
+          "안전해진 뒤 현지 안내를 구한다."
+        ]
+      },
+      "why": {
+        "en": "A smaller person who escapes can still be judged on whether the force was reasonable. Local law is the rule, not a slogan.",
+        "th": "คนตัวเล็กที่หนีได้ยังอาจถูกตัดสินว่าแรงนั้นสมเหตุสมผลหรือไม่ กฎหมายท้องถิ่นคือกฎ ไม่ใช่คำขวัญ",
+        "zh": "较小的人即使逃脱，仍可能被判断力量是否合理。当地法律才是规则，不是口号。",
+        "ja": "逃げた小さい人も、力が相当だったかを判断されうる。土地の法が規則であり、標語ではない。",
+        "ko": "벗어난 더 작은 사람도 힘이 상당했는지 판단받을 수 있다. 현지 법이 규칙이지 구호가 아니다."
+      }
+    },
+    {
+      "slug": "lost-stay-put",
+      "group": "jungle",
+      "tab": "jungle",
+      "sources": [
+        "koester-2008"
+      ],
+      "title": {
+        "en": "If you are lost, staying put can be the way out",
+        "th": "ถ้าหลง การอยู่กับที่อาจเป็นทางออก",
+        "zh": "如果迷路，留在原地可能就是出路",
+        "ja": "迷ったら、とどまることが出口になりうる",
+        "ko": "길을 잃으면 머무는 것이 나가는 길일 수 있다"
+      },
+      "say": {
+        "en": "I am staying where I can be found.",
+        "th": "ฉันจะอยู่ที่ที่หาเจอ",
+        "zh": "我留在能被找到的地方。",
+        "ja": "見つけてもらえる場所に残る。",
+        "ko": "나는 찾을 수 있는 곳에 있는다."
+      },
+      "do": {
+        "en": [
+          "If people will look for you, stop walking in circles.",
+          "Make yourself findable: bright cloth, whistle, open ground.",
+          "Treat water and shelter before a long walk."
+        ],
+        "th": [
+          "ถ้ามีคนจะตามหา ให้หยุดเดินวน",
+          "ทำให้หาเจอ ผ้าสีสด นกหวีด ที่โล่ง",
+          "จัดการน้ำและที่พักก่อนเดินไกล"
+        ],
+        "zh": [
+          "如果会有人来找你，就停止绕圈走。",
+          "让自己容易被发现：鲜艳的布、哨子、开阔地。",
+          "在长途行走之前先处理水和庇护。"
+        ],
+        "ja": [
+          "探してくれる人がいるなら、円を描いて歩くのをやめる。",
+          "目立つ布、笛、開けた場所で見つけやすくする。",
+          "長く歩く前に水と避難を扱う。"
+        ],
+        "ko": [
+          "찾아올 사람이 있으면 원을 그리며 걷기를 멈춘다.",
+          "밝은 천, 호루라기, 트인 곳으로 찾기 쉽게 한다.",
+          "멀리 걷기 전에 물과 쉴 곳을 처리한다."
+        ]
+      },
+      "why": {
+        "en": "People without a directional cue walk in circles. A smaller or tired person loses more by wandering than by waiting where searchers will come.",
+        "th": "คนที่ไม่มีทิศเดินเป็นวง คนที่เล็กกว่าหรือเหนื่อยเสียมากกว่าจากการเดินเร่ มากกว่าการรอที่คนค้นจะมา",
+        "zh": "没有方向参照的人会绕圈走。较小或疲惫的人，乱走比等搜救的人到来损失更大。",
+        "ja": "方向の手がかりがない人は円を描いて歩く。小さい人や疲れた人は、探し手が来るのを待つよりさまよう方が損をする。",
+        "ko": "방향 단서가 없는 사람은 원을 그리며 걷는다. 더 작거나 지친 사람은 수색하는 사람을 기다리기보다 헤매는 쪽이 더 손해다."
+      }
+    },
+    {
+      "slug": "water-before-thirst",
+      "group": "jungle",
+      "tab": "jungle",
+      "sources": [
+        "wms-water-2024"
+      ],
+      "title": {
+        "en": "Treat found water before you drink it",
+        "th": "บำบัดน้ำที่พบก่อนดื่ม",
+        "zh": "找到的水要先处理再喝",
+        "ja": "見つけた水は飲む前に処理する",
+        "ko": "찾은 물은 마시기 전에 처리한다"
+      },
+      "say": {
+        "en": "I will treat this water.",
+        "th": "ฉันจะบำบัดน้ำนี้",
+        "zh": "我会处理这水。",
+        "ja": "この水を処理する。",
+        "ko": "나는 이 물을 처리한다."
+      },
+      "do": {
+        "en": [
+          "Do not wait for thirst to decide.",
+          "Use a method you actually have: boil, filter, or chemical treatment.",
+          "Untreated water can make you too ill to walk out."
+        ],
+        "th": [
+          "อย่ารอให้กระหายเป็นคนตัดสิน",
+          "ใช้วิธีที่คุณมีจริง ต้ม กรอง หรือสารเคมี",
+          "น้ำไม่บำบัดทำให้ป่วยจนเดินออกไม่ได้"
+        ],
+        "zh": [
+          "不要等到口渴才决定。",
+          "用你真正有的方法：煮沸、过滤或化学处理。",
+          "未处理的水可能让你病到走不出去。"
+        ],
+        "ja": [
+          "渇きが決めるまで待たない。",
+          "実際に持っている方法を使う。沸かす、ろ過する、薬品で処理する。",
+          "未処理の水は、歩けなくなるほど病気にしうる。"
+        ],
+        "ko": [
+          "목이 마를 때까지 결정을 미루지 않는다.",
+          "실제로 가진 방법을 쓴다. 끓이기, 거르기, 약품 처리.",
+          "처리하지 않은 물은 걸어 나가지 못할 만큼 아프게 할 수 있다."
+        ]
+      },
+      "why": {
+        "en": "In the wild the larger threat may be illness, not a person. Getting away includes staying able to move.",
+        "th": "ในป่าภัยที่ใหญ่กว่าอาจเป็นความเจ็บป่วย ไม่ใช่คน การหนีรวมถึงการยังเคลื่อนที่ได้",
+        "zh": "在野外，更大的威胁可能是疾病，而不是某个人。逃脱包括还能继续移动。",
+        "ja": "野外では、人より病気の方が大きな脅威になりうる。逃げることには、まだ動けることも含まれる。",
+        "ko": "야외에서는 사람보다 병이 더 큰 위협일 수 있다. 벗어나는 일에는 아직 움직일 수 있는 것도 포함된다."
+      }
+    },
+    {
+      "slug": "night-shelter",
+      "group": "jungle",
+      "tab": "jungle",
+      "sources": [
+        "dow-2019-wms-hypothermia"
+      ],
+      "title": {
+        "en": "At night, shelter beats walking",
+        "th": "กลางคืน ที่พักชนะการเดิน",
+        "zh": "夜里，庇护比继续走更重要",
+        "ja": "夜は歩くより避難",
+        "ko": "밤에는 걷는 것보다 쉴 곳이 이긴다"
+      },
+      "say": {
+        "en": "I am stopping for shelter.",
+        "th": "ฉันจะหยุดเพื่อที่พัก",
+        "zh": "我停下来找庇护。",
+        "ja": "避難のために止まる。",
+        "ko": "나는 쉴 곳을 위해 멈춘다."
+      },
+      "do": {
+        "en": [
+          "Get out of wind and rain before dark if you can.",
+          "Do not keep walking just to feel busy.",
+          "Signal in the morning if you are still lost."
+        ],
+        "th": [
+          "ออกจากลมและฝนก่อนมืดถ้าทำได้",
+          "อย่าเดินต่อเพียงเพื่อรู้สึกว่าได้ทำอะไร",
+          "ตอนเช้าให้สัญญาณถ้ายังหลง"
+        ],
+        "zh": [
+          "如果可以，天黑前离开风和雨。",
+          "不要只为了显得在做事而继续走。",
+          "如果早上仍然迷路，就发出信号。"
+        ],
+        "ja": [
+          "できるなら暗くなる前に風と雨から出る。",
+          "動いている気分のためだけに歩き続けない。",
+          "朝になっても迷っていれば合図する。"
+        ],
+        "ko": [
+          "할 수 있으면 어두워지기 전에 바람과 비를 피한다.",
+          "뭔가 하는 기분을 내려고 계속 걷지 않는다.",
+          "아침에도 길을 잃었으면 신호를 보낸다."
+        ]
+      },
+      "why": {
+        "en": "Cold and wet disable anyone. A smaller person has less reserve. Shelter is how you stay able to leave later.",
+        "th": "ความหนาวและความเปียกทำให้ใครก็หมดแรง คนตัวเล็กมีสำรองน้อยกว่า ที่พักคือวิธีที่ยังจากไปได้ทีหลัง",
+        "zh": "寒冷和潮湿能让任何人失去行动力。较小的人储备更少。庇护是为了之后还能离开。",
+        "ja": "寒さと濡れは誰でも動けなくする。小さい人は余力が少ない。避難は、あとでまだ離れるためのものだ。",
+        "ko": "추위와 젖음은 누구든 움직이지 못하게 한다. 더 작은 사람은 여력이 적다. 쉴 곳은 나중에 아직 떠날 수 있게 하기 위한 것이다."
+      }
+    },
+    {
+      "slug": "signal-not-wander",
+      "group": "jungle",
+      "tab": "jungle",
+      "sources": [
+        "koester-2008"
+      ],
+      "title": {
+        "en": "Signal instead of wandering farther",
+        "th": "ส่งสัญญาณ แทนการเดินไกลขึ้น",
+        "zh": "发出信号，不要越走越远",
+        "ja": "さまようより合図する",
+        "ko": "더 헤매지 말고 신호를 보낸다"
+      },
+      "say": {
+        "en": "I am signalling.",
+        "th": "ฉันจะส่งสัญญาณ",
+        "zh": "我在发信号。",
+        "ja": "合図する。",
+        "ko": "나는 신호를 보낸다."
+      },
+      "do": {
+        "en": [
+          "Use a whistle, bright cloth, or a cleared patch.",
+          "Stay near a landmark searchers can name.",
+          "Keep signalling at intervals."
+        ],
+        "th": [
+          "ใช้นกหวีด ผ้าสีสด หรือที่โล่ง",
+          "อยู่ใกล้จุดสังเกตที่คนค้นเรียกชื่อได้",
+          "ส่งสัญญาณเป็นช่วง"
+        ],
+        "zh": [
+          "使用哨子、鲜艳的布或清理出的空地。",
+          "待在搜救人员能叫出名字的地标附近。",
+          "隔一段时间就发一次信号。"
+        ],
+        "ja": [
+          "笛、目立つ布、開けた場所を使う。",
+          "探し手が名前で呼べる目印の近くに残る。",
+          "間隔をあけて合図し続ける。"
+        ],
+        "ko": [
+          "호루라기, 밝은 천, 치운 빈터를 쓴다.",
+          "수색하는 사람이 이름으로 부를 수 있는 표지 근처에 있는다.",
+          "간격을 두고 신호를 계속 보낸다."
+        ]
+      },
+      "why": {
+        "en": "Search works when the lost person can be found. Wandering makes the search area larger.",
+        "th": "การค้นหาได้ผลเมื่อคนหลงถูกหาเจอ การเดินเร่ทำให้พื้นที่ค้นใหญ่ขึ้น",
+        "zh": "搜救在迷路的人能被找到时才有效。乱走会把搜索范围变大。",
+        "ja": "捜索は、迷った人が見つかるときに効く。さまようと捜索範囲が広がる。",
+        "ko": "수색은 길 잃은 사람을 찾을 수 있을 때 효과가 있다. 헤매면 수색 범위가 커진다."
+      }
+    },
+    {
+      "slug": "pressure-on-bleeding",
+      "group": "after",
+      "tab": "after",
+      "sources": [
+        "jacobs-2013-hartford-consensus"
+      ],
+      "title": {
+        "en": "Press hard on heavy bleeding",
+        "th": "กดแผลที่เลือดออกมาก",
+        "zh": "用力按住大量出血",
+        "ja": "大量の出血は強く押さえる",
+        "ko": "심한 출혈은 세게 누른다"
+      },
+      "say": {
+        "en": "Press here. Keep pressing.",
+        "th": "กดตรงนี้ กดต่อไป",
+        "zh": "按这里。继续按。",
+        "ja": "ここを押さえる。押し続ける。",
+        "ko": "여기를 누른다. 계속 누른다."
+      },
+      "do": {
+        "en": [
+          "Press hard on the wound with a cloth or your hand.",
+          "Do not keep lifting the cloth to look.",
+          "Call for medical help and keep pressing."
+        ],
+        "th": [
+          "กดแรงที่แผลด้วยผ้าหรือมือ",
+          "อย่ายกผ้าขึ้นดูบ่อย",
+          "โทรขอความช่วยเหลือทางการแพทย์และกดต่อ"
+        ],
+        "zh": [
+          "用手或布用力按住伤口。",
+          "不要反复掀开布去看。",
+          "呼叫医疗帮助，并继续按压。"
+        ],
+        "ja": [
+          "布か手で傷を強く押さえる。",
+          "見るために布を何度も上げない。",
+          "医療の助けを呼び、押さえ続ける。"
+        ],
+        "ko": [
+          "천이나 손으로 상처를 세게 누른다.",
+          "보려고 천을 자꾸 들지 않는다.",
+          "의료 도움을 부르고 계속 누른다."
+        ]
+      },
+      "why": {
+        "en": "Uncontrolled bleeding can kill after the attack has ended. Pressure is the first action a bystander can take.",
+        "th": "เลือดที่หยุดไม่ได้ฆ่าได้หลังการทำร้ายจบ การกดคือการกระทำแรกที่คนข้างๆ ทำได้",
+        "zh": "止不住的出血能在攻击结束后致命。按压是旁人能做的第一个动作。",
+        "ja": "止まらない出血は攻撃が終わったあとでも死に至りうる。圧迫はそばにいる人ができる最初の行動だ。",
+        "ko": "멈추지 않는 출혈은 공격이 끝난 뒤에도 목숨을 앗을 수 있다. 누르는 것은 곁에 있는 사람이 할 수 있는 첫 행동이다."
+      }
+    },
+    {
+      "slug": "head-injury-watch",
+      "group": "after",
+      "tab": "after",
+      "sources": [
+        "orr-2024-tbi-biomechanics"
+      ],
+      "title": {
+        "en": "A head blow needs watching, even if they stand up",
+        "th": "ถูกศีรษะต้องเฝ้า แม้เขาจะลุกได้",
+        "zh": "头部受击后要观察，即使人已经站起来",
+        "ja": "頭を打ったら、立てても様子を見る",
+        "ko": "머리를 맞으면 일어나도 지켜본다"
+      },
+      "say": {
+        "en": "You need to be checked.",
+        "th": "คุณต้องได้รับการตรวจ",
+        "zh": "你需要检查。",
+        "ja": "診てもらう必要がある。",
+        "ko": "검사를 받아야 한다."
+      },
+      "do": {
+        "en": [
+          "If someone hit their head, do not assume they are fine because they stood.",
+          "Watch for worsening headache, vomiting, confusion, or sleepiness.",
+          "Get medical care."
+        ],
+        "th": [
+          "ถ้ามีคนกระแทกศีรษะ อย่าคิดว่าไม่เป็นไรเพราะลุกได้",
+          "ดูอาการปวดหัวที่แย่ลง อาเจียน สับสน หรือง่วง",
+          "หาการรักษา"
+        ],
+        "zh": [
+          "如果有人撞到头，不要因为能站起来就当作没事。",
+          "观察头痛加重、呕吐、意识混乱或嗜睡。",
+          "寻求医疗。"
+        ],
+        "ja": [
+          "頭を打った人が立てたから大丈夫と思わない。",
+          "頭痛の悪化、嘔吐、混乱、眠気を見る。",
+          "医療を求める。"
+        ],
+        "ko": [
+          "머리를 부딪힌 사람이 일어났다고 괜찮다고 여기지 않는다.",
+          "두통이 심해지거나, 토하거나, 혼란스럽거나, 졸린지 본다.",
+          "진료를 구한다."
+        ]
+      },
+      "why": {
+        "en": "Brain injury can evolve after the first minutes. Getting away includes not sending a hurt person home alone too soon.",
+        "th": "การบาดเจ็บสมองอาจเปลี่ยนหลังนาทีแรก การหนีรวมถึงการไม่ส่งคนเจ็บกลับบ้านคนเดียวเร็วเกินไป",
+        "zh": "脑损伤可能在最初几分钟之后继续发展。逃脱包括不要太早让受伤的人独自回家。",
+        "ja": "脳のけがは最初の数分のあとにも進みうる。逃げることには、けが人を早く一人で帰さないことも含まれる。",
+        "ko": "뇌 손상은 처음 몇 분 뒤에도 진행될 수 있다. 벗어나는 일에는 다친 사람을 너무 일찍 혼자 집에 보내지 않는 것도 포함된다."
+      }
+    },
+    {
+      "slug": "strangle-needs-care",
+      "group": "after",
+      "tab": "after",
+      "sources": [
+        "parekh-2025-nfs"
+      ],
+      "title": {
+        "en": "After strangling, get medical care even if marks are small",
+        "th": "หลังถูกรัดคอ ให้รักษาแม้รอยจะเล็ก",
+        "zh": "被勒颈之后，即使痕迹很小也要就医",
+        "ja": "首を絞められたら、跡が小さくても医療へ",
+        "ko": "목이 졸린 뒤에는 자국이 작아도 진료를 받는다"
+      },
+      "say": {
+        "en": "I need to be checked.",
+        "th": "ฉันต้องได้รับการตรวจ",
+        "zh": "我需要检查。",
+        "ja": "診てもらう必要がある。",
+        "ko": "검사를 받아야 한다."
+      },
+      "do": {
+        "en": [
+          "If someone held your neck, seek medical care.",
+          "Do not wait for bruises to decide.",
+          "Tell the clinician what happened."
+        ],
+        "th": [
+          "ถ้ามีคนจับคอ ให้หาการรักษา",
+          "อย่ารอให้รอยช้ำเป็นตัวตัดสิน",
+          "บอกแพทย์ว่าเกิดอะไร"
+        ],
+        "zh": [
+          "如果有人掐住你的脖子，寻求医疗。",
+          "不要等出现淤青才决定。",
+          "告诉医生发生了什么。"
+        ],
+        "ja": [
+          "首をつかまれたら医療を求める。",
+          "あざが出るまで判断を待たない。",
+          "何が起きたかを医療者に言う。"
+        ],
+        "ko": [
+          "누가 목을 잡았으면 진료를 구한다.",
+          "멍이 들 때까지 결정을 미루지 않는다.",
+          "무슨 일이 있었는지 의료진에게 말한다."
+        ]
+      },
+      "why": {
+        "en": "Neck compression can injure structures that are not obvious on the skin. Care is not optional just because you can still speak.",
+        "th": "การกดคอทำร้ายโครงสร้างที่ผิวหนังไม่แสดง การรักษาไม่ใช่ทางเลือกเพียงเพราะยังพูดได้",
+        "zh": "压迫颈部可能损伤皮肤上看不出来的结构。还能说话，并不表示可以不就医。",
+        "ja": "首への圧迫は、皮膚に見えない構造を傷つけうる。まだ話せることは、診なくてよい理由にならない。",
+        "ko": "목 압박은 피부에 보이지 않는 구조를 다치게 할 수 있다. 아직 말할 수 있다고 진료를 건너뛸 이유는 되지 않는다."
+      }
+    },
+    {
+      "slug": "write-it-down",
+      "group": "after",
+      "tab": "after",
+      "sources": [
+        "protectuk-bluebook-away"
+      ],
+      "title": {
+        "en": "Write it down as soon as you are safe",
+        "th": "จดทันทีที่ปลอดภัย",
+        "zh": "安全后尽快写下来",
+        "ja": "安全になったらすぐ書く",
+        "ko": "안전해지면 바로 적는다"
+      },
+      "say": {
+        "en": "I am writing what happened.",
+        "th": "ฉันจะจดสิ่งที่เกิด",
+        "zh": "我在写下发生的事。",
+        "ja": "起きたことを書く。",
+        "ko": "나는 무슨 일이 있었는지 적는다."
+      },
+      "do": {
+        "en": [
+          "When you are safe, write the time, place, and what was said and done.",
+          "Note injuries, witnesses, and which way the person went.",
+          "Keep the note. Do not post it publicly if that puts you at risk."
+        ],
+        "th": [
+          "เมื่อปลอดภัย จดเวลา สถานที่ และสิ่งที่พูดและทำ",
+          "จดบาดเจ็บ พยาน และทิศที่คนนั้นไป",
+          "เก็บโน้ต อย่าโพสต์สาธารณะถ้าทำให้เสี่ยง"
+        ],
+        "zh": [
+          "安全后，写下时间、地点，以及说了什么、做了什么。",
+          "记下伤势、目击者和对方离开的方向。",
+          "保存这份记录。如果公开会带来风险，就不要公开发布。"
+        ],
+        "ja": [
+          "安全になったら、時刻、場所、言われたこととされたことを書く。",
+          "けが、目撃者、相手が行った方向を書く。",
+          "メモは残す。公開が危険なら公開しない。"
+        ],
+        "ko": [
+          "안전해지면 시각, 장소, 한 말과 한 행동을 적는다.",
+          "부상, 목격자, 상대가 간 방향을 적는다.",
+          "메모를 보관한다. 공개가 위험하면 공개하지 않는다."
+        ]
+      },
+      "why": {
+        "en": "Memory under stress is incomplete. A note made soon after is more useful than a reconstruction days later.",
+        "th": "ความจำภายใต้ความเครียดไม่ครบ โน้ตที่จดเร็วมีประโยชน์กว่าการประกอบเรื่องในอีกหลายวัน",
+        "zh": "压力下的记忆不完整。事后很快写下的记录，比几天后重新拼凑更有用。",
+        "ja": "ストレス下の記憶は不完全だ。すぐ書いたメモは、数日後の組み立てより役立つ。",
+        "ko": "스트레스 속의 기억은 불완전하다. 곧 적은 메모가 며칠 뒤 다시 짜맞추는 것보다 쓸모 있다."
+      }
+    },
+    {
+      "slug": "photos-when-safe",
+      "group": "after",
+      "tab": "after",
+      "sources": [
+        "protectuk-run-hide-tell"
+      ],
+      "title": {
+        "en": "Photograph injuries only when you are safe",
+        "th": "ถ่ายบาดแผลเมื่อปลอดภัยแล้วเท่านั้น",
+        "zh": "只有安全之后才拍伤处",
+        "ja": "安全になってからけがを撮る",
+        "ko": "안전해진 뒤에만 상처를 찍는다"
+      },
+      "say": {
+        "en": "I will record this now that I am safe.",
+        "th": "ฉันจะบันทึกตอนนี้ที่ปลอดภัย",
+        "zh": "我现在安全了，再记录。",
+        "ja": "安全なので今記録する。",
+        "ko": "지금은 안전하니 기록한다."
+      },
+      "do": {
+        "en": [
+          "Do not stop in danger to take pictures.",
+          "When safe, photograph injuries and damage.",
+          "Keep the originals."
+        ],
+        "th": [
+          "อย่าหยุดในอันตรายเพื่อถ่ายรูป",
+          "เมื่อปลอดภัย ถ่ายบาดแผลและความเสียหาย",
+          "เก็บต้นฉบับ"
+        ],
+        "zh": [
+          "不要在危险中停下来拍照。",
+          "安全后，拍摄伤处和损坏。",
+          "保留原件。"
+        ],
+        "ja": [
+          "危険の中で写真のために止まらない。",
+          "安全になってから、けがと損傷を撮る。",
+          "原本を残す。"
+        ],
+        "ko": [
+          "위험 속에서 사진을 찍으려고 멈추지 않는다.",
+          "안전해진 뒤 상처와 손상을 찍는다.",
+          "원본을 보관한다."
+        ]
+      },
+      "why": {
+        "en": "Evidence helps later. It does not replace leaving.",
+        "th": "หลักฐานช่วยทีหลัง มันไม่แทนการจากไป",
+        "zh": "证据以后有用。它不能代替离开。",
+        "ja": "証拠はあとで役立つ。離れることの代わりにはならない。",
+        "ko": "증거는 나중에 도움이 된다. 떠나는 일을 대신하지는 않는다."
+      }
+    },
+    {
+      "slug": "report-thailand",
+      "group": "after",
+      "tab": "after",
+      "sources": [
+        "th-gov-emergency-list"
+      ],
+      "title": {
+        "en": "In Thailand, report to police on 191",
+        "th": "ในไทย แจ้งตำรวจที่ 191",
+        "zh": "在泰国，向警察报案打 191",
+        "ja": "タイでは警察への届け出は191",
+        "ko": "태국에서는 경찰 신고가 191"
+      },
+      "say": {
+        "en": "I want to report this. 191.",
+        "th": "ฉันจะแจ้ง 191",
+        "zh": "我要报案。191。",
+        "ja": "届け出たい。191。",
+        "ko": "신고하겠다. 191."
+      },
+      "do": {
+        "en": [
+          "When you are safe, call 191 or go to a police station.",
+          "Visitors can also call the tourist police on 1155.",
+          "Take your note and any medical papers."
+        ],
+        "th": [
+          "เมื่อปลอดภัย โทร 191 หรือไปสถานีตำรวจ",
+          "ผู้มาเยือนโทรตำรวจท่องเที่ยว 1155 ได้ด้วย",
+          "นำโน้ตและเอกสารแพทย์ไปด้วย"
+        ],
+        "zh": [
+          "安全后，打 191 或去警察局。",
+          "访客也可以打旅游警察 1155。",
+          "带上笔记和医疗文件。"
+        ],
+        "ja": [
+          "安全になったら191にかけるか警察署へ行く。",
+          "訪問者は観光警察1155にもかけられる。",
+          "メモと医療の書類を持っていく。"
+        ],
+        "ko": [
+          "안전해지면 191로 전화하거나 경찰서에 간다.",
+          "방문객은 관광경찰 1155에도 전화할 수 있다.",
+          "메모와 의료 서류를 가져간다."
+        ]
+      },
+      "why": {
+        "en": "A report starts the official record. The published Thai police number is 191.",
+        "th": "การแจ้งเริ่มบันทึกอย่างเป็นทางการ เบอร์ตำรวจไทยที่ประกาศคือ 191",
+        "zh": "报案开始正式记录。公布的泰国警察号码是 191。",
+        "ja": "届け出は公式の記録を始める。公表されているタイの警察番号は191だ。",
+        "ko": "신고는 공식 기록을 시작한다. 공표된 태국 경찰 번호는 191이다."
+      }
+    },
+    {
+      "slug": "medical-then-statement",
+      "group": "after",
+      "tab": "after",
+      "sources": [
+        "jacobs-2013-hartford-consensus"
+      ],
+      "title": {
+        "en": "Get medical care before a long statement if you are hurt",
+        "th": "ถ้าบาดเจ็บ ให้รักษาก่อนให้การยาว",
+        "zh": "如果受伤，先治疗，再做长篇陈述",
+        "ja": "けがをしていれば、長い供述より先に手当て",
+        "ko": "다쳤으면 긴 진술보다 치료를 먼저"
+      },
+      "say": {
+        "en": "I need care first.",
+        "th": "ฉันต้องการการรักษาก่อน",
+        "zh": "我需要先治疗。",
+        "ja": "先に手当てが必要だ。",
+        "ko": "치료가 먼저 필요하다."
+      },
+      "do": {
+        "en": [
+          "If you are bleeding, confused, or badly hurt, get care first.",
+          "Tell police you will give details as soon as you can.",
+          "Ask for a copy of the medical record."
+        ],
+        "th": [
+          "ถ้าเลือดออก สับสน หรือบาดเจ็บหนัก ให้รักษาก่อน",
+          "บอกตำรวจว่าจะให้รายละเอียดทันทีที่ทำได้",
+          "ขอสำเนาบันทึกการแพทย์"
+        ],
+        "zh": [
+          "如果在出血、意识混乱或伤得很重，先治疗。",
+          "告诉警察你会尽快说明细节。",
+          "索取医疗记录的副本。"
+        ],
+        "ja": [
+          "出血、混乱、重傷なら先に手当てを受ける。",
+          "できるだけ早く詳しく話すと警察に言う。",
+          "医療記録の写しを求める。"
+        ],
+        "ko": [
+          "피가 나거나, 혼란스럽거나, 크게 다쳤으면 치료를 먼저 받는다.",
+          "가능한 한 빨리 자세히 말하겠다고 경찰에 말한다.",
+          "의료 기록 사본을 요청한다."
+        ]
+      },
+      "why": {
+        "en": "A statement matters. So does staying alive and able to give it.",
+        "th": "คำให้การสำคัญ การมีชีวิตและให้การได้ก็สำคัญ",
+        "zh": "陈述很重要。活着并且还能陈述，也同样重要。",
+        "ja": "供述は大事だ。生きていて供述できることも大事だ。",
+        "ko": "진술은 중요하다. 살아서 진술할 수 있는 것도 중요하다."
+      }
+    },
+    {
+      "slug": "mind-after",
+      "group": "after",
+      "tab": "after",
+      "sources": [
+        "bisson-2007-ptsd"
+      ],
+      "title": {
+        "en": "Afterward, a bad reaction is common and treatable",
+        "th": "หลังจากนั้น ปฏิกิริยาที่ไม่ดีเป็นเรื่องปกติและรักษาได้",
+        "zh": "事后出现难受的反应很常见，也可以治疗",
+        "ja": "あとで苦しい反応はよくあり、手当てできる",
+        "ko": "그 뒤의 힘든 반응은 흔하고 치료할 수 있다"
+      },
+      "say": {
+        "en": "I am not fine yet. I can ask for help.",
+        "th": "ฉันยังไม่โอเค ฉันขอความช่วยเหลือได้",
+        "zh": "我还不好。我可以求助。",
+        "ja": "まだ大丈夫ではない。助けを求めてよい。",
+        "ko": "아직 괜찮지 않다. 도움을 청해도 된다."
+      },
+      "do": {
+        "en": [
+          "Trouble sleeping, fear, or numbness can follow an attack.",
+          "Tell someone you trust.",
+          "Seek professional help if it does not ease."
+        ],
+        "th": [
+          "นอนไม่หลับ กลัว หรือชา เกิดได้หลังถูกทำร้าย",
+          "บอกคนที่ไว้ใจ",
+          "ถ้าไม่ทุเลา ให้หาผู้เชี่ยวชาญ"
+        ],
+        "zh": [
+          "遇袭后可能睡不着、害怕或麻木。",
+          "告诉一个信任的人。",
+          "如果没有缓解，寻求专业帮助。"
+        ],
+        "ja": [
+          "襲われたあと、眠れない、怖い、感覚が鈍いことは起きうる。",
+          "信頼できる人に話す。",
+          "楽にならなければ専門家の助けを求める。"
+        ],
+        "ko": [
+          "공격 뒤에 잠이 안 오거나, 두렵거나, 감각이 없을 수 있다.",
+          "믿는 사람에게 말한다.",
+          "나아지지 않으면 전문가의 도움을 구한다."
+        ]
+      },
+      "why": {
+        "en": "Trauma reactions are common. Getting away includes care for the mind, not only the exit.",
+        "th": "ปฏิกิริยาต่อบาดแผลทางใจพบได้บ่อย การหนีรวมถึงการดูแลใจ ไม่ใช่แค่ทางออก",
+        "zh": "创伤反应很常见。逃脱包括照顾心理，不只是离开现场。",
+        "ja": "トラウマの反応はよくある。逃げることには、出口だけでなく心の手当ても含む。",
+        "ko": "외상 반응은 흔하다. 벗어나는 일에는 현장만 아니라 마음의 돌봄도 포함된다."
+      }
+    }
+  ]
+}
