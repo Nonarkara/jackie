@@ -14,6 +14,7 @@
  *   content/cards/<tab>/<slug>.<lang>.card   written cards
  *   content/panic.<lang>.card         the panic surface
  *   content/pages/<name>.<lang>.md    long-form pages (about, method)
+ *   content/videos.json               demonstration videos attached to cards
  *   research/*.md                     verified bibliographies
  *
  * Output
@@ -304,6 +305,7 @@ ${afterFoot}
 
 const STR = JSON.parse(read(path.join(CONTENT, 'site.json')));
 const OUTLINE = JSON.parse(read(path.join(CONTENT, 'outline.json')));
+const VIDEOS = JSON.parse(read(path.join(CONTENT, 'videos.json'))).videos.filter((video) => video.resolved);
 const LANGS = STR.languages;
 const DEFAULT = STR.default;
 const string = (lang, key) => STR.strings[lang][key] ?? STR.strings[DEFAULT][key];
@@ -403,6 +405,19 @@ const frontHtml = (front, s) => `${front.when ? `<p class="card-when">${esc(fron
     }
     ${front.run ? `<p class="run"><span class="label">${esc(s('run'))}</span><span class="run-line">${esc(front.run)}</span></p>` : ''}`;
 
+function videoBlock(lang, tab, slug, s) {
+  const list = VIDEOS.filter((video) => video.cards.includes(`${tab}/${slug}`));
+  if (!list.length) return '';
+  return list.map((video) => `<figure class="demo demo-${esc(video.aspect)}" data-demo>
+  <div class="demo-stage">
+    <button type="button" class="demo-play" data-demo-play data-embed="${esc(video.embed)}" data-title="${esc(video.title)}">${esc(s('videoPlay'))}</button>
+    <noscript><p><a class="demo-fallback" href="${esc(video.source)}">${esc(s('videoOpen'))}</a></p></noscript>
+  </div>
+  <figcaption class="demo-credit">${esc(s('videoCredit'))}: ${esc(video.uploader)}. <a class="demo-source" href="${esc(video.source)}">${esc(s('videoSource'))}</a></figcaption>
+  <p class="demo-caption">${esc(t(video.caption, lang))}</p>
+</figure>`).join('\n');
+}
+
 function practiceFlap(front, panel, lang, s) {
   return `<details class="practice" id="practice">
   <summary>${esc(s('practiceLabel'))}</summary>
@@ -455,6 +470,7 @@ ${tabsNav(TABS, lang, c.tab)}
     <h1 class="card-title" id="card-title" tabindex="-1">${esc(card.front.title || title)}</h1>
     ${frontHtml(card.front, s)}
     ${fig}
+    ${videoBlock(lang, c.tab, c.slug, s)}
     ${panel ? practiceFlap(card.front, panel, lang, s) : ''}
     <!-- The reader's own notes belong under the action, not under the evidence.
          At the foot of the notes column they sat below every quoted source, so
@@ -925,6 +941,19 @@ function check(urls) {
       for (const [, key] of card.back.matchAll(/\[@([a-z0-9-]+)\]/gi)) {
         if (!card.sources.includes(key)) problems.push(`${tab}/${slug}.${id} missing declared citation ${key}`);
       }
+    }
+  }
+
+  const ready = new Set(CARDS.map((card) => `${card.tab}/${card.slug}`));
+  for (const video of VIDEOS) {
+    if (!/^https:\/\//.test(video.source) || !/^https:\/\//.test(video.embed)) {
+      problems.push(`Video ${video.id} is missing an https source or embed`);
+    }
+    for (const route of video.cards) {
+      if (!ready.has(route)) problems.push(`Video ${video.id} points at unpublished card ${route}`);
+    }
+    for (const { id } of LANGS) {
+      if (!video.caption?.[id]) problems.push(`Video ${video.id} missing ${id} caption`);
     }
   }
 

@@ -84,6 +84,12 @@ An attack is usually the end of a process, not the start of one … [@fein-vosse
 `node build.mjs --check` fails the build if a key does not resolve, so a claim
 cannot ship without its source.
 
+Demonstration videos live in `content/videos.json`. Each entry names the
+cards it belongs to, the uploader, the source URL, and a caption in five
+languages. The page shows a play control first. The Facebook or YouTube
+player loads only after that tap, and the file itself is never copied onto
+this site. A video with `resolved` false is left off the page.
+
 To propose a card, add its title to `content/outline.json` and put the
 manuscript in `content/cards/`. A card ships when its outline status is
 `ready` and all five language files exist. The build derives tabs, counts,

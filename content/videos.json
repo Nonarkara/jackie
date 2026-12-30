@@ -1,0 +1,61 @@
+{
+  "_note": "Demonstration videos attached to cards. Never re-host the file. Embed only after a tap. A video ships only when resolved is true and the source link was checked. Captions describe what the video shows; they are not bibliography findings.",
+  "checked": "2026-12-30",
+  "videos": [
+    {
+      "id": "manut-stomp-survival",
+      "cards": ["run/on-the-ground", "after/head-injury"],
+      "provider": "facebook",
+      "aspect": "portrait",
+      "source": "https://www.facebook.com/reel/2396707524479752/",
+      "share": "https://www.facebook.com/share/v/1Cii4MedMd/",
+      "embed": "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2396707524479752%2F&show_text=false&width=360",
+      "uploader": "มนุษย์มือใหม่",
+      "title": "วิธีเอาตัวรอดเมื่อโดนกระทืบ!",
+      "resolved": true,
+      "caption": {
+        "en": "A 91-second cartoon from the Facebook page มนุษย์มือใหม่, posted 28 December 2026. A person is knocked down at a fuel station while others film. The clip then shows curling up, covering the head, keeping the legs toward the attacker, kicking the standing leg, getting up, and going to hospital. This is the uploader's demonstration, not a finding cited on this card.",
+        "th": "การ์ตูนยาว 91 วินาทีจากเพจเฟซบุ๊ก มนุษย์มือใหม่ โพสต์เมื่อ 28 ธันวาคม 2026 คนถูกทำร้ายล้มที่ปั๊มน้ำมัน ขณะคนอื่นถ่ายคลิป จากนั้นคลิปแสดงการขดตัว ป้องศีรษะ หันเท้าไปทางผู้ทำร้าย เตะขาข้างที่ยืน ลุกขึ้น แล้วไปโรงพยาบาล นี่คือการสาธิตของผู้โพสต์ ไม่ใช่ข้อค้นพบที่การ์ดใบนี้อ้างอิง",
+        "zh": "脸书主页“มนุษย์มือใหม่”于 2026 年 12 月 28 日发布的 91 秒动画。一人在加油站被打倒，旁人在拍摄。随后画面展示蜷身、护头、把腿朝向对方、踢对方站立的腿、起身，以及去医院。这是发布者的演示，不是这张卡片所引用的研究发现。",
+        "ja": "Facebookページ「มนุษย์มือใหม่」が2026年12月28日に投稿した91秒のアニメ。給油所で人が倒され、周囲が撮影している。続いて、身を丸めて頭を守り、脚を相手に向け、立っている脚を蹴り、立ち上がり、病院へ行く様子が示される。これは投稿者の実演であり、このカードが引用する知見ではない。",
+        "ko": "페이스북 페이지 'มนุษย์มือใหม่'가 2026년 12월 28일에 올린 91초 애니메이션. 주유소에서 사람이 쓰러지고 주변이 촬영한다. 이어서 몸을 말고 머리를 가리고, 다리를 상대 쪽으로 두고, 서 있는 다리를 차고, 일어나 병원으로 가는 장면이 나온다. 이것은 게시자의 시연이지, 이 카드가 인용하는 연구 결과가 아니다."
+      }
+    },
+    {
+      "id": "acs-stop-the-bleed",
+      "cards": ["after/bleeding"],
+      "provider": "youtube",
+      "aspect": "landscape",
+      "source": "https://www.youtube.com/watch?v=7LEqWoK_aS0",
+      "embed": "https://www.youtube-nocookie.com/embed/7LEqWoK_aS0",
+      "uploader": "American College of Surgeons",
+      "title": "How To STOP THE BLEED® | ACS",
+      "resolved": true,
+      "caption": {
+        "en": "A two-minute demonstration from the American College of Surgeons. Dr Megan Quintana shows direct pressure, wound packing, and a tourniquet. Play it for the hand positions. Follow local emergency instructions for the call.",
+        "th": "คลิปสาธิตสองนาทีจาก American College of Surgeons แพทย์หญิง Megan Quintana แสดงการกดแผลโดยตรง การยัดผ้าห้ามเลือด และการใช้สายรัดห้ามเลือด เปิดดูท่ามือ ส่วนการโทร ให้ใช้หน่วยฉุกเฉินของพื้นที่ที่คุณอยู่",
+        "zh": "美国外科医师学会的两分钟演示。Megan Quintana 医生展示直接按压、伤口填塞和止血带。打开看手的位置。呼叫时使用你所在地的急救服务。",
+        "ja": "米国外科医師会による2分の実演。Megan Quintana医師が、直接圧迫、創部への詰め物、止血帯を示す。手の位置を見るために再生する。通報は、いる場所の緊急窓口を使う。",
+        "ko": "미국외과학회의 2분 시연. Megan Quintana 의사가 직접 압박, 상처 충전, 지혈대를 보여 준다. 손 위치를 보려고 재생한다. 신고는 현재 위치의 응급 기관을 이용한다."
+      }
+    },
+    {
+      "id": "aha-when-to-call-911",
+      "cards": ["after/emergency-call"],
+      "provider": "youtube",
+      "aspect": "landscape",
+      "source": "https://www.youtube.com/watch?v=XQJGjSko5V4",
+      "embed": "https://www.youtube-nocookie.com/embed/XQJGjSko5V4",
+      "uploader": "American Heart Association",
+      "title": "When to call 911",
+      "resolved": true,
+      "caption": {
+        "en": "A talk from the American Heart Association on when to call 911 in the United States. The number on this card is the emergency service for where you are, which may not be 911.",
+        "th": "คำบรรยายจาก American Heart Association ว่าเมื่อไรควรโทร 911 ในสหรัฐอเมริกา เบอร์บนการ์ดนี้คือหน่วยฉุกเฉินของที่ที่คุณอยู่ ซึ่งอาจไม่ใช่ 911",
+        "zh": "美国心脏协会关于在美国何时拨打 911 的讲解。这张卡片上的号码是你所在地的急救服务，不一定是 911。",
+        "ja": "米国でいつ911に電話するかについての、米国心臓協会の説明。このカードの番号は、いる場所の緊急窓口であり、911とは限らない。",
+        "ko": "미국에서 언제 911에 전화하는지에 대한 미국심장협회의 설명. 이 카드의 번호는 현재 위치의 응급 기관이며, 911이 아닐 수 있다."
+      }
+    }
+  ]
+}

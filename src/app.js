@@ -16,6 +16,22 @@
   var body = document.body;
   var phone = window.matchMedia('(max-width: 1023px)');
 
+  /* ---- 0. demonstration video: load the third-party player only after a tap ---- */
+  document.querySelectorAll('[data-demo-play]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var stage = button.parentElement;
+      var demo = button.closest('[data-demo]');
+      var frame = document.createElement('iframe');
+      frame.src = button.getAttribute('data-embed');
+      frame.title = button.getAttribute('data-title') || '';
+      frame.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+      frame.setAttribute('allowfullscreen', '');
+      frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      if (demo) demo.classList.add('is-playing');
+      stage.replaceChildren(frame);
+    });
+  });
+
   /* ---- 1. flip ---- */
   var flip = document.querySelector('[data-flip]');
   if (flip) {

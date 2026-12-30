@@ -187,6 +187,37 @@ code {
 .do-list { padding-left: 1.6em; max-width: var(--measure); }
 .do-list li { margin-bottom: var(--s2); }
 
+.demo { margin: 0 0 var(--s4); max-width: 100%; }
+.demo-caption { margin: var(--s2) 0 0; }
+.demo-stage {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  background: var(--paper);
+}
+.demo-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 44px;
+  margin: 0;
+  padding: 0 var(--s3);
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+/* The player appears only after the tap, so the card stays a card until then. */
+.demo.is-playing .demo-stage { border: 1px solid var(--rule); }
+.demo-portrait.is-playing .demo-stage { aspect-ratio: 9 / 16; width: min(100%, 20rem); }
+.demo-landscape.is-playing .demo-stage { aspect-ratio: 16 / 9; }
+.demo-stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+.demo-credit { margin: var(--s1) 0 0; font-size: var(--t-meta); color: var(--muted); }
+.demo-source, .demo-fallback { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
+
 .run { margin-bottom: var(--s4); }
 .run-line {
   display: block;

@@ -1,11 +1,36 @@
 {
   "_note": "Every string the interface shows. Interface copy in five languages. Preview copy is pending fluent human review.",
   "languages": [
-    { "id": "en", "name": "English", "native": "English", "dir": "ltr" },
-    { "id": "th", "name": "Thai", "native": "ไทย", "dir": "ltr" },
-    { "id": "zh", "name": "Chinese", "native": "中文", "dir": "ltr" },
-    { "id": "ja", "name": "Japanese", "native": "日本語", "dir": "ltr" },
-    { "id": "ko", "name": "Korean", "native": "한국어", "dir": "ltr" }
+    {
+      "id": "en",
+      "name": "English",
+      "native": "English",
+      "dir": "ltr"
+    },
+    {
+      "id": "th",
+      "name": "Thai",
+      "native": "ไทย",
+      "dir": "ltr"
+    },
+    {
+      "id": "zh",
+      "name": "Chinese",
+      "native": "中文",
+      "dir": "ltr"
+    },
+    {
+      "id": "ja",
+      "name": "Japanese",
+      "native": "日本語",
+      "dir": "ltr"
+    },
+    {
+      "id": "ko",
+      "name": "Korean",
+      "native": "한국어",
+      "dir": "ltr"
+    }
   ],
   "default": "en",
   "strings": {
@@ -85,7 +110,11 @@
       "prepCleared": "Checklist cleared.",
       "prepSaveFailed": "Entries could not be saved in this browser.",
       "prepClearFailed": "Saved entries could not be cleared.",
-      "prepNoScript": "Saving requires JavaScript. You can print a blank copy to fill in by hand."
+      "prepNoScript": "Saving requires JavaScript. You can print a blank copy to fill in by hand.",
+      "videoPlay": "Play the demonstration",
+      "videoOpen": "Open the demonstration on the source site",
+      "videoCredit": "Video by",
+      "videoSource": "Source"
     },
     "th": {
       "siteName": "แจ็กกี้",
@@ -163,7 +192,11 @@
       "prepCleared": "ล้างเช็กลิสต์แล้ว",
       "prepSaveFailed": "เบราว์เซอร์นี้บันทึกข้อมูลไม่ได้",
       "prepClearFailed": "ลบข้อมูลที่บันทึกไว้ไม่ได้",
-      "prepNoScript": "ต้องเปิด JavaScript เพื่อบันทึก คุณพิมพ์แบบฟอร์มเปล่าไปกรอกด้วยมือได้"
+      "prepNoScript": "ต้องเปิด JavaScript เพื่อบันทึก คุณพิมพ์แบบฟอร์มเปล่าไปกรอกด้วยมือได้",
+      "videoPlay": "เปิดคลิปสาธิต",
+      "videoOpen": "เปิดคลิปสาธิตที่เว็บต้นทาง",
+      "videoCredit": "วิดีโอโดย",
+      "videoSource": "แหล่งที่มา"
     },
     "zh": {
       "siteName": "Jackie",
@@ -241,7 +274,11 @@
       "prepCleared": "清单已清空。",
       "prepSaveFailed": "此浏览器无法保存填写的内容。",
       "prepClearFailed": "无法清除已保存的内容。",
-      "prepNoScript": "保存需要 JavaScript。你可以打印空白清单手写。"
+      "prepNoScript": "保存需要 JavaScript。你可以打印空白清单手写。",
+      "videoPlay": "播放演示",
+      "videoOpen": "在来源网站打开演示",
+      "videoCredit": "视频来自",
+      "videoSource": "来源"
     },
     "ja": {
       "siteName": "Jackie",
@@ -319,7 +356,11 @@
       "prepCleared": "リストを消去しました。",
       "prepSaveFailed": "このブラウザーでは入力内容を保存できません。",
       "prepClearFailed": "保存済みの内容を消去できませんでした。",
-      "prepNoScript": "保存には JavaScript が必要です。空欄のリストを印刷して手書きできます。"
+      "prepNoScript": "保存には JavaScript が必要です。空欄のリストを印刷して手書きできます。",
+      "videoPlay": "実演を再生する",
+      "videoOpen": "出典のサイトで実演を開く",
+      "videoCredit": "動画の投稿者",
+      "videoSource": "出典"
     },
     "ko": {
       "siteName": "Jackie",
@@ -397,7 +438,11 @@
       "prepCleared": "체크리스트를 지웠습니다.",
       "prepSaveFailed": "이 브라우저에 입력 내용을 저장하지 못했습니다.",
       "prepClearFailed": "저장된 내용을 지우지 못했습니다.",
-      "prepNoScript": "저장하려면 JavaScript가 필요합니다. 빈 양식을 인쇄해 손으로 작성할 수 있습니다."
+      "prepNoScript": "저장하려면 JavaScript가 필요합니다. 빈 양식을 인쇄해 손으로 작성할 수 있습니다.",
+      "videoPlay": "시연 영상 재생",
+      "videoOpen": "출처 사이트에서 시연 열기",
+      "videoCredit": "영상 게시자",
+      "videoSource": "출처"
     }
   },
   "emergency": {
