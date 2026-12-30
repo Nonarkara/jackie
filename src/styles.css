@@ -469,7 +469,7 @@ body.is-card { padding-bottom: var(--strip); }
 
 /* ------------------------------------------------------------- index pages */
 
-.page { padding: var(--s5) var(--s3); max-width: 60ch; }
+.page { padding: var(--s5) var(--s3) var(--s6); max-width: 60ch; }
 .page-wide { max-width: 90ch; }
 .page-title { font-size: var(--t-hero); margin-bottom: var(--s3); }
 .page-lead { font-size: var(--t-title); line-height: 1.3; margin-bottom: var(--s5); max-width: 34ch; }
@@ -495,6 +495,11 @@ body.is-card { padding-bottom: var(--strip); }
 .note { margin-top: var(--s5); font-size: var(--t-meta); color: var(--muted); max-width: var(--measure); }
 
 /* -------------------------------------------------------------------- home */
+
+.away-groups { list-style: none; padding: 0; margin: var(--s4) 0; }
+.away-link { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); min-height: 44px; padding: var(--s1) 0; border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none; }
+.away-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.away-index .plate, .page .plate { margin: var(--s3) 0; }
 
 .home { padding: var(--s5) var(--s3); }
 .cover { max-width: 40ch; margin-bottom: var(--s6); }

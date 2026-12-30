@@ -114,7 +114,12 @@
       "videoPlay": "Play the demonstration",
       "videoOpen": "Open the demonstration on the source site",
       "videoCredit": "Video by",
-      "videoSource": "Source"
+      "videoSource": "Source",
+      "awayTitle": "David vs Goliath",
+      "awayCaveat": "Getting away comes first. Force, if you must use it, is only to open a way out. In Thailand, self-defence must be reasonable. This is not legal advice.",
+      "awayWhy": "Why this helps a smaller person",
+      "awayBack": "All situations",
+      "awayFigure": "Diagram of a smaller person leaving a larger threat. A cat with an umbrella and a small robot stand at the edges."
     },
     "th": {
       "siteName": "แจ็กกี้",
@@ -196,7 +201,12 @@
       "videoPlay": "เปิดคลิปสาธิต",
       "videoOpen": "เปิดคลิปสาธิตที่เว็บต้นทาง",
       "videoCredit": "วิดีโอโดย",
-      "videoSource": "แหล่งที่มา"
+      "videoSource": "แหล่งที่มา",
+      "awayTitle": "ดาวิดกับโกลิอัท",
+      "awayCaveat": "การออกไปมาก่อน ถ้าต้องใช้แรง ให้ใช้เพียงเพื่อเปิดทางออก ในไทย การป้องกันตัวต้องสมเหตุสมผล นี่ไม่ใช่คำแนะนำทางกฎหมาย",
+      "awayWhy": "ทำไมวิธีนี้ช่วยคนที่เล็กกว่า",
+      "awayBack": "ทุกสถานการณ์",
+      "awayFigure": "แผนภาพคนที่เล็กกว่ากำลังออกจากภัยที่ใหญ่กว่า มีแมวกางร่มและหุ่นยนต์ตัวเล็กอยู่ริมภาพ"
     },
     "zh": {
       "siteName": "Jackie",
@@ -278,7 +288,12 @@
       "videoPlay": "播放演示",
       "videoOpen": "在来源网站打开演示",
       "videoCredit": "视频来自",
-      "videoSource": "来源"
+      "videoSource": "来源",
+      "awayTitle": "大卫对歌利亚",
+      "awayCaveat": "先离开。如果必须用力，只为打开出路。在泰国，自卫必须合理。这不是法律意见。",
+      "awayWhy": "为什么这对较小的人有用",
+      "awayBack": "全部情况",
+      "awayFigure": "较小的人离开较大威胁的示意图。边上有一只撑伞的猫和一个小机器人。"
     },
     "ja": {
       "siteName": "Jackie",
@@ -360,7 +375,12 @@
       "videoPlay": "実演を再生する",
       "videoOpen": "出典のサイトで実演を開く",
       "videoCredit": "動画の投稿者",
-      "videoSource": "出典"
+      "videoSource": "出典",
+      "awayTitle": "ダビデとゴリアテ",
+      "awayCaveat": "まず離れる。力を使うなら、出口を開けるためだけに使う。タイでは正当防衛は相当でなければならない。これは法的助言ではない。",
+      "awayWhy": "小さい人に役立つ理由",
+      "awayBack": "すべての場面",
+      "awayFigure": "小さい人が大きな脅威から離れる図。端に傘を差した猫と小さなロボットがいる。"
     },
     "ko": {
       "siteName": "Jackie",
@@ -442,7 +462,12 @@
       "videoPlay": "시연 영상 재생",
       "videoOpen": "출처 사이트에서 시연 열기",
       "videoCredit": "영상 게시자",
-      "videoSource": "출처"
+      "videoSource": "출처",
+      "awayTitle": "다윗과 골리앗",
+      "awayCaveat": "벗어나는 일이 먼저다. 힘을 써야 한다면 나갈 길을 열 때만 쓴다. 태국에서 정당방위는 상당해야 한다. 이것은 법률 자문이 아니다.",
+      "awayWhy": "더 작은 사람에게 도움이 되는 이유",
+      "awayBack": "모든 상황",
+      "awayFigure": "더 작은 사람이 더 큰 위협에서 벗어나는 그림. 가장자리에 우산 쓴 고양이와 작은 로봇이 있다."
     }
   },
   "emergency": {

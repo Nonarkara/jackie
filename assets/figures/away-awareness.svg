@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img">
+  <rect width="320" height="180" fill="#fbfaf7"/>
+  <g transform="translate(70 70) scale(1)" fill="none" stroke="#10182b" stroke-width="3" stroke-linecap="round">
+      <circle cx="0" cy="0" r="8"/>
+      <path d="M0 8 V28 M0 16 H-12 M0 16 H12 M0 28 L-8 46 M0 28 L8 46"/>
+    </g><path d="M110 70 H170" stroke="#1b7a72" stroke-width="4"/><path d="M160 60 L176 70 L160 80" fill="none" stroke="#1b7a72" stroke-width="4"/><g transform="translate(210 78) scale(1.25)" fill="none" stroke="#e4572e" stroke-width="3" stroke-linecap="round">
+      <circle cx="0" cy="0" r="8"/>
+      <path d="M0 8 V28 M0 16 H-12 M0 16 H12 M0 28 L-8 46 M0 28 L8 46"/>
+    </g>
+  <g transform="translate(8 128)" fill="none" stroke="#10182b" stroke-width="3" stroke-linejoin="round">
+      <path d="M8 28 L14 8 L22 22 L34 8 L40 28 Z" fill="#fbfaf7"/>
+      <circle cx="24" cy="34" r="14" fill="#fbfaf7"/>
+      <circle cx="18" cy="32" r="2" fill="#10182b" stroke="none"/>
+      <circle cx="30" cy="32" r="2" fill="#10182b" stroke="none"/>
+      <path d="M24 8 V-6 M8 -6 H40" />
+      <path d="M8 -6 Q24 -22 40 -6" />
+    </g>
+  <g transform="translate(276 136)" fill="none" stroke="#10182b" stroke-width="3">
+      <rect x="4" y="10" width="28" height="24" fill="#fbfaf7"/>
+      <rect x="10" y="0" width="16" height="10" fill="#fbfaf7"/>
+      <circle cx="13" cy="20" r="2" fill="#10182b" stroke="none"/>
+      <circle cx="23" cy="20" r="2" fill="#10182b" stroke="none"/>
+      <path d="M12 28 H24"/>
+    </g>
+</svg>
