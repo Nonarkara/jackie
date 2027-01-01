@@ -27,7 +27,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
-const OUT = path.join(ROOT, 'shots');
+const OUT = path.resolve(process.env.SHOTS || path.join(ROOT, 'shots')); // SHOTS lets parallel --only runs keep separate reports
 const CHROME = [
   process.env.CHROME,
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -200,13 +200,30 @@ const MEASURE = `(() => {
     }
     const badSize = r.height < min || r.width < min;
     const inside = cx - half >= 0 && cx + half < vw && cy - half >= 0 && cy + half < vh;
-    const blocked = !badSize && inside && ![
+    const corners = [
       [cx-half,cy-half], [cx+half,cy-half], [cx-half,cy+half], [cx+half,cy+half],
-    ].every(([x, y]) => {
-      const hit = document.elementFromPoint(x, y);
+    ].map(([x, y]) => document.elementFromPoint(x, y));
+    // A null hit is not evidence of an obstruction. Chrome's hit-testable area
+    // stops half a pixel short of innerHeight — in an 844px viewport a probe at
+    // y=843.6 returns null with the target painted right under it. The notes pad
+    // lands there once the page has scrolled the practice reveal clear of the
+    // fixed strip (src/app.js), and it was being reported as covered by nothing
+    // at all. Reading null as "covered" invented a defect the page does not have.
+    //
+    // This cannot hide a real overlay. A target that passes the size test is at
+    // least 44px wide and tall, so its centre is at least 22px from every edge
+    // and the top-left probe sits at x >= 1, y >= 1 and at least 42px from the
+    // right and bottom edges — never in a half-pixel band. A veil painted over
+    // the target therefore always returns a hit on that corner, and the covered
+    // test below still fires.
+    //
+    // A target whose four corners all return null is not being measured at all,
+    // and an unmeasured target must never pass.
+    const unmeasured = corners.every((hit) => !hit);
+    const covered = corners.some((hit) => hit && !el.contains(hit) &&
       // A fixed strip can cover page content that remains reachable by scrolling.
-      return el.contains(hit) || (hit?.closest('.strip, .tabs') && !el.closest('.strip, .tabs'));
-    });
+      !(hit.closest('.strip, .tabs') && !el.closest('.strip, .tabs')));
+    const blocked = !badSize && inside && (unmeasured || covered);
     if (!badSize && !blocked) return null;
     return { cls: el.className || el.tagName, w: Math.round(r.width), h: Math.round(r.height), min, blocked };
   }).filter(Boolean);
@@ -250,7 +267,34 @@ const MEASURE = `(() => {
       // occupied. A sticky block with no background of its own does not cover
       // anything, so it is measured by its ink like everything else.
       if ((pos === 'fixed' || pos === 'sticky') && cs.backgroundColor !== 'rgba(0, 0, 0, 0)') { mark(r); continue; }
-      if (/^(IMG|SVG|TEXTAREA|INPUT|CANVAS|VIDEO|HR|BUTTON|SELECT)$/.test(el.tagName)) { mark(r); continue; }
+      const tag = el.tagName.toUpperCase();
+      if (el.closest('svg') && tag !== 'SVG') continue;
+      if (tag === 'SVG') {
+        // An inline SVG is not an image. Its box can be mostly paper — a plate
+        // is a window on a body — so marking the box would hide a real void
+        // inside it, and marking nothing (which is what this did: an inline
+        // svg's tagName is lowercase, so the regex above never matched it)
+        // reports the whole drawing as a dead void. Mark the shapes that
+        // actually paint, each clipped to the svg's own box, because a plate
+        // crops its drawing to a window and a shape's unclipped box would mark
+        // paper the reader never sees.
+        let painted = 0;
+        for (const sh of el.querySelectorAll('path,circle,ellipse,rect,line,polyline,polygon,text,use,image')) {
+          if (sh.closest('defs,clipPath,pattern,mask,marker')) continue;
+          const sr = sh.getBoundingClientRect();
+          const left = Math.max(sr.left, r.left), right = Math.min(sr.right, r.right);
+          const top = Math.max(sr.top, r.top), bottom = Math.min(sr.bottom, r.bottom);
+          if (right > left && bottom > top) {
+            mark({ left, right, top, bottom, width: right - left, height: bottom - top });
+            painted++;
+          }
+        }
+        // An svg whose shapes cannot be measured — a sprite, a filter — is
+        // treated as an image rather than as paper.
+        if (!painted) mark(r);
+        continue;
+      }
+      if (/^(IMG|TEXTAREA|INPUT|CANVAS|VIDEO|HR|BUTTON|SELECT)$/.test(tag)) { mark(r); continue; }
       // Text marks the rows its lines actually occupy, not the box around them.
       let inked = false;
       for (const n of el.childNodes) {
@@ -350,7 +394,7 @@ for (const p of pages) {
     events.length = 0;
     const navigation = await cdp('Page.navigate', { url: `http://127.0.0.1:${port}${p.url}` });
     if (navigation.errorText) throw new Error(`${p.url}: ${navigation.errorText}`);
-    const deadline = Date.now() + 5000;
+    const deadline = Date.now() + 20000;
     while (!events.some(({ method, params }) => method === 'Page.lifecycleEvent' &&
       params.name === 'load' && params.loaderId === navigation.loaderId)) {
       if (Date.now() > deadline) throw new Error(`Page did not load: ${p.url}`);

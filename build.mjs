@@ -26,6 +26,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { attachDoors } from './src/doors-build.mjs';
+import { gameLobby } from './tools/game-lobby.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
@@ -179,7 +180,7 @@ function parseCard(text) {
       if (kv) {
         key = kv[1];
         const val = kv[2].trim();
-        if (key === 'do') { list = []; front.do = list; if (val) list.push(val); }
+        if (key === 'do' || key === 'practice_frames') { list = []; front[key] = list; if (val) list.push(val); }
         else { front[key] = val; list = null; }
         continue;
       }
@@ -211,6 +212,7 @@ const DOMAIN_LABELS = {
   anthropometry: { en: 'Body size and drawing', th: 'ขนาดร่างกายและการวาด', zh: '体型与绘图', ja: '体格と作画', ko: '체격과 그림' },
   offenders: { en: 'Who commits violence', th: 'ใครก่อความรุนแรง', zh: '谁在施暴', ja: '誰が暴力をふるうか', ko: '누가 폭력을 저지르는가' },
   'emergency-numbers': { en: 'Emergency numbers', th: 'เบอร์ฉุกเฉิน', zh: '紧急电话', ja: '緊急電話', ko: '긴급 전화' },
+  mechanics: { en: 'Balance', th: 'การทรงตัว', zh: '平衡', ja: 'バランス', ko: '균형' },
   bystander: { en: 'Bystander help', th: 'การช่วยคนอื่น', zh: '旁观者帮助', ja: '周囲の助け', ko: '주변의 도움' },
 };
 
@@ -291,6 +293,7 @@ ${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ''}
 ${hreflangs.map((h) => `<link rel="alternate" hreflang="${h.lang}" href="${esc(h.href)}">`).join('\n')}
 <link rel="stylesheet" href="/assets/styles.css">
 ${exists(path.join(SRC, 'fonts.css')) ? '<link rel="stylesheet" href="/assets/fonts.css">' : ''}
+${bodyClass === 'is-learn is-practice' ? '<link rel="stylesheet" href="/assets/lobby.css">' : ''}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 </head>
 <body class="lang-${lang}${activeTab ? ` tab-${activeTab}` : ''}${bodyClass ? ` ${bodyClass}` : ''}"${panic ? ' data-panic="1"' : ''}>
@@ -299,6 +302,7 @@ ${footLangs}
 ${afterFoot}
 <script src="/assets/rig.js" defer></script>
 <script src="/assets/app.js" defer></script>
+${bodyClass === 'is-learn is-practice' ? '<script src="/assets/lobby.js" defer></script>' : ''}
 </body>
 </html>
 `;
@@ -314,12 +318,13 @@ if (AWAY.ways.length !== 100) throw new Error(`David vs Goliath needs 100 ways, 
 const LANGS = STR.languages;
 const DEFAULT = STR.default;
 const string = (lang, key) => STR.strings[lang][key] ?? STR.strings[DEFAULT][key];
+const rehearsalLabels = JSON.parse(read(path.join(ROOT, 'assets/shop-pilot/copy.json')));
 const PRACTICE_PLATES = {
+  'spot/pre-attack': 'spot',
   'run/choose-exit': 'exit',
   'run/crowd-help': 'help',
   'after/emergency-call': 'call',
 };
-const PRACTICE_ART = 'practice-triptych.webp';
 const cardFile = (tab, slug, lang) => path.join(CONTENT, 'cards', tab, `${slug}.${lang}.card`);
 const cardComplete = (tab, slug) => LANGS.every(({ id }) => exists(cardFile(tab, slug, id)));
 const CARDS = OUTLINE.cards
@@ -342,7 +347,7 @@ function loadCard(tab, slug, lang) {
     throw new Error(`Incomplete card: ${tab}/${slug}.${lang}`);
   }
   if (PRACTICE_PLATES[`${tab}/${slug}`] &&
-      (!card.front.practice || !card.front.practice_alt || !(card.front.practice_answer || card.front.say))) {
+      (!card.front.practice || !(card.front.practice_answer || card.front.say))) {
     throw new Error(`Incomplete practice flap: ${tab}/${slug}.${lang}`);
   }
   return card;
@@ -434,17 +439,34 @@ function videoBlock(lang, tab, slug, s) {
 }
 
 function practiceFlap(front, panel, lang, s) {
-  return `<details class="practice" id="practice">
+  const labels = rehearsalLabels[lang];
+  const captions = panel === 'exit' ? [labels.door, labels.step, labels.listen] : front.practice_frames;
+  if (!Array.isArray(captions) || captions.length !== 3) throw new Error(`Missing rehearsal frames: ${panel}.${lang}`);
+  const images = captions.map((_, i) => `/assets/rehearsals/${panel}-${i + 1}.webp`);
+  return `<details class="practice" id="practice" data-rehearsal="${panel}">
   <summary>${esc(s('practiceLabel'))}</summary>
-  <figure class="practice-plate practice-${panel}">
-    <img src="/assets/figures/${PRACTICE_ART}" width="2172" height="724" loading="lazy" alt="${esc(front.practice_alt)}">
-  </figure>
+  <div class="rehearsal-frames" id="rehearsal-start" aria-live="off">
+    ${images.map((src, i) => `<figure class="rehearsal-frame">
+      <img src="${src}" width="390" height="242" loading="lazy" alt="${i + 1} / 3. ${esc(captions[i])}">
+      <figcaption aria-hidden="true"><span>${i + 1} / 3</span> ${esc(captions[i])}</figcaption>
+    </figure>`).join('')}
+  </div>
+  <div class="rehearsal-controls" hidden>
+    <button type="button" data-frame-prev>${esc(labels.previous)}</button>
+    <button type="button" data-frame-play data-pause="${esc(labels.pause)}">${esc(labels.play)}</button>
+    <button type="button" data-frame-next>${esc(labels.next)}</button>
+  </div>
   <p class="practice-prompt">${esc(front.practice)}</p>
   <details class="practice-answer">
     <summary>${esc(s('practiceReveal'))}</summary>
     <p>${esc(front.practice_answer || front.say)}</p>
     <a class="practice-prep" href="/${lang}/prepare/">${esc(s('prepTitle'))}</a>
   </details>
+  <div class="mission-finish" hidden>
+    <button type="button" data-finish>${esc(s('finishRehearsal'))}</button>
+    <span role="status" data-finished hidden>${esc(s('rehearsalComplete'))}</span>
+    <a href="/${lang}/practice/" hidden>${esc(s('chooseMission'))} →</a>
+  </div>
 </details>`;
 }
 
@@ -602,6 +624,37 @@ ${tabBlocks}
     canonical: `https://jackie.nonarkara.org/${lang}/`,
     hreflangs: LANGS.map((l) => ({ lang: l.id, href: `https://jackie.nonarkara.org/${l.id}/` })),
     bodyClass: 'is-home',
+  });
+}
+
+/* ---- the four illustrated missions ---- */
+function practicePage(lang) {
+  const s = (k) => string(lang, k);
+  const href = (id) => `/${id}/practice/`;
+  const lobby = gameLobby({
+    lang, done: esc(s('rehearsalComplete')), cards: CARDS, plates: PRACTICE_PLATES, href: cardHref, esc,
+    sceneCaption: (card, key) => key === 'exit' ? rehearsalLabels[lang].step
+      : loadCard(card.tab, card.slug, lang).front.practice_frames[1],
+  });
+  return shell({
+    lang, langs: LANGS,
+    title: `${s('practiceLabel')} · ${s('siteName')}`,
+    description: s('chooseMission'),
+    body: `
+<header class="ident">
+  <a class="brand" href="/${lang}/">${esc(s('siteName'))}</a>
+  <a class="ident-tab" href="/${lang}/learn/">${esc(DOORS_READY.ui(lang, 'backLearn'))}</a>
+  ${helpLink(lang)}
+  ${langSwitch(LANGS, lang, (l) => href(l.id))}
+</header>
+<main class="page">
+  ${lobby}
+</main>
+${pageFoot(lang, 'practice')}`,
+    canonical: `${ORIGIN}${href(lang)}`,
+    hreflangs: LANGS.map((l) => ({ lang: l.id, href: `${ORIGIN}${href(l.id)}` })),
+    bodyClass: 'is-learn is-practice',
+    langHref: (l) => href(l.id),
   });
 }
 
@@ -947,6 +1000,7 @@ function build() {
     writeFile(path.join(DIST, lang, 'sources', 'index.html'), sourcesPage(lang));
     writeFile(path.join(DIST, lang, 'about', 'index.html'), prosePage(lang, 'about'));
     writeFile(path.join(DIST, lang, 'prepare', 'index.html'), prepPage(lang));
+    writeFile(path.join(DIST, lang, 'practice', 'index.html'), practicePage(lang));
     writeFile(path.join(DIST, lang, 'away', 'index.html'), awayIndex(lang));
     for (const group of AWAY.groups) {
       writeFile(path.join(DIST, lang, 'away', 'g', group.id, 'index.html'), awayGroup(lang, group));
@@ -987,7 +1041,7 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
 
   // assets
   ensureDir(path.join(DIST, 'assets'));
-  for (const f of ['styles.css', 'app.js', 'rig.js']) {
+  for (const f of ['styles.css', 'app.js', 'rig.js', 'lobby.css', 'lobby.js']) {
     if (exists(path.join(SRC, f))) fs.copyFileSync(path.join(SRC, f), path.join(DIST, 'assets', f));
   }
   if (exists(path.join(SRC, 'sw.js'))) fs.copyFileSync(path.join(SRC, 'sw.js'), path.join(DIST, 'sw.js'));
@@ -998,13 +1052,14 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
   }
   const figures = new Set(CARDS.flatMap((c) => LANGS.map((l) => loadCard(c.tab, c.slug, l.id).front.figure)).filter(Boolean));
   for (const group of AWAY.groups) figures.add(`away-${group.id}.svg`);
-  if (published.some((route) => PRACTICE_PLATES[route])) figures.add(PRACTICE_ART);
   for (const figure of figures) {
     ensureDir(path.join(DIST, 'assets', 'figures'));
     fs.copyFileSync(path.join(ROOT, 'assets', 'figures', figure), path.join(DIST, 'assets', 'figures', figure));
   }
   if (exists(path.join(SRC, 'fonts.css'))) fs.copyFileSync(path.join(SRC, 'fonts.css'), path.join(DIST, 'assets', 'fonts.css'));
   if (exists(path.join(SRC, 'favicon.svg'))) fs.copyFileSync(path.join(SRC, 'favicon.svg'), path.join(DIST, 'assets', 'favicon.svg'));
+
+  fs.cpSync(path.join(ROOT, 'assets', 'rehearsals'), path.join(DIST, 'assets', 'rehearsals'), { recursive: true });
 
   // sitemap
   const urls = [];
@@ -1096,6 +1151,14 @@ function check(urls) {
   if (!pages.has('/en/now/choke/')) problems.push('Help now is missing the front-choke situation');
   if (!pages.has('/en/someone/transit/')) problems.push('Help someone is missing the transit page');
   if (!pages.has('/en/learn/hold/')) problems.push('Learn is missing the hold chapter');
+  for (const { id } of LANGS) {
+    const learn = pages.get(`/${id}/learn/`).html;
+    for (const route of [`/${id}/practice/`, `/${id}/learn/balance/`]) {
+      if (!pages.has(route) || !learn.includes(`href="${route}"`)) problems.push(`${route} is missing or not linked from Learn`);
+    }
+    const starts = pages.get(`/${id}/practice/`).html.match(/#rehearsal-start/g) ?? [];
+    if (starts.length !== 4) problems.push(`/${id}/practice/ has ${starts.length} missions, not 4`);
+  }
   const choke = pages.get('/en/now/choke/');
   if (choke && !choke.html.includes('tel:1300')) problems.push('Front-choke Help now page is missing 1300');
   if (choke && !choke.html.includes('data-scene="choke"')) problems.push('Front-choke page is missing its animation');
