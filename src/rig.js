@@ -17,7 +17,16 @@
     var base = {
       stand: { face: s, head: [x, 36], neck: [x, 54], hip: [x, 112], lHand: [x - 22 * s, 92], rHand: [x + 22 * s, 92], lFoot: [x - 16, 176], rFoot: [x + 16, 176] },
       guard: { face: s, head: [x, 38], neck: [x, 56], hip: [x, 114], lHand: [x - 10 * s, 46], rHand: [x + 14 * s, 48], lFoot: [x - 18, 176], rFoot: [x + 12, 176] },
-      run: { face: s, head: [x + 8 * s, 38], neck: [x + 4 * s, 56], hip: [x - 2 * s, 112], lHand: [x - 24 * s, 78], rHand: [x + 26 * s, 70], lFoot: [x - 28, 170], rFoot: [x + 22, 176] },
+      run: {
+        face: s,
+        head: [x + 2 * s, 23],
+        neck: [x + 1 * s, 34],
+        hip: [x, 89],
+        lHand: [x + 36 * s, 62],
+        rHand: [x + 14 * s, 77],
+        lFoot: [x - 52 * s, 147],
+        rFoot: [x + 27 * s, 175]
+      },
       reach: { face: s, head: [x, 36], neck: [x, 54], hip: [x, 112], lHand: [x - 16 * s, 88], rHand: [x + 42 * s, 78], lFoot: [x - 16, 176], rFoot: [x + 18, 176] },
       low: { face: s, head: [x, 58], neck: [x, 76], hip: [x, 128], lHand: [x - 20 * s, 104], rHand: [x + 20 * s, 104], lFoot: [x - 22, 176], rFoot: [x + 22, 176] },
       sit: { face: s, head: [x, 64], neck: [x, 82], hip: [x, 128], lHand: [x - 18 * s, 112], rHand: [x + 18 * s, 112], lFoot: [x - 10, 158], rFoot: [x + 22, 158] },
