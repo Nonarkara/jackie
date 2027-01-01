@@ -111,10 +111,25 @@ export function attachDoors(ctx) {
     };
   }
 
+  const ARROW = '<svg class="way-arrow" viewBox="0 0 24 16" aria-hidden="true"><path d="M1 8h16M12 2l8 6-8 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>';
+
+  function sign(lang, texts, tag = 'span') {
+    const primaryLang = lang;
+    const primary = texts[lang] || texts.en;
+    const pairs = [];
+    if (lang !== 'th' && texts.th) pairs.push(['th', texts.th]);
+    if (lang !== 'en' && texts.en) pairs.push(['en', texts.en]);
+    return `<${tag} class="sign"><span class="sign-primary" lang="${primaryLang}">${esc(primary)}</span>${pairs.map(([id, text]) => `<span class="sign-pair" lang="${id}">${esc(text)}</span>`).join('')}</${tag}>`;
+  }
+
+  function uiTexts(key) {
+    return Object.fromEntries(LANGS.map(({ id }) => [id, ui(id, key)]));
+  }
+
   function ident(lang, here, backHref, backLabel) {
     const back = backHref ? `<a class="ident-back" href="${backHref}">${esc(backLabel)}</a>` : '';
     return `<header class="ident">
-  <a class="brand" href="/${lang}/">${esc(s(lang, 'siteName'))}</a>
+  <a class="brand" href="/${lang}/">${ARROW}${esc(s(lang, 'siteName'))}</a>
   ${back}
   ${langSwitch(LANGS, lang, (l) => here(l.id))}
 </header>`;
@@ -125,34 +140,49 @@ export function attachDoors(ctx) {
     const nums = th.numbers.map((n) => ({
       num: n.num,
       label: t(n.label, lang),
+      labels: n.label,
     }));
     if (extra.includes('1300')) {
       nums.push({
         num: '1300',
         label: {
           en: 'Violence support',
-          th: 'ช่วยเหลือผู้ถูกกระทำความรุนแรง',
+          th: 'ความรุนแรง',
           zh: '暴力支援',
           ja: '暴力の相談',
           ko: '폭력 지원',
         }[lang] || 'Violence support',
+        labels: {
+          en: 'Violence support',
+          th: 'ความรุนแรง',
+          zh: '暴力支援',
+          ja: '暴力の相談',
+          ko: '폭력 지원',
+        },
       });
     }
-    return `<div class="calls">
-  ${nums.map((n) => `<a class="call" href="tel:${esc(n.num)}"><span class="call-num">${esc(n.num)}</span> ${esc(n.label)}</a>`).join('\n  ')}
-  <p class="call-note">${esc(ui(lang, 'giveLocation'))} <a href="/${lang}/panic/numbers/">${esc(ui(lang, 'moreNumbers'))}</a></p>
-</div>`;
+    return `<div class="call-strip">
+  ${nums.map((n) => `<a class="call" href="tel:${esc(n.num)}"><span class="call-num">${esc(n.num)}</span><span class="call-label">${sign(lang, n.labels || { [lang]: n.label })}</span></a>`).join('\n  ')}
+</div>
+<p class="call-note">${esc(ui(lang, 'giveLocation'))} <a href="/${lang}/panic/numbers/">${esc(ui(lang, 'moreNumbers'))}</a></p>`;
   }
 
   function rigBlock(lang, move) {
     const scene = move.animation || 'still';
     const pending = !move.animation;
+    const steps = move.steps.map((step, i) => {
+      const texts = { [lang]: step };
+      if (move.item) {
+        for (const id of ['en', 'th']) {
+          if (id !== lang) texts[id] = resolveMove(move.item.id, id).steps[i] || step;
+        }
+      }
+      return `<li><button type="button" class="seq-step" data-rig-step aria-pressed="false"><span class="seq-n">${i + 1}</span>${sign(lang, texts)}</button></li>`;
+    }).join('');
     return `<section class="rig-box" data-rig data-scene="${esc(scene)}" data-label="${esc(move.title)}">
   <div class="rig-stage" data-rig-stage></div>
-  <div class="rig-controls">
-    <button type="button" class="rig-pause" data-rig-pause data-pause="${esc(ui(lang, 'pause'))}" data-play="${esc(ui(lang, 'play'))}">${esc(ui(lang, 'pause'))}</button>
-    ${[1, 2, 3].map((n) => `<button type="button" class="rig-step" data-rig-step aria-pressed="false">${esc(ui(lang, 'step'))} ${n}</button>`).join('')}
-  </div>
+  <p class="legend"><span class="legend-you"></span>${sign(lang, uiTexts('legendYou'))} <span class="legend-other"></span>${sign(lang, uiTexts('legendOther'))} <button type="button" class="rig-pause" data-rig-pause data-pause="${esc(ui(lang, 'pause'))}" data-play="${esc(ui(lang, 'play'))}">${esc(ui(lang, 'pause'))}</button></p>
+  <ol class="seq">${steps}</ol>
   ${pending ? `<p class="rig-note">${esc(ui(lang, 'animationPending'))}</p>` : ''}
   <noscript><p>${esc(ui(lang, 'staticNote'))}</p></noscript>
 </section>`;
@@ -174,22 +204,29 @@ export function attachDoors(ctx) {
   function moveArticle(lang, move, { urgent = false } = {}) {
     const citationCounts = new Map();
     const whyHtml = move.why ? md(move.why, { cites: move.sources, citationCounts, sourcesHref: `/${lang}/sources/` }) : '';
-    const steps = `<div class="do">
-    <p class="lesson-kicker">${esc(ui(lang, 'threeSteps'))}</p>
-    <ol class="do-list">${move.steps.map((step) => `<li>${esc(step)}</li>`).join('')}</ol>
-  </div>`;
-    const say = move.say ? `<p class="say"><span class="lesson-kicker">${esc(ui(lang, 'sayThis'))}</span><span class="say-line">${esc(move.say)}</span></p>` : '';
+    const sayTexts = { [lang]: move.say };
+    if (move.say && move.item) {
+      for (const id of ['en', 'th']) if (id !== lang) sayTexts[id] = resolveMove(move.item.id, id).say;
+    }
+    const titleTexts = { [lang]: move.title };
+    if (move.item) {
+      for (const id of ['en', 'th']) if (id !== lang) titleTexts[id] = resolveMove(move.item.id, id).title;
+    }
+    const say = move.say ? `<blockquote class="say-line">${sign(lang, sayTexts)}</blockquote>` : '';
     return `<article class="lesson${urgent ? ' lesson-urgent' : ''}">
-  <h1 class="lesson-title">${esc(move.title)}</h1>
+  <h1 class="lesson-title">${sign(lang, titleTexts, 'span')}</h1>
   ${rigBlock(lang, move)}
-  ${steps}
   ${say}
   ${urgent ? callRow(lang, move.extraCalls) : ''}
-  ${move.dont ? `<p class="dont"><span class="lesson-kicker">${esc(ui(lang, 'dontThis'))}</span> ${esc(move.dont)}</p>` : ''}
+  ${move.dont ? `<p class="dont">${esc(move.dont)}</p>` : ''}
+  <section class="why-works" id="why-it-works">
+    <h2>${sign(lang, uiTexts('whyWorks'), 'span')}</h2>
+    <p>${esc(ui(lang, 'whyPending'))}</p>
+  </section>
   ${move.why ? `<section class="why"><h2>${esc(ui(lang, 'whyThis'))}</h2>${whyHtml}</section>` : ''}
   ${move.law ? `<p class="law">${esc(move.law)}</p>` : ''}
   ${move.after ? `<p class="after">${esc(move.after)}</p>` : ''}
-  ${move.fullHref ? `<p><a href="${esc(move.fullHref)}">${esc(move.item.kind === 'card' ? ui(lang, 'fullCard') : ui(lang, 'fullWay'))}</a></p>` : ''}
+  ${move.fullHref ? `<p><a class="way-link" href="${esc(move.fullHref)}">${ARROW}${esc(move.item.kind === 'card' ? ui(lang, 'fullCard') : ui(lang, 'fullWay'))}</a></p>` : ''}
   ${videoBits(lang, move.videos)}
   ${sourcesBlock(lang, move.sources, citationCounts)}
 </article>`;
@@ -199,30 +236,26 @@ export function attachDoors(ctx) {
     const body = `
 ${ident(lang, (id) => `/${id}/`)}
 <main class="doors">
-  <p class="doors-lead">${esc(s(lang, 'heroLead'))}</p>
-  <h1 class="doors-title">${esc(s(lang, 'heroHeadline'))}</h1>
+  <h1 class="doors-title">${sign(lang, Object.fromEntries(LANGS.map(({ id }) => [id, s(id, 'heroHeadline')])))}</h1>
   <section class="rig-box home-demo" data-rig data-scene="away" data-label="${esc(s(lang, 'heroHeadline'))}">
     <div class="rig-stage" data-rig-stage></div>
     <noscript><p>${esc(ui(lang, 'staticNote'))}</p></noscript>
   </section>
   <nav class="door-list" aria-label="${esc(s(lang, 'siteName'))}">
     <a class="door door-now" href="/${lang}/now/">
-      <span class="door-name">${esc(ui(lang, 'helpNow'))}</span>
-      <span class="door-lead">${esc(ui(lang, 'helpNowLead'))}</span>
+      ${ARROW}<span class="door-name">${sign(lang, uiTexts('helpNow'))}</span>
     </a>
     <a class="door" href="/${lang}/someone/">
-      <span class="door-name">${esc(ui(lang, 'helpSomeone'))}</span>
-      <span class="door-lead">${esc(ui(lang, 'helpSomeoneLead'))}</span>
+      ${ARROW}<span class="door-name">${sign(lang, uiTexts('helpSomeone'))}</span>
     </a>
     <a class="door" href="/${lang}/learn/">
-      <span class="door-name">${esc(ui(lang, 'learn'))}</span>
-      <span class="door-lead">${esc(ui(lang, 'learnLead'))}</span>
+      ${ARROW}<span class="door-name">${sign(lang, uiTexts('learn'))}</span>
     </a>
   </nav>
 </main>
 <footer class="foot">
-  <a href="/${lang}/sources/">${esc(s(lang, 'sourcesTitle'))}</a>
-  <a href="/${lang}/about/">${esc(s(lang, 'aboutTitle'))}</a>
+  <a href="/${lang}/sources/">${sign(lang, Object.fromEntries(LANGS.map(({ id }) => [id, s(id, 'sourcesTitle')])))}</a>
+  <a href="/${lang}/about/">${sign(lang, Object.fromEntries(LANGS.map(({ id }) => [id, s(id, 'aboutTitle')])))}</a>
   <p class="preview-note">${esc(s(lang, 'previewNote'))}</p>
 </footer>`;
     return shell({
@@ -240,17 +273,19 @@ ${ident(lang, (id) => `/${id}/`)}
   function nowIndex(lang) {
     const rows = SYSTEM.helpNow.map((sit) => {
       const move = resolveMove(sit.move, lang);
-      return `<li><a class="pick" href="/${lang}/now/${esc(sit.id)}/">${esc(move.title)}</a></li>`;
+      const titles = { [lang]: move.title };
+      for (const id of ['en', 'th']) if (id !== lang) titles[id] = resolveMove(sit.move, id).title;
+      return `<li><a class="pick" href="/${lang}/now/${esc(sit.id)}/">${ARROW}${sign(lang, titles)}</a></li>`;
     }).join('');
     const body = `
 ${ident(lang, (id) => `/${id}/now/`, `/${lang}/`, ui(lang, 'backHome'))}
 <main class="now">
+  <h1 class="now-title">${sign(lang, uiTexts('pickSituation'))}</h1>
+  <ol class="picks">${rows}</ol>
+  ${callRow(lang)}
   <div class="now-tools">
     <button type="button" class="dim-toggle" data-dim data-on="${esc(ui(lang, 'dimOn'))}" data-off="${esc(ui(lang, 'dimOff'))}">${esc(ui(lang, 'dimOn'))}</button>
   </div>
-  <h1 class="now-title">${esc(ui(lang, 'pickSituation'))}</h1>
-  <ol class="picks">${rows}</ol>
-  ${callRow(lang)}
 </main>`;
     return shell({
       lang, langs: LANGS,
@@ -290,12 +325,12 @@ ${ident(lang, (id) => `/${id}/now/${sit.id}/`, `/${lang}/now/`, ui(lang, 'backNo
 
   function someoneIndex(lang) {
     const places = SOMEONE.places.map((place) =>
-      `<li><a class="pick" href="/${lang}/someone/${esc(place.id)}/">${esc(t(place.title, lang))}</a></li>`
+      `<li><a class="pick" href="/${lang}/someone/${esc(place.id)}/">${ARROW}${sign(lang, place.title)}</a></li>`
     ).join('');
     const body = `
 ${ident(lang, (id) => `/${id}/someone/`, `/${lang}/`, ui(lang, 'backHome'))}
 <main class="page">
-  <h1>${esc(ui(lang, 'helpSomeone'))}</h1>
+  <h1>${sign(lang, uiTexts('helpSomeone'))}</h1>
   <p class="page-lead">${esc(t(SOMEONE.safety, lang))}</p>
   <ol class="picks">${places}</ol>
 </main>`;
@@ -313,19 +348,19 @@ ${ident(lang, (id) => `/${id}/someone/`, `/${lang}/`, ui(lang, 'backHome'))}
 
   function someonePlace(lang, place) {
     const citationCounts = new Map();
-    const ds = SOMEONE.ds.map((d) => `<section class="d-block" id="${esc(d.id)}">
-  <h2>${esc(t(d.title, lang))}</h2>
-  <p class="say"><span class="lesson-kicker">${esc(ui(lang, 'sayThis'))}</span><span class="say-line">${esc(t(d.say, lang))}</span></p>
+    const ds = SOMEONE.ds.map((d, i) => `<section class="d-block" id="${esc(d.id)}">
+  <h2><span class="seq-n">${i + 1}</span>${sign(lang, d.title)}</h2>
+  <blockquote class="say-line">${sign(lang, d.say)}</blockquote>
   <ol class="do-list">${(d.do[lang] || d.do.en).map((step) => `<li>${esc(step)}</li>`).join('')}</ol>
   <p class="dont">${esc(t(d.dont, lang))}</p>
 </section>`).join('\n');
     const body = `
 ${ident(lang, (id) => `/${id}/someone/${place.id}/`, `/${lang}/someone/`, ui(lang, 'backSomeone'))}
 <main class="page">
-  <h1>${esc(t(place.title, lang))}</h1>
+  <h1>${sign(lang, place.title)}</h1>
   <p class="page-lead">${esc(t(SOMEONE.safety, lang))}</p>
   <p>${esc(t(place.lead, lang))}</p>
-  <h2>${esc(ui(lang, 'fiveDs'))}</h2>
+  <h2>${sign(lang, uiTexts('fiveDs'))}</h2>
   ${ds}
   ${callRow(lang)}
   ${sourcesBlock(lang, place.sources, citationCounts)}
@@ -345,13 +380,12 @@ ${ident(lang, (id) => `/${id}/someone/${place.id}/`, `/${lang}/someone/`, ui(lan
   function learnIndex(lang) {
     const chapters = SYSTEM.chapters.map((ch, i) => {
       const n = SYSTEM.items.filter((item) => item.chapter === ch.id).length;
-      return `<li><a class="pick" href="/${lang}/learn/${esc(ch.id)}/" data-chapter="${esc(ch.id)}"><span>${i + 1}. ${esc(t(ch.title, lang))}</span><span class="learn-count" data-progress-for="${esc(ch.id)}">${n}</span></a></li>`;
+      return `<li><a class="pick" href="/${lang}/learn/${esc(ch.id)}/" data-chapter="${esc(ch.id)}"><span class="seq-n">${i + 1}</span>${sign(lang, ch.title)}<span class="learn-count" data-progress-for="${esc(ch.id)}">${n}</span></a></li>`;
     }).join('');
     const body = `
 ${ident(lang, (id) => `/${id}/learn/`, `/${lang}/`, ui(lang, 'backHome'))}
 <main class="page">
-  <h1>${esc(ui(lang, 'learn'))}</h1>
-  <p class="page-lead">${esc(ui(lang, 'learnLead'))}</p>
+  <h1>${sign(lang, uiTexts('learn'))}</h1>
   <ol class="picks learn-chapters">${chapters}</ol>
   <p><a href="/${lang}/prepare/">${esc(s(lang, 'prepTitle'))}</a></p>
 </main>`;
@@ -373,12 +407,14 @@ ${ident(lang, (id) => `/${id}/learn/`, `/${lang}/`, ui(lang, 'backHome'))}
     const list = items.map((item) => {
       const title = t(item.title, lang);
       const extra = deduped.has(item.id) ? ` <span class="same-move">${esc(ui(lang, 'sameMove'))}</span>` : '';
-      return `<li><a class="pick" href="${lessonHref(lang, item.id)}" data-lesson="${esc(item.id)}">${esc(title)}${extra}</a></li>`;
+      const titles = { [lang]: title };
+      for (const id of ['en', 'th']) if (id !== lang) titles[id] = t(item.title, id);
+      return `<li><a class="pick" href="${lessonHref(lang, item.id)}" data-lesson="${esc(item.id)}">${ARROW}${sign(lang, titles)}${extra}</a></li>`;
     }).join('');
     const body = `
 ${ident(lang, (id) => `/${id}/learn/${chapter.id}/`, `/${lang}/learn/`, ui(lang, 'backLearn'))}
 <main class="page">
-  <h1>${esc(t(chapter.title, lang))}</h1>
+  <h1>${sign(lang, chapter.title)}</h1>
   <ol class="picks">${list}</ol>
 </main>`;
     return shell({

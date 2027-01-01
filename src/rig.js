@@ -5,10 +5,11 @@
 (function (root) {
   'use strict';
 
-  var INK = '#10182b';
-  var CORAL = '#e4572e';
-  var TEAL = '#1b7a72';
-  var PAPER = '#fbfaf7';
+  var INK = '#0b1b3f';
+  var CORAL = '#8c1d2c';
+  var TEAL = '#0b1b3f';
+  var PAPER = '#f7f4ec';
+  var SIGNAL = '#ffe100';
   var HOLD = 600;
   var SNAP = 280;
 
@@ -83,8 +84,8 @@
 
   function grip(x, y) {
     return '<g class="grip">' +
-      '<circle cx="' + x + '" cy="' + y + '" r="11" fill="none" stroke="' + TEAL + '" stroke-width="4"/>' +
-      '<circle cx="' + x + '" cy="' + y + '" r="4" fill="' + TEAL + '"/>' +
+      '<circle cx="' + x + '" cy="' + y + '" r="11" fill="none" stroke="' + INK + '" stroke-width="3"/>' +
+      '<circle cx="' + x + '" cy="' + y + '" r="3.5" fill="' + INK + '"/>' +
       '</g>';
   }
 
@@ -103,8 +104,8 @@
   }
 
   function light(x, y) {
-    return '<g class="light"><circle cx="' + x + '" cy="' + y + '" r="16" fill="none" stroke="' + TEAL + '" stroke-width="4"/>' +
-      '<circle cx="' + x + '" cy="' + y + '" r="6" fill="' + TEAL + '"/></g>';
+    return '<g class="light"><circle cx="' + x + '" cy="' + y + '" r="16" fill="none" stroke="' + INK + '" stroke-width="3"/>' +
+      '<circle cx="' + x + '" cy="' + y + '" r="6" fill="' + INK + '"/></g>';
   }
 
   var SCENES = {

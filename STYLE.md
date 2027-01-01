@@ -35,11 +35,11 @@ strip and the sticky tab bar, both of which are chrome, not content.
 
 | Token | Value | Job |
 |---|---|---|
-| paper | `#fbfaf7` | the page |
-| ink | `#10182b` | text, rules |
-| muted | `#5a6072` | secondary text, checked-notes |
-| coral | `#e4572e` | **act now** — the active tab, the panic entry, the line to say |
-| teal | `#1b7a72` | **the way out** — the run line, and nothing else |
+| paper | `#f7f4ec` | the page, warm like a printed card |
+| ink | `#0b1b3f` | text, rules, the person using the manual |
+| signal | `#ffe100` | the current step and the Help now door, ink on yellow, never decoration |
+| action | `#b42318` | Help now and the call numerals |
+| attacker | `#8c1d2c` | the other person in the figure, named in the legend |
 
 Two accents, two stated jobs. No third accent. No status-colour scale, because
 the site states no statuses. Purple is not used anywhere.

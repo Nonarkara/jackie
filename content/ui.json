@@ -39,7 +39,11 @@
     "sameMove": "Same move, shorter form",
     "fiveDs": "Five ways to help",
     "moreNumbers": "Other countries",
-    "lesson": "Lesson"
+    "lesson": "Lesson",
+    "whyWorks": "Why it works",
+    "whyPending": "The body mechanics for this move are not written yet.",
+    "legendYou": "You",
+    "legendOther": "The other person"
   },
   "th": {
     "helpNow": "ช่วยตอนนี้",
@@ -80,7 +84,11 @@
     "sameMove": "ท่าเดียวกัน แบบสั้น",
     "fiveDs": "ห้าวิธีช่วย",
     "moreNumbers": "ประเทศอื่น",
-    "lesson": "บทเรียน"
+    "lesson": "บทเรียน",
+    "whyWorks": "ทำไมจึงได้ผล",
+    "whyPending": "กลไกของร่างกายสำหรับท่านี้ยังไม่ได้เขียน",
+    "legendYou": "คุณ",
+    "legendOther": "อีกฝ่าย"
   },
   "zh": {
     "helpNow": "现在求助",
@@ -121,7 +129,11 @@
     "sameMove": "同一动作，较短写法",
     "fiveDs": "五种帮助方法",
     "moreNumbers": "其他国家",
-    "lesson": "课程"
+    "lesson": "课程",
+    "whyWorks": "为什么有效",
+    "whyPending": "这一招的身体力学还没有写。",
+    "legendYou": "你",
+    "legendOther": "对方"
   },
   "ja": {
     "helpNow": "今すぐ助け",
@@ -162,7 +174,11 @@
     "sameMove": "同じ動きの短い形",
     "fiveDs": "助ける五つの方法",
     "moreNumbers": "ほかの国",
-    "lesson": "課"
+    "lesson": "課",
+    "whyWorks": "なぜ効くか",
+    "whyPending": "この動きの身体の仕組みは、まだ書いていない。",
+    "legendYou": "あなた",
+    "legendOther": "相手"
   },
   "ko": {
     "helpNow": "지금 도움",
@@ -203,6 +219,10 @@
     "sameMove": "같은 동작의 짧은 형태",
     "fiveDs": "돕는 다섯 가지 방법",
     "moreNumbers": "다른 나라",
-    "lesson": "과"
+    "lesson": "과",
+    "whyWorks": "왜 통하는가",
+    "whyPending": "이 동작의 몸 움직임은 아직 쓰지 않았다.",
+    "legendYou": "당신",
+    "legendOther": "상대"
   }
 }
