@@ -111,10 +111,14 @@ is a column rather than a band, so band chrome is 5% of the height.
 
 ## Motion
 
-The three doors use one teaching motion: a short looping figure for the current
-step. The reader can pause it, or tap a step to jump there.
-`prefers-reduced-motion` replaces the loop with three still frames. Nothing
-else on the page moves on its own.
+The three doors use one teaching motion: a solid figure that holds each key
+pose, then snaps to the next. A faint ghost shows the pose just left. The
+reader can pause it, or tap a step to jump there.
+`prefers-reduced-motion` replaces the loop with three still frames. The home
+page uses the same rig once, under the headline, for a figure stepping out
+toward light. Nothing else on the page moves on its own.
+
+The line to say is larger and heavier. It has no coloured bar beside it.
 
 ## Three doors
 

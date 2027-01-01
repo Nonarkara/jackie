@@ -181,7 +181,10 @@ export function attachDoors(ctx) {
     const say = move.say ? `<p class="say"><span class="lesson-kicker">${esc(ui(lang, 'sayThis'))}</span><span class="say-line">${esc(move.say)}</span></p>` : '';
     return `<article class="lesson${urgent ? ' lesson-urgent' : ''}">
   <h1 class="lesson-title">${esc(move.title)}</h1>
-  ${urgent ? `${steps}${say}${callRow(lang, move.extraCalls)}${rigBlock(lang, move)}` : `${rigBlock(lang, move)}${say}${steps}`}
+  ${rigBlock(lang, move)}
+  ${steps}
+  ${say}
+  ${urgent ? callRow(lang, move.extraCalls) : ''}
   ${move.dont ? `<p class="dont"><span class="lesson-kicker">${esc(ui(lang, 'dontThis'))}</span> ${esc(move.dont)}</p>` : ''}
   ${move.why ? `<section class="why"><h2>${esc(ui(lang, 'whyThis'))}</h2>${whyHtml}</section>` : ''}
   ${move.law ? `<p class="law">${esc(move.law)}</p>` : ''}
@@ -198,6 +201,10 @@ ${ident(lang, (id) => `/${id}/`)}
 <main class="doors">
   <p class="doors-lead">${esc(s(lang, 'heroLead'))}</p>
   <h1 class="doors-title">${esc(s(lang, 'heroHeadline'))}</h1>
+  <section class="rig-box home-demo" data-rig data-scene="away" data-label="${esc(s(lang, 'heroHeadline'))}">
+    <div class="rig-stage" data-rig-stage></div>
+    <noscript><p>${esc(ui(lang, 'staticNote'))}</p></noscript>
+  </section>
   <nav class="door-list" aria-label="${esc(s(lang, 'siteName'))}">
     <a class="door door-now" href="/${lang}/now/">
       <span class="door-name">${esc(ui(lang, 'helpNow'))}</span>
@@ -263,10 +270,10 @@ ${ident(lang, (id) => `/${id}/now/`, `/${lang}/`, ui(lang, 'backHome'))}
     const body = `
 ${ident(lang, (id) => `/${id}/now/${sit.id}/`, `/${lang}/now/`, ui(lang, 'backNow'))}
 <main class="now now-answer">
+  ${moveArticle(lang, move, { urgent: true })}
   <div class="now-tools">
     <button type="button" class="dim-toggle" data-dim data-on="${esc(ui(lang, 'dimOn'))}" data-off="${esc(ui(lang, 'dimOff'))}">${esc(ui(lang, 'dimOn'))}</button>
   </div>
-  ${moveArticle(lang, move, { urgent: true })}
 </main>`;
     return shell({
       lang, langs: LANGS,
