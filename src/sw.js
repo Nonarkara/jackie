@@ -1,5 +1,5 @@
 /* Cache the manual after the first visit so Help now still opens offline. */
-const CACHE = 'jackie-manual-v1';
+const CACHE = 'jackie-manual-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());

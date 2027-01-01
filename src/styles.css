@@ -888,8 +888,10 @@ body.is-someone .page-lead { font-size: var(--t-body); max-width: var(--measure)
 body.is-someone .page > p,
 body.is-learn .page > p { margin: 0 0 var(--s4); max-width: var(--measure); }
 body.is-now .lesson-title { font-size: var(--t-title); max-width: none; margin-bottom: var(--s2); }
-body.is-now .rig-stage { max-height: 132px; overflow: hidden; }
-body.is-now .rig { max-height: 132px; }
+body.is-now .rig-stage { max-height: none; overflow: visible; }
+body.is-now .rig { width: 100%; max-height: none; height: auto; }
+body.is-now .seq-step { font-size: var(--t-body); }
+body.is-now .lesson-title { margin-bottom: var(--s2); }
 body.is-now .now { padding-top: var(--s3); }
 body.is-doors .foot-langs { display: none; }
 .home-demo { margin: 0 0 var(--s4); }
@@ -947,6 +949,11 @@ body.is-doors .foot-langs { display: none; }
 .seq-step .sign-pair { font-size: var(--t-meta); }
 .seq li:last-child .seq-step { border-bottom: 0; }
 .seq-step[aria-pressed="true"] { background: var(--signal); color: var(--ink); padding-left: var(--s2); padding-right: var(--s2); }
+.seq-compact { display: flex; border: 0; gap: var(--s2); }
+.seq-compact .seq-step { width: 44px; min-width: 44px; justify-content: center; border: 1px solid var(--ink); padding: 0; }
+.seq-now { margin: var(--s2) 0; }
+.seq-read { list-style: none; padding: 0; margin: var(--s4) 0; }
+.seq-read li { display: flex; gap: var(--s2); margin: 0 0 var(--s3); }
 .seq-n { font-size: var(--t-title); font-weight: 700; line-height: 1; min-width: 1.2em; }
 .rig-note, .call-note, .same-move { color: var(--muted); font-size: var(--t-meta); }
 .rig-still { margin: 0 0 var(--s2); }
@@ -962,7 +969,7 @@ body.is-doors .foot-langs { display: none; }
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: 72px;
+  min-height: 64px;
   padding: var(--s2);
   color: var(--action);
   text-decoration: none;
@@ -976,6 +983,24 @@ body.is-doors .foot-langs { display: none; }
 .call-label .sign-pair { font-size: var(--t-meta); }
 .why-works { margin: var(--s5) 0; max-width: var(--measure); }
 .why-works h2 { font-size: var(--t-title); margin: 0 0 var(--s2); }
+.why-rating { font-size: var(--t-meta); margin: 0 0 var(--s2); }
+.why-cite { font-size: var(--t-meta); }
+.why-diagram { margin: 0 0 var(--s3); }
+.why-diagram svg { width: 100%; height: auto; display: block; }
+.why-diagram figcaption { font-size: var(--t-meta); margin-top: var(--s1); }
+.why-principle { margin: 0 0 var(--s5); max-width: var(--measure); }
+.why-principle h2 { display: flex; gap: var(--s2); align-items: baseline; margin: 0 0 var(--s2); }
+.why-principle p { margin: 0 0 var(--s3); }
+.why-source-list { padding-left: var(--s4); }
+.why-source-list li { margin: 0 0 var(--s4); }
+.why-source-list p { margin: 0 0 var(--s1); }
+body.is-someone .page-lead { margin: 0 0 var(--s4); }
+body.is-someone .page > p { margin: 0 0 var(--s4); }
+body.is-someone .d-block { margin: 0 0 var(--s5); }
+body.is-someone .d-block h2 { margin: 0 0 var(--s2); }
+body.is-someone .d-block p,
+body.is-someone .d-block .say-line { margin: 0 0 var(--s3); }
+body.is-someone .d-block .do-list { margin: 0 0 var(--s3); }
 .way-link { display: inline-flex; align-items: center; gap: 6px; }
 .dont, .law, .after { max-width: var(--measure); }
 .learn-count { margin-left: auto; }

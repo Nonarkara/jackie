@@ -270,6 +270,18 @@
       steps.forEach(function (btn, i) {
         btn.setAttribute('aria-pressed', i === step ? 'true' : 'false');
       });
+      var now = el.querySelector('[data-rig-now]');
+      var packed = el.getAttribute('data-steps');
+      if (now && packed) {
+        var rows = JSON.parse(packed);
+        var row = rows[step] || {};
+        var lang = el.getAttribute('data-lang') || 'en';
+        var primary = row[lang] || row.en || '';
+        var pairLang = lang === 'th' ? 'en' : 'th';
+        var pair = lang === 'en' || lang === 'th' ? (row[pairLang] || '') : '';
+        now.innerHTML = '<span class="sign"><span class="sign-primary" lang="' + lang + '">' + primary.replace(/</g, '') + '</span>' +
+          (pair ? '<span class="sign-pair" lang="' + pairLang + '">' + pair.replace(/</g, '') + '</span>' : '') + '</span>';
+      }
     }
 
     function showStill() {

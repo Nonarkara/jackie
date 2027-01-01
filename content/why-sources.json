@@ -1,0 +1,392 @@
+[
+  {
+    "id": "S01",
+    "citation": "Dodds RM, Syddall HE, Cooper R, et al. Grip strength across the life course: normative data from twelve British studies. PLoS One. 2014;9(12):e113637.",
+    "url": "https://doi.org/10.1371/journal.pone.0113637",
+    "pmid": "25474696",
+    "supports": "Men's peak median grip 51 kg (ages 29-39) vs women's 31 kg (ages 26-42); 49,964 participants.",
+    "strength": "strong"
+  },
+  {
+    "id": "S02",
+    "citation": "Almashaqbeh SF, Al-Momani S, Khader A, et al. The effect of gender and arm anatomical position on the hand grip strength and fatigue resistance during sustained maximal handgrip effort. J Biomed Phys Eng. 2022;12(2):171-180.",
+    "url": "https://doi.org/10.31661/jbpe.v0i0.2009-1197",
+    "pmid": "35433525",
+    "supports": "Dominant-hand grip 48.6 kg men vs 32.9 kg women (young adults); women's grip about 56-70% of men's across cited samples; grip and fatigue resistance depend on arm position.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S03",
+    "citation": "Byambaa A, Altankhuyag I, Damdinbazar O, Jadamba T, Byambasukh O. Anthropometric and body circumference determinants for hand grip strength: a population-based Mon-Timeline study. J Aging Res. 2023;2023:6272743.",
+    "url": "https://doi.org/10.1155/2023/6272743",
+    "pmid": "37287639",
+    "supports": "Height was the strongest correlate of grip strength (r = 0.712); men 40.1 kg vs women 24.5 kg mean.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S04",
+    "citation": "Li K, Hogrel JY, Duchêne J, Hewson DJ. Analysis of fatigue and tremor during sustained maximal grip contractions using Hilbert-Huang transformation. Med Eng Phys. 2012;34(7):832-840.",
+    "url": "https://doi.org/10.1016/j.medengphy.2011.09.025",
+    "pmid": "22177573",
+    "supports": "Force declines and tremor changes during a 25-s sustained maximal grip.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S05",
+    "citation": "De Dobbeleer L, Beyer I, Njemini R, et al. Force-time characteristics during sustained maximal handgrip effort according to age and clinical condition. Exp Gerontol. 2017;98:192-198.",
+    "url": "https://doi.org/10.1016/j.exger.2017.08.033",
+    "pmid": "28864229",
+    "supports": "Grip force declines over a sustained maximal effort; pattern differs by age.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S06",
+    "citation": "Adamo DE, Khodaee M, Barringer S, Johnson PW, Martin BJ. Low mean level sustained and intermittent grip exertions: influence of age on fatigue and recovery. Ergonomics. 2009;52(10):1287-1297.",
+    "url": "https://doi.org/10.1080/00140130902984935",
+    "pmid": "19662553",
+    "supports": "Grip fatigue and recovery during sustained and intermittent grip exertions. (Bibliographic record checked; abstract not re-read.)",
+    "strength": "moderate"
+  },
+  {
+    "id": "S07",
+    "citation": "Ullman SE. Does offender violence escalate when rape victims fight back? J Interpers Violence. 1998;13(2):179-192.",
+    "url": "https://doi.org/10.1177/088626098013002001",
+    "supports": "Forceful physical resistance by victims was unrelated to offender physical force during or after the rape (Chicago police reports).",
+    "strength": "moderate"
+  },
+  {
+    "id": "S08",
+    "citation": "Kenhub. Anatomy of grip: how we hold different objects. Anatomy reference article.",
+    "url": "https://www.kenhub.com/en/library/anatomy/anatomy-of-grip",
+    "supports": "Power grip: fingers wrap around the object against the palm, driven by forearm flexors and intrinsic hand muscles; thumb opposes the fingers.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S09",
+    "citation": "Yu WE, Lee JH, Oh CH, Lim JO, Shin ES. Kinematic analysis of wrist to the down escaping motion in hapkido self-defense. Korean J Sports Sci. 2022;31(3):899-909.",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002857324",
+    "supports": "Wrist escape took 0.59 ± 0.11 s; hips, knees, ankles flexed and centre of mass lowered; authors judge putting body weight on the trapped wrist raises efficiency.",
+    "strength": "weak"
+  },
+  {
+    "id": "S10",
+    "citation": "Oh CH, Lee JT, Shin ES, et al. Kinematic analysis of wrist to the side escape motion in hapkido self-defense. Korean J Sports Sci. 2013;22(4):1353-1362.",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001799844",
+    "supports": "Sideways wrist escape took 0.58 ± 0.08 s in 7 instructors; centre of mass moved forward and downward; hip and knee flexion.",
+    "strength": "weak"
+  },
+  {
+    "id": "S11",
+    "citation": "OpenStax. College Physics 2e, section 9.5: Simple machines.",
+    "url": "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines",
+    "supports": "A lever multiplies force in proportion to the lever arms (mechanical advantage = input lever arm / output lever arm).",
+    "strength": "strong"
+  },
+  {
+    "id": "S12",
+    "citation": "Hof AL, Gazendam MGJ, Sinke WE. The condition for dynamic stability. J Biomech. 2005;38(1):1-8.",
+    "url": "https://doi.org/10.1016/j.jbiomech.2004.03.025",
+    "pmid": "15519333",
+    "supports": "Static stability: vertical projection of centre of mass within base of support; dynamic stability adds a velocity term (extrapolated centre of mass, margin of stability).",
+    "strength": "moderate"
+  },
+  {
+    "id": "S13",
+    "citation": "International Judo Federation / Kodokan. Classification of judo techniques and glossary (hosted by British Judo).",
+    "url": "https://www.britishjudo.org.uk/wp-content/uploads/2025/11/IJF-Kodokan-Classification-of-Judo.pdf",
+    "supports": "Defines kuzushi as 'an action to unbalance your opponent in preparation for throwing him'; ukemi as breakfalls designed to protect the body when thrown.",
+    "strength": "tradition"
+  },
+  {
+    "id": "S14",
+    "citation": "Walilko TJ, Viano DC, Bir CA. Biomechanics of the head for Olympic boxer punches to the face. Br J Sports Med. 2005;39(10):710-719.",
+    "url": "https://doi.org/10.1136/bjsm.2004.014126",
+    "pmid": "16183766",
+    "supports": "Straight punch force averaged 3,427 N; higher in heavier weight classes, mainly due to higher effective punch mass; head rotational acceleration 6,343 rad/s².",
+    "strength": "moderate"
+  },
+  {
+    "id": "S15",
+    "citation": "Smith MS, Dyson RJ, Hale T, Janaway L. Development of a boxing dynamometer and its punch force discrimination efficacy. J Sports Sci. 2000;18(6):445-450.",
+    "url": "https://doi.org/10.1080/02640410050074377",
+    "pmid": "10902679",
+    "supports": "Rear-hand straight punch: elite 4,800 N, intermediate 3,722 N, novice 2,381 N; lead hand lower.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S16",
+    "citation": "Jeanmonod RK, Jeanmonod D, Damewood S, Perry C, Powers M, Lazansky V. Punch injuries: insights into intentional closed fist injuries. West J Emerg Med. 2011;12(1):6-10.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3088367/",
+    "pmid": "21691465",
+    "supports": "Of 76 fractures in patients with intentional punch injury, 61% were fifth metacarpal; 70 of 172 imaged patients (41%) had a fracture.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S17",
+    "citation": "Gudmundsen TE, Borgen L. Fractures of the fifth metacarpal. Acta Radiol. 2009;50(3):296-300.",
+    "url": "https://doi.org/10.1080/02841850802709201",
+    "pmid": "19173096",
+    "supports": "130 of 271 fifth-metacarpal fractures were from aggression (fistfight or punching a hard object), mostly at the neck (boxer's fracture).",
+    "strength": "moderate"
+  },
+  {
+    "id": "S18",
+    "citation": "Deuschl J, Alfort H, Wilcke M. The epidemiology of metacarpal fractures: a descriptive study based on 18,802 fractures from the Swedish Fracture Register. J Hand Surg Glob Online. 2025;7(4):100725.",
+    "url": "https://doi.org/10.1016/j.jhsg.2025.02.015",
+    "pmid": "40497267",
+    "supports": "Fifth metacarpal accounted for 57% of all metacarpal fractures; distal fifth-metacarpal fractures most common in men.",
+    "strength": "strong"
+  },
+  {
+    "id": "S19",
+    "citation": "Mosler D, Kacprzak J, Wąsik J. The influence of effective mass on the striking force of lead jab and rear cross punches of boxers. Appl Sci. 2024;14(17):7785.",
+    "url": "https://doi.org/10.3390/app14177785",
+    "supports": "Effective mass about 21% of body mass (13 boxers); higher body mass correlated with higher effective mass.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S20",
+    "citation": "Kacprzak J, Mosler D, Tsos A, Wąsik J. Biomechanics of punching: the impact of effective mass and force transfer on strike performance. Appl Sci. 2025;15(7):4008.",
+    "url": "https://doi.org/10.3390/app15074008",
+    "supports": "30 boxers: no significant correlation between effective mass and body composition; technique judged more critical than absolute body mass.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S21",
+    "citation": "Lota KS, Malliaropoulos N, Blach W, et al. Rotational head acceleration and traumatic brain injury in combat sports: a systematic review. Br Med Bull. 2022;141(1):33-46.",
+    "url": "https://doi.org/10.1093/bmb/ldac002",
+    "pmid": "35107134",
+    "supports": "Rotational acceleration is a strong biomechanical predictor of TBI; greater after direct head strikes than after throws or takedowns.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S22",
+    "citation": "Tierney G. Concussion biomechanics, head acceleration exposure and brain injury criteria in sport: a review. Sports Biomech. 2024;23(11):1888-1916.",
+    "url": "https://doi.org/10.1080/14763141.2021.2016929",
+    "pmid": "34939531",
+    "supports": "Rotational head motion appears to be the primary contributor to brain injury risk.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S23",
+    "citation": "Meaney DF, Smith DH. Biomechanics of concussion. Clin Sports Med. 2011;30(1):19-31.",
+    "url": "https://doi.org/10.1016/j.csm.2010.08.009",
+    "pmid": "21074079",
+    "supports": "Review of how head force and acceleration translate into brain motion and deformation in mild TBI.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S24",
+    "citation": "Garrett JM, Mastrorocco M, Peek K, van den Hoek DJ, McGuckian TB. The relationship between neck strength and sports-related concussion in team sports: a systematic review with meta-analysis. J Orthop Sports Phys Ther. 2023;53(10):585-593.",
+    "url": "https://doi.org/10.2519/jospt.2023.11727",
+    "pmid": "37428807",
+    "supports": "Very low-certainty evidence of a small, non-significant link between greater neck strength and lower concussion risk.",
+    "strength": "weak"
+  },
+  {
+    "id": "S25",
+    "citation": "NHS. Head injury and concussion. NHS website (page updated 1 June 2026).",
+    "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+    "supports": "Danger signs after a head injury needing emergency care (knocked out and not woken, cannot stay awake, seizure, etc.) and urgent advice for vomiting or dizziness.",
+    "strength": "strong"
+  },
+  {
+    "id": "S26",
+    "citation": "Mitchell JR, Roach DE, Tyberg JV, Belenkie I, Sheldon RS. Mechanism of loss of consciousness during vascular neck restraint. J Appl Physiol. 2012;112(3):396-402.",
+    "url": "https://doi.org/10.1152/japplphysiol.00592.2011",
+    "pmid": "22096121",
+    "supports": "Neck restraint sharply reduced middle cerebral artery flow velocity, mainly via carotid compression; ocular fixation (impending unconsciousness) at 9.5 ± 0.4 s in 16 of 24 officers.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S27",
+    "citation": "Sauvageau A, LaHarpe R, King D, et al. Agonal sequences in 14 filmed hangings. Am J Forensic Med Pathol. 2011;32(2):104-107.",
+    "url": "https://doi.org/10.1097/paf.0b013e3181efba3a",
+    "pmid": "20683242",
+    "supports": "Loss of consciousness at 10 ± 3 s after onset of hanging.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S28",
+    "citation": "Stellpflug SJ, Menton TR, Corry JJ, Schneir AB. There is more to the mechanism of unconsciousness from vascular neck restraint than simply carotid compression. Int J Neurosci. 2020;130(1):103-106.",
+    "url": "https://doi.org/10.1080/00207454.2019.1664520",
+    "pmid": "31487214",
+    "supports": "Carotid compression is the best-established mechanism; jugular compression and vagal effects may contribute.",
+    "strength": "weak"
+  },
+  {
+    "id": "S29",
+    "citation": "Faculty of Forensic & Legal Medicine and partners. Guidelines for clinical management of non-fatal strangulation in acute and emergency care services. February 2024.",
+    "url": "https://www.entuk.org/_userfiles/pages/files/guidelines/guidelines_acuteemergency_feb241.pdf",
+    "supports": "Definition of strangulation; 50% of victims have no visible external injury; delayed airway difficulties rare and likely within first 6 hours; consequences include carotid dissection, stroke, acquired brain injury.",
+    "strength": "strong"
+  },
+  {
+    "id": "S30",
+    "citation": "Strack GB, McClane GE, Hawley D. A review of 300 attempted strangulation cases. Part I: criminal legal issues. J Emerg Med. 2001;21(3):303-309.",
+    "url": "https://doi.org/10.1016/s0736-4679(01)00399-7",
+    "pmid": "11604294",
+    "supports": "Most victims had no visible injuries or injuries too minor to photograph.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S31",
+    "citation": "Snippen JR, Huynh K. Locked-in syndrome from delayed vertebral artery dissection after strangulation: a case report. Clin Pract Cases Emerg Med. 2026;10(4):547-550.",
+    "url": "https://doi.org/10.5811/cpcem.63928",
+    "pmid": "43014360",
+    "supports": "Delayed vertebral artery dissection and stroke after strangulation, with initially nonspecific symptoms.",
+    "strength": "weak"
+  },
+  {
+    "id": "S32",
+    "citation": "Stellpflug SJ, Dummer MF, Martin CD, Vera JA, LeFevere RC. Cervical artery dissections and ischemic strokes associated with vascular neck compression techniques (sportive chokes). J Emerg Med. 2022;63(1):49-57.",
+    "url": "https://doi.org/10.1016/j.jemermed.2022.04.015",
+    "pmid": "35934648",
+    "supports": "Ten cases of artery dissection or stroke associated with sportive chokes.",
+    "strength": "weak"
+  },
+  {
+    "id": "S33",
+    "citation": "Jain A, Bansal R, Kumar A, Singh KD. A comparative study of visual and auditory reaction times on the basis of gender and physical activity levels of medical first year students. Int J Appl Basic Med Res. 2015;5(2):124-127.",
+    "url": "https://doi.org/10.4103/2229-516x.157168",
+    "pmid": "26097821",
+    "supports": "Accepted mean simple reaction times for college-age people about 190 ms for light and 160 ms for sound; cited work gives visual detection about 180-200 ms.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S34",
+    "citation": "Mori S, Ohtani Y, Imanaka K. Reaction times and anticipatory skills of karate athletes. Hum Mov Sci. 2002;21(2):213-230.",
+    "url": "https://doi.org/10.1016/s0167-9457(02)00103-3",
+    "pmid": "12167300",
+    "supports": "Karate athletes faster than novices on choice reaction to filmed attacks, not on simple reaction.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S35",
+    "citation": "Bohannon RW. Comfortable and maximum walking speed of adults aged 20-79 years: reference values and determinants. Age Ageing. 1997;26(1):15-19.",
+    "url": "https://doi.org/10.1093/ageing/26.1.15",
+    "pmid": "9143432",
+    "supports": "Mean maximum walking speed 174.9-253.3 cm/s depending on age and sex.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S36",
+    "citation": "Zoucha-Jensen JM, Coyne A. The effects of resistance strategies on rape. Am J Public Health. 1993;83(11):1633-1634.",
+    "url": "https://doi.org/10.2105/ajph.83.11.1633",
+    "pmid": "8238695",
+    "supports": "Forceful verbal resistance, physical resistance and fleeing associated with rape avoidance; forceful resistance not linked to more injury.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S37",
+    "citation": "Lockhart R, Błach W, Angioi M, et al. A systematic review on the biomechanics of breakfall technique (ukemi) in relation to injury in judo within the adult judoka population. Int J Environ Res Public Health. 2022;19(7):4259.",
+    "url": "https://doi.org/10.3390/ijerph19074259",
+    "pmid": "35409940",
+    "supports": "Ukemi reduced kinematic measures compared with direct occipital contact, always below the injury threshold (16 studies, 158 judoka).",
+    "strength": "moderate"
+  },
+  {
+    "id": "S38",
+    "citation": "Koshida S, Ishii T, Matsuda T, Hashimoto T. Kinematics of judo breakfall for osoto-gari: considerations for head injury prevention. J Sports Sci. 2017;35(11):1059-1065.",
+    "url": "https://doi.org/10.1080/02640414.2016.1210194",
+    "pmid": "27444196",
+    "supports": "Novice judoka had higher peak neck extension momentum during breakfall than experienced judoka.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S39",
+    "citation": "Köhler R, Anheyer D, Koch S, Ostermann T. Capoeira and its effects on health-related outcomes: a systematic review. J Integr Complement Med. 2025;31(9):780-788.",
+    "url": "https://doi.org/10.1089/jicm.2024.0490",
+    "pmid": "40359123",
+    "supports": "19 studies; physical-health effects of capoeira inconclusive. (Ginga described as capoeira's fundamental side-stepping footwork: tradition.)",
+    "strength": "moderate"
+  },
+  {
+    "id": "S40",
+    "citation": "Kimmel M, Rogler CR. The anatomy of antagonistic coregulation: emergent coordination, path dependency, and the interplay of biomechanic parameters in aikido. Hum Mov Sci. 2019;63:231-253.",
+    "url": "https://doi.org/10.1016/j.humov.2018.08.008",
+    "pmid": "30639891",
+    "supports": "Describes aikido as blending with and redirecting an attacker's energy to break balance; qualitative analysis.",
+    "strength": "weak"
+  },
+  {
+    "id": "S41",
+    "citation": "Corbi A, Santos OC, Burgos D. Intelligent framework for learning physics with aikido (martial art) and registered sensors. Sensors. 2019;19(17):3681.",
+    "url": "https://doi.org/10.3390/s19173681",
+    "pmid": "31450624",
+    "supports": "Educational use of aikido motions to teach physics; not evidence of self-defence effectiveness.",
+    "strength": "weak"
+  },
+  {
+    "id": "S42",
+    "citation": "Senn CY, Eliasziw M, Barata PC, et al. Efficacy of a sexual assault resistance program for university women. N Engl J Med. 2015;372(24):2326-2335.",
+    "url": "https://doi.org/10.1056/nejmsa1411131",
+    "pmid": "26061837",
+    "supports": "Randomised trial: 1-year completed rape 5.2% (programme) vs 9.8% (control). Evidence about a programme, not specific moves.",
+    "strength": "strong"
+  },
+  {
+    "id": "S43",
+    "citation": "Chen HC, Cheng KY, Liu YJ, Chiu HT, Cheng KY. The defence technique in Tai Chi push hands: a case study. J Sports Sci. 2010;28(14):1595-1604.",
+    "url": "https://doi.org/10.1080/02640414.2010.515238",
+    "pmid": "21104521",
+    "supports": "One master kept balance against four opponents by shifting weight to the rear foot and slightly changing push direction; inexperienced participants lost balance.",
+    "strength": "weak"
+  },
+  {
+    "id": "S44",
+    "citation": "Lomas-Vega R, Obrero-Gaitán E, Molina-Ortega FJ, Del-Pino-Casado R. Tai Chi for risk of falls: a meta-analysis. J Am Geriatr Soc. 2017;65(9):2037-2043.",
+    "url": "https://doi.org/10.1111/jgs.15008",
+    "pmid": "28736853",
+    "supports": "Tai chi reduced fall rate by about 43% short-term in at-risk and older adults (IRR 0.57).",
+    "strength": "strong"
+  },
+  {
+    "id": "S45",
+    "citation": "Tark J, Kleck G. Resisting rape: the effects of victim self-protection on rape completion and injury. Violence Against Women. 2014;20(3):270-292.",
+    "url": "https://doi.org/10.1177/1077801214526050",
+    "pmid": "24686123",
+    "supports": "Most self-protection actions reduced rape completion; additional serious injury after resistance rare (NCVS 1992-2002).",
+    "strength": "moderate"
+  },
+  {
+    "id": "S46",
+    "citation": "Andreato LV, Lara FJD, Andrade A, Branco BHM. Physical and physiological profiles of Brazilian jiu-jitsu athletes: a systematic review. Sports Med Open. 2017;3(1):9.",
+    "url": "https://doi.org/10.1186/s40798-016-0069-5",
+    "pmid": "28194734",
+    "supports": "Describes BJJ as a grappling sport and profiles athletes' fitness; no self-defence outcome data.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S47",
+    "citation": "Cui Z, Xiong J, Li Z, Yang C. Tai chi improves balance performance in healthy older adults: a systematic review and meta-analysis. Front Public Health. 2024;12:1443168.",
+    "url": "https://doi.org/10.3389/fpubh.2024.1443168",
+    "pmid": "39588165",
+    "supports": "Tai chi improved balance tests in healthy older adults (28 trials, 2,000 participants).",
+    "strength": "strong"
+  },
+  {
+    "id": "S48",
+    "citation": "Fong SSM, Chan JSM, Bae YH, et al. Musculoskeletal profile of middle-aged Ving Tsun Chinese martial art practitioners: a cross-sectional study. Medicine. 2017;96(4):e5961.",
+    "url": "https://doi.org/10.1097/md.0000000000005961",
+    "pmid": "28121945",
+    "supports": "Ving Tsun practitioners had higher radius bone density and leg lean mass and better knee strength than controls.",
+    "strength": "weak"
+  },
+  {
+    "id": "S49",
+    "citation": "Fong SSM, Chung LMY, Yam TTT, et al. Effects of Ving Tsun sticking-hand training on lower limb sensorimotor performance among community-dwelling middle-aged and older adults: a randomized controlled trial. Trials. 2023;24(1):143.",
+    "url": "https://doi.org/10.1186/s13063-023-07133-2",
+    "pmid": "36841770",
+    "supports": "Sticking-hand training improved knee-flexor strength but not knee proprioception.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S50",
+    "citation": "Johnson AM, Cole BS. Self-defense training to reduce violence against women and girls: an integrative review. J Am Psychiatr Nurses Assoc. 2025;31(1):23-45.",
+    "url": "https://doi.org/10.1177/10783903241254308",
+    "pmid": "38794955",
+    "supports": "Strong evidence that participants in women's self-defence training reported fewer attempted and completed rapes than controls; programme-level evidence.",
+    "strength": "strong"
+  }
+]

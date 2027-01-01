@@ -1,0 +1,123 @@
+{
+  "_note": "Thai awaits native review. Built from the 1 January 2027 research draft. No art here is claimed to work for self-defence.",
+  "title": {
+    "en": "Why small beats strong",
+    "th": "เล็กชนะใหญ่ได้อย่างไร",
+    "zh": "Why small beats strong",
+    "ja": "Why small beats strong",
+    "ko": "Why small beats strong"
+  },
+  "lead": {
+    "en": "There are almost no controlled studies of individual self-defence moves. What exists is lab biomechanics, injury statistics, and studies of whole programmes. A resistance programme cut completed rape from 9.8% to 5.2% [S42]. That is evidence about a programme, not about any single move.",
+    "th": "แทบไม่มีงานวิจัยแบบควบคุมสำหรับการท่าป้องกันตัวแต่ละท่า สิ่งที่มีคือชีวกลศาสตร์ในห้องปฏิบัติการ สถิติการบาดเจ็บ และงานวิจัยของโปรแกรมทั้งชุด โปรแกรมฝึกการขัดขืนลดการข่มขืนที่สำเร็จจาก 9.8% เหลือ 5.2% [S42] นั่นเป็นหลักฐานของโปรแกรม ไม่ใช่ของท่าใดท่าหนึ่ง"
+  },
+  "principles": [
+    {
+      "title": { "en": "Do not pull straight back", "th": "อย่าดึงกลับตรง ๆ" },
+      "body": {
+        "en": "In 49,964 people, men's peak median grip was 51 kg and women's was 31 kg [S01]. Grip also tracks body size [S03]. A smaller person pulling straight back against a bigger grip is usually in the losing contest. Rotate out instead. Pulling toward the thumb side is common teaching, but no study has measured that escape [S08].",
+        "th": "ในคน 49,964 คน ค่ามัธยฐานของแรงบีบมือสูงสุดของผู้ชายคือ 51 กก. และของผู้หญิงคือ 31 กก. [S01] แรงบีบยังสัมพันธ์กับขนาดร่างกาย [S03] คนที่ตัวเล็กกว่าที่ดึงกลับตรง ๆ สู้แรงบีบของคนที่ใหญ่กว่า มักเป็นฝ่ายเสียเปรียบ ให้หมุนออกแทน การดึงไปทางนิ้วหัวแม่มือเป็นวิธีสอนทั่วไป แต่ยังไม่มีงานวิจัยที่วัดการหลุดแบบนั้น [S08]"
+      },
+      "sources": ["S01", "S03", "S08"],
+      "diagram": "grip"
+    },
+    {
+      "title": { "en": "A heavier punch is mostly mass", "th": "หมัดที่หนักกว่าส่วนใหญ่มาจากมวล" },
+      "body": {
+        "en": "Heavier boxers hit harder, mainly because of a higher effective mass [S14]. Of fractures from intentional punches, 61% were in the little-finger metacarpal [S16]. A fist against a bigger person is a bad bet. That is an inference from sport and injury data, not a trial of street fights.",
+        "th": "นักมวยที่หนักกว่าต่อยได้แรงกว่า ส่วนใหญ่เพราะมวลประสิทธิผลที่สูงกว่า [S14] ในกระดูกหักจากการต่อยโดยตั้งใจ 61% อยู่ที่กระดูกฝ่ามือของนิ้วก้อย [S16] การใช้หมัดกับคนที่ตัวใหญ่กว่าเป็นทางเลือกที่เสียเปรียบ นี่เป็นการอนุมานจากข้อมูลกีฬาและการบาดเจ็บ ไม่ใช่การทดลองการต่อสู้บนถนน"
+      },
+      "sources": ["S14", "S16"]
+    },
+    {
+      "title": { "en": "The neck and the head", "th": "คอและศีรษะ" },
+      "body": {
+        "en": "In a lab neck restraint, signs of approaching unconsciousness appeared at about 10 seconds [S26]. Half of strangulation victims show no visible marks, so see a doctor even if you feel OK [S29]. Head rotation is the main driver of brain injury [S22]. Tucking the chin is coaching advice. No study shows it prevents concussion [S24].",
+        "th": "ในการรัดคอในห้องปฏิบัติการ พบสัญญาณว่าใกล้หมดสติในราว 10 วินาที [S26] ครึ่งหนึ่งของผู้ถูกบีบคอไม่มีรอยให้เห็น จึงควรไปพบแพทย์แม้จะรู้สึกว่าไม่เป็นอะไร [S29] การหมุนของศีรษะเป็นปัจจัยหลักของการบาดเจ็บที่สมอง [S22] การเก็บคางเป็นคำแนะนำของครูฝึก ยังไม่มีงานวิจัยที่แสดงว่าช่วยป้องกันการกระทบกระเทือนของสมอง [S24]"
+      },
+      "sources": ["S26", "S29", "S22", "S24"]
+    },
+    {
+      "title": { "en": "Distance buys time", "th": "ระยะห่างช่วยซื้อเวลา" },
+      "body": {
+        "en": "Simple reaction to a light takes about 190 ms, and choosing a response takes longer [S33][S34]. More distance means more time before contact. That is reasoning from reaction-time numbers, not a study of distance in an attack.",
+        "th": "การตอบสนองอย่างง่ายต่อแสงใช้เวลาราว 190 มิลลิวินาที และการเลือกวิธีตอบสนองใช้เวลานานกว่านั้น [S33][S34] ระยะที่มากขึ้นหมายถึงเวลามากขึ้นก่อนถูกถึงตัว นี่เป็นการให้เหตุผลจากตัวเลขเวลาตอบสนอง ไม่ใช่งานวิจัยเรื่องระยะในการถูกทำร้าย"
+      },
+      "sources": ["S33", "S34"]
+    },
+    {
+      "title": { "en": "Levers, not arm strength", "th": "ใช้คาน ไม่ใช่แรงแขน" },
+      "body": {
+        "en": "A lever lets a smaller force produce a larger one [S11]. Turning the body and dropping your weight puts larger muscles against a grip. The closest lab evidence is small studies of instructors, with no resisting attacker [S09][S10]. Using the whole body is coaching tradition, backed only by that weak evidence.",
+        "th": "คานทำให้แรงที่น้อยกว่าสร้างแรงที่มากกว่าได้ [S11] การหมุนลำตัวและทิ้งน้ำหนักลงใช้กล้ามเนื้อมัดใหญ่ต้านการจับ หลักฐานในห้องปฏิบัติการที่ใกล้ที่สุดเป็นงานขนาดเล็กกับครูฝึก โดยไม่มีผู้ทำร้ายที่ขัดขืน [S09][S10] การใช้ทั้งร่างกายเป็นแนวทางจากการสอน ซึ่งมีเพียงหลักฐานที่อ่อนรองรับ"
+      },
+      "sources": ["S11", "S09", "S10"],
+      "diagram": "lever"
+    },
+    {
+      "title": { "en": "Balance", "th": "การทรงตัว" },
+      "body": {
+        "en": "You stay steady while your centre of mass stays over your feet [S12]. Bending the knees and widening the feet follows from that. A push can move a heavier person if it is timed while they are stepping. No study measured that push on a heavier attacker.",
+        "th": "เรายืนมั่นคงได้เมื่อจุดศูนย์ถ่วงอยู่เหนือเท้า [S12] การย่อเข่าและแยกเท้าตามมาจากข้อนี้ การผลักอาจทำให้คนที่หนักกว่าเสียหลักได้หากจังหวะตรงกับตอนที่เขากำลังก้าว ยังไม่มีงานวิจัยที่วัดการผลักนั้นกับผู้ทำร้ายที่หนักกว่า"
+      },
+      "sources": ["S12"]
+    }
+  ],
+  "artsTitle": {
+    "en": "Arts, honestly",
+    "th": "ศิลปะการต่อสู้ ตามหลักฐาน"
+  },
+  "artsLead": {
+    "en": "No study shows that Brazilian jiu-jitsu, judo, aikido, capoeira, tai chi, or wing chun works for self-defence. Judo breakfalls and tai chi balance have evidence for falls only.",
+    "th": "ไม่มีงานวิจัยที่แสดงว่าบราซิลเลียนยิวยิตสู ยูโด ไอคิโด คาโปเอรา ไทเก็ก หรือวิงชุน ใช้ได้ผลในการป้องกันตัว การล้มอย่างปลอดภัยในยูโดและการทรงตัวในไทเก็กมีหลักฐานเฉพาะเรื่องการล้ม"
+  },
+  "arts": [
+    {
+      "title": { "en": "Brazilian jiu-jitsu", "th": "บราซิลเลียนยิวยิตสู" },
+      "body": {
+        "en": "The idea is leverage and position on the ground. No study tested these escapes for self-defence. Much of the art happens on the ground, while the aim here is to stand and leave.",
+        "th": "แนวคิดคือการใช้คานและตำแหน่งบนพื้น ยังไม่มีงานวิจัยที่ทดสอบการหลุดเหล่านี้เพื่อการป้องกันตัว ศิลปะนี้ส่วนใหญ่เกิดบนพื้น ขณะที่เป้าหมายที่นี่คือการยืนขึ้นแล้วออกไป"
+      }
+    },
+    {
+      "title": { "en": "Judo", "th": "ยูโด" },
+      "body": {
+        "en": "Judo teaches breaking balance before a throw [S13]. Breakfall studies in judoka show a skilled fall can keep the head from striking directly [S37][S38]. That is evidence about falling in judo, not about escaping an attack.",
+        "th": "ยูโดสอนการทำลายสมดุลก่อนทุ่ม [S13] งานวิจัยการล้มในนักยูโดแสดงว่าการล้มอย่างถูกวิธีช่วยไม่ให้ศีรษะกระแทกโดยตรง [S37][S38] นั่นเป็นหลักฐานเรื่องการล้มในยูโด ไม่ใช่การหนีจากการถูกทำร้าย"
+      },
+      "sources": ["S13", "S37", "S38"]
+    },
+    {
+      "title": { "en": "Aikido", "th": "ไอคิโด" },
+      "body": {
+        "en": "Aikido teaches redirecting force rather than meeting it. The studies found are descriptive [S40][S41]. There are no outcome studies.",
+        "th": "ไอคิโดสอนการเปลี่ยนทิศทางของแรงแทนการปะทะตรง ๆ งานที่พบเป็นงานบรรยาย [S40][S41] ไม่มีงานวิจัยผลลัพธ์"
+      },
+      "sources": ["S40", "S41"]
+    },
+    {
+      "title": { "en": "Capoeira", "th": "คาโปเอรา" },
+      "body": {
+        "en": "Capoeira keeps the body moving. A review of 19 studies found the physical-health effects inconclusive [S39]. There is no self-defence outcome data.",
+        "th": "คาโปเอราให้ร่างกายเคลื่อนไหวตลอด งานทบทวน 19 ชิ้นพบว่าผลต่อสุขภาพกายยังสรุปไม่ได้ [S39] ไม่มีข้อมูลผลลัพธ์ด้านการป้องกันตัว"
+      },
+      "sources": ["S39"]
+    },
+    {
+      "title": { "en": "Tai chi", "th": "ไทเก็ก" },
+      "body": {
+        "en": "Tai chi improves balance in older adults and reduced falls in that group [S44][S47]. That is not evidence for self-defence. One case study of a push-hands master is weak evidence [S43].",
+        "th": "ไทเก็กช่วยการทรงตัวในผู้สูงอายุและลดการล้มในกลุ่มนั้น [S44][S47] นั่นไม่ใช่หลักฐานสำหรับการป้องกันตัว กรณีศึกษาหนึ่งของครูมวยผลักมือเป็นหลักฐานที่อ่อน [S43]"
+      },
+      "sources": ["S44", "S47", "S43"]
+    },
+    {
+      "title": { "en": "Wing chun", "th": "วิงชุน" },
+      "body": {
+        "en": "Wing chun teaches structure and close-range hand work. The studies found are about bone density and strength, not about escaping an attack [S48][S49].",
+        "th": "วิงชุนสอนโครงสร้างและการใช้มือในระยะประชิด งานที่พบเป็นเรื่องความหนาแน่นของกระดูกและกำลัง ไม่ใช่การหนีจากการถูกทำร้าย [S48][S49]"
+      },
+      "sources": ["S48", "S49"]
+    }
+  ]
+}

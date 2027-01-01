@@ -13,6 +13,10 @@ export function attachDoors(ctx) {
   const NEW = JSON.parse(read(path.join(CONTENT, 'new-moves.json')));
   const SOMEONE = JSON.parse(read(path.join(CONTENT, 'someone.json')));
   const UI = JSON.parse(read(path.join(CONTENT, 'ui.json')));
+  const WHY = JSON.parse(read(path.join(CONTENT, 'why.json')));
+  const WHY_SOURCES = JSON.parse(read(path.join(CONTENT, 'why-sources.json')));
+  const WHY_CHAPTER = JSON.parse(read(path.join(CONTENT, 'why-chapter.json')));
+  const WHY_BY_ID = new Map(WHY_SOURCES.map((row) => [row.id, row]));
   const NEW_BY_ID = new Map(NEW.moves.map((m) => [m.id, m]));
   const ITEM_BY_ID = new Map(SYSTEM.items.map((item) => [item.id, item]));
   const ui = (lang, key) => UI[lang]?.[key] ?? UI.en[key];
@@ -167,7 +171,7 @@ export function attachDoors(ctx) {
 <p class="call-note">${esc(ui(lang, 'giveLocation'))} <a href="/${lang}/panic/numbers/">${esc(ui(lang, 'moreNumbers'))}</a></p>`;
   }
 
-  function rigBlock(lang, move) {
+  function rigBlock(lang, move, { compact = false } = {}) {
     const scene = move.animation || 'still';
     const pending = !move.animation;
     const steps = move.steps.map((step, i) => {
@@ -177,12 +181,20 @@ export function attachDoors(ctx) {
           if (id !== lang) texts[id] = resolveMove(move.item.id, id).steps[i] || step;
         }
       }
+      if (compact) return `<li><button type="button" class="seq-step seq-num" data-rig-step aria-pressed="false"><span class="seq-n">${i + 1}</span></button></li>`;
       return `<li><button type="button" class="seq-step" data-rig-step aria-pressed="false"><span class="seq-n">${i + 1}</span>${sign(lang, texts)}</button></li>`;
     }).join('');
-    return `<section class="rig-box" data-rig data-scene="${esc(scene)}" data-label="${esc(move.title)}">
+    const current = compact ? `<p class="seq-now" data-rig-now>${sign(lang, (() => { const texts = { [lang]: move.steps[0] }; if (move.item) for (const id of ['en','th']) if (id !== lang) texts[id] = resolveMove(move.item.id, id).steps[0]; return texts; })())}</p>` : '';
+    const stepPayload = compact ? esc(JSON.stringify(move.steps.map((_, i) => {
+      const texts = { [lang]: move.steps[i] };
+      if (move.item) for (const id of ['en', 'th']) if (id !== lang) texts[id] = resolveMove(move.item.id, id).steps[i];
+      return texts;
+    }))) : '';
+    return `<section class="rig-box" data-rig data-scene="${esc(scene)}" data-label="${esc(move.title)}"${compact ? ` data-steps="${stepPayload}" data-lang="${lang}"` : ''}>
   <div class="rig-stage" data-rig-stage></div>
   <p class="legend"><span class="legend-you"></span>${sign(lang, uiTexts('legendYou'))} <span class="legend-other"></span>${sign(lang, uiTexts('legendOther'))} <button type="button" class="rig-pause" data-rig-pause data-pause="${esc(ui(lang, 'pause'))}" data-play="${esc(ui(lang, 'play'))}">${esc(ui(lang, 'pause'))}</button></p>
-  <ol class="seq">${steps}</ol>
+  <ol class="seq${compact ? ' seq-compact' : ''}">${steps}</ol>
+  ${current}
   ${pending ? `<p class="rig-note">${esc(ui(lang, 'animationPending'))}</p>` : ''}
   <noscript><p>${esc(ui(lang, 'staticNote'))}</p></noscript>
 </section>`;
@@ -215,14 +227,16 @@ export function attachDoors(ctx) {
     const say = move.say ? `<blockquote class="say-line">${sign(lang, sayTexts)}</blockquote>` : '';
     return `<article class="lesson${urgent ? ' lesson-urgent' : ''}">
   <h1 class="lesson-title">${sign(lang, titleTexts, 'span')}</h1>
-  ${rigBlock(lang, move)}
+  ${rigBlock(lang, move, { compact: urgent })}
   ${say}
   ${urgent ? callRow(lang, move.extraCalls) : ''}
+  ${urgent ? `<ol class="seq seq-read">${move.steps.map((step, i) => {
+    const texts = { [lang]: step };
+    if (move.item) for (const id of ['en', 'th']) if (id !== lang) texts[id] = resolveMove(move.item.id, id).steps[i];
+    return `<li><span class="seq-n">${i + 1}</span>${sign(lang, texts)}</li>`;
+  }).join('')}</ol>` : ''}
   ${move.dont ? `<p class="dont">${esc(move.dont)}</p>` : ''}
-  <section class="why-works" id="why-it-works">
-    <h2>${sign(lang, uiTexts('whyWorks'), 'span')}</h2>
-    <p>${esc(ui(lang, 'whyPending'))}</p>
-  </section>
+  ${whyWorksBlock(lang, move)}
   ${move.why ? `<section class="why"><h2>${esc(ui(lang, 'whyThis'))}</h2>${whyHtml}</section>` : ''}
   ${move.law ? `<p class="law">${esc(move.law)}</p>` : ''}
   ${move.after ? `<p class="after">${esc(move.after)}</p>` : ''}
@@ -378,8 +392,8 @@ ${ident(lang, (id) => `/${id}/someone/${place.id}/`, `/${lang}/someone/`, ui(lan
   }
 
   function learnIndex(lang) {
-    const chapters = SYSTEM.chapters.map((ch, i) => {
-      const n = SYSTEM.items.filter((item) => item.chapter === ch.id).length;
+    const chapters = [...SYSTEM.chapters, { id: 'why', title: WHY_CHAPTER.title }].map((ch, i) => {
+      const n = ch.id === 'why' ? WHY_CHAPTER.principles.length : SYSTEM.items.filter((item) => item.chapter === ch.id).length;
       return `<li><a class="pick" href="/${lang}/learn/${esc(ch.id)}/" data-chapter="${esc(ch.id)}"><span class="seq-n">${i + 1}</span>${sign(lang, ch.title)}<span class="learn-count" data-progress-for="${esc(ch.id)}">${n}</span></a></li>`;
     }).join('');
     const body = `
@@ -429,6 +443,136 @@ ${ident(lang, (id) => `/${id}/learn/${chapter.id}/`, `/${lang}/learn/`, ui(lang,
     });
   }
 
+  function ratingLabel(lang, rating) {
+    const key = rating === 'tradition' ? 'evidenceTradition' : `evidence${rating[0].toUpperCase()}${rating.slice(1)}`;
+    return ui(lang, key);
+  }
+
+  function citeText(lang, text, keys) {
+    const order = [];
+    const html = esc(text).replace(/\[(S\d+)\]/g, (_, id) => {
+      if (!order.includes(id)) order.push(id);
+      const n = order.indexOf(id) + 1;
+      return ` <a class="why-cite" href="/${lang}/learn/why/sources/#${id}">[${n}]</a>`;
+    });
+    return html;
+  }
+
+  function whyWorksBlock(lang, move) {
+    const row = move.item ? WHY.moves[move.item.id] : null;
+    if (!row) {
+      return `<section class="why-works" id="why-it-works">
+    <h2>${sign(lang, uiTexts('whyWorks'), 'span')}</h2>
+    <p>${esc(ui(lang, 'whyPending'))}</p>
+  </section>`;
+    }
+    const texts = { en: row.en, th: row.th };
+    const primary = lang === 'th' ? row.th : row.en;
+    const pair = lang === 'th' ? row.en : row.th;
+    const pairLang = lang === 'th' ? 'en' : 'th';
+    const diagram = move.item.id === 'card:run/wrist-grab' ? gripDiagram(lang) : '';
+    return `<section class="why-works" id="why-it-works">
+    <h2>${sign(lang, uiTexts('whyWorks'), 'span')}</h2>
+    <p class="why-rating">${esc(ratingLabel(lang, row.rating))}</p>
+    ${diagram}
+    <p lang="${lang === 'th' ? 'th' : 'en'}">${citeText(lang, primary, row.sources)}</p>
+    <p class="sign-pair" lang="${pairLang}">${citeText(lang, pair, row.sources)}</p>
+  </section>`;
+  }
+
+  function gripDiagram(lang) {
+    const caption = lang === 'th'
+      ? 'ดึงกลับตรง ๆ สู้แรงบีบ หมุนออกจากวงของการจับ'
+      : 'Pulling straight back fights the grip. Turning steps out of the loop.';
+    return `<figure class="why-diagram">
+    <svg viewBox="0 0 320 120" role="img" aria-label="${esc(caption)}">
+      <rect width="320" height="120" fill="#f7f4ec"/>
+      <circle cx="70" cy="60" r="28" fill="none" stroke="#0b1b3f" stroke-width="8"/>
+      <path d="M98 48c18-16 28-8 22 8" fill="none" stroke="#8c1d2c" stroke-width="8" stroke-linecap="round"/>
+      <path d="M118 60h70" stroke="#0b1b3f" stroke-width="4"/>
+      <path d="M176 48l16 12-16 12" fill="none" stroke="#0b1b3f" stroke-width="4"/>
+      <circle cx="240" cy="60" r="28" fill="none" stroke="#0b1b3f" stroke-width="8"/>
+      <path d="M268 48c18-16 28-8 22 8" fill="none" stroke="#8c1d2c" stroke-width="8" stroke-linecap="round"/>
+      <path d="M240 28a32 32 0 0 1 28 20" fill="none" stroke="#0b1b3f" stroke-width="4"/>
+      <path d="M262 40l8 12-14 2" fill="none" stroke="#0b1b3f" stroke-width="4"/>
+    </svg>
+    <figcaption>${esc(caption)}</figcaption>
+  </figure>`;
+  }
+
+  function whySourcesPage(lang) {
+    const items = WHY_SOURCES.map((row) => `<li id="${esc(row.id)}">
+      <p>${esc(row.citation)}</p>
+      <p><a href="${esc(row.url)}">${esc(row.url)}</a></p>
+      <p class="why-rating">${esc(ratingLabel(lang, row.strength))}</p>
+    </li>`).join('\n');
+    const body = `
+${ident(lang, (id) => `/${id}/learn/why/sources/`, `/${lang}/learn/why/`, lang === 'th' ? 'เล็กชนะใหญ่ได้อย่างไร' : 'Why small beats strong')}
+<main class="page">
+  <h1>${sign(lang, { en: 'Sources for why it works', th: 'ที่มาของคำอธิบายว่าทำไมจึงได้ผล', zh: 'Sources for why it works', ja: 'Sources for why it works', ko: 'Sources for why it works' })}</h1>
+  <ol class="why-source-list">${items}</ol>
+</main>`;
+    return shell({
+      lang, langs: LANGS,
+      title: `Sources · ${s(lang, 'siteName')}`,
+      description: 'Sources for the why-it-works notes.',
+      body,
+      canonical: `${ORIGIN}/${lang}/learn/why/sources/`,
+      hreflangs: LANGS.map((l) => ({ lang: l.id, href: `${ORIGIN}/${l.id}/learn/why/sources/` })),
+      bodyClass: 'is-learn',
+      langHref: (l) => `/${l.id}/learn/why/sources/`,
+    });
+  }
+
+  function whyChapterPage(lang) {
+    const principles = WHY_CHAPTER.principles.map((p, i) => {
+      const body = lang === 'th' ? p.body.th : p.body.en;
+      const pair = lang === 'th' ? p.body.en : p.body.th;
+      return `<section class="why-principle">
+      <h2><span class="seq-n">${i + 1}</span>${sign(lang, p.title)}</h2>
+      ${p.diagram === 'grip' ? gripDiagram(lang) : ''}
+      <p>${citeText(lang, body, p.sources || [])}</p>
+      <p class="sign-pair" lang="${lang === 'th' ? 'en' : 'th'}">${citeText(lang, pair, p.sources || [])}</p>
+    </section>`;
+    }).join('\n');
+    const arts = WHY_CHAPTER.arts.map((art) => {
+      const body = lang === 'th' ? art.body.th : art.body.en;
+      const pair = lang === 'th' ? art.body.en : art.body.th;
+      return `<section class="why-principle">
+      <h2>${sign(lang, art.title)}</h2>
+      <p>${citeText(lang, body, art.sources || [])}</p>
+      <p class="sign-pair" lang="${lang === 'th' ? 'en' : 'th'}">${citeText(lang, pair, art.sources || [])}</p>
+    </section>`;
+    }).join('\n');
+    const lead = lang === 'th' ? WHY_CHAPTER.lead.th : WHY_CHAPTER.lead.en;
+    const leadPair = lang === 'th' ? WHY_CHAPTER.lead.en : WHY_CHAPTER.lead.th;
+    const artsLead = lang === 'th' ? WHY_CHAPTER.artsLead.th : WHY_CHAPTER.artsLead.en;
+    const artsPair = lang === 'th' ? WHY_CHAPTER.artsLead.en : WHY_CHAPTER.artsLead.th;
+    const body = `
+${ident(lang, (id) => `/${id}/learn/why/`, `/${lang}/learn/`, ui(lang, 'backLearn'))}
+<main class="page">
+  <h1>${sign(lang, WHY_CHAPTER.title)}</h1>
+  <p>${citeText(lang, lead, ['S42'])}</p>
+  <p class="sign-pair" lang="${lang === 'th' ? 'en' : 'th'}">${citeText(lang, leadPair, ['S42'])}</p>
+  ${principles}
+  <h2>${sign(lang, WHY_CHAPTER.artsTitle)}</h2>
+  <p>${esc(artsLead)}</p>
+  <p class="sign-pair" lang="${lang === 'th' ? 'en' : 'th'}">${esc(artsPair)}</p>
+  ${arts}
+  <p><a class="way-link" href="/${lang}/learn/why/sources/">${ARROW}${lang === 'th' ? 'ที่มา' : 'Sources'}</a></p>
+</main>`;
+    return shell({
+      lang, langs: LANGS,
+      title: `${lang === 'th' ? WHY_CHAPTER.title.th : WHY_CHAPTER.title.en} · ${s(lang, 'siteName')}`,
+      description: WHY_CHAPTER.lead.en,
+      body,
+      canonical: `${ORIGIN}/${lang}/learn/why/`,
+      hreflangs: LANGS.map((l) => ({ lang: l.id, href: `${ORIGIN}/${l.id}/learn/why/` })),
+      bodyClass: 'is-learn',
+      langHref: (l) => `/${l.id}/learn/why/`,
+    });
+  }
+
   function learnLesson(lang, item) {
     const move = resolveMove(item.id, lang);
     const chapter = SYSTEM.chapters.find((ch) => ch.id === item.chapter);
@@ -472,6 +616,8 @@ ${ident(lang, (id) => lessonHref(id, item.id), `/${lang}/learn/${item.chapter}/`
       for (const chapter of SYSTEM.chapters) {
         writeFile(path.join(DIST, lang, 'learn', chapter.id, 'index.html'), learnChapter(lang, chapter));
       }
+      writeFile(path.join(DIST, lang, 'learn', 'why', 'index.html'), whyChapterPage(lang));
+      writeFile(path.join(DIST, lang, 'learn', 'why', 'sources', 'index.html'), whySourcesPage(lang));
       for (const item of SYSTEM.items) {
         writeFile(path.join(DIST, lang, 'learn', 'm', lessonSlug(item.id), 'index.html'), learnLesson(lang, item));
       }
