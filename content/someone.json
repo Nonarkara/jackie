@@ -1,0 +1,211 @@
+{
+  "_note": "Help someone pages. Same 5D moves reused across places. Thai staff and devices appear only where research/bystander.md verified them.",
+  "safety": {
+    "en": "Your safety comes first. If you cannot help without putting yourself in danger, get farther away and get someone with authority, or call emergency services if someone is hurt or in immediate danger.",
+    "th": "ความปลอดภัยของคุณมาก่อน ถ้าช่วยโดยไม่เสี่ยงไม่ได้ ให้ถอยออกไป แล้วหาคนที่มีหน้าที่ หรือโทรฉุกเฉินถ้ามีคนบาดเจ็บหรืออันตรายใกล้ตัว",
+    "zh": "你的安全第一。如果帮忙会让自己陷入危险，就先离开，找有职责的人；若有人受伤或危险迫近，就打紧急电话。",
+    "ja": "自分の安全が先。危険を冒さずに助けられないなら離れ、権限のある人を呼ぶ。けが人がいる、または危険が差し迫っているなら緊急通報する。",
+    "ko": "당신의 안전이 먼저다. 위험을 무릅쓰지 않고는 도울 수 없으면 멀어지고, 권한이 있는 사람을 찾는다. 다친 사람이 있거나 위험이 임박하면 긴급 번호로 전화한다."
+  },
+  "places": [
+    {
+      "id": "transit",
+      "title": {
+        "en": "Someone is being harassed on transit",
+        "th": "มีคนถูกคุกคามบนรถหรือในสถานี",
+        "zh": "有人在交通工具上被骚扰",
+        "ja": "交通機関で誰かが嫌がらせを受けている",
+        "ko": "대중교통에서 누군가 괴롭힘을 당하고 있다"
+      },
+      "lead": {
+        "en": "On the BTS, contact staff, or press the yellow bell by the train door to reach the train operator. On the BEM MRT, tell station staff, or use the train intercom. Right To Be also names a bus driver as a person you can ask.",
+        "th": "บนบีทีเอส ให้บอกเจ้าหน้าที่ หรือกดปุ่มกระดิ่งสีเหลืองข้างประตูเพื่อแจ้งพนักงานควบคุมรถ บนรถไฟฟ้ามหานครของบีอีเอ็ม ให้บอกเจ้าหน้าที่สถานี หรือใช้อินเตอร์คอมบนขบวน Right To Be ยังระบุคนขับรถโดยสารว่าเป็นคนที่ขอความช่วยเหลือได้",
+        "zh": "在 BTS，告诉工作人员，或按车门旁的黄色铃呼叫列车人员。在 BEM 地铁，告诉车站工作人员，或使用车上对讲。Right To Be 也把公交车司机列为可以求助的人。",
+        "ja": "BTSでは職員に伝えるか、ドア横の黄色いベルで運転側に知らせる。BEMのMRTでは駅職員に伝えるか、車内インターホンを使う。Right To Beはバス運転手も頼める相手として挙げている。",
+        "ko": "BTS에서는 직원에게 말하거나 출입문 옆 노란 벨로 열차 측에 알린다. BEM MRT에서는 역 직원에게 말하거나 열차 인터콤을 쓴다. Right To Be는 버스 기사도 부탁할 수 있는 사람으로 든다."
+      },
+      "sources": ["righttobe-5ds", "bts-safety-pcu", "bts-dos-staff", "bem-mrt-emergency", "philpot-2020-cctv"]
+    },
+    {
+      "id": "street",
+      "title": {
+        "en": "Someone is being harassed on the street",
+        "th": "มีคนถูกคุกคามบนถนน",
+        "zh": "有人在街上被骚扰",
+        "ja": "路上で誰かが嫌がらせを受けている",
+        "ko": "거리에서 누군가 괴롭힘을 당하고 있다"
+      },
+      "lead": {
+        "en": "Move toward other people. A shop with staff behind a counter is a place you can ask for help. Do not follow the person who is causing harm.",
+        "th": "ขยับไปทางที่มีคน ร้านที่มีพนักงานอยู่หลังเคาน์เตอร์เป็นที่ที่ขอความช่วยเหลือได้ อย่าตามคนที่กำลังทำร้าย",
+        "zh": "走向其他人。柜台后有店员的商店是可以求助的地方。不要跟着正在伤害别人的人。",
+        "ja": "ほかの人の方へ動く。カウンターの向こうに店員がいる店は、助けを求められる場所になる。危害を加えている人を追いかけない。",
+        "ko": "다른 사람들 쪽으로 움직인다. 계산대 뒤에 직원이 있는 가게는 도움을 청할 수 있는 곳이다. 해를 끼치는 사람을 따라가지 않는다."
+      },
+      "sources": ["righttobe-5ds", "protectuk-bluebook-away", "protectuk-public-area", "philpot-2020-cctv"]
+    },
+    {
+      "id": "bar",
+      "title": {
+        "en": "Someone is being harassed in a bar or shop",
+        "th": "มีคนถูกคุกคามในร้านหรือบาร์",
+        "zh": "有人在酒吧或商店被骚扰",
+        "ja": "バーや店で誰かが嫌がらせを受けている",
+        "ko": "술집이나 가게에서 누군가 괴롭힘을 당하고 있다"
+      },
+      "lead": {
+        "en": "Staff who run the place are the people to tell. Right To Be names a store supervisor as a delegate. Ask them to step in. Stay where other people can see you.",
+        "th": "พนักงานที่ดูแลร้านคือคนที่ควรบอก Right To Be ระบุหัวหน้างานในร้านว่าเป็นคนที่มอบหมายให้ช่วยได้ ขอให้เขาเข้ามา อยู่ในที่ที่คนอื่นมองเห็นคุณ",
+        "zh": "应告诉管这家店的工作人员。Right To Be 把商店主管列为可以委托的人。请他们介入。待在别人看得见你的地方。",
+        "ja": "その場を管理する職員に伝える。Right To Beは店の責任者を頼める相手として挙げる。間に入るよう頼む。ほかの人から見える場所にいる。",
+        "ko": "그곳을 운영하는 직원에게 알린다. Right To Be는 가게 책임자를 부탁할 수 있는 사람으로 든다. 나서 달라고 한다. 다른 사람이 볼 수 있는 곳에 있는다."
+      },
+      "sources": ["righttobe-5ds", "philpot-2020-cctv", "protectuk-bluebook-away"]
+    },
+    {
+      "id": "online",
+      "title": {
+        "en": "Someone is being harassed online",
+        "th": "มีคนถูกคุกคามทางออนไลน์",
+        "zh": "有人在网上被骚扰",
+        "ja": "オンラインで誰かが嫌がらせを受けている",
+        "ko": "온라인에서 누군가 괴롭힘을 당하고 있다"
+      },
+      "lead": {
+        "en": "Online, the same five methods apply. Check your own safety first. Check in privately. Do not pile on the person doing harm. Do not post someone else's harassment without their permission.",
+        "th": "ทางออนไลน์ใช้ห้าวิธีเดียวกัน ดูความปลอดภัยของตัวเองก่อน ทักไปเป็นการส่วนตัว อย่ารุมคนที่ทำร้าย อย่าโพสต์เรื่องที่คนอื่นถูกคุกคามโดยไม่ได้รับอนุญาต",
+        "zh": "网上同样用这五种方法。先看自己是否安全。私下问候对方。不要围攻施害的人。未经允许不要转发别人被骚扰的内容。",
+        "ja": "オンラインでも同じ五つの方法を使う。まず自分の安全を見る。個人的に様子を聞く。危害を加えている人に群がらない。本人の許可なく他人の被害を投稿しない。",
+        "ko": "온라인에서도 같은 다섯 가지 방법을 쓴다. 먼저 자신의 안전을 본다. 개인적으로 안부를 묻는다. 해를 끼치는 사람에게 몰려가지 않는다. 허락 없이 다른 사람의 피해를 올리지 않는다."
+      },
+      "sources": ["righttobe-online", "righttobe-5ds"]
+    }
+  ],
+  "ds": [
+    {
+      "id": "distract",
+      "title": { "en": "Distract", "th": "เบี่ยงความสนใจ", "zh": "打断", "ja": "そらす", "ko": "주의를 돌리기" },
+      "say": {
+        "en": "Excuse me, do you know the way to the exit?",
+        "th": "ขอโทษนะ ทางออกไปทางไหน",
+        "zh": "请问出口怎么走？",
+        "ja": "すみません、出口はどちらですか。",
+        "ko": "실례합니다, 출구가 어디인가요?"
+      },
+      "do": {
+        "en": ["Speak to the person being harassed, not to the person causing harm.", "Talk about something unrelated: the time, directions, or a dropped item.", "Give them a reason to turn toward you and step away."],
+        "th": ["พูดกับคนที่ถูกคุกคาม ไม่ใช่คนที่กำลังทำ", "คุยเรื่องอื่น เช่น เวลา ทาง หรือของที่ทำหล่น", "ให้เขามีเหตุหันมาหาคุณ แล้วขยับออก"],
+        "zh": ["对正在被骚扰的人说话，不要对施害的人说话。", "谈无关的事：时间、问路，或掉在地上的东西。", "给他们一个转向你并走开的理由。"],
+        "ja": ["嫌がらせを受けている人に話す。加えている人には話さない。", "関係ないことを話す。時刻、道、落とした物など。", "こちらを向いて離れる理由をつくる。"],
+        "ko": ["괴롭힘을 당하는 사람에게 말한다. 해를 끼치는 사람에게 말하지 않는다.", "관계없는 이야기를 한다. 시간, 길, 떨어진 물건 등.", "당신 쪽으로 돌아서 멀어질 이유를 준다."]
+      },
+      "dont": {
+        "en": "Do not start by arguing with the person causing harm.",
+        "th": "อย่าเริ่มด้วยการเถียงกับคนที่กำลังทำร้าย",
+        "zh": "不要一上来就和施害的人争论。",
+        "ja": "最初から危害を加えている人と口論しない。",
+        "ko": "처음부터 해를 끼치는 사람과 언쟁하지 않는다."
+      }
+    },
+    {
+      "id": "delegate",
+      "title": { "en": "Delegate", "th": "ขอให้คนอื่นช่วย", "zh": "请人帮忙", "ja": "人に頼む", "ko": "다른 사람에게 부탁하기" },
+      "say": {
+        "en": "That person is making them uncomfortable. Can you help me get staff?",
+        "th": "คนนั้นทำให้เขาไม่สบายใจ ช่วยไปตามเจ้าหน้าที่ได้ไหม",
+        "zh": "那个人让对方不舒服。你能帮我去叫工作人员吗？",
+        "ja": "あの人が相手を不快にさせている。職員を呼ぶのを手伝ってくれる？",
+        "ko": "저 사람이 상대를 불편하게 하고 있어요. 직원을 부르는 걸 도와주시겠어요?"
+      },
+      "do": {
+        "en": ["Pick one person, often the person next to you, or someone with a job in that place.", "Say what you see and the one thing you want them to do.", "On transit, that person can be staff. In a shop, it can be the person in charge."],
+        "th": ["เลือกคนหนึ่ง มักเป็นคนข้าง ๆ หรือคนที่มีหน้าที่ในที่นั้น", "บอกสิ่งที่เห็น และสิ่งเดียวที่อยากให้เขาทำ", "บนรถ อาจเป็นเจ้าหน้าที่ ในร้าน อาจเป็นคนที่ดูแลร้าน"],
+        "zh": ["选定一个人，通常是你旁边的人，或那个场所里有职责的人。", "说出你看到的事，以及你希望对方做的一件事。", "在交通工具上，可以是工作人员。在商店里，可以是负责人。"],
+        "ja": ["一人を選ぶ。隣の人か、その場で役割がある人であることが多い。", "見ていることと、してほしい一つのことを伝える。", "交通機関では職員、店では責任者がその相手になりうる。"],
+        "ko": ["한 사람을 고른다. 옆 사람이거나 그곳의 역할이 있는 사람인 경우가 많다.", "본 것과 해 주었으면 하는 한 가지를 말한다.", "대중교통에서는 직원, 가게에서는 책임자가 그 사람이 될 수 있다."]
+      },
+      "dont": {
+        "en": "Do not shout at a crowd and hope someone acts. Name one person.",
+        "th": "อย่าตะโกนใส่ฝูงชนแล้วหวังว่าจะมีคนทำ เลือกคนหนึ่ง",
+        "zh": "不要对着人群喊完就指望有人行动。指定一个人。",
+        "ja": "群衆に叫んで誰かが動くのを待たない。一人を指名する。",
+        "ko": "군중에게 소리치고 누군가 움직이기를 기다리지 않는다. 한 사람을 지목한다."
+      }
+    },
+    {
+      "id": "document",
+      "title": { "en": "Document", "th": "บันทึกไว้", "zh": "记录", "ja": "記録する", "ko": "기록하기" },
+      "say": {
+        "en": "I recorded what happened. Do you want it?",
+        "th": "ฉันบันทึกสิ่งที่เกิดไว้ คุณต้องการไหม",
+        "zh": "我记下了发生的事。你要这些记录吗？",
+        "ja": "起きたことを記録した。必要？",
+        "ko": "무슨 일이 있었는지 기록해 두었어요. 필요하세요?"
+      },
+      "do": {
+        "en": ["Only record if someone is already helping and you are safe.", "Note the time and place. Keep a safe distance.", "Ask the person who was harmed what they want done with it. Do not post it."],
+        "th": ["บันทึกเมื่อมีคนช่วยอยู่แล้ว และคุณปลอดภัย", "จดเวลาและสถานที่ ยืนในระยะที่ปลอดภัย", "ถามคนที่ถูกทำร้ายว่าต้องการให้ทำอะไรกับบันทึก อย่าโพสต์"],
+        "zh": ["只有在已经有人帮忙、而且你自己安全时才记录。", "记下时间和地点。保持安全距离。", "询问被伤害的人想如何处理这些记录。不要发布。"],
+        "ja": ["すでに誰かが助けていて、自分が安全なときだけ記録する。", "時刻と場所を控える。安全な距離を取る。", "被害を受けた人に、記録をどうしたいか聞く。投稿しない。"],
+        "ko": ["이미 누군가 돕고 있고 당신이 안전할 때만 기록한다.", "시간과 장소를 적는다. 안전한 거리를 둔다.", "피해를 입은 사람에게 기록을 어떻게 할지 묻는다. 올리지 않는다."]
+      },
+      "dont": {
+        "en": "Do not film first and leave the person without help. Do not post the recording.",
+        "th": "อย่าถ่ายก่อนโดยปล่อยให้เขาไม่มีคนช่วย อย่าโพสต์คลิป",
+        "zh": "不要先拍摄而让对方得不到帮助。不要发布录像。",
+        "ja": "助けずに先に撮らない。記録を投稿しない。",
+        "ko": "돕지 않은 채 먼저 찍지 않는다. 기록을 올리지 않는다."
+      }
+    },
+    {
+      "id": "delay",
+      "title": { "en": "Delay", "th": "ถามไถ่ทีหลัง", "zh": "事后关心", "ja": "あとで声をかける", "ko": "나중에 살피기" },
+      "say": {
+        "en": "I saw what happened. Are you okay? Can I help?",
+        "th": "ฉันเห็นสิ่งที่เกิด คุณโอเคไหม ให้ช่วยอะไรได้บ้าง",
+        "zh": "我看见了刚才的事。你还好吗？我能帮什么？",
+        "ja": "さっきのことを見た。大丈夫？何かできる？",
+        "ko": "무슨 일이 있었는지 봤어요. 괜찮으세요? 도울 일이 있을까요?"
+      },
+      "do": {
+        "en": ["After it ends, ask if they are okay and say that what happened was not okay.", "Ask what support they want. Offer to stay or walk with them.", "If you recorded something, offer it. Do not decide for them."],
+        "th": ["เมื่อเหตุจบ ถามว่าเขาโอเคไหม และบอกว่าสิ่งที่เกิดไม่ถูกต้อง", "ถามว่าต้องการความช่วยเหลือแบบไหน เสนอที่จะอยู่ด้วยหรือเดินไปด้วย", "ถ้าบันทึกไว้ ให้เสนอให้ อย่าตัดสินใจแทน"],
+        "zh": ["事情结束后，问对方是否还好，并说明刚才的事不对。", "问对方想要什么支持。可以提出留下或陪对方走。", "如果你做了记录，提出交给对方。不要替对方决定。"],
+        "ja": ["終わったあと、大丈夫か聞き、起きたことはよくなかったと伝える。", "どんな支えが欲しいか聞く。一緒にいる、歩く、と申し出る。", "記録したなら渡すと申し出る。代わりに決めない。"],
+        "ko": ["끝난 뒤 괜찮은지 묻고, 그 일은 옳지 않았다고 말한다.", "어떤 도움이 필요한지 묻는다. 함께 있거나 같이 가자고 제안한다.", "기록했다면 건네겠다고 한다. 대신 결정하지 않는다."]
+      },
+      "dont": {
+        "en": "Do not walk away as if nothing happened, if you can safely check in.",
+        "th": "ถ้าถามไถ่ได้อย่างปลอดภัย อย่าเดินจากไปราวกับไม่มีอะไรเกิด",
+        "zh": "如果可以安全地问候，就不要当作什么都没发生走开。",
+        "ja": "安全に声をかけられるなら、何もなかったように立ち去らない。",
+        "ko": "안전하게 말을 걸 수 있다면 아무 일도 없었던 듯 떠나지 않는다."
+      }
+    },
+    {
+      "id": "direct",
+      "title": { "en": "Direct", "th": "พูดตรง ๆ", "zh": "直接制止", "ja": "直接言う", "ko": "직접 말하기" },
+      "say": {
+        "en": "Leave them alone.",
+        "th": "ปล่อยเขาไว้",
+        "zh": "别再缠着对方。",
+        "ja": "その人から離れて。",
+        "ko": "그 사람을 그냥 두세요."
+      },
+      "do": {
+        "en": ["Use this only if you, and the person being harassed, are physically safe, and the situation looks unlikely to escalate.", "Say one short sentence. Do not debate.", "Then turn to the person who was harmed and help them leave."],
+        "th": ["ใช้เมื่อคุณและคนที่ถูกคุกคามปลอดภัย และดูแล้วว่าเรื่องไม่น่าจะบานปลาย", "พูดประโยคสั้น ๆ ประโยคเดียว อย่าโต้เถียง", "แล้วหันไปหาคนที่ถูกทำร้าย ช่วยให้ออกไป"],
+        "zh": ["只有在你和被骚扰的人都安全、而且看起来不太会升级时才用。", "只说一句短话。不要争论。", "然后转向被伤害的人，帮对方离开。"],
+        "ja": ["自分と相手の身体が安全で、事態が激しくなりにくそうなときだけ使う。", "短い一文だけ言う。議論しない。", "そのあと被害を受けた人の方を向き、離れるのを助ける。"],
+        "ko": ["당신과 괴롭힘을 당하는 사람이 안전하고, 상황이 커질 것 같지 않을 때만 쓴다.", "짧은 한 문장만 말한다. 논쟁하지 않는다.", "그다음 피해를 입은 사람 쪽으로 가서 떠나도록 돕는다."]
+      },
+      "dont": {
+        "en": "Do not use Direct as the first choice. It is the method most likely to turn the harm toward you.",
+        "th": "อย่าใช้วิธีพูดตรงเป็นทางเลือกแรก เป็นวิธีที่เสี่ยงที่สุดที่ภัยจะหันมาที่คุณ",
+        "zh": "不要把直接制止当作首选。这是最可能把伤害转向你的方法。",
+        "ja": "直接言うことを最初の選択にしない。危害が自分に向きやすい方法である。",
+        "ko": "직접 말하기를 첫 선택으로 쓰지 않는다. 해가 당신에게 향하기 가장 쉬운 방법이다."
+      }
+    }
+  ]
+}

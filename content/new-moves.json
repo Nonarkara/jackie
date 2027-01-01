@@ -1,0 +1,400 @@
+{
+  "_note": "Kyoto move texts for the three-door manual. EN and TH come from the attached CARD.md files. ZH, JA and KO are preview translations waiting for fluent review. Card 06 was never written. Card 08 is filled.",
+  "moves": [
+    {
+      "id": "punched-face",
+      "animation": "punched",
+      "chapter": "hold",
+      "helpNow": true,
+      "sources": ["cdc-2025-tbi-signs", "nhs-head-injury", "th-1956-cc-s68", "th-gov-emergency-list", "protectuk-run-hide-tell"],
+      "title": {
+        "en": "Punched in the face",
+        "th": "โดนต่อยหน้า",
+        "zh": "被打到脸",
+        "ja": "顔を殴られた",
+        "ko": "얼굴을 맞았다"
+      },
+      "say": {
+        "en": "Help!",
+        "th": "ช่วยด้วย!",
+        "zh": "救命！",
+        "ja": "助けて！",
+        "ko": "도와주세요!"
+      },
+      "do": {
+        "en": ["Keep your eyes open. Tuck your chin and hold your hands up by your face.", "Shout for help and move toward people and light.", "If you still cannot get out, push off to make a gap, then run. Do not stay to fight."],
+        "th": ["ลืมตาไว้ เก็บคาง ยกมือขึ้นป้องหน้า", "ส่งเสียงขอความช่วยเหลือ แล้วถอยไปทางที่มีคนและแสงไฟ", "ถ้ายังออกไม่ได้ ดันออกให้มีช่อง แล้วรีบไปที่ที่มีคน อย่าอยู่สู้ต่อ"],
+        "zh": ["眼睛睁开。收下巴，双手护在脸前。", "大声呼救，走向有人和有灯光的地方。", "如果还走不了，推开一条缝再跑。不要留下来对打。"],
+        "ja": ["目を開けたまま。あごを引き、両手を顔の前に上げる。", "助けを呼び、人と明かりのある方へ動く。", "まだ出られないなら、押しのけて隙間を作り、走る。残って戦わない。"],
+        "ko": ["눈을 뜨고 있는다. 턱을 당기고 두 손을 얼굴 앞에 든다.", "도움을 청하고 사람과 불이 있는 쪽으로 움직인다.", "아직 빠져나가지 못하면 밀어 틈을 만든 뒤 달린다. 남아 싸우지 않는다."]
+      },
+      "dont": {
+        "en": "Do not shut your eyes or turn your face away. You will not see the next blow.",
+        "th": "อย่าหลับตา หรือหันหน้าหนี จะมองไม่เห็นว่าหมัดต่อไปมาจากไหน",
+        "zh": "不要闭眼或把脸转开。你会看不见下一拳从哪来。",
+        "ja": "目を閉じたり顔をそむけたりしない。次の一撃が見えなくなる。",
+        "ko": "눈을 감거나 얼굴을 돌리지 않는다. 다음 주먹이 어디서 오는지 보이지 않는다."
+      },
+      "why": {
+        "en": "A smaller person does not need to win the exchange. Seeing, covering, making noise, and leaving is the way out.",
+        "th": "คนที่เล็กกว่าไม่ต้องชนะการแลกหมัด การมองเห็น ป้องหน้า ส่งเสียง และออกไป คือทางรอด",
+        "zh": "较小的人不需要打赢这一回合。看见、护住、出声、离开，才是出路。",
+        "ja": "小さい人は打ち合いに勝つ必要はない。見て、守り、声を出し、離れることが出口になる。",
+        "ko": "더 작은 사람은 주고받는 싸움에서 이길 필요가 없다. 보고, 가리고, 소리 내고, 떠나는 것이 출구다."
+      },
+      "law": {
+        "en": "In Thailand, defence is lawful only against imminent unlawful harm and only as far as is reasonably proportionate. Then leave and get help.",
+        "th": "ในไทย ป้องกันตัวได้เมื่อมีภยันตรายที่ใกล้จะถึง และทำได้เท่าที่พอสมควรแก่เหตุ แล้วออกไปขอความช่วยเหลือ",
+        "zh": "在泰国，防卫只针对即将发生的不法侵害，而且只能做到合理相当的程度。然后离开并求助。",
+        "ja": "タイでは、差し迫った違法な危害に対してのみ、相当な範囲で防御できる。そのあと離れ、助けを求める。",
+        "ko": "태국에서는 임박한 불법 위해에 대해서만, 상당한 범위에서만 방어할 수 있다. 그다음 떠나 도움을 청한다."
+      },
+      "after": {
+        "en": "After a blow to the head, get help for danger signs such as confusion, repeated vomiting, a worsening headache, or loss of consciousness. Call 1669.",
+        "th": "หลังถูกกระแทกศีรษะ หากสับสน อาเจียนซ้ำ ปวดหัวมากขึ้น หรือหมดสติ ให้ขอความช่วยเหลือ โทร 1669",
+        "zh": "头部受击后，若出现意识混乱、反复呕吐、头痛加重或失去意识，应立即求助。拨打 1669。",
+        "ja": "頭を打たれたあと、混乱、繰り返す嘔吐、強くなる頭痛、意識消失があれば助けを求める。1669に電話する。",
+        "ko": "머리를 맞은 뒤 혼란, 반복되는 구토, 심해지는 두통, 의식 소실이 있으면 도움을 청한다. 1669에 전화한다."
+      }
+    },
+    {
+      "id": "robbery",
+      "animation": "robbery",
+      "chapter": "avoid",
+      "helpNow": true,
+      "sources": ["vicpol-robbery", "npsa-confronted", "th-1956-cc-s68", "th-gov-emergency-list", "protectuk-bluebook-away"],
+      "title": {
+        "en": "Robbed",
+        "th": "โดนปล้น",
+        "zh": "被抢劫",
+        "ja": "強盗に遭った",
+        "ko": "강도를 당했다"
+      },
+      "say": {
+        "en": "Take it. I am going.",
+        "th": "เอาไป ฉันจะไปแล้ว",
+        "zh": "拿去。我走了。",
+        "ja": "持っていって。私は行く。",
+        "ko": "가져가세요. 나는 갑니다."
+      },
+      "do": {
+        "en": ["Stay calm. Show your hands, move slowly, and hand over what they ask for.", "Back away toward people and light. Go into a shop and ask for help.", "If you are grabbed, shout and leave when you can. Do not chase the robber."],
+        "th": ["ตั้งสติ ยกมือให้เขาเห็น ขยับตัวช้า ๆ แล้วส่งของที่เขาขอ", "ถอยไปทางที่มีคนและแสงไฟ เข้าไปในร้าน แล้วขอความช่วยเหลือ", "ถ้าถูกจับ ให้ตะโกนและหาทางออกเมื่อทำได้ อย่าวิ่งไล่ตาม"],
+        "zh": ["保持冷静。让对方看见你的手，慢慢动作，把对方要的东西交出去。", "退向有人和有灯光的地方。走进商店求助。", "如果被抓住，呼救并在能走时离开。不要追抢劫的人。"],
+        "ja": ["落ち着く。手を見せ、ゆっくり動き、求められた物を渡す。", "人と明かりのある方へ下がり、店に入って助けを求める。", "つかまれたら声を出し、出られるときに離れる。強盗を追いかけない。"],
+        "ko": ["침착한다. 손을 보이게 하고 천천히 움직이며 요구한 물건을 넘긴다.", "사람과 불이 있는 쪽으로 물러난다. 가게에 들어가 도움을 청한다.", "잡히면 소리치고 빠져나갈 수 있을 때 떠난다. 강도를 쫓지 않는다."]
+      },
+      "dont": {
+        "en": "Do not fight over the bag or chase the robber. That can make the attack worse.",
+        "th": "อย่าแย่งกระเป๋าคืน หรือวิ่งไล่ตาม อาจทำให้สถานการณ์รุนแรงขึ้น",
+        "zh": "不要抢回包，也不要追上去。那可能让事情更暴力。",
+        "ja": "かばんを取り返そうとしたり追いかけたりしない。事態がより激しくなることがある。",
+        "ko": "가방을 되찾으려 하거나 쫓아가지 않는다. 상황이 더 폭력적으로 변할 수 있다."
+      },
+      "why": {
+        "en": "Property can be replaced. A smaller person who stays to fight over a bag stays inside the danger.",
+        "th": "ของซื้อใหม่ได้ คนที่เล็กกว่าที่อยู่แย่งกระเป๋า คือคนที่ยังอยู่ในอันตราย",
+        "zh": "财物可以再买。较小的人若留下来抢包，就还停在危险里。",
+        "ja": "物は買い直せる。小さい人がかばんを争って残れば、危険の中に留まる。",
+        "ko": "물건은 다시 살 수 있다. 더 작은 사람이 가방을 두고 남아 싸우면 위험 안에 머문다."
+      },
+      "law": {
+        "en": "Handing property over is not a failure. Force, if you must use it, is only to get free and leave, and in Thailand it must be reasonably proportionate.",
+        "th": "การยอมให้ของไปไม่ใช่ความพ่ายแพ้ หากต้องใช้แรง ใช้เพื่อหลุดแล้วหนีเท่านั้น และในไทยต้องพอสมควรแก่เหตุ",
+        "zh": "交出财物不是失败。如果必须用力，只为脱身离开；在泰国还必须合理相当。",
+        "ja": "物を渡すことは負けではない。力を使うなら逃げるためだけであり、タイでは相当な範囲に限る。",
+        "ko": "물건을 넘기는 것은 실패가 아니다. 힘을 써야 한다면 빠져나가 떠나기 위해서만이며, 태국에서는 상당해야 한다."
+      },
+      "after": {
+        "en": "Once safe, call 191. Heavy bleeding or loss of consciousness: call 1669. This manual does not tell you to block bank cards; that step was not checked against a bank.",
+        "th": "ปลอดภัยแล้วโทร 191 เลือดออกมากหรือหมดสติ โทร 1669 คู่มือนี้ไม่ได้บอกให้อายัดบัตร เพราะยังไม่ได้ตรวจกับธนาคาร",
+        "zh": "安全后拨打 191。大量出血或失去意识：拨打 1669。本手册不写冻结银行卡，因为没有向银行核对过这一步。",
+        "ja": "安全になってから191に電話する。大量出血や意識消失は1669。銀行カードの停止はこの案内では扱わない。銀行に確認していない。",
+        "ko": "안전해진 뒤 191에 전화한다. 많은 출혈이나 의식 소실은 1669. 은행 카드 정지는 은행에 확인하지 않아 이 안내서에 넣지 않는다."
+      }
+    },
+    {
+      "id": "arms-locked",
+      "animation": "behind",
+      "chapter": "outmatched",
+      "helpNow": true,
+      "sources": ["th-1956-cc-s68", "cdc-2025-tbi-signs", "protectuk-run-hide-tell", "philpot-2020-cctv", "th-gov-emergency-list"],
+      "title": {
+        "en": "Arms locked from behind, two attackers",
+        "th": "โดนล็อกแขนจากข้างหลัง มีสองคน",
+        "zh": "双臂被从后面锁住，对方有两人",
+        "ja": "後ろから腕を固められ、相手が二人",
+        "ko": "뒤에서 팔이 잡히고 상대가 둘"
+      },
+      "say": {
+        "en": "Help!",
+        "th": "ช่วยด้วย!",
+        "zh": "救命！",
+        "ja": "助けて！",
+        "ko": "도와주세요!"
+      },
+      "do": {
+        "en": ["Bend your knees, stay steady, look for a way out, and shout.", "Do not yank your arms straight out. If the grip loosens, lower yourself and slip out to the side.", "Run to people and light. Go into an open shop. Once safe, call 191."],
+        "th": ["งอเข่าให้ยืนมั่น มองหาทางออก แล้วตะโกน", "อย่ากระชากแขนดึงตรง ๆ หากมีช่อง ให้ย่อตัวหลบออกด้านข้าง", "วิ่งไปที่มีคนและแสงไฟ เข้าไปในร้านที่เปิดอยู่ ปลอดภัยแล้วโทร 191"],
+        "zh": ["屈膝站稳，找出口，并大声呼救。", "不要把胳膊直着往外扯。如果抓握松了，降低身体向侧面滑出。", "跑向有人和灯光的地方。走进开着的商店。安全后拨打 191。"],
+        "ja": ["ひざを曲げて安定し、出口を探し、声を出す。", "腕をまっすぐ引き抜かない。握りが緩んだら体を低くして横へ抜ける。", "人と明かりのある方へ走る。開いている店に入る。安全になってから191。"],
+        "ko": ["무릎을 굽혀 버티고, 나갈 길을 찾고, 소리친다.", "팔을 곧게 잡아 빼지 않는다. 잡는 힘이 풀리면 몸을 낮춰 옆으로 빠진다.", "사람과 불이 있는 곳으로 달린다. 열린 가게에 들어간다. 안전해지면 191."]
+      },
+      "dont": {
+        "en": "Do not stay to fight two people or go back for revenge. Leave as soon as you can.",
+        "th": "อย่าอยู่สู้สองคนหรือกลับไปเอาคืน ออกได้เมื่อไร ให้หนีทันที",
+        "zh": "不要留下来和两个人打，也不要回去报复。能走就马上走。",
+        "ja": "二人と戦い続けたり、仕返しに戻ったりしない。出られるときにすぐ離れる。",
+        "ko": "두 사람과 남아 싸우거나 복수하러 돌아가지 않는다. 빠져나갈 수 있으면 바로 떠난다."
+      },
+      "why": {
+        "en": "You do not need to beat two people. An opening is for leaving, not for winning.",
+        "th": "ไม่ต้องเอาชนะสองคน ช่องที่เปิดคือทางออก ไม่ใช่โอกาสชนะ",
+        "zh": "你不需要打倒两个人。空隙是用来离开的，不是用来取胜的。",
+        "ja": "二人に勝つ必要はない。できた隙間は離れるためであり、勝つためではない。",
+        "ko": "두 사람을 이길 필요는 없다. 생긴 틈은 떠나기 위한 것이지 이기기 위한 것이 아니다."
+      },
+      "law": {
+        "en": "Defend yourself only when necessary and in proportion to the danger. Thai Criminal Code section 68.",
+        "th": "ป้องกันตัวเฉพาะเมื่อจำเป็นและพอสมควรแก่เหตุ ตามประมวลกฎหมายอาญา มาตรา 68",
+        "zh": "只在必要且与危险相当的范围内防卫。泰国刑法第68条。",
+        "ja": "必要なときに、危険に見合う範囲でのみ防御する。タイ刑法第68条。",
+        "ko": "필요할 때, 위험에 상당한 범위에서만 방어한다. 태국 형법 제68조."
+      },
+      "after": {
+        "en": "Unconsciousness, vomiting, or a worsening headache: call 1669.",
+        "th": "หมดสติ อาเจียน หรือปวดศีรษะมากขึ้น ให้รีบโทร 1669",
+        "zh": "失去意识、呕吐或头痛加重：拨打 1669。",
+        "ja": "意識消失、嘔吐、強くなる頭痛があれば1669に電話する。",
+        "ko": "의식 소실, 구토, 심해지는 두통이 있으면 1669에 전화한다."
+      }
+    },
+    {
+      "id": "stick",
+      "animation": "stick",
+      "chapter": "outmatched",
+      "helpNow": true,
+      "sources": ["th-1956-cc-s68", "cdc-2025-tbi-signs", "protectuk-run-hide-tell", "npsa-confronted", "th-gov-emergency-list"],
+      "title": {
+        "en": "Attacker with a stick",
+        "th": "เจอคนถือไม้ไล่ฟาด",
+        "zh": "对方拿着棍子",
+        "ja": "棒を持った相手",
+        "ko": "막대기를 든 상대"
+      },
+      "say": {
+        "en": "Help!",
+        "th": "ช่วยด้วย!",
+        "zh": "救命！",
+        "ja": "助けて！",
+        "ko": "도와주세요!"
+      },
+      "do": {
+        "en": ["If you can run, run. If you cannot, stay beyond the tip of the stick and put something between you.", "Tuck your chin. Raise a bag or your arms to protect your head. Shout and look for a way out.", "As soon as there is a gap, run to people. Do not grab the stick. Do not go back."],
+        "th": ["หนีได้ ให้หนีทันที ถ้ายังหนีไม่ได้ ถอยให้พ้นปลายไม้ และหาสิ่งกีดขวางไว้ระหว่างกัน", "เก็บคาง ยกกระเป๋าหรือแขนป้องหัว ตะโกน แล้วมองหาทางออก", "มีช่องเมื่อไร วิ่งไปที่มีคน ไม่ต้องแย่งไม้ ไม่ต้องกลับไป"],
+        "zh": ["能跑就跑。跑不了，就停在棍子够不到的地方，并在中间放上障碍。", "收下巴。用包或手臂护头。呼救并找出路。", "一有空隙就跑向有人的地方。不要去抢棍子。不要回去。"],
+        "ja": ["走れるなら走る。走れないなら棒の先より外に立ち、間に物を置く。", "あごを引く。かばんか腕で頭を守る。声を出し、出口を探す。", "隙間ができたら人のいる方へ走る。棒を奪わない。戻らない。"],
+        "ko": ["달릴 수 있으면 달린다. 못 달리면 막대기 끝보다 밖에 서고, 사이에 물건을 둔다.", "턱을 당긴다. 가방이나 팔로 머리를 가린다. 소리치고 나갈 길을 찾는다.", "틈이 생기면 사람이 있는 곳으로 달린다. 막대기를 빼앗지 않는다. 돌아가지 않는다."]
+      },
+      "dont": {
+        "en": "Do not go in to grab the stick or go back to attack. Stay back first.",
+        "th": "อย่าเข้าไปแย่งไม้หรือกลับไปทำร้าย ถอยห่างไว้ก่อน",
+        "zh": "不要冲上去抢棍子，也不要回去打。先保持距离。",
+        "ja": "棒を奪いに入ったり、攻撃しに戻ったりしない。まず距離を取る。",
+        "ko": "막대기를 빼앗으러 들어가거나 공격하러 돌아가지 않는다. 먼저 거리를 둔다."
+      },
+      "why": {
+        "en": "A stick reaches farther than your arms. Distance and a barrier help a smaller person more than closing in.",
+        "th": "ไม้ยาวกว่าแขน ระยะและสิ่งกีดขวางช่วยคนที่เล็กกว่าได้มากกว่าการเข้าประชิด",
+        "zh": "棍子比手臂伸得更远。距离和障碍比贴上去更能帮到较小的人。",
+        "ja": "棒は腕より遠くまで届く。小さい人には、近づくより距離と障害物の方が助けになる。",
+        "ko": "막대기는 팔보다 멀리 닿는다. 더 작은 사람에게는 다가가는 것보다 거리와 장애물이 더 도움이 된다."
+      },
+      "law": {
+        "en": "Continuing to attack after the danger has ended is not the defence this manual teaches. Leave at the first opening.",
+        "th": "การทำร้ายต่อเมื่อภัยหมดแล้ว ไม่ใช่การป้องกันที่คู่มือนี้สอน มีช่องเมื่อไรให้ออกทันที",
+        "zh": "危险结束后继续攻击，不是本手册所说的防卫。一有空隙就离开。",
+        "ja": "危険が終わったあとに攻撃を続けることは、この案内の防御ではない。隙間ができたら離れる。",
+        "ko": "위험이 끝난 뒤에도 공격을 이어 가는 것은 이 안내서가 말하는 방어가 아니다. 틈이 생기면 떠난다."
+      },
+      "after": {
+        "en": "A blow to the head, a deformed arm, or severe pain: call 1669.",
+        "th": "โดนฟาดหัว แขนผิดรูป หรือปวดรุนแรง ให้รีบโทร 1669",
+        "zh": "头部被打、手臂变形或剧痛：拨打 1669。",
+        "ja": "頭を打たれた、腕の形が変わった、強い痛みがあるときは1669。",
+        "ko": "머리를 맞았거나 팔이 변형되었거나 심한 통증이 있으면 1669."
+      }
+    },
+    {
+      "id": "bigger-person",
+      "animation": "bigger",
+      "chapter": "outmatched",
+      "helpNow": true,
+      "sources": ["th-1956-cc-s68", "protectuk-bluebook-away", "npsa-confronted", "tark-kleck-2004-resisting", "th-gov-emergency-list"],
+      "title": {
+        "en": "Facing a bigger person",
+        "th": "เจอคนตัวใหญ่กว่า",
+        "zh": "面对体型更大的人",
+        "ja": "自分より大きい相手",
+        "ko": "더 큰 사람을 마주했을 때"
+      },
+      "say": {
+        "en": "Stop. I am leaving.",
+        "th": "หยุด ฉันจะไปแล้ว",
+        "zh": "停下。我要走了。",
+        "ja": "やめて。私は行く。",
+        "ko": "그만하세요. 나는 갑니다."
+      },
+      "do": {
+        "en": ["Move back and to the side. Raise open hands and ask them to stop. If you can run, run. Do not wait to kick.", "Only if you are being attacked and cannot get away, a short low kick toward the leg can make an opening. Keep your hands up. Do not try to bring them down.", "Run at once to people and light. Do not wait for them to fall, and do not kick again."],
+        "th": ["ถอยออกด้านข้าง ยกมือแบ ๆ ขอให้หยุด หนีได้ให้หนีทันที ไม่ต้องรอเตะ", "จำเป็นเท่านั้น หากถูกโจมตีและหนีไม่ได้ เตะต่ำไปที่ขาเพื่อเปิดทาง ยกมือป้องตัว ไม่ต้องพยายามล้มเขา", "วิ่งไปที่มีคนและแสงไฟทันที อย่ารอให้เขาล้ม และอย่าเตะซ้ำ"],
+        "zh": ["向后并向侧面退。举起张开的手，请对方停下。能跑就跑。不要等着去踢。", "只有在正被攻击且无法离开时，才向腿部短踢一下以打开空隙。双手护住自己。不要试图把对方打倒。", "立刻跑向有人和灯光的地方。不要等对方倒下，也不要再踢。"],
+        "ja": ["下がって横へ移る。手のひらを開いて止めるよう求める。走れるなら走る。蹴るまで待たない。", "攻撃されて逃げられないときだけ、脚へ短く低く蹴って隙間を作る。手は上げたまま。倒そうとしない。", "すぐ人と明かりのある方へ走る。倒れるのを待たない。もう一度蹴らない。"],
+        "ko": ["뒤로 그리고 옆으로 물러난다. 손바닥을 펴 멈추라고 한다. 달릴 수 있으면 달린다. 차려고 기다리지 않는다.", "공격받고 빠져나갈 수 없을 때만 다리를 향해 짧게 낮게 차 틈을 만든다. 손은 든 채로 둔다. 쓰러뜨리려 하지 않는다.", "바로 사람과 불이 있는 곳으로 달린다. 쓰러지기를 기다리지 않고, 다시 차지 않는다."]
+      },
+      "dont": {
+        "en": "Do not stand and confront them, and do not go back to hurt them. If you can run, run.",
+        "th": "อย่ายืนประจันหน้าหรือกลับไปทำร้าย หนีได้ ให้หนีทันที",
+        "zh": "不要站着对峙，也不要回去伤害对方。能跑就跑。",
+        "ja": "向き合って立ち続けたり、傷つけに戻ったりしない。走れるなら走る。",
+        "ko": "맞서서 서 있거나 해치러 돌아가지 않는다. 달릴 수 있으면 달린다."
+      },
+      "why": {
+        "en": "You do not need to bring a bigger person down. Distance, a clear line, and an exit are the smaller person's tools.",
+        "th": "ไม่ต้องล้มคนที่ตัวใหญ่กว่า ระยะ เส้นที่ชัด และทางออก คือเครื่องมือของคนที่เล็กกว่า",
+        "zh": "你不需要打倒更大的人。距离、清楚的一句话和出口，才是较小的人能用的。",
+        "ja": "大きい人を倒す必要はない。距離、はっきりした一言、出口が、小さい人の道具になる。",
+        "ko": "더 큰 사람을 쓰러뜨릴 필요는 없다. 거리, 분명한 한마디, 출구가 더 작은 사람의 도구다."
+      },
+      "law": {
+        "en": "A kick here is only to open a way out, and only if you cannot leave. In Thailand it must still be reasonably proportionate.",
+        "th": "การเตะในที่นี้มีไว้เปิดทางหนีเท่านั้น และใช้เมื่อออกไม่ได้ ในไทยยังต้องพอสมควรแก่เหตุ",
+        "zh": "这里的踢只为打开出路，而且只在无法离开时使用。在泰国仍须合理相当。",
+        "ja": "ここでの蹴りは出口を作るためだけであり、離れられないときに限る。タイではなお相当でなければならない。",
+        "ko": "여기서의 발차기는 나갈 길을 열기 위해서만, 떠날 수 없을 때만 쓴다. 태국에서는 여전히 상당해야 한다."
+      },
+      "after": {
+        "en": "If you are hurt and bleeding will not stop, or someone is unconscious: call 1669.",
+        "th": "ถ้าบาดเจ็บและเลือดไหลไม่หยุด หรือมีคนหมดสติ โทร 1669",
+        "zh": "如果受伤且出血不止，或有人失去意识：拨打 1669。",
+        "ja": "けがをして出血が止まらない、または意識がない人がいるときは1669。",
+        "ko": "다쳐서 피가 멈추지 않거나 의식을 잃은 사람이 있으면 1669."
+      }
+    },
+    {
+      "id": "collar-grab",
+      "animation": "collar",
+      "chapter": "hold",
+      "helpNow": true,
+      "sources": ["th-1956-cc-s68", "nhs-head-injury", "npsa-confronted", "philpot-2020-cctv", "th-gov-emergency-list"],
+      "title": {
+        "en": "Collar grab",
+        "th": "โดนกระชากคอเสื้อ",
+        "zh": "衣领被抓住",
+        "ja": "襟をつかまれた",
+        "ko": "멱살을 잡혔다"
+      },
+      "say": {
+        "en": "Let go! Help!",
+        "th": "ปล่อย! ช่วยด้วย!",
+        "zh": "放开！救命！",
+        "ja": "離して！助けて！",
+        "ko": "놓으세요! 도와주세요!"
+      },
+      "do": {
+        "en": ["Bend your knees, tuck your chin, and raise your arms to cover your face. Shout.", "Sweep the gripping arm down. Keep the other hand up to cover your head.", "Once free, run to people and light. Go into a shop and ask for help."],
+        "th": ["ย่อเข่า เก็บคาง ยกแขนบังหน้า แล้วตะโกน", "ปัดแขนที่จับเสื้อลง ยกอีกมือขึ้นบังศีรษะไว้", "หลุดแล้ว วิ่งไปยังที่ที่มีคนและแสงไฟ เข้าไปในร้าน แล้วขอความช่วยเหลือ"],
+        "zh": ["屈膝，收下巴，抬臂护脸。呼救。", "把抓住衣服的那条手臂向下拨开。另一只手继续护头。", "一旦脱身，跑向有人和灯光的地方。走进商店求助。"],
+        "ja": ["ひざを曲げ、あごを引き、腕を上げて顔を守る。声を出す。", "つかんでいる腕を下へ払う。もう一方の手は頭を守ったまま。", "離れたら人と明かりのある方へ走る。店に入って助けを求める。"],
+        "ko": ["무릎을 굽히고 턱을 당기며 팔을 들어 얼굴을 가린다. 소리친다.", "옷을 잡은 팔을 아래로 쓸어 내린다. 다른 손은 머리를 가린 채로 둔다.", "풀려나면 사람과 불이 있는 곳으로 달린다. 가게에 들어가 도움을 청한다."]
+      },
+      "dont": {
+        "en": "Do not pull away with your head uncovered. You may lose your balance and find it harder to protect yourself.",
+        "th": "อย่าดึงตัวหนีโดยไม่ยกแขนบังหัว อาจเสียหลักและป้องกันตัวได้ยาก",
+        "zh": "不要在没有护头的情况下往后扯。你可能失去平衡，更难保护自己。",
+        "ja": "頭を守らずに後ろへ引かない。バランスを崩し、守りにくくなることがある。",
+        "ko": "머리를 가리지 않은 채 뒤로 빼지 않는다. 균형을 잃고 몸을 지키기 어려워질 수 있다."
+      },
+      "why": {
+        "en": "If you can already leave, leave. A release is only to make a gap, then run to people.",
+        "th": "ออกได้เมื่อไหร่ ก็รีบไป การหลุดมีไว้เปิดช่อง แล้ววิ่งไปหาคน",
+        "zh": "如果已经能走，就走。解脱只为打开空隙，然后跑向有人的地方。",
+        "ja": "もう出られるなら出る。外す動作は隙間を作るためだけで、そのあと人の方へ走る。",
+        "ko": "이미 떠날 수 있으면 떠난다. 푸는 동작은 틈을 만들기 위해서이고, 그다음 사람이 있는 곳으로 달린다."
+      },
+      "law": {
+        "en": "Physical action is limited to what is needed to get free and leave. Thai Criminal Code section 68.",
+        "th": "การลงมือจำกัดเฉพาะที่จำเป็นเพื่อหลุดแล้วหนี ตามประมวลกฎหมายอาญา มาตรา 68",
+        "zh": "动手只限于脱身离开所需的程度。泰国刑法第68条。",
+        "ja": "手を出すのは、離れて逃げるのに必要な範囲に限る。タイ刑法第68条。",
+        "ko": "손을 쓰는 것은 풀려나 떠나는 데 필요한 범위로 한정한다. 태국 형법 제68조."
+      },
+      "after": {
+        "en": "Once away, call 191. Difficulty breathing, unconsciousness, or a seizure: call 1669. If the neck was squeezed and breathing or swallowing is hard, get medical care.",
+        "th": "หลุดออกมาแล้วแจ้ง 191 หายใจลำบาก หมดสติ หรือชัก โทร 1669 ถ้าถูกบีบคอแล้วหายใจหรือกลืนลำบาก ให้พบแพทย์",
+        "zh": "离开后拨打 191。呼吸困难、失去意识或抽搐：拨打 1669。如果脖子被勒过且呼吸或吞咽困难，应就医。",
+        "ja": "離れたら191。呼吸が苦しい、意識がない、けいれんがあるときは1669。首を締められ、呼吸や飲み込みが苦しいときは受診する。",
+        "ko": "벗어난 뒤 191. 숨쉬기 어렵거나 의식이 없거나 경련이 있으면 1669. 목이 졸려 숨쉬거나 삼키기 어려우면 진료를 받는다."
+      }
+    },
+    {
+      "id": "front-choke",
+      "animation": "choke",
+      "chapter": "hold",
+      "helpNow": true,
+      "priority": 1,
+      "extraCalls": ["1300"],
+      "sources": ["strangulation-institute-assessment-card", "nhs-inform-nfs", "white-2024-fflm-nfs-guideline", "th-1956-cc-s68", "th-msdhs-1300", "th-prd-1300-violence", "th-gov-emergency-list"],
+      "title": {
+        "en": "Two-hand front choke",
+        "th": "โดนบีบคอสองมือ",
+        "zh": "双手从正面掐颈",
+        "ja": "両手で前から首を絞められた",
+        "ko": "두 손으로 앞에서 목이 졸림"
+      },
+      "say": {
+        "en": "Help!",
+        "th": "ช่วยด้วย!",
+        "zh": "救命！",
+        "ja": "助けて！",
+        "ko": "도와주세요!"
+      },
+      "do": {
+        "en": ["Tuck your chin, raise your shoulders, and stand steady. Raise one arm above your head.", "Sweep that arm down across both of the other person's arms, and turn your other shoulder away.", "Once free, run to people and light. If your back is against a wall, step out to the side."],
+        "th": ["เก็บคาง ยกไหล่ ตั้งหลักให้มั่น ยกแขนข้างหนึ่งขึ้นเหนือศีรษะ", "เหวี่ยงแขนลงปัดแขนเขาทั้งสองข้าง แล้วหมุนไหล่อีกข้างออกไปพร้อมกัน", "หลุดแล้ว วิ่งไปยังที่ที่มีคนและแสงไฟ ถ้าหลังติดกำแพง ก้าวออกด้านข้าง"],
+        "zh": ["收下巴，抬肩，站稳。把一只手臂举过头顶。", "把那只手臂向下扫过对方的双臂，同时把另一侧肩膀转开。", "一旦脱身，跑向有人和灯光的地方。如果背靠墙，向侧面迈出。"],
+        "ja": ["あごを引き、肩を上げ、安定して立つ。片方の腕を頭の上へ上げる。", "その腕を相手の両腕の上から振り下ろし、同時にもう一方の肩を外へ回す。", "離れたら人と明かりのある方へ走る。背中が壁なら横へ出る。"],
+        "ko": ["턱을 당기고 어깨를 올리며 버틴다. 한쪽 팔을 머리 위로 든다.", "그 팔을 상대의 두 팔 위로 쓸어 내리며 다른 쪽 어깨를 돌린다.", "풀려나면 사람과 불이 있는 곳으로 달린다. 등이 벽에 닿아 있으면 옆으로 빠져나온다."]
+      },
+      "dont": {
+        "en": "Do not pull the hands off in a contest of strength. Do not wait. Find a way to get free immediately.",
+        "th": "อย่าดึงมือเขาออกด้วยการแข่งแรง อย่ารอ ให้หาทางหลุดออกทันที",
+        "zh": "不要靠比力气去掰开对方的手。不要等。立刻找办法脱身。",
+        "ja": "力比べで手を引きはがそうとしない。待たない。すぐに離れる方法を取る。",
+        "ko": "힘겨루기로 손을 떼어 내지 않는다. 기다리지 않는다. 바로 빠져나갈 방법을 찾는다."
+      },
+      "why": {
+        "en": "A smaller person cannot win a grip contest at the neck. The turn and the sweep are for getting free, then running.",
+        "th": "คนที่เล็กกว่าแข่งแรงที่คอไม่ไหว การหมุนและการปัดมีไว้เพื่อหลุด แล้วหนี",
+        "zh": "较小的人无法在颈部比力气赢。转身和下扫是为了脱身，然后跑开。",
+        "ja": "小さい人は首での力比べに勝てない。回すことと払うことは、離れて走るためにある。",
+        "ko": "더 작은 사람은 목에서 힘겨루기로 이길 수 없다. 돌리고 쓸어 내리는 동작은 풀려나 달아나기 위한 것이다."
+      },
+      "law": {
+        "en": "The sweep is only to get free and leave. In Thailand, defence must be reasonably proportionate. Then get help.",
+        "th": "การปัดมีไว้เพื่อหลุดแล้วหนีเท่านั้น ในไทย การป้องกันต้องพอสมควรแก่เหตุ แล้วขอความช่วยเหลือ",
+        "zh": "下扫只为脱身离开。在泰国，防卫必须合理相当。然后求助。",
+        "ja": "払う動作は離れて逃げるためだけ。タイでは防御は相当な範囲に限る。そのあと助けを求める。",
+        "ko": "쓸어 내리는 동작은 풀려나 떠나기 위해서만 쓴다. 태국에서는 방어가 상당해야 한다. 그다음 도움을 청한다."
+      },
+      "after": {
+        "en": "See a doctor right away, even if you feel OK. Difficulty breathing, blurred vision, or passing out: call 1669. Delayed swelling and stroke can follow, even if there are no marks at first. Tell the doctor you were choked. For support after violence, call 1300.",
+        "th": "พบแพทย์ทันที แม้รู้สึกปกติ หายใจลำบาก ตามัว หรือหมดสติ โทร 1669 ทางเดินหายใจอาจบวม หรือเกิดโรคหลอดเลือดสมองภายหลัง แม้ตอนแรกไม่มีรอย บอกแพทย์ว่าถูกบีบคอ หากต้องการความช่วยเหลือหลังถูกกระทำความรุนแรง โทร 1300",
+        "zh": "即使感觉还好，也要立刻就医。呼吸困难、视力模糊或昏倒：拨打 1669。即使起初没有痕迹，之后也可能肿胀或中风。告诉医生你被掐过颈。暴力之后需要支援，拨打 1300。",
+        "ja": "気分がよくても、すぐに医師の診察を受ける。呼吸が苦しい、視界がぼやける、意識を失うときは1669。最初は跡がなくても、あとから腫れや脳卒中が起きることがある。首を絞められたと医師に伝える。暴力のあとの支援は1300。",
+        "ko": "괜찮아 보여도 바로 진료를 받는다. 숨쉬기 어렵거나 시야가 흐리거나 쓰러지면 1669. 처음에는 자국이 없어도 나중에 붓거나 뇌졸중이 올 수 있다. 목이 졸렸다고 의사에게 말한다. 폭력 이후 지원은 1300."
+      }
+    }
+  ],
+  "slots": []
+}

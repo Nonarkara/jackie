@@ -2,12 +2,11 @@
 
 A pocket manual for getting out of trouble.
 
-This build publishes the written cards of the manual: reading a situation,
-getting away, striking only to escape, situations that apply to women,
-jungle survival, and care afterwards. It includes an urgent-help page and a
-jurisdiction-based emergency directory in English, ไทย, 中文, 日本語, and
-한국어. Cards that are still only titles stay on the home index as planned,
-without links.
+The home screen has three doors. **Help now** is for the moment you are in.
+**Help someone** is for when someone else is being harassed. **Learn** is the
+reading path, in chapters. The 62 sourced cards and the 100 ways stay in the
+book, reached from a lesson. English, ไทย, 中文, 日本語, and 한국어. The
+non-English text is still waiting for fluent review.
 
 The notebook on each written card explains the supporting evidence and
 links to its source. Emergency directory entries show the source and review

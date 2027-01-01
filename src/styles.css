@@ -103,6 +103,10 @@ code {
 .ident a, .ident .lang { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
 .ident-count { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
 .ident .langs { display: none; }
+body.is-doors .ident .langs,
+body.is-now .ident .langs,
+body.is-learn .ident .langs,
+body.is-someone .ident .langs { display: flex; flex-wrap: wrap; }
 .ident .ident-help { color: var(--coral-ink); margin-left: auto; }
 
 .langs { display: flex; gap: var(--s1); align-items: center; }
@@ -863,4 +867,79 @@ body.is-card { padding-bottom: var(--strip); }
     border-bottom: 1px solid var(--rule);
   }
   .prep-row { break-inside: avoid; }
+}
+
+/* ----------------------------------------------------------- three doors */
+
+.ident-back { margin-left: auto; }
+.doors, .now, .page { padding: var(--s4) var(--s3) var(--s6); }
+.doors-title, .now-title, .lesson-title { font-size: var(--t-hero); max-width: 16ch; margin: 0 0 var(--s4); }
+.doors-lead { max-width: var(--measure); }
+body.is-learn .page-lead,
+body.is-someone .page-lead { font-size: var(--t-body); max-width: var(--measure); }
+body.is-now .lesson-title { font-size: var(--t-title); max-width: none; }
+body.is-now .now { padding-top: var(--s2); }
+body.is-now .calls { margin-top: var(--s3); }
+body.is-doors .foot-langs { display: none; }
+.door-list, .picks { list-style: none; padding: 0; margin: 0; }
+.door, .pick {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 64px;
+  padding: var(--s3) 0;
+  border-bottom: 1px solid var(--rule);
+  text-decoration: none;
+}
+.door-name { font-size: var(--t-title); font-weight: 600; }
+.door-lead { color: var(--muted); max-width: var(--measure); }
+.door-now .door-name { color: var(--coral-ink); }
+.now-tools { margin-bottom: var(--s3); }
+.dim-toggle, .rig-pause, .rig-step, .mark-read, .call {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 var(--s3);
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.lesson { max-width: 42rem; }
+.lesson-kicker { display: block; color: var(--muted); font-size: var(--t-meta); margin-bottom: var(--s1); }
+.rig-box { margin: 0 0 var(--s4); }
+.rig-stage { border: 1px solid var(--rule); }
+.rig { width: 100%; height: auto; display: block; }
+.rig-controls { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
+.rig-step[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.rig-note, .call-note, .same-move { color: var(--muted); font-size: var(--t-meta); }
+.rig-still { margin: 0 0 var(--s2); }
+.calls { display: grid; gap: var(--s2); margin: var(--s4) 0; }
+.call { display: flex; align-items: center; gap: var(--s2); text-decoration: none; }
+.call-num { font-size: var(--t-title); font-weight: 700; }
+.dont, .law, .after { max-width: var(--measure); }
+.d-block { margin: 0 0 var(--s5); max-width: var(--measure); }
+.learn-count { color: var(--muted); }
+body.is-dim { background: #1a1d24; color: #e8e4dc; }
+body.is-dim a, body.is-dim .door, body.is-dim .pick, body.is-dim .call { color: #e8e4dc; border-color: #8b8680; }
+body.is-dim .dim-toggle, body.is-dim .rig-pause, body.is-dim .rig-step, body.is-dim .call {
+  background: #1a1d24; color: #e8e4dc; border-color: #8b8680;
+}
+body.is-dim .rig-stage { border-color: #8b8680; }
+body.is-dim .doors-lead, body.is-dim .door-lead, body.is-dim .lesson-kicker, body.is-dim .rig-note { color: #b7b1a6; }
+
+@media (min-width: 1024px) {
+  .doors, .now, body.is-learn .page, body.is-someone .page {
+    display: block;
+    max-width: 46rem;
+    margin-inline: auto;
+    padding: var(--s6) var(--s5);
+  }
+  .door { min-height: 88px; }
+  body.is-doors .foot-langs,
+  body.is-learn .foot-langs,
+  body.is-someone .foot-langs { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rig-pause { display: none; }
 }

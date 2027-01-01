@@ -4,15 +4,20 @@ Every number printed on the panic surface (`content/site.json` → `emergency`)
 is listed here with the official page that states it. A number that is not in
 this file does not ship. First checked 2026-12-18; every entry the site cites
 was re-read on 2026-12-20, and the `reviewed` date in `content/site.json` is
-that second pass.
+that second pass. On 2027-01-01 the Thai numbers used on Help now were read
+again on thailand.go.th (Emergency Report 191, Tourist Police 1155, Narenthorn
+EMS Center 1669) and on the Tourist Police site (hotline 1155; 191 and 1669
+also listed).
 
 ## Verified
 
 - `th-prd-emergency-contacts` | Government Public Relations Department, Thailand. *Thailand’s Tourist Assistance Contact Numbers*. https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/447104 [type: government] [lang: en] — checked: Royal Thai Police 191, medical emergency 1669, Tourist Police 1155.
 - `kr-busan-emergency` | Busan Metropolitan City. *Emergency Rescue Call 112, 119*. https://www.busan.go.kr/eng/bsmedical05 [type: government] [lang: en] — checked: 112 dispatches police, 119 dispatches firefighters and ambulances. The national MOIS guidance also lists both numbers.
 
-- `th-gov-emergency-list` | Government Public Relations Department, Thailand (accessed 2026). *List of emergency telephone numbers*. THAILAND.GO.TH. https://qa.thailand.go.th/useful-information-detail/003_003 [type: government] [lang: en] — checked: official list read in full: Emergency Report 191; fire 199; Tourist Police 1155; Narenthorn EMS Center 1669; Highway Police 1193.
-- `th-tourist-police-1155` | Tourist Police, Royal Thai Police (accessed 2026). *Tourist Police — Your first friends*. Tourist Police TH. https://www.touristpolice.go.th/en/main [type: government] [lang: en] — checked: official site states the 1155 hotline (สายด่วน 1155) and lists Royal Thai Police 191, Fire/Accidents/Rescue 199, Emergency Medical 1669.
+- `th-gov-emergency-list` | Government Public Relations Department, Thailand (accessed 2026; re-read 2027-01-01). *List of emergency telephone numbers*. THAILAND.GO.TH. https://thailand.go.th/public/useful-information-detail/003_003 [type: government] [lang: en] — checked: official list read in full: Emergency Report 191; fire 199; Tourist Police 1155; Narenthorn EMS Center 1669; Highway Police 1193. The live page on 2027-01-01 still listed those three numbers.
+- `th-msdhs-1300` | Ministry of Social Development and Human Security, Thailand (accessed 2027-01-01). *Social Help Center hotline 1300*. https://1300thailand.m-society.go.th/contact [type: government] [lang: th] — checked: official contact page lists telephone 1300 for the Social Help Center of the Ministry, and lists reporting social problems as a use of that line.
+- `th-prd-1300-violence` | Government Public Relations Department, Thailand (2024-11-26). *Government Launches Campaign to Stop Violence against Women and Girls*. https://thailand.prd.go.th/en/content/category/detail/id/48/iid/342767 [type: government] [lang: en] — checked: page read 2027-01-01. The Government has set up the hotline 1300 to accept information and complaints about violence against women and girls. The hotline operates around the clock.
+- `th-tourist-police-1155` | Tourist Police, Royal Thai Police (accessed 2026; re-read 2027-01-01). *Tourist Police — Your first friends*. Tourist Police TH. https://www.touristpolice.go.th/en/main [type: government] [lang: en] — checked: official site states the 1155 hotline (สายด่วน 1155) and lists Royal Thai Police 191, Fire/Accidents/Rescue 199, Emergency Medical 1669. Re-read 2027-01-01: the same hotline and the same three numbers were still on the page.
 - `th-us-state-191-1669` | U.S. Department of State (accessed 2026). *Thailand Travel Advisory — emergency phone numbers*. travel.state.gov. https://travel.state.gov/en/international-travel/travel-advisories/thailand.html [type: government] [lang: en] — checked: advisory text read: "Dial 191 for police", "Dial 1669 for ambulance", report crimes to the Tourist Police by dialling 1155.
 - `th-uk-fcdo-191` | UK Foreign, Commonwealth & Development Office (accessed 2026). *Thailand travel advice — getting help*. GOV.UK. https://www.gov.uk/foreign-travel-advice/thailand/getting-help [type: government] [lang: en] — checked: page lists 191 (ambulance, fire, police), Ambulance 1669, Fire 199, Police 191, Tourist police 1155.
 - `th-au-smartraveller` | Australian Government, Department of Foreign Affairs and Trade (accessed 2026). *Thailand — local emergency contacts*. Smartraveller. https://www.smartraveller.gov.au/destinations/asia/thailand [type: government] [lang: en] — checked: police 191, tourist police 1155, fire and rescue 199, medical emergencies 1669 (1724 for an ambulance in Bangkok).
@@ -38,6 +43,7 @@ None. Every number printed on the panic surface resolves to an entry above.
 | Thailand | 191 | Police | `th-gov-emergency-list`, `th-tourist-police-1155`, `th-us-state-191-1669`, `th-uk-fcdo-191`, `th-au-smartraveller` |
 | Thailand | 1669 | Ambulance | `th-gov-emergency-list`, `th-tourist-police-1155`, `th-us-state-191-1669`, `th-uk-fcdo-191`, `th-au-smartraveller` |
 | Thailand | 1155 | Tourist police | `th-gov-emergency-list`, `th-tourist-police-1155`, `th-us-state-191-1669`, `th-uk-fcdo-191`, `th-au-smartraveller` |
+| Thailand | 1300 | Social help, including reports of violence | `th-msdhs-1300`, `th-prd-1300-violence` |
 | Japan | 110 | Police | `jp-npa-110-119`, `jp-moj-110-119` |
 | Japan | 119 | Fire and ambulance | `jp-npa-110-119`, `jp-moj-110-119` |
 | South Korea | 112 | Police | `kr-knpa-112`, `kr-mois-112-119` |

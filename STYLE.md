@@ -111,9 +111,17 @@ is a column rather than a band, so band chrome is 5% of the height.
 
 ## Motion
 
-None. There is no animation in this site except the focus ring, and
-`prefers-reduced-motion` is honoured. A manual that animates is a manual that is
-slower to read.
+The three doors use one teaching motion: a short looping figure for the current
+step. The reader can pause it, or tap a step to jump there.
+`prefers-reduced-motion` replaces the loop with three still frames. Nothing
+else on the page moves on its own.
+
+## Three doors
+
+Home offers Help now, Help someone, and Learn, and nothing else competing.
+Help now is one-thumb and can dim. Help someone uses Right To Be's 5Ds.
+Learn is the reading path. The old card and way pages stay reachable from a
+lesson, so the sourced text is not thrown away.
 
 ## Audit
 

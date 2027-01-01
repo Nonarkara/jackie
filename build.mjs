@@ -25,6 +25,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { attachDoors } from './src/doors-build.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(ROOT, 'dist');
@@ -210,6 +211,7 @@ const DOMAIN_LABELS = {
   anthropometry: { en: 'Body size and drawing', th: 'ขนาดร่างกายและการวาด', zh: '体型与绘图', ja: '体格と作画', ko: '체격과 그림' },
   offenders: { en: 'Who commits violence', th: 'ใครก่อความรุนแรง', zh: '谁在施暴', ja: '誰が暴力をふるうか', ko: '누가 폭력을 저지르는가' },
   'emergency-numbers': { en: 'Emergency numbers', th: 'เบอร์ฉุกเฉิน', zh: '紧急电话', ja: '緊急電話', ko: '긴급 전화' },
+  bystander: { en: 'Bystander help', th: 'การช่วยคนอื่น', zh: '旁观者帮助', ja: '周囲の助け', ko: '주변의 도움' },
 };
 
 function parseBibliography() {
@@ -295,6 +297,7 @@ ${exists(path.join(SRC, 'fonts.css')) ? '<link rel="stylesheet" href="/assets/fo
 ${body}
 ${footLangs}
 ${afterFoot}
+<script src="/assets/rig.js" defer></script>
 <script src="/assets/app.js" defer></script>
 </body>
 </html>
@@ -356,14 +359,18 @@ for (const { id } of LANGS) {
   for (const [, key] of about.matchAll(/\[@([a-z0-9-]+)\]/gi)) sourceKeys.add(key);
 }
 for (const way of AWAY.ways) for (const key of way.sources) sourceKeys.add(key);
+const DOORS = attachDoors({
+  STR, LANGS, ORIGIN, CONTENT, VIDEOS, AWAY, CARDS,
+  read, path, esc, t, md, shell, langSwitch, sourcesBlock: () => '', BIB_BY_KEY: new Map(),
+});
+for (const key of DOORS.collectSources()) sourceKeys.add(key);
 const BIB = parseBibliography().filter((entry) => sourceKeys.has(entry.key));
 const BIB_BY_KEY = new Map(BIB.map((entry) => [entry.key, entry]));
 if (BIB.length !== BIB_BY_KEY.size) throw new Error('Duplicate published bibliography keys');
 for (const key of sourceKeys) {
   if (!BIB_BY_KEY.has(key)) throw new Error(`Unknown published source: ${key}`);
 }
-
-const helpLink = (lang) => `<a class="ident-help" href="/${lang}/panic/">${esc(string(lang, 'backToPanic'))}</a>`;
+const helpLink = (lang) => `<a class="ident-help" href="/${lang}/now/">${esc(string(lang, 'backToPanic'))}</a>`;
 
 // Sources and About were reachable only from the home page, so a reader who
 // landed on a tab or a prose page had no way to the evidence. The foot repeats
@@ -394,6 +401,11 @@ ${list
 </ol>
 </section>`;
 }
+
+const DOORS_READY = attachDoors({
+  STR, LANGS, ORIGIN, CONTENT, VIDEOS, AWAY, CARDS,
+  read, path, esc, t, md, shell, langSwitch, sourcesBlock, BIB_BY_KEY,
+});
 
 /* ---- the action side of a card: say, do, run. Shared by the card page and
    the tab contents, so the contents show the same front the card does. ---- */
@@ -925,9 +937,11 @@ function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   ensureDir(DIST);
 
+  DOORS_READY.emit(writeFile, DIST);
+
   for (const l of LANGS) {
     const lang = l.id;
-    writeFile(path.join(DIST, lang, 'index.html'), homePage(lang));
+    writeFile(path.join(DIST, lang, 'index.html'), DOORS_READY.homePage(lang));
     writeFile(path.join(DIST, lang, 'panic', 'index.html'), panicPage(lang));
     writeFile(path.join(DIST, lang, 'panic', 'numbers', 'index.html'), directoryPage(lang));
     writeFile(path.join(DIST, lang, 'sources', 'index.html'), sourcesPage(lang));
@@ -973,9 +987,10 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${l.id}" href="https://jacki
 
   // assets
   ensureDir(path.join(DIST, 'assets'));
-  for (const f of ['styles.css', 'app.js']) {
+  for (const f of ['styles.css', 'app.js', 'rig.js']) {
     if (exists(path.join(SRC, f))) fs.copyFileSync(path.join(SRC, f), path.join(DIST, 'assets', f));
   }
+  if (exists(path.join(SRC, 'sw.js'))) fs.copyFileSync(path.join(SRC, 'sw.js'), path.join(DIST, 'sw.js'));
   const fonts = path.join(ROOT, 'assets', 'fonts');
   if (exists(fonts)) {
     ensureDir(path.join(DIST, 'assets', 'fonts'));
@@ -1078,6 +1093,16 @@ function check(urls) {
 
   const ready = new Set(CARDS.map((card) => `${card.tab}/${card.slug}`));
   for (const way of AWAY.ways) ready.add(`away/${way.slug}`);
+  if (!pages.has('/en/now/choke/')) problems.push('Help now is missing the front-choke situation');
+  if (!pages.has('/en/someone/transit/')) problems.push('Help someone is missing the transit page');
+  if (!pages.has('/en/learn/hold/')) problems.push('Learn is missing the hold chapter');
+  const choke = pages.get('/en/now/choke/');
+  if (choke && !choke.html.includes('tel:1300')) problems.push('Front-choke Help now page is missing 1300');
+  if (choke && !choke.html.includes('data-scene="choke"')) problems.push('Front-choke page is missing its animation');
+  const home = pages.get('/en/');
+  if (home && (!home.html.includes('/en/now/') || !home.html.includes('/en/someone/') || !home.html.includes('/en/learn/'))) {
+    problems.push('Home is missing one of the three doors');
+  }
   for (const video of VIDEOS) {
     if (!/^https:\/\//.test(video.source) || !/^https:\/\//.test(video.embed)) {
       problems.push(`Video ${video.id} is missing an https source or embed`);
