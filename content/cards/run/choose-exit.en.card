@@ -7,9 +7,9 @@ do:
 - Prefer the exit that leads to people, staff, or a lit street.
 - Use the route you know best if you must leave in a hurry.
 run: Stay near a group of people if you are worried.
-practice: You enter a station concourse. One exit leads to a quiet side street. Another leads to a staffed ticket hall. Which way do you note as your way out?
-practice_answer: I note the staffed ticket hall, where there are people.
-practice_alt: A woman looks toward a staffed doorway in a station.
+practice: In this rehearsal, you think someone is still following you. There are people inside an open shop ahead. Where would you go?
+practice_answer: I would go into the open shop where there are people.
+practice_alt: From the pavement, a woman sees a shop worker inside the open doorway.
 %%back
 ## Why choose early
 

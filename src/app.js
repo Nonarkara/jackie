@@ -63,8 +63,84 @@
     window.addEventListener('hashchange', syncFragment);
   }
 
+  // Every frame remains readable on paper and when scripting is unavailable.
+  function enableRehearsal(flap) {
+    var stage = flap.querySelector('.rehearsal-frames');
+    if (!stage) return;
+    var frames = Array.from(stage.children);
+    var controls = flap.querySelector('.rehearsal-controls');
+    var previous = controls.querySelector('[data-frame-prev]');
+    var next = controls.querySelector('[data-frame-next]');
+    var play = controls.querySelector('[data-frame-play]');
+    var playLabel = play.textContent;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var timer;
+    var current = 0;
+    var finishRow = flap.querySelector('.mission-finish');
+    var finish = finishRow.querySelector('button');
+    var status = finishRow.querySelector('[data-finished]');
+    var lobby = finishRow.querySelector('a');
+    finish.addEventListener('click', function () {
+      stop();
+      try { window.sessionStorage.setItem('jackie:rehearsed:' + flap.dataset.rehearsal, '1'); } catch {}
+      finish.hidden = true;
+      status.hidden = false;
+      lobby.hidden = false;
+      lobby.focus();
+    });
+    function show(index) {
+      current = index;
+      finishRow.hidden = current !== frames.length - 1;
+      finish.hidden = false;
+      status.hidden = true;
+      lobby.hidden = true;
+      frames.forEach(function (frame, i) { frame.hidden = i !== current; });
+      previous.setAttribute('aria-disabled', String(current === 0));
+      next.setAttribute('aria-disabled', String(current === frames.length - 1));
+    }
+    function stop() {
+      window.clearInterval(timer);
+      timer = undefined;
+      play.textContent = playLabel;
+      play.hidden = reduced.matches;
+      stage.setAttribute('aria-live', 'polite');
+    }
+    previous.addEventListener('click', function () { stop(); if (current > 0) show(current - 1); });
+    next.addEventListener('click', function () { stop(); if (current < frames.length - 1) show(current + 1); });
+    play.addEventListener('click', function () {
+      if (timer !== undefined || reduced.matches) { stop(); return; }
+      stage.setAttribute('aria-live', 'off');
+      show(0);
+      play.textContent = play.dataset.pause;
+      timer = window.setInterval(function () {
+        show(current + 1);
+        if (current === frames.length - 1) stop();
+      }, 3000);
+    });
+    document.addEventListener('pointerdown', function (event) { if (event.target !== play) stop(); });
+    document.addEventListener('keydown', function (event) {
+      if (event.target !== play || (event.key !== 'Enter' && event.key !== ' ')) stop();
+    });
+    document.addEventListener('focusin', function (event) { if (event.target !== play) stop(); });
+    document.addEventListener('wheel', stop, { passive: true });
+    document.addEventListener('visibilitychange', stop);
+    window.addEventListener('pagehide', stop);
+    window.addEventListener('hashchange', stop);
+    window.addEventListener('beforeprint', stop);
+    flap.addEventListener('toggle', function () { if (!flap.open) { stop(); show(0); } });
+    reduced.addEventListener('change', stop);
+    stage.classList.add('can-step');
+    controls.hidden = false;
+    stop();
+    show(0);
+  }
+
   var practice = document.querySelector('.practice');
   if (practice) {
+    enableRehearsal(practice);
+    function openPracticeLink() { if (location.hash === '#practice' || location.hash === '#rehearsal-start') practice.open = true; }
+    openPracticeLink();
+    window.addEventListener('hashchange', openPracticeLink);
     var answer = practice.querySelector('.practice-answer');
     var reveal = answer.querySelector('summary');
     var strip = document.querySelector('.strip');

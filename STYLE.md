@@ -132,3 +132,23 @@ lesson, so the sourced text is not thrown away.
 `node tools/shoot.mjs` captures 390, 1024 and 1440. The builder does not sign
 off on the result; a separate agent runs the Part 4 checklist against the
 screenshots.
+
+## Practice: the illustrated missions
+
+Four missions (notice, find people, ask, call) live at `/{lang}/practice/`, linked
+at the top of Learn. Each opens a card's three illustrated beats and a spoken
+rehearsal.
+
+- **Named exception.** The arcade art is full colour, with painted light and
+  depth. It comes from the owner's own reference and is kept as drawn.
+- **Scope.** The exception covers the pictures only. Everything around them uses
+  the sign system: ink block, signal-yellow action, radius 0, no gradient, glow
+  or shadow. The art never appears on Home, Help now or Help someone.
+- Every Practice page keeps the Urgent help link in its top band.
+
+## Balance plates
+
+`/{lang}/learn/balance/` is drawn and measured by `src/figures/`. Its numbers are
+filled at build time and never typed into the copy. `tools/balance-check.mjs`
+runs in `npm run check`. The page is about the reader's own balance. The model
+does not step or move, so the page never advises pushing anyone.

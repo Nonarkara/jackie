@@ -7,8 +7,11 @@ do:
 - Give the location if they will call.
 run: Stay with people until help arrives or you are in a staffed place.
 practice: Rehearse asking a nearby shop worker to call for help. What would you say first?
-practice_answer: You — please call emergency services. I am being followed.
-practice_alt: A woman speaks to a shop worker across a counter.
+practice_answer: You, at the counter. Please call emergency services. I am being followed.
+practice_frames:
+- She approaches a worker at the counter.
+- Facing the worker, she asks them to call for help.
+- The worker picks up a phone as she waits.
 %%back
 ## Crowds do help
 

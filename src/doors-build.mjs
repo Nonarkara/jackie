@@ -3,6 +3,8 @@
  * Called from build.mjs with the shared helpers.
  */
 
+import { mechanicsPlate } from './figures/mechanics.mjs';
+
 export function attachDoors(ctx) {
   const {
     STR, LANGS, ORIGIN, CONTENT, VIDEOS, AWAY, CARDS,
@@ -16,6 +18,7 @@ export function attachDoors(ctx) {
   const WHY = JSON.parse(read(path.join(CONTENT, 'why.json')));
   const WHY_SOURCES = JSON.parse(read(path.join(CONTENT, 'why-sources.json')));
   const WHY_CHAPTER = JSON.parse(read(path.join(CONTENT, 'why-chapter.json')));
+  const MECH = JSON.parse(read(path.join(CONTENT, 'mechanics.json')));
   const WHY_BY_ID = new Map(WHY_SOURCES.map((row) => [row.id, row]));
   const NEW_BY_ID = new Map(NEW.moves.map((m) => [m.id, m]));
   const ITEM_BY_ID = new Map(SYSTEM.items.map((item) => [item.id, item]));
@@ -392,16 +395,17 @@ ${ident(lang, (id) => `/${id}/someone/${place.id}/`, `/${lang}/someone/`, ui(lan
   }
 
   function learnIndex(lang) {
-    const chapters = [...SYSTEM.chapters, { id: 'why', title: WHY_CHAPTER.title }].map((ch, i) => {
-      const n = ch.id === 'why' ? WHY_CHAPTER.principles.length : SYSTEM.items.filter((item) => item.chapter === ch.id).length;
+    const chapters = [...SYSTEM.chapters, { id: 'why', title: WHY_CHAPTER.title }, { id: 'balance', title: MECH.title }].map((ch, i) => {
+      const n = ch.id === 'balance' ? MECH.plates.length : ch.id === 'why' ? WHY_CHAPTER.principles.length : SYSTEM.items.filter((item) => item.chapter === ch.id).length;
       return `<li><a class="pick" href="/${lang}/learn/${esc(ch.id)}/" data-chapter="${esc(ch.id)}"><span class="seq-n">${i + 1}</span>${sign(lang, ch.title)}<span class="learn-count" data-progress-for="${esc(ch.id)}">${n}</span></a></li>`;
     }).join('');
     const body = `
 ${ident(lang, (id) => `/${id}/learn/`, `/${lang}/`, ui(lang, 'backHome'))}
 <main class="page">
   <h1>${sign(lang, uiTexts('learn'))}</h1>
+  <a class="practice-feature" href="/${lang}/practice/"><img src="/assets/rehearsals/lobby.webp" alt="${esc(s(lang, 'practiceLabel'))}"><span>${sign(lang, Object.fromEntries(LANGS.map(({ id }) => [id, s(id, 'practiceLabel')])))}</span></a>
   <ol class="picks learn-chapters">${chapters}</ol>
-  <p><a href="/${lang}/prepare/">${esc(s(lang, 'prepTitle'))}</a></p>
+  <p><a class="way-link" href="/${lang}/prepare/">${esc(s(lang, 'prepTitle'))}</a></p>
 </main>`;
     return shell({
       lang, langs: LANGS,
@@ -573,6 +577,44 @@ ${ident(lang, (id) => `/${id}/learn/why/`, `/${lang}/learn/`, ui(lang, 'backLear
     });
   }
 
+  function balancePage(lang) {
+    const plates = MECH.plates.map((p) => {
+      const { svg, numbers } = mechanicsPlate(p.plate, { label: t(p.head, lang) });
+      const fill = (text) => esc(text.replace(/\{(\w+)\}/g, (_, k) => {
+        if (numbers[k] == null) throw new Error(`content/mechanics.json: plate ${p.plate} does not compute "${k}"`);
+        return String(numbers[k]);
+      }));
+      return `<section class="mech-plate" id="${esc(p.id)}">
+  <figure class="mech-figure">${svg}</figure>
+  <div><h2>${esc(t(p.head, lang))}</h2>
+  <p>${fill(t(p.body, lang))}</p>
+  <p class="mech-take">${esc(t(p.say, lang))}</p></div>
+</section>`;
+    }).join('\n');
+    const href = (id) => `/${id}/learn/balance/`;
+    const body = `
+${ident(lang, href, `/${lang}/learn/`, ui(lang, 'backLearn'))}
+<main class="page">
+  <h1>${sign(lang, MECH.title)}</h1>
+  <p>${esc(t(MECH.standfirst, lang))}</p>
+  ${plates}
+  <p class="mech-limits">${esc(t(MECH.limits, lang))}</p>
+  ${sourcesBlock(lang, mechSources(), new Map(), { notes: false })}
+</main>`;
+    return shell({
+      lang, langs: LANGS,
+      title: `${t(MECH.title, lang)} · ${s(lang, 'siteName')}`,
+      description: t(MECH.standfirst, lang),
+      body,
+      canonical: `${ORIGIN}${href(lang)}`,
+      hreflangs: LANGS.map((l) => ({ lang: l.id, href: `${ORIGIN}${href(l.id)}` })),
+      bodyClass: 'is-learn',
+      langHref: (l) => href(l.id),
+    });
+  }
+
+  const mechSources = () => [...new Set(MECH.plates.flatMap((x) => x.sources))];
+
   function learnLesson(lang, item) {
     const move = resolveMove(item.id, lang);
     const chapter = SYSTEM.chapters.find((ch) => ch.id === item.chapter);
@@ -598,6 +640,7 @@ ${ident(lang, (id) => lessonHref(id, item.id), `/${lang}/learn/${item.chapter}/`
     const keys = new Set();
     for (const move of NEW.moves) for (const key of move.sources) keys.add(key);
     for (const place of SOMEONE.places) for (const key of place.sources) keys.add(key);
+    for (const key of mechSources()) keys.add(key);
     return keys;
   }
 
@@ -617,6 +660,7 @@ ${ident(lang, (id) => lessonHref(id, item.id), `/${lang}/learn/${item.chapter}/`
         writeFile(path.join(DIST, lang, 'learn', chapter.id, 'index.html'), learnChapter(lang, chapter));
       }
       writeFile(path.join(DIST, lang, 'learn', 'why', 'index.html'), whyChapterPage(lang));
+      writeFile(path.join(DIST, lang, 'learn', 'balance', 'index.html'), balancePage(lang));
       writeFile(path.join(DIST, lang, 'learn', 'why', 'sources', 'index.html'), whySourcesPage(lang));
       for (const item of SYSTEM.items) {
         writeFile(path.join(DIST, lang, 'learn', 'm', lessonSlug(item.id), 'index.html'), learnLesson(lang, item));
@@ -624,5 +668,5 @@ ${ident(lang, (id) => lessonHref(id, item.id), `/${lang}/learn/${item.chapter}/`
     }
   }
 
-  return { SYSTEM, NEW, SOMEONE, collectSources, emit, resolveMove, homePage };
+  return { SYSTEM, NEW, SOMEONE, collectSources, emit, resolveMove, homePage, ui };
 }

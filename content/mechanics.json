@@ -1,0 +1,125 @@
+{
+  "_note": "Copy for the mechanics section. Every {name} is filled at build time from src/figures/balance.mjs, so a number in this file can never disagree with the drawing beside it. Preview copy is pending fluent human review.",
+  "slug": "learn/balance",
+  "title": {
+    "en": "Keep your balance",
+    "th": "ทรงตัวให้อยู่",
+    "zh": "保持平衡",
+    "ja": "バランスを保つ",
+    "ko": "균형 잡기"
+  },
+  "tab": {
+    "en": "Mechanics",
+    "th": "กลไก",
+    "zh": "力学",
+    "ko": "역학",
+    "ja": "仕組み"
+  },
+  "standfirst": {
+    "en": "Three things about staying on your feet if someone pushes you. One model draws the figures and works out their numbers. The studies behind it are listed at the end.",
+    "th": "สามเรื่องที่ช่วยให้ยืนอยู่ได้เมื่อถูกผลัก ภาพและตัวเลขมาจากแบบจำลองเดียวกัน งานวิจัยที่ใช้อยู่ท้ายหน้า",
+    "zh": "被人推时如何站稳：三件事。图和数字来自同一个模型。所依据的研究列在页末。",
+    "ja": "押されたときに倒れないための三つのこと。図と数字は同じモデルから出しています。もとにした研究はページの最後にあります。",
+    "ko": "누가 밀 때 넘어지지 않는 데 필요한 세 가지. 그림과 숫자는 같은 모델에서 나온다. 근거가 된 연구는 페이지 끝에 있다."
+  },
+  "limits": {
+    "en": "These numbers describe a body that does not step. A real person steps long before the force that would tip a statue, so none of them predicts a fall. Each foot is drawn as wide as its widest part, which puts the sideways numbers on the high side. The model also places the body's weight slightly higher than published tables do.",
+    "th": "ตัวเลขเหล่านี้อธิบายร่างกายที่ไม่ก้าวเท้า คนจริงจะก้าวเท้านานก่อนถึงแรงที่ทำให้รูปปั้นล้ม จึงใช้ทำนายการล้มไม่ได้ เท้าแต่ละข้างถูกวาดกว้างเท่าส่วนที่กว้างที่สุด ตัวเลขด้านข้างจึงค่อนไปทางสูง และแบบจำลองวางจุดรวมน้ำหนักไว้สูงกว่าตารางที่ตีพิมพ์เล็กน้อย",
+    "zh": "这些数字描述的是一个不迈步的身体。真人早在达到推倒雕像的力之前就会迈步，所以这些数字都不能预测摔倒。每只脚按最宽处的宽度来画，因此侧向数字偏高。模型算出的重心也比已发表的数据略高。",
+    "ja": "これらの数字は、足を踏み出さない身体のものです。実際の人は、彫像が倒れるほどの力になるずっと前に足を踏み出すので、転倒を予測する数字ではありません。足は最も広い部分の幅で描いているため、横方向の数字は高めです。重心の位置も、発表されている値よりわずかに高く出ています。",
+    "ko": "이 숫자들은 발을 내딛지 않는 몸에 대한 것이다. 실제 사람은 조각상이 넘어질 힘에 이르기 훨씬 전에 발을 내딛으므로, 넘어짐을 예측하는 숫자가 아니다. 발은 가장 넓은 부분의 너비로 그렸기 때문에 옆 방향 숫자는 높은 편이다. 모델의 무게중심도 발표된 값보다 조금 높다."
+  },
+  "plates": [
+    {
+      "id": "weight",
+      "plate": "weight",
+      "head": {
+        "en": "Your weight is a point. Your feet are a shape.",
+        "th": "น้ำหนักของคุณคือจุดหนึ่ง ฝ่าเท้าของคุณคือรูปร่างหนึ่ง",
+        "zh": "你的重量是一个点，你的双脚是一个形状",
+        "ko": "당신의 무게는 한 점이고, 당신의 발은 한 모양이다",
+        "ja": "あなたの重さは一つの点、あなたの足は一つの形"
+      },
+      "body": {
+        "en": "A body has one point where all its weight can be said to act. On this figure it sits {heightCm} cm above the floor. Drop a line from it to the ground and the line lands inside the shape the soles draw — here, {marginCm} cm from the nearest edge. That is the static margin: how far the weight would have to move before the body goes over. Stability also depends on how fast the weight is moving, not only on where it is, and this figure does not model velocity.",
+        "th": "ร่างกายมีจุดหนึ่งที่น้ำหนักทั้งหมดรวมอยู่ ในภาพนี้จุดนั้นอยู่สูง {heightCm} ซม. เหนือพื้น ลากเส้นจากจุดนั้นลงมาที่พื้น เส้นจะตกอยู่ในรูปร่างที่ฝ่าเท้าวาดไว้ ห่างจากขอบที่ใกล้ที่สุด {marginCm} ซม. นั่นคือระยะเผื่อเชิงสถิต ระยะที่น้ำหนักต้องขยับก่อนร่างกายจะล้ม ความมั่นคงยังขึ้นอยู่กับว่าน้ำหนักเคลื่อนที่เร็วแค่ไหน ไม่ใช่แค่ว่ามันอยู่ที่ไหน และภาพนี้ไม่ได้จำลองความเร็ว",
+        "zh": "身体有一个点，可以认为全部重量都作用在那里。在图中它位于地面以上 {heightCm} 厘米。从该点向地面画一条线，线落在脚底画出的形状之内——离最近的边 {marginCm} 厘米。那是静态余量：重量要走多远，身体才会翻倒。稳定性还取决于重量移动得多快，而不只是它在哪里；这幅图不模拟速度。",
+        "ko": "몸에는 모든 무게가 작용한다고 볼 수 있는 한 점이 있다. 이 그림에서 그 점은 바닥에서 {heightCm}cm 위에 있다. 그 점에서 바닥으로 선을 내리면 선은 발바닥이 그린 모양 안에 떨어진다. 가장 가까운 가장자리에서 {marginCm}cm. 그것이 정적 여유다. 몸이 넘어지기 전에 무게가 움직여야 하는 거리다. 안정성은 무게가 어디에 있는지만이 아니라 얼마나 빠르게 움직이는지에도 달려 있고, 이 그림은 속도를 모델링하지 않는다.",
+        "ja": "身体には、すべての重さが作用していると言える一点があります。この図では床から {heightCm}cm の高さにあります。その点から床へ線を引くと、線は足裏が描く形の内側に落ちます。最も近い縁から {marginCm}cm。これが静的余裕です。身体が倒れるまでに重さが動かなければならない距離です。安定性は、重さがどこにあるかだけでなく、どのくらい速く動いているかにもかかっています。この図は速度を扱っていません。"
+      },
+      "say": {
+        "en": "Standing still, the point has to stay over the shape. If it leaves, step: the shape moves with your foot.",
+        "th": "ตอนยืนนิ่ง จุดต้องอยู่เหนือรูปร่างนี้ ถ้าจุดหลุดออกไป ให้ก้าวเท้า รูปร่างจะย้ายตามเท้า",
+        "zh": "站着不动时，这个点必须在形状之上。如果它移出去了，就迈一步：形状会跟着脚移动。",
+        "ja": "静止しているときは、点が形の上にある必要があります。外れたら一歩踏み出す。形は足と一緒に動きます。",
+        "ko": "가만히 서 있을 때 점은 모양 위에 있어야 한다. 벗어나면 발을 내딛는다. 모양은 발을 따라 움직인다."
+      },
+      "sources": [
+        "winter-2009-biomechanics-motor-control",
+        "hof-2005-dynamic-stability",
+        "winter-1995-human-balance-posture"
+      ]
+    },
+    {
+      "id": "pushback",
+      "plate": "pushBack",
+      "head": {
+        "en": "Standing still, you tip backwards a little sooner.",
+        "th": "ตอนยืนนิ่ง คุณจะเสียหลักไปข้างหลังง่ายกว่าเล็กน้อย",
+        "zh": "站着不动时，向后更容易失去平衡一点",
+        "ja": "静止していると、後ろへのほうが少し崩れやすい",
+        "ko": "가만히 서 있으면 뒤로 조금 더 쉽게 넘어간다"
+      },
+      "body": {
+        "en": "In this figure the weight sits about 5 cm in front of the ankles. The heel edge is {backArmCm} cm behind it; the toe edge is {forwardArmCm} cm in front. A steady push at the shoulder starts this body going back at {backN} newtons (orange arrow) and forward at {forwardN} (dark arrow): {ratio} times as much. That is a small difference, and a real person leans and steps.",
+        "th": "ในภาพนี้ น้ำหนักอยู่หน้าข้อเท้าประมาณ 5 ซม. ขอบส้นเท้าอยู่หลังจุดน้ำหนัก {backArmCm} ซม. ขอบปลายเท้าอยู่ข้างหน้า {forwardArmCm} ซม. เมื่อมีแรงผลักคงที่ที่ไหล่ ร่างกายนี้เริ่มไปข้างหลังที่ {backN} นิวตัน (ลูกศรสีส้ม) และไปข้างหน้าที่ {forwardN} นิวตัน (ลูกศรสีเข้ม) หรือ {ratio} เท่า ความต่างนี้เล็กน้อย และคนจริงจะเอนตัวและก้าวเท้า",
+        "zh": "在图中，重心位于脚踝前方约5厘米。脚跟边缘在它后面{backArmCm}厘米，脚尖边缘在它前面{forwardArmCm}厘米。肩部受到持续推力时，这个身体在{backN}牛顿时开始向后（橙色箭头），在{forwardN}牛顿时开始向前（深色箭头），是前者的{ratio}倍。差别很小，而且真人会倾身、会迈步。",
+        "ja": "この図では、重心は足首の約5cm前にあります。かかとの縁はその{backArmCm}cm後ろ、つま先の縁は{forwardArmCm}cm前です。肩を一定の力で押されると、{backN}ニュートンで後ろへ（オレンジの矢印）、{forwardN}ニュートンで前へ（濃い色の矢印）動き出します。{ratio}倍の差です。差は小さく、実際の人は身体を傾け、足を踏み出します。",
+        "ko": "이 그림에서 무게중심은 발목보다 약 5cm 앞에 있다. 뒤꿈치 가장자리는 그 뒤 {backArmCm}cm, 발끝 가장자리는 그 앞 {forwardArmCm}cm에 있다. 어깨를 일정한 힘으로 밀리면 이 몸은 {backN}뉴턴에서 뒤로(주황색 화살표), {forwardN}뉴턴에서 앞으로(짙은 화살표) 움직이기 시작한다. {ratio}배 차이다. 차이는 작고, 실제 사람은 몸을 기울이고 발을 내딛는다."
+      },
+      "say": {
+        "en": "If you are pushed, step. Then keep going, away.",
+        "th": "ถ้าถูกผลัก ให้ก้าวเท้า แล้วเดินออกไปต่อ",
+        "zh": "被推时，迈一步，然后继续走开。",
+        "ja": "押されたら一歩踏み出す。そのまま離れてください。",
+        "ko": "밀리면 발을 내딛고, 그대로 계속 벗어나라."
+      },
+      "sources": [
+        "winter-2009-biomechanics-motor-control",
+        "winter-1998-stiffness-control-quiet-standing",
+        "de-leva-1996-inertia-adjustments",
+        "maki-mcilroy-1997-change-in-support"
+      ]
+    },
+    {
+      "id": "sideways",
+      "plate": "sideways",
+      "head": {
+        "en": "Feet further apart, harder to tip sideways.",
+        "th": "เท้าห่างกันมากขึ้น ล้มไปด้านข้างยากขึ้น",
+        "zh": "双脚分得越开，越不容易向侧面倒",
+        "ja": "足を広げるほど、横には倒れにくい",
+        "ko": "발을 넓게 벌릴수록 옆으로 넘어뜨리기 더 어렵다"
+      },
+      "body": {
+        "en": "Standing square, this body needs a steady {standingSidewaysN} newtons at the shoulder to go over sideways. With the feet wide apart it needs {bracedSidewaysN}: {ratio} times as much, because the sideways margin has gone from {standingArmCm} cm to {bracedArmCm} cm. Pushed forward from behind, nothing changes: {standingForwardN} newtons standing, {bracedForwardN} with the feet apart. That is a body standing still. In a study that nudged people by hand, they lost their balance more often to the side than to the front or back.",
+        "th": "เมื่อยืนตามปกติ ต้องใช้แรงคงที่ {standingSidewaysN} นิวตันที่ไหล่ ร่างกายนี้จึงจะล้มไปด้านข้าง เมื่อแยกเท้ากว้าง ต้องใช้ {bracedSidewaysN} นิวตัน หรือ {ratio} เท่า เพราะระยะเผื่อด้านข้างเพิ่มจาก {standingArmCm} ซม. เป็น {bracedArmCm} ซม. ถ้าผลักจากข้างหลังไปข้างหน้า ไม่มีอะไรเปลี่ยน คือ {standingForwardN} นิวตันตอนยืนปกติ และ {bracedForwardN} นิวตันตอนแยกเท้า นี่คือร่างกายที่ยืนนิ่ง ในงานวิจัยที่ใช้มือผลักเบา ๆ ผู้เข้าร่วมเสียการทรงตัวไปด้านข้างบ่อยกว่าด้านหน้าหรือด้านหลัง",
+        "zh": "正常站立时，要让这个身体向侧面倒，需要在肩部持续施加{standingSidewaysN}牛顿的力。双脚大幅分开时需要{bracedSidewaysN}牛顿，是原来的{ratio}倍，因为侧向余量从{standingArmCm}厘米增加到{bracedArmCm}厘米。从背后向前推则没有变化：正常站立{standingForwardN}牛顿，双脚分开{bracedForwardN}牛顿。这是静止站立的身体。在一项用手轻推受试者的研究中，他们向侧面失去平衡的次数多于向前或向后。",
+        "ja": "普通に立っているとき、この身体が横に倒れるには、肩に一定の{standingSidewaysN}ニュートンの力が必要です。足を大きく開くと{bracedSidewaysN}ニュートン、つまり{ratio}倍になります。横の余裕が{standingArmCm}cmから{bracedArmCm}cmに増えるからです。後ろから前へ押す場合は変わりません。普通に立って{standingForwardN}ニュートン、足を開いて{bracedForwardN}ニュートンです。これは静止した身体の話です。手で軽く押した研究では、前後よりも横にバランスを崩すことが多くありました。",
+        "ko": "평소처럼 서 있을 때 이 몸이 옆으로 넘어가려면 어깨에 {standingSidewaysN}뉴턴의 일정한 힘이 필요하다. 발을 넓게 벌리면 {bracedSidewaysN}뉴턴, 곧 {ratio}배가 필요하다. 옆 방향 여유가 {standingArmCm}cm에서 {bracedArmCm}cm로 늘어나기 때문이다. 뒤에서 앞으로 밀 때는 달라지지 않는다. 평소 {standingForwardN}뉴턴, 발을 벌렸을 때 {bracedForwardN}뉴턴이다. 이것은 가만히 서 있는 몸이다. 손으로 가볍게 민 연구에서 참가자들은 앞뒤보다 옆으로 균형을 더 자주 잃었다."
+      },
+      "say": {
+        "en": "If you have to stand still, stand with your feet apart. Leave when you can.",
+        "th": "ถ้าต้องยืนอยู่กับที่ ให้ยืนแยกเท้า แล้วออกไปเมื่อทำได้",
+        "zh": "如果必须站在原地，就把双脚分开。能走时就离开。",
+        "ja": "その場に立つしかないときは、足を開いて立つ。離れられるときに離れてください。",
+        "ko": "그 자리에 서 있어야 한다면 발을 벌리고 서라. 갈 수 있을 때 벗어나라."
+      },
+      "sources": [
+        "winter-2009-biomechanics-motor-control",
+        "rietdyk-1999-mediolateral-perturbations",
+        "allen-2021-balance-loss-pd-ms"
+      ]
+    }
+  ]
+}
