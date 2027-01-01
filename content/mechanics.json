@@ -1,0 +1,270 @@
+{
+  "_note": "Copy for the mechanics section. Every {name} is filled at build time from src/figures/balance.mjs, so a number in this file can never disagree with the drawing beside it. Preview copy is pending fluent human review.",
+  "slug": "mechanics",
+  "title": {
+    "en": "How a body stays up, and how it stops",
+    "th": "ร่างกายยืนอยู่ได้อย่างไร และเสียหลักได้อย่างไร",
+    "zh": "身体如何站稳，又如何失去平衡",
+    "ko": "몸이 어떻게 서 있고, 어떻게 무너지는가",
+    "ja": "身体はどう立っているのか、そしてどう崩れるのか"
+  },
+  "tab": {
+    "en": "Mechanics",
+    "th": "กลไก",
+    "zh": "力学",
+    "ko": "역학",
+    "ja": "仕組み"
+  },
+  "standfirst": {
+    "en": "Five things about balance that decide whether you get away. Each plate is drawn by the same rig that measures it, so every number the figure shows is computed, not quoted — and where a number comes from a study instead, the study is named.",
+    "th": "ห้าเรื่องของการทรงตัวที่ตัดสินว่าคุณจะหนีได้หรือไม่ แต่ละภาพวาดด้วยโครงร่างเดียวกับที่วัดมัน ตัวเลขที่ภาพแสดงจึงคำนวณออกมา ไม่ใช่คัดลอกมา และเมื่อใดที่ตัวเลขมาจากงานวิจัย งานวิจัยนั้นถูกระบุชื่อไว้",
+    "zh": "关于平衡的五件事，它们决定你能否脱身。每一幅图都由测量它的同一套骨架绘制，所以图上显示的每个数字都是算出来的，不是抄来的；若某个数字来自一项研究，那项研究会被写明。",
+    "ko": "도망칠 수 있는지를 결정하는 균형에 관한 다섯 가지. 각 그림은 그것을 측정하는 같은 골격으로 그려졌으므로, 그림이 보여 주는 숫자는 계산된 것이지 인용된 것이 아니다. 숫자가 연구에서 온 경우에는 그 연구를 밝힌다.",
+    "ja": "逃げられるかどうかを決める、バランスについての五つのこと。どの図も、それを測定する同じ骨格が描いたものなので、図が示す数字はすべて計算されたもので、引用ではありません。数字が研究から来ている場合は、その研究を明記します。"
+  },
+  "limits": {
+    "en": "These numbers describe a body that does not step. A real person takes a step long before the force that would tip a statue is reached — which is the whole point. A push does not throw anyone. It buys a step, and a step buys distance.",
+    "th": "ตัวเลขเหล่านี้อธิบายร่างกายที่ไม่ก้าวเท้า คนจริงจะก้าวเท้าก่อนถึงแรงที่จะทำให้รูปปั้นล้มอยู่นานแล้ว ซึ่งนั่นคือประเด็นทั้งหมด การผลักไม่ได้ทำให้ใครล้ม แต่มันซื้อก้าวเท้า และก้าวเท้าซื้อระยะทาง",
+    "zh": "这些数字描述的是一个不迈步的身体。真实的人在远未达到推倒雕像的力之前就已经迈步了——这正是重点。推一下不会把人摔倒，它换来一步，而一步换来距离。",
+    "ko": "이 숫자들은 발을 내딛지 않는 몸을 설명한다. 실제 사람은 조각상을 쓰러뜨릴 힘에 도달하기 훨씬 전에 발을 뗀다. 그것이 바로 핵심이다. 밀치는 것은 아무도 쓰러뜨리지 않는다. 한 걸음을 사 주고, 한 걸음이 거리를 사 준다.",
+    "ja": "これらの数字は、一歩も踏み出さない身体を説明します。実際の人は、彫像を倒す力に達するずっと前に一歩を踏み出します。それがまさに要点です。押すことは誰も倒しません。一歩を買い、その一歩が距離を買うのです。 The one number here the published tables do not agree with is the height of that point: they put it at 55–57% of stature and this rig computes it a little higher. The difference is not resolved, and no force on this page depends on it — a tipping force is set by how high you push, not by how high the weight sits. ตัวเลขเดียวในหน้านี้ที่ตารางที่ตีพิมพ์ไม่ตรงกันคือความสูงของจุดนั้น ตารางระบุไว้ที่ 55–57% ของความสูงร่างกาย ส่วนโครงสร้างนี้คำนวณได้สูงกว่าเล็กน้อย ความต่างนี้ยังไม่ได้ข้อยุติ และไม่มีแรงใดในหน้านี้ขึ้นกับมัน แรงที่จะทำให้ล้มขึ้นกับว่าคุณผลักสูงแค่ไหน ไม่ใช่ว่าน้ำหนักอยู่สูงแค่ไหน 这一页里唯一与已发表的数据表不一致的数字，是这个点的高度：文献给出的是身高的 55–57%，而这套骨架算出来的略高一些。这个差异没有解决，本页没有任何一个力取决于它——让人倾倒的力取决于你推得多高，而不是重量坐得多高。 이 페이지에서 출판된 표와 일치하지 않는 유일한 숫자는 그 점의 높이이다. 문헌은 신장의 55–57%로 보지만 이 골격은 그보다 약간 높게 계산한다. 그 차이는 해결되지 않았고, 이 페이지의 어떤 힘도 그것에 좌우되지 않는다. 쓰러뜨리는 힘은 무게가 얼마나 높은 곳에 있느냐가 아니라 얼마나 높은 곳을 미느냐에 달려 있다. このページで発表された表と一致しない唯一の数字は、その点の高さである。文献は身長の55〜57%とするが、この骨格はそれよりわずかに高く計算する。その差は解決しておらず、このページのどの力もそれには左右されない。倒す力は、重さがどこにあるかではなく、どこまで高く押すかで決まる。"
+  },
+  "plates": [
+    {
+      "id": "weight",
+      "plate": "weight",
+      "head": {
+        "en": "Your weight is a point. Your feet are a shape.",
+        "th": "น้ำหนักของคุณคือจุดหนึ่ง ฝ่าเท้าของคุณคือรูปร่างหนึ่ง",
+        "zh": "你的重量是一个点，你的双脚是一个形状",
+        "ko": "당신의 무게는 한 점이고, 당신의 발은 한 모양이다",
+        "ja": "あなたの重さは一つの点、あなたの足は一つの形"
+      },
+      "body": {
+        "en": "A body has one point where all its weight can be said to act. On this figure it sits {heightCm} cm above the floor. Drop a line from it to the ground and the line lands inside the shape the soles draw — here, {marginCm} cm from the nearest edge. That is the static margin: how far the weight would have to move before the body goes over. Stability also depends on how fast the weight is moving, not only on where it is, and this figure does not model velocity.",
+        "th": "ร่างกายมีจุดหนึ่งที่น้ำหนักทั้งหมดรวมอยู่ ในภาพนี้จุดนั้นอยู่สูง {heightCm} ซม. เหนือพื้น ลากเส้นจากจุดนั้นลงมาที่พื้น เส้นจะตกอยู่ในรูปร่างที่ฝ่าเท้าวาดไว้ ห่างจากขอบที่ใกล้ที่สุด {marginCm} ซม. นั่นคือระยะเผื่อเชิงสถิต ระยะที่น้ำหนักต้องขยับก่อนร่างกายจะล้ม ความมั่นคงยังขึ้นอยู่กับว่าน้ำหนักเคลื่อนที่เร็วแค่ไหน ไม่ใช่แค่ว่ามันอยู่ที่ไหน และภาพนี้ไม่ได้จำลองความเร็ว",
+        "zh": "身体有一个点，可以认为全部重量都作用在那里。在图中它位于地面以上 {heightCm} 厘米。从该点向地面画一条线，线落在脚底画出的形状之内——离最近的边 {marginCm} 厘米。那是静态余量：重量要走多远，身体才会翻倒。稳定性还取决于重量移动得多快，而不只是它在哪里；这幅图不模拟速度。",
+        "ko": "몸에는 모든 무게가 작용한다고 볼 수 있는 한 점이 있다. 이 그림에서 그 점은 바닥에서 {heightCm}cm 위에 있다. 그 점에서 바닥으로 선을 내리면 선은 발바닥이 그린 모양 안에 떨어진다. 가장 가까운 가장자리에서 {marginCm}cm. 그것이 정적 여유다. 몸이 넘어지기 전에 무게가 움직여야 하는 거리다. 안정성은 무게가 어디에 있는지만이 아니라 얼마나 빠르게 움직이는지에도 달려 있고, 이 그림은 속도를 모델링하지 않는다.",
+        "ja": "身体には、すべての重さが作用していると言える一点があります。この図では床から {heightCm}cm の高さにあります。その点から床へ線を引くと、線は足裏が描く形の内側に落ちます。最も近い縁から {marginCm}cm。これが静的余裕です。身体が倒れるまでに重さが動かなければならない距離です。安定性は、重さがどこにあるかだけでなく、どのくらい速く動いているかにもかかっています。この図は速度を扱っていません。"
+      },
+      "say": {
+        "en": "The point has to stay inside the shape. Everything else here is a way of moving one or the other.",
+        "th": "จุดต้องอยู่ในรูปร่างเสมอ ทุกอย่างในหน้านี้คือวิธีขยับอย่างใดอย่างหนึ่ง",
+        "zh": "点必须留在形状之内。这一页其余的内容，都是移动其中之一的方法。",
+        "ko": "점은 모양 안에 있어야 한다. 이 페이지의 나머지는 둘 중 하나를 움직이는 방법이다.",
+        "ja": "点は形の内側に留まらなければなりません。このページの残りは、そのどちらかを動かす方法です。"
+      },
+      "sources": [
+        "winter-2009-biomechanics-motor-control",
+        "hof-2005-dynamic-stability",
+        "winter-1995-human-balance-posture"
+      ]
+    },
+    {
+      "id": "pushback",
+      "plate": "pushBack",
+      "head": {
+        "en": "Push them back, not forward.",
+        "th": "ผลักไปข้างหลัง ไม่ใช่ไปข้างหน้า",
+        "zh": "往后推，不要往前推",
+        "ko": "앞으로가 아니라 뒤로 밀어라",
+        "ja": "前ではなく、後ろへ押す"
+      },
+      "body": {
+        "en": "In this figure the weight sits about 5 cm in front of the ankles. The heel edge is {backArmCm} cm behind it; the toe edge is {forwardArmCm} cm in front. So the same push at the shoulder needs {backN} newtons to start this body going back, and {forwardN} newtons to start it going forward — {ratio} times the force. You are not pushing against their strength. You are pushing against the gap between their weight and their heel edge.",
+        "th": "ในภาพนี้ น้ำหนักอยู่หน้าตาตุ่มประมาณ 5 ซม. ขอบส้นเท้าอยู่หลังจุดน้ำหนัก {backArmCm} ซม. ส่วนขอบปลายเท้าอยู่หน้า {forwardArmCm} ซม. การผลักที่ไหล่จึงต้องใช้แรง {backN} นิวตันเพื่อให้ร่างกายนี้เริ่มถอยหลัง และ {forwardN} นิวตันเพื่อให้เริ่มเคลื่อนไปข้างหน้า ต่างกัน {ratio} เท่า คุณไม่ได้ผลักแข่งกับแรงของเขา คุณกำลังผลักแข่งกับช่องว่างระหว่างน้ำหนักกับขอบส้นเท้าของเขา",
+        "zh": "在图中，重量位于脚踝前方约 5 厘米。脚跟那条边在它后面 {backArmCm} 厘米，脚尖那条边在它前面 {forwardArmCm} 厘米。所以在肩膀上同样的一推，要让这个身体开始后退需要 {backN} 牛顿，要让它开始前进需要 {forwardN} 牛顿——相差 {ratio} 倍。你不是在和他们的力气较劲，你是在和他们重量与脚跟边缘之间的那段空隙较劲。",
+        "ko": "이 그림에서 무게는 발목 앞으로 약 5cm 지점에 있다. 뒤꿈치 가장자리는 그 뒤 {backArmCm}cm, 발끝 가장자리는 그 앞 {forwardArmCm}cm. 그래서 어깨에 같은 힘으로 밀어도 이 몸이 뒤로 가기 시작하려면 {backN}뉴턴, 앞으로 가기 시작하려면 {forwardN}뉴턴이 필요하다. {ratio}배 차이다. 당신은 그 사람의 힘과 싸우는 것이 아니다. 그 사람의 무게와 뒤꿈치 가장자리 사이의 틈과 싸우는 것이다.",
+        "ja": "この図では、重さは足首から約 5cm 前にあります。踵の縁はその後ろ {backArmCm}cm、つま先の縁はその前 {forwardArmCm}cm です。だから肩に同じ力をかけても、この身体が後ろへ動き出すには {backN}ニュートン、前へ動き出すには {forwardN}ニュートン必要で、{ratio}倍の差になります。あなたは相手の力と戦っているのではありません。相手の重さと踵の縁の間の隙間と戦っているのです。"
+      },
+      "say": {
+        "en": "If you have to push, push them backwards.",
+        "th": "ถ้าต้องผลัก ให้ผลักไปข้างหลัง",
+        "zh": "如果非推不可，就往后推。",
+        "ko": "밀어야 한다면 뒤로 밀어라.",
+        "ja": "押さなければならないなら、後ろへ押してください。"
+      },
+      "sources": [
+        "winter-2009-biomechanics-motor-control",
+        "winter-1998-stiffness-control-quiet-standing",
+        "de-leva-1996-inertia-adjustments",
+        "maki-mcilroy-1997-change-in-support"
+      ]
+    },
+    {
+      "id": "stride",
+      "plate": "stride",
+      "head": {
+        "en": "A person mid-stride cannot resist you.",
+        "th": "คนที่กำลังก้าวต้านคุณไม่ได้",
+        "zh": "正在迈步的人挡不住你",
+        "ko": "한 걸음 내딛는 중인 사람은 당신을 막을 수 없다",
+        "ja": "一歩を踏み出している最中の人は、あなたを押し返せません"
+      },
+      "body": {
+        "en": "Standing square, this figure's weight sits {standingMarginCm} cm inside her base of support. Mid-stride it sits {marginCm} cm inside it. The support itself is nearly the same size; the margin is what goes. The weight is already at the edge of it. This is why the manual says watch the feet. Someone standing square can absorb a push you could not deliver. Someone mid-stride has to step, and a step is the opening you are looking for.",
+        "th": "เมื่อยืนเต็มเท้า น้ำหนักของภาพนี้อยู่ลึกเข้าไปในฐานรับ {standingMarginCm} ซม. เมื่อกำลังก้าว จะเหลือเพียง {marginCm} ซม. ฐานรับเองมีขนาดเกือบเท่าเดิม สิ่งที่หายไปคือระยะเผื่อ น้ำหนักอยู่ที่ขอบของฐานแล้ว นี่คือเหตุผลที่คู่มือบอกให้มองที่เท้า คนที่ยืนเต็มเท้ารับแรงผลักที่คุณส่งไม่ออกได้ ส่วนคนที่กำลังก้าวต้องถอยก้าว และก้าวนั้นคือช่องว่างที่คุณต้องการ",
+        "zh": "双脚站稳时，图中人物的重量在支撑面之内 {standingMarginCm} 厘米。迈步时只剩 {marginCm} 厘米。支撑面本身大小几乎没变，丢掉的是余量。重量已经在它的边缘上了。这就是手册让你看脚的原因。双脚站稳的人能吸收你使不出的推力；正在迈步的人必须再迈一步，而那一步就是你等的空当。",
+        "ko": "두 발을 모아 서면 이 그림의 무게는 지지면 안쪽으로 {standingMarginCm}cm 들어와 있다. 한 걸음 내딛는 중에는 {marginCm}cm뿐이다. 지지면 자체의 크기는 거의 그대로이고, 줄어드는 것은 여유다. 무게는 이미 그 가장자리에 있다. 그래서 이 설명서는 발을 보라고 한다. 두 발을 모아 선 사람은 당신이 낼 수 없는 밀기를 흡수한다. 한 걸음 내딛는 사람은 걸음을 내딛어야 하고, 그 걸음이 당신이 찾던 틈이다.",
+        "ja": "両足を揃えて立つと、この図の重さは支持面の内側 {standingMarginCm}cm にあります。一歩を踏み出している最中は {marginCm}cm しかありません。支持面そのものの大きさはほとんど変わらず、失われるのは余裕です。重さはすでにその縁にあります。だからこの手引きは足元を見るように言います。両足を揃えた人は、あなたが出せない押しを吸収できます。一歩を踏み出している人は踏み出さねばならず、その一歩があなたの探している隙間です。"
+      },
+      "say": {
+        "en": "Watch the feet, not the fists.",
+        "th": "มองที่เท้า ไม่ใช่ที่หมัด",
+        "zh": "看脚，不看拳头。",
+        "ko": "주먹이 아니라 발을 보라.",
+        "ja": "拳ではなく、足元を見てください。"
+      },
+      "sources": [
+        "hof-2005-dynamic-stability",
+        "hof-2008-extrapolated-com-boundary",
+        "maki-mcilroy-1997-change-in-support",
+        "verniba-gage-2019-stepping-threshold"
+      ]
+    },
+    {
+      "id": "sideways",
+      "plate": "sideways",
+      "head": {
+        "en": "Stance width sets the sideways margin, and nothing else does.",
+        "th": "ความกว้างของท่ายืนกำหนดระยะเผื่อด้านข้าง และไม่มีอย่างอื่นกำหนด",
+        "zh": "站姿宽度决定侧向余量，别的什么都不能决定。",
+        "ko": "옆 방향 여유는 발의 너비가 정하고, 다른 무엇도 정하지 못한다.",
+        "ja": "横方向の余裕を決めるのは、足幅だけです。"
+      },
+      "body": {
+        "en": "Standing square, this body needs {standingSidewaysN} newtons to be pushed over from the side. With the feet a stride apart it needs {bracedSidewaysN} newtons — {ratio} times as much — because the sideways margin has gone from {standingArmCm} cm to {bracedArmCm} cm. Push from the front and the same change does nothing: {standingForwardN} newtons standing, {bracedForwardN} newtons with the feet apart. Stance width sets the sideways margin and leaves the rest alone.",
+        "th": "เมื่อยืนเต็มเท้า ร่างกายนี้ต้องใช้ {standingSidewaysN} นิวตันจึงจะถูกผลักล้มจากด้านข้าง เมื่อแยกเท้าออกหนึ่งก้าว ต้องใช้ {bracedSidewaysN} นิวตัน — มากกว่า {ratio} เท่า — เพราะระยะเผื่อด้านข้างเพิ่มจาก {standingArmCm} ซม. เป็น {bracedArmCm} ซม. ส่วนการผลักจากด้านหน้า การเปลี่ยนท่ายืนนี้ไม่ได้ทำอะไรเลย {standingForwardN} นิวตันตอนยืนเต็มเท้า และ {bracedForwardN} นิวตันตอนแยกเท้า ความกว้างของท่ายืนกำหนดระยะเผื่อด้านข้าง และไม่แตะอย่างอื่น",
+        "zh": "双脚站稳时，这个身体要被从侧面推倒需要 {standingSidewaysN} 牛顿。双脚分开一步时，需要 {bracedSidewaysN} 牛顿——多出 {ratio} 倍——因为侧向余量从 {standingArmCm} 厘米变成了 {bracedArmCm} 厘米。从正面推，同样的改变毫无作用：站着是 {standingForwardN} 牛顿，双脚分开还是 {bracedForwardN} 牛顿。站姿宽度只决定侧向余量，其余的不动。",
+        "ko": "두 발을 모아 서 있으면 이 몸을 옆에서 넘어뜨리는 데 {standingSidewaysN}뉴턴이 든다. 두 발을 한 걸음 너비로 벌리면 {bracedSidewaysN}뉴턴이 든다. {ratio}배 더 든다. 옆 방향 여유가 {standingArmCm}cm에서 {bracedArmCm}cm로 늘었기 때문이다. 앞에서 밀면 이 변화는 아무 일도 하지 않는다. 모아 섰을 때 {standingForwardN}뉴턴, 벌렸을 때 {bracedForwardN}뉴턴이다. 발의 너비는 옆 방향 여유만 정하고 나머지는 그대로 둔다.",
+        "ja": "両足を揃えて立っているとき、この身体を横から倒すには {standingSidewaysN}ニュートン要ります。足を一歩分開くと {bracedSidewaysN}ニュートン必要になります。{ratio}倍です。横方向の余裕が {standingArmCm}cm から {bracedArmCm}cm に増えたからです。前から押す場合、同じ変化は何も起こしません。揃えて立って {standingForwardN}ニュートン、足を開いて {bracedForwardN}ニュートンです。足幅は横方向の余裕だけを決め、それ以外は変えません。"
+      },
+      "say": {
+        "en": "The only thing that changes a sideways push is how far apart the feet are.",
+        "th": "สิ่งเดียวที่เปลี่ยนการผลักจากด้านข้างได้ คือระยะห่างระหว่างเท้าสองข้าง",
+        "zh": "唯一能改变侧向一推的，是双脚分开多远。",
+        "ko": "옆에서 오는 밀기를 바꾸는 것은 발이 얼마나 벌어져 있는지 하나뿐이다.",
+        "ja": "横からの押しを変えられるのは、足をどれだけ開いているかだけです。"
+      },
+      "sources": [
+        "winter-2009-biomechanics-motor-control",
+        "rietdyk-1999-mediolateral-perturbations"
+      ]
+    },
+    {
+      "id": "lever",
+      "plate": "lever",
+      "head": {
+        "en": "A force further from the pivot does more.",
+        "th": "แรงที่อยู่ไกลจากจุดหมุนทำได้มากกว่า",
+        "zh": "离支点越远的力，作用越大",
+        "ko": "받침점에서 멀리 작용하는 힘이 더 크게 작용한다",
+        "ja": "支点から遠い力ほど、効く"
+      },
+      "body": {
+        "en": "The turning effect of a push is the force multiplied by the height it is applied at. At the shoulder, {highCm} cm up, this body needs {highN} newtons to start going over. At the hip, {lowCm} cm up, it needs {lowN} newtons. That is arithmetic, and it is certain.",
+        "th": "ผลการหมุนของแรงผลักคือแรงคูณกับความสูงที่ใช้ ที่ไหล่ สูง {highCm} ซม. ร่างกายนี้ต้องใช้ {highN} นิวตันเพื่อเริ่มล้ม ที่สะโพก สูง {lowCm} ซม. ต้องใช้ {lowN} นิวตัน นี่คือเลขคณิต และแน่นอน",
+        "zh": "推力的转动效果等于力乘以它作用的高度。在肩膀，离地 {highCm} 厘米，这个身体需要 {highN} 牛顿才开始翻倒；在髋部，离地 {lowCm} 厘米，需要 {lowN} 牛顿。这是算术，而且确定无疑。",
+        "ko": "밀기의 회전 효과는 힘 곱하기 작용하는 높이이다. 어깨, {highCm}cm 높이에서는 이 몸이 넘어지기 시작하는 데 {highN}뉴턴이 필요하다. 엉덩이, {lowCm}cm 높이에서는 {lowN}뉴턴이 필요하다. 이것은 산수이고, 확실하다.",
+        "ja": "押す力の回転効果は、力とその力が働く高さの積です。肩、高さ {highCm}cm では、この身体は倒れ始めるのに {highN}ニュートン要ります。腰、高さ {lowCm}cm では {lowN}ニュートン要ります。これは算術であり、確かです。"
+      },
+      "honest": {
+        "en": "It is not a rule that a high push beats a low one. The one study that measured pushes at both heights pushed ten adult men at the shoulder and at the pelvis: the pelvis push gave the larger peak force and the larger sway of the point of pressure. Excursion of the centre of mass did not differ significantly (p = 0.1770), and neither did the total turning impulse (68.7 against 62.6 N·m·s). A second study nudged healthy adults at an upper and a lower site and found no significant difference between the two; a difference appeared only in its Parkinson's group. A shoulder pull, in a third study, gave a larger margin of stability than a platform translation, not a smaller one. So this manual does not tell you where to push. It tells you what a push does, and lets you see the feet.",
+        "th": "แต่นี่ไม่ใช่กฎว่าการผลักสูงกว่าดีกว่าการผลักต่ำ การศึกษาหนึ่งเดียวที่วัดการผลักที่สองความสูง ผลักชายผู้ใหญ่สิบคนที่ไหล่และที่เชิงกราน การผลักที่เชิงกรานให้แรงสูงสุดมากกว่าและการแกว่งของจุดแรงกดมากกว่า การเคลื่อนของจุดศูนย์กลางมวลไม่ต่างกันอย่างมีนัยสำคัญ (p = 0.1770) และแรงบิดรวมก็ไม่ต่างกัน (68.7 เทียบกับ 62.6 นิวตัน·เมตร·วินาที) การศึกษาที่สองดันคนสุขภาพดีที่ตำแหน่งบนและล่างของลำตัว และไม่พบความต่างอย่างมีนัยสำคัญระหว่างสองตำแหน่ง ความต่างปรากฏเฉพาะในกลุ่มพาร์กินสัน การดึงที่ไหล่ในการศึกษาที่สามให้ระยะเผื่อเสถียรภาพมากกว่าการเลื่อนแท่น ไม่ใช่น้อยกว่า ดังนั้นคู่มือนี้จึงไม่บอกว่าต้องผลักตรงไหน แต่บอกว่าการผลักทำอะไร และให้คุณมองที่เท้า",
+        "zh": "但这并不是「推高处比推低处好」的规则。唯一一项在两个高度都测量推力的研究，在十名成年男性的肩膀和髋部分别推：髋部那一推产生的峰值力更大，压力点的摆动也更大。重心的位移没有显著差异（p = 0.1770），总力矩冲量也没有差异（68.7 对 62.6 牛·米·秒）。第二项研究在上躯干和下躯干各推健康成年人，没有发现两者之间有显著差异；差异只出现在它的帕金森病组里。第三项研究中，拉肩膀比平台平移给出的稳定余量更大，而不是更小。所以这本手册不告诉你该推哪里。它告诉你推会做什么，并让你去看脚。",
+        "ko": "하지만 이것은 높은 곳을 미는 것이 낮은 곳을 미는 것보다 낫다는 규칙이 아니다. 두 높이에서 모두 밀기를 측정한 유일한 연구는 성인 남성 열 명의 어깨와 골반을 밀었다. 골반을 민 쪽이 최대 힘이 더 컸고 압력점의 흔들림도 더 컸다. 질량중심의 변위는 유의하게 다르지 않았고(p = 0.1770), 전체 회전 충격량도 다르지 않았다(68.7 대 62.6 N·m·s). 두 번째 연구는 건강한 성인의 상체와 하체를 각각 밀었고 두 지점 사이에 유의한 차이를 찾지 못했다. 차이는 그 연구의 파킨슨병 집단에서만 나타났다. 세 번째 연구에서 어깨를 당기는 것은 플랫폼 이동보다 안정성 여유를 더 크게 남겼다. 더 작게 남긴 것이 아니다. 그래서 이 설명서는 어디를 밀어야 하는지 말하지 않는다. 밀기가 무엇을 하는지 말하고, 발을 보게 한다.",
+        "ja": "しかしこれは、高い所を押す方が低い所を押すより良いという規則ではありません。二つの高さの両方で押しを測った唯一の研究は、成人男性十人の肩と骨盤を押しました。骨盤を押した方が最大の力が大きく、圧力点の揺れも大きくなりました。質量中心の変位に有意な差はなく（p = 0.1770）、回転の力積の合計にも差はありませんでした（68.7 対 62.6 N·m·s）。二つ目の研究は健康な成人の上体と下体を押し、二つの部位の間に有意な差を見いだしませんでした。差はその研究のパーキンソン病群にだけ現れました。三つ目の研究では、肩を引く方がプラットフォームの移動よりも安定余裕を大きく残しました。小さく残したのではありません。だからこの手引きは、どこを押すべきかは言いません。押すと何が起きるかを伝え、足元を見るように言うだけです。"
+      },
+      "say": {
+        "en": "Know what a push does. Then look at their feet.",
+        "th": "รู้ว่าการผลักทำอะไร แล้วมองที่เท้าของเขา",
+        "zh": "先知道推会做什么，再去看他的脚。",
+        "ko": "밀기가 무엇을 하는지 알고, 그다음 발을 보라.",
+        "ja": "押すと何が起きるかを知り、それから相手の足を見てください。"
+      },
+      "sources": [
+        "winter-2009-biomechanics-motor-control",
+        "rietdyk-1999-mediolateral-perturbations",
+        "verniba-gage-2020-platform-vs-shoulder-pull",
+        "allen-2021-balance-loss-pd-ms",
+        "paterna-2026-anthropometry-trunk-perturbations"
+      ]
+    }
+  ],
+  "books": {
+    "head": {
+      "en": "The four manuals this section was built from",
+      "th": "คู่มือสี่เล่มที่เนื้อหานี้สร้างขึ้นจาก",
+      "zh": "本节所依据的四本手册",
+      "ko": "이 절이 바탕을 둔 네 권의 교본",
+      "ja": "この節が土台とした四冊の教本"
+    },
+    "body": {
+      "en": "Four printed manuals were read for this section, and they do not agree on the few things they are usually credited with. Never meet force with force, and break the other person's balance before anything else, come from one manual only: Honor Blackman's Book of Self-Defense (New York: Macmillan, 1966) says the first on page 13 and the second on page 32, adding that an opponent who has been put off balance can be thrown far more easily because he is already unsteadily based. Using what the other person is already doing comes from another, and only that one: Bill Underwood's Combato (Toronto, 1943) has you feint a bigger man toward you, let him pull back, and go with him. The other two do not teach any of it. William Collingridge's Tricks of Self-Defence (London: Health and Strength, catalogued 1914; the firm was advertising it in 1909, so this scan may be a later printing) uses \"balance\" once, in a caption note. Andrew Holland's The Self Defence Scriptures (2020) uses it once, in a footwork aside, and its one remark about size runs the other way: \"This has nothing to do with size, strength or skill.\" What Holland does say about a push is accurate and is kept: \"It is simple, it uses the strong chest arm and shoulder muscles … You can put your weight behind it.\" The four are cited here as four descriptions of one mechanic, not as four proofs of it; the numbers the plates compute come from the biomechanics literature, not from any of them.",
+      "th": "คู่มือสี่เล่มถูกอ่านเพื่อเขียนส่วนนี้ และทั้งสี่ไม่ได้เห็นตรงกันในเรื่องไม่กี่ข้อที่มักถูกยกให้ คำว่าไม่เอาแรงชนแรง และการทำลายสมดุลของอีกฝ่ายก่อนสิ่งอื่นใด มาจากเล่มเดียวเท่านั้น คือ Honor Blackman's Book of Self-Defense (นิวยอร์ก: Macmillan, 1966) ซึ่งพูดข้อแรกไว้หน้า 13 และข้อที่สองไว้หน้า 32 พร้อมเสริมว่าคู่ต่อสู้ที่เสียสมดุลแล้วจะถูกทำให้ล้มได้ง่ายกว่ามาก เพราะฐานของเขาไม่มั่นคงอยู่แล้ว การใช้สิ่งที่อีกฝ่ายกำลังทำอยู่มาจากอีกเล่มหนึ่ง และมีเล่มเดียวคือ Combato ของ Bill Underwood (โตรอนโต, 1943) ซึ่งให้คุณแกล้งดึงคนตัวใหญ่เข้าหาตัว ปล่อยให้เขาดึงกลับ แล้วไปกับเขา อีกสองเล่มไม่ได้สอนเรื่องนี้เลย Tricks of Self-Defence ของ William Collingridge (ลอนดอน: Health and Strength, บันทึกไว้ปี 1914; บริษัทลงประกาศขายเล่มนี้ตั้งแต่ปี 1909 สำเนานี้อาจเป็นการพิมพ์ครั้งหลัง) ใช้คำว่า \"สมดุล\" ครั้งเดียว ในคำบรรยายภาพ The Self Defence Scriptures ของ Andrew Holland (2020) ใช้คำนั้นครั้งเดียว ในหมายเหตุเรื่องการก้าวเท้า และข้อสังเกตเดียวของเล่มเกี่ยวกับขนาดตัวกลับพูดตรงกันข้าม: \"เรื่องนี้ไม่เกี่ยวกับขนาดตัว ความแข็งแรง หรือทักษะเลย\" สิ่งที่ Holland พูดเรื่องการผลักนั้นถูกต้อง และเก็บไว้: \"มันง่าย เพราะใช้กล้ามเนื้ออกและไหล่ที่แข็งแรง … คุณเอาน้ำหนักตัวกดลงไปได้\" ทั้งสี่เล่มถูกอ้างรวมกันที่นี่ในฐานะคำอธิบายสี่แบบของกลไกเดียว ไม่ใช่การพิสูจน์สี่ครั้ง ตัวเลขที่แต่ละภาพคำนวณมาจากวรรณกรรมชีวกลศาสตร์ ไม่ได้มาจากเล่มใดเล่มหนึ่ง",
+      "zh": "本节读了四本印刷手册，而它们并不像常被说的那样在这些事上一致。「不要以力抵力」和「先破坏对方的平衡，再谈别的」只出自一本：Honor Blackman 的《Book of Self-Defense》（纽约：Macmillan，1966）第 13 页说前者，第 32 页说后者，并补充说已经失去平衡的对手更容易被摔倒，因为他的根基本来就不稳。「利用对方已经在做的事」出自另一本，而且只有这一本：Bill Underwood 的《Combato》（多伦多，1943）让你假装把一个大个子拉向自己，让他往回拉，然后顺着他的力走。另外两本并不教这些。William Collingridge 的《Tricks of Self-Defence》（伦敦：Health and Strength，编目为 1914 年；该社 1909 年就在报上登过广告，所以这份扫描本可能是后来的印次）只在一条图注里用过一次「平衡」。《The Self Defence Scriptures》（Andrew Holland，2020）也只在一条关于步法的旁注里用过一次，而它唯一一句关于体型的评论说的是相反的：「这与体型、力气和技巧无关。」Holland 关于推的那句话是准确的，保留了：「这很简单，用的是强壮的胸肌和肩部肌肉……你可以把体重压上去。」这里把它们放在一起引用，是因为它们是同一机制的四种描述，而不是同一机制的四个证明；各图算出的数字来自生物力学文献，不来自其中任何一本。",
+      "ko": "이 절을 위해 인쇄된 교본 네 권을 읽었고, 그 네 권은 흔히 그들에게 돌리는 몇 가지 주장에 동의하지 않는다. 힘에 힘으로 맞서지 말 것과 다른 무엇보다 먼저 상대의 균형을 무너뜨릴 것은 한 권에서만 나온다. Honor Blackman의 《Book of Self-Defense》(뉴욕: Macmillan, 1966)가 13쪽에서 앞의 것을, 32쪽에서 뒤의 것을 말하며, 균형을 잃은 상대는 이미 기반이 불안정하기 때문에 훨씬 쉽게 쓰러뜨릴 수 있다고 덧붙인다. 상대가 이미 하고 있는 것을 이용하는 것은 또 다른 한 권, 오직 그 한 권에서 나온다. Bill Underwood의 《Combato》(토론토, 1943)는 큰 사람을 끌어당기는 척하고, 그가 되당기게 두고, 그 힘을 따라가라고 한다. 나머지 두 권은 그 어느 것도 가르치지 않는다. William Collingridge의 《Tricks of Self-Defence》(런던: Health and Strength, 목록상 1914년. 이 출판사는 1909년에 이미 광고를 냈으므로 이 판본은 뒤에 찍은 것일 수 있다)는 \"균형\"을 사진 설명에서 한 번 쓴다. Andrew Holland의 《The Self Defence Scriptures》(2020)는 발놀림에 관한 여담에서 그 단어를 한 번 쓰고, 체구에 관한 유일한 언급은 정반대를 말한다. \"이것은 체구나 힘, 기술과는 아무 상관이 없다.\" Holland가 밀기에 대해 한 말은 정확하여 그대로 둔다. \"이것은 간단하다. 강한 가슴과 어깨 근육을 쓰기 때문이다. … 체중을 실을 수 있다.\" 네 권을 함께 인용하는 것은 하나의 메커니즘에 대한 네 가지 설명이기 때문이지 네 번의 증명이 아니기 때문이다. 각 그림이 계산하는 숫자는 생체역학 문헌에서 나온 것이지 그중 어느 책에서 나온 것이 아니다.",
+      "ja": "この節のために印刷された教本を四冊読みましたが、それらは、よく引き合いに出されるあのいくつかの点で一致しているわけではありません。力に力で対抗しないこと、何より先に相手のバランスを崩すことは、一冊だけから来ています。Honor Blackman の『Book of Self-Defense』（ニューヨーク：Macmillan、1966）が前者を 13 ページで、後者を 32 ページで述べ、バランスを崩した相手はすでに足元が不安定なので、はるかに簡単に倒せると付け加えています。相手がすでにしていることを利用することは、別の一冊、それだけから来ています。Bill Underwood の『Combato』（トロント、1943）は、大きな人を引き寄せるふりをして、相手が引き返したら、その力に乗るよう勧めます。残りの二冊は、そのどれも教えていません。William Collingridge の『Tricks of Self-Defence』（ロンドン：Health and Strength、目録上は 1914 年。この出版社は 1909 年にはすでに広告を出しているので、この写本は後刷りの可能性があります）は「バランス」を図版の注で一度だけ使っています。Andrew Holland の『The Self Defence Scriptures』（2020）も、足さばきについての余談で一度だけそれに触れ、体格についての唯一の記述は逆のことを言います。「これは体格や力や技量とは関係ありません」。Holland が押しについて述べていることは正確なので、そのまま残します。「単純です。胸と肩の強い筋肉を使いますから……体重をかけることができます」。四冊をここに並べて引くのは、一つの仕組みについての四つの記述であって、四つの証明ではないからです。各図が計算する数字は生体力学の文献から来たもので、いずれの本から来たものではありません。"
+    },
+    "sources": [
+      "collingridge-1914-tricks-of-self-defence",
+      "blackman-1966-honor-blackmans-book-of-self-defence",
+      "underwood-1943-combato",
+      "holland-2020-self-defence-scriptures"
+    ]
+  },
+  "underestimated": {
+    "head": {
+      "en": "Why being underestimated helps",
+      "th": "ทำไมการถูกมองข้ามจึงได้เปรียบ",
+      "zh": "为什么被低估反而有利",
+      "ko": "왜 과소평가받는 것이 유리한가",
+      "ja": "なぜ見くびられることが有利なのか"
+    },
+    "body": {
+      "en": "The evidence for this is weaker than the evidence for balance, and it is worth saying so. Offenders do report choosing people they read as easy prey, and people can read vulnerability from how someone walks — but the accuracy of that reading is modest, so the cue an attacker uses is noisy and can be wrong. What is measured is narrower and more useful: in recorded street fights the first striker won most of them, but if the target was not incapacitated by the first strike and fought back, being struck first made little difference. Nothing in the research measures an attacker's surprise directly. The useful claim is not that looking small protects you. It is that an attacker's plan is built on an assumption about you, and a plan that meets something else has to be rebuilt — and rebuilding takes the time you are using to leave.",
+      "th": "หลักฐานของเรื่องนี้อ่อนกว่าหลักฐานเรื่องสมดุล และควรพูดออกมาตรง ๆ ผู้ก่อเหตุรายงานว่าเลือกคนที่ตนอ่านว่าเป็นเหยื่อที่ง่าย และคนสามารถอ่านความเปราะบางจากท่าเดินได้ แต่ความแม่นยำของการอ่านนั้นไม่สูง สัญญาณที่ผู้โจมตีใช้จึงไม่ชัดเจนและผิดพลาดได้ สิ่งที่วัดได้จริงแคบกว่าและมีประโยชน์กว่า ในการทะเลาะวิวาทบนท้องถนนที่บันทึกไว้ ฝ่ายที่ออกหมัดก่อนชนะเป็นส่วนใหญ่ แต่ถ้าเป้าหมายไม่ถูกทำให้หมดสภาพจากหมัดแรกและสู้กลับ การถูกตีก่อนแทบไม่มีผล ไม่มีงานวิจัยใดวัดความประหลาดใจของผู้โจมตีโดยตรง ข้ออ้างที่มีประโยชน์ไม่ใช่ว่าการดูตัวเล็กช่วยปกป้องคุณ แต่คือแผนของผู้โจมตีสร้างบนสมมติฐานเกี่ยวกับตัวคุณ และแผนที่เจอสิ่งอื่นต้องถูกสร้างใหม่ ซึ่งการสร้างใหม่ใช้เวลาที่คุณใช้เพื่อหนี",
+      "zh": "这一点的证据比平衡的证据弱，值得说清楚。犯罪者确实报告说会挑他们读作「容易得手」的人，人们也确实能从走路的姿态读出脆弱——但这种读取的准确度有限，所以攻击者用的线索是嘈杂的，也可能出错。真正被测量过的结论更窄，也更有用：在有记录的街头斗殴中，先出手的一方多数获胜，但如果目标没有被第一下打瘫并且还手，先挨打这件事就几乎不重要。没有任何研究直接测量过攻击者的惊讶。有用的说法不是「看起来弱小能保护你」，而是：攻击者的计划建立在对你的一个假设上，而一个遇到别的东西的计划必须重建——重建需要时间，而那段时间正是你用来离开的。",
+      "ko": "이것의 증거는 균형의 증거보다 약하고, 그 점을 말해 둘 가치가 있다. 가해자는 자신이 만만하다고 읽은 사람을 고른다고 보고하고, 사람들은 걸음걸이에서 취약함을 읽을 수 있다. 그러나 그 읽기의 정확도는 높지 않다. 그래서 공격자가 쓰는 단서는 잡음이 많고 틀릴 수 있다. 측정된 것은 더 좁고 더 쓸모 있다. 기록된 길거리 싸움에서 먼저 친 쪽이 대부분 이겼지만, 첫 일격에 무력화되지 않고 되받아친다면 먼저 맞은 것은 거의 차이가 없었다. 어떤 연구도 공격자의 놀라움을 직접 측정하지 않았다. 쓸모 있는 주장은 몸이 작아 보이는 것이 당신을 지켜 준다는 것이 아니다. 공격자의 계획은 당신에 대한 가정 위에 서 있고, 다른 것을 만난 계획은 다시 세워야 한다는 것이다. 다시 세우는 데는 시간이 걸리고, 그 시간이 당신이 빠져나가는 데 쓰는 시간이다.",
+      "ja": "この点の証拠はバランスの証拠より弱く、そう言っておく価値があります。加害者は自分が「狙いやすい」と読んだ相手を選ぶと報告しており、人は歩き方から脆さを読み取れます。しかしその読み取りの正確さは限られており、攻撃者が使う手がかりはノイズが多く、間違えることもあります。測定されているのはより狭く、より有用なことです。記録された路上の喧嘩では、先に殴った側がほとんど勝ちましたが、最初の打撃で無力化されず反撃した場合、先に殴られたことはほとんど問題になりませんでした。攻撃者の驚きを直接測定した研究はありません。有用な主張は、小さく見えることがあなたを守るというものではありません。攻撃者の計画はあなたに関する一つの前提の上に成り立っており、別のものに出会った計画は立て直さなければならない——立て直しには時間がかかり、その時間こそあなたが離れるために使う時間なのだ、ということです。"
+    },
+    "say": {
+      "en": "Their plan assumes something about you. Give it something else, and leave while they rebuild it.",
+      "th": "แผนของเขาคาดเดาเกี่ยวกับตัวคุณ ให้เขาเจอสิ่งอื่น แล้วหนีไประหว่างที่เขาสร้างแผนใหม่",
+      "zh": "他的计划对你有一个假设。给他别的东西，然后在他重建计划时离开。",
+      "ko": "그들의 계획은 당신에 대해 무언가를 가정한다. 다른 것을 주고, 그들이 다시 세우는 동안 떠나라.",
+      "ja": "相手の計画は、あなたについて何かを前提にしています。別のものを見せて、立て直している間に離れてください。"
+    },
+    "sources": [
+      "stevens-1994-predatory-rapists",
+      "blaskovits-bennell-2019-walking",
+      "gunns-2002-victim-selection-kinematics",
+      "potegal-2025-street-fight-videos",
+      "weenink-2022-how-to-start-a-fight"
+    ]
+  },
+  "resistance": {
+    "head": {
+      "en": "What the evidence says about resisting",
+      "th": "หลักฐานพูดว่าอย่างไรเรื่องการขัดขืน",
+      "zh": "关于反抗，证据怎么说",
+      "ko": "저항에 대해 증거가 말하는 것",
+      "ja": "抵抗について、証拠が語ること"
+    },
+    "body": {
+      "en": "This manual teaches leaving, not fighting, and the research is the reason — though the research is not simple. On whether the crime is completed, the evidence runs one way: across recorded robberies and rapes, resistance of most kinds, forceful and non-forceful, lowered the chance of completion, and the one randomised trial of a resistance programme nearly halved completed rape. On injury it does not run one way. In recorded rapes most self-protective actions did not significantly change the risk of further injury; an analysis that adjusted for the type of incident found injury odds above one for every measure of resistance. One survey found forceful resistance to robbery raised the chance of being attacked and non-forceful resistance lowered it, and that in attempted rape only non-forceful resistance lowered the risk of the rape without raising the risk of injury. In robbery, two tactics raised the risk: unarmed physical force against the robber, and trying to get help or scare him away. In sexual assaults that escalated to homicide, the victim having resisted is part of the most dangerous combination on record — a marker of the worst outcome, not proof that resistance caused it. Nothing in this page's research shows that early, brief resistance aimed at getting away is safer than sustained resistance. That is a plausible idea, not a finding. The point of this page is to make you harder to hold and easier to move, not braver.",
+      "th": "คู่มือนี้สอนให้หนี ไม่ใช่ให้สู้ และงานวิจัยคือเหตุผล ถึงงานวิจัยจะไม่ได้ง่ายอย่างนั้นก็ตาม เรื่องเหตุการณ์จะสำเร็จหรือไม่ หลักฐานไปทางเดียวกัน ในการปล้นและการข่มขืนที่บันทึกไว้ การขัดขืนส่วนใหญ่ ทั้งที่ใช้แรงและไม่ใช้แรง ลดโอกาสที่อาชญากรรมจะสำเร็จ และการทดลองแบบสุ่มเพียงครั้งเดียวของโครงการฝึกรับมือ ลดการถูกข่มขืนสำเร็จลงเกือบครึ่ง เรื่องการบาดเจ็บ หลักฐานไม่ได้ไปทางเดียวกัน ในการข่มขืนที่บันทึกไว้ การป้องกันตัวเองส่วนใหญ่ไม่ได้เปลี่ยนความเสี่ยงของการบาดเจ็บเพิ่มอย่างมีนัยสำคัญ แต่งานวิเคราะห์หนึ่งที่ปรับตามประเภทของเหตุการณ์พบว่าโอกาสบาดเจ็บมากกว่าหนึ่งเท่าสำหรับการขัดขืนทุกแบบ การสำรวจหนึ่งพบว่าการขัดขืนแบบใช้แรงในการปล้นเพิ่มโอกาสถูกทำร้าย ส่วนการขัดขืนแบบไม่ใช้แรงลดโอกาสนั้น และในการพยายามข่มขืน มีเพียงการขัดขืนแบบไม่ใช้แรงที่ลดโอกาสการข่มขืนโดยไม่เพิ่มความเสี่ยงบาดเจ็บ ในการปล้น มีสองวิธีที่เพิ่มความเสี่ยง คือการใช้แรงกายโดยไม่มีอาวุธเข้าต่อสู้ผู้ก่อเหตุ และการพยายามเรียกความช่วยเหลือหรือทำให้เขากลัว ในการล่วงละเมิดทางเพศที่บานปลายถึงขั้นฆาตกรรม การที่ผู้ถูกกระทำขัดขืนเป็นส่วนหนึ่งของชุดปัจจัยที่อันตรายที่สุดเท่าที่มีบันทึกไว้ ซึ่งเป็นเครื่องหมายของผลลัพธ์ที่แย่ที่สุด ไม่ใช่ข้อพิสูจน์ว่าการขัดขืนเป็นสาเหตุ ไม่มีแหล่งใดในงานวิจัยของหน้านี้ที่แสดงว่าการขัดขืนที่เร็ว สั้น และมุ่งเพื่อหนี ปลอดภัยกว่าการขัดขืนที่ยืดเยื้อ นั่นเป็นข้อสันนิษฐานที่ฟังขึ้น ไม่ใช่ข้อค้นพบ ประเด็นของหน้านี้คือทำให้คุณถูกจับยึดได้ยากขึ้นและเคลื่อนตัวได้ง่ายขึ้น ไม่ใช่ทำให้คุณกล้าหาญขึ้น",
+      "zh": "这本手册教你离开，不教你打，而研究正是理由——尽管研究并不简单。在「犯行是否得手」这件事上，证据方向一致：在有记录的抢劫和强奸中，多数反抗，无论用不用力，都降低了犯罪得逞的机会；而唯一一项随机试验发现，接受过反抗培训的女性被强奸得逞的比例降低了近一半。在「会不会受伤」这件事上，证据方向并不一致。在有记录的强奸中，多数自我保护行为并没有显著改变再受伤害的风险；但一项按事件类型做出调整的分析发现，每一种反抗方式的受伤几率都高于一倍。一项调查发现，在抢劫中以力反抗会提高被攻击的机会，不以力反抗则会降低；而在强奸未遂中，只有不以力的反抗能在不提高受伤风险的情况下降低被强奸的风险。在抢劫中，有两种做法提高了风险：徒手对施害者使用武力，以及试图呼救或把他吓走。在升级为凶杀的性侵案件中，受害者曾经反抗是记录上最危险的组合之一——它是结果最糟的标志，并不能证明反抗造成了它。本页的研究中没有一项表明，早期、短暂、以脱身为目的的反抗比持续的反抗更安全。那是一个听起来合理的想法，不是一个结论。这一页的目的，是让你更难被抓住、更容易移动，而不是让你更勇敢。",
+      "ko": "이 설명서는 싸움이 아니라 떠나는 것을 가르치고, 연구가 그 이유다. 다만 연구는 그렇게 단순하지 않다. 사건이 끝까지 이어지는지에 관해서는 증거가 한 방향을 가리킨다. 기록된 강도와 강간에서 대부분의 저항은, 힘을 쓰든 쓰지 않든, 범행이 완수될 가능성을 낮추었고, 저항 훈련 프로그램을 시험한 유일한 무작위 시험에서는 강간 완수가 거의 절반으로 줄었다. 부상에 관해서는 증거가 한 방향을 가리키지 않는다. 기록된 강간에서 대부분의 자기 방어 행동은 추가 부상 위험을 유의하게 바꾸지 않았지만, 사건 유형을 조정한 한 분석에서는 모든 저항 방식에서 부상 승산이 1을 넘었다. 한 조사에서는 강도에서 힘을 쓴 저항이 공격받을 가능성을 높였고 힘을 쓰지 않은 저항은 낮추었으며, 강간 미수에서는 힘을 쓰지 않은 저항만이 부상 위험을 높이지 않으면서 강간 위험을 낮추었다. 강도에서는 두 가지 방식이 위험을 높였다. 무기를 쓰지 않은 채 가해자에게 물리력을 쓰는 것, 그리고 도움을 청하거나 가해자를 겁주려 하는 것이다. 살인으로 번진 성폭행에서는 피해자가 저항했다는 사실이 기록상 가장 위험한 조합의 하나로 들어 있다. 그것은 최악의 결과를 가리키는 표지이지, 저항이 그 결과를 일으켰다는 증거가 아니다. 이 페이지의 연구 자료 어디에도 빠르고 짧으며 빠져나가기 위한 저항이 지속되는 저항보다 안전하다는 결과는 없다. 그것은 그럴듯한 생각이지 발견이 아니다. 이 페이지의 목적은 당신을 붙잡기 어렵게 하고 움직이기 쉽게 만드는 것이지, 더 용감하게 만드는 것이 아니다.",
+      "ja": "この手引きは戦うことではなく離れることを教えますが、その理由は研究にあります。ただし研究はそれほど単純ではありません。犯行が完了するかどうかについては、証拠は一方向を向いています。記録された強盗と強姦では、力を使うものも使わないものも含め、ほとんどの抵抗が犯行の完了する可能性を下げ、抵抗訓練のプログラムを試した唯一のランダム化試験では、強姦の完了がほぼ半分になりました。負傷については、証拠は一方向を向いていません。記録された強姦では、ほとんどの自己防衛行動は追加の負傷のリスクを有意に変えませんでしたが、事件の種類を調整した一つの分析では、あらゆる抵抗の方法で負傷のオッズが 1 を超えました。一つの調査では、強盗で力を用いた抵抗は襲われる可能性を高め、力を用いない抵抗はそれを下げました。強姦未遂では、力を用いない抵抗だけが、負傷のリスクを上げずに強姦のリスクを下げました。強盗では、二つのやり方がリスクを上げました。武器を持たずに相手に実力を使うこと、そして助けを求めたり相手を脅したりすることです。殺人に至った性的暴行では、被害者が抵抗したことは記録上もっとも危険な組み合わせの一つに含まれています。それは最悪の結果を示す印であって、抵抗がその結果を引き起こした証拠ではありません。このページの研究のどこにも、速く、短く、逃げるための抵抗が持続する抵抗より安全だという結果はありません。それはもっともらしい考えであって、発見ではありません。このページの目的は、あなたを捕まえにくく、動かしやすくすることであり、勇ましくすることではありません。"
+    },
+    "sources": [
+      "kleck-delone-1993-robbery-resistance",
+      "chopin-beauregard-2019-lethal-combinations",
+      "block-skogan-1986-resistance",
+      "tark-kleck-2014-resisting-rape",
+      "marchbanks-1990-risk-injury-resisting",
+      "senn-2015-sexual-assault-resistance-rct"
+    ]
+  }
+}

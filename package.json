@@ -2,16 +2,17 @@
   "name": "jackie",
   "version": "0.1.0",
   "private": true,
-  "description": "Jackie — a pocket manual for getting out of trouble. Static site, zero dependencies.",
+  "description": "Jackie \u2014 a pocket manual for getting out of trouble. Static site, zero dependencies.",
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "check": "node build.mjs --check && python3 tools/subset-fonts.py --check",
+    "check": "node build.mjs --check && node tools/balance-check.mjs && python3 tools/subset-fonts.py --check",
     "check:pages": "node build.mjs --check",
     "check:fonts": "python3 tools/subset-fonts.py --check",
     "fonts": "node tools/fetch-fonts.mjs && python3 tools/subset-fonts.py",
     "shoot": "node tools/shoot.mjs",
-    "serve": "python3 -m http.server 8080 --directory dist"
+    "serve": "python3 -m http.server 8080 --directory dist",
+    "balance": "node tools/balance-check.mjs"
   },
   "license": "MIT"
 }

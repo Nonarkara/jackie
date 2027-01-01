@@ -92,10 +92,17 @@ def collect():
         chars = set()
         for html in langdir.rglob("*.html"):
             chars |= set(page_text(html))
-        # The localized illustration comparison lives beside its SVGs.
+        # The localized illustration comparison lives beside its SVGs. It is
+        # optional — a branch without the shop pilot has no such page — but a
+        # branch that HAS the directory must have the pages, or the gate would
+        # quietly stop covering them.
         suffix = "" if langdir.name == "en" else "." + langdir.name
-        comparison = DIST / "assets" / "shop-pilot" / f"review{suffix}.html"
-        chars.update(page_text(comparison))
+        pilot = DIST / "assets" / "shop-pilot"
+        if pilot.is_dir():
+            comparison = pilot / f"review{suffix}.html"
+            if not comparison.exists():
+                sys.exit(f"{comparison} is missing — the shop-pilot comparison page was not built")
+            chars.update(page_text(comparison))
         per_lang[langdir.name] = {c for c in chars if c not in SKIP}
     return per_lang
 

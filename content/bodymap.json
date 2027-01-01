@@ -1,0 +1,360 @@
+{
+  "_why": "One entry per target plate. docs/FIGURE-STYLE.md §5: one target per plate, a named anatomical landmark, a plain-language gloss, and the figure drawn so the landmark can be seen. The label and gloss are the only words on the plate; everything the evidence says lives in the card's own back text, with citations. `sources` are keys in research/*.md and tools/bodymap-plates.mjs refuses to draw a plate whose sources do not resolve.",
+  "figure": "other",
+  "look": "map",
+  "pose": "map",
+  "targets": [
+    {
+      "card": "eyes",
+      "landmark": "eye",
+      "view": 20,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "The eye",
+        "th": "ลูกตา",
+        "zh": "眼球",
+        "ko": "안구",
+        "ja": "眼球"
+      },
+      "gloss": {
+        "en": "the eyeball, not the eyelid",
+        "th": "ตัวลูกตา ไม่ใช่เปลือกตา",
+        "zh": "眼球本身，不是眼睑",
+        "ko": "눈꺼풀이 아니라 눈 자체",
+        "ja": "まぶたではなく、眼球そのもの"
+      },
+      "sources": [
+        "kuhn-2004-bett",
+        "ulagantheran-2010-hyphema",
+        "woreta-2023-hyphema-cochrane",
+        "christie-2018-retrobulbar",
+        "burnstine-2002-orbital-floor",
+        "wang-2023-open-globe-biomech"
+      ]
+    },
+    {
+      "card": "nose",
+      "landmark": "nose",
+      "view": 35,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Nasal bone",
+        "th": "กระดูกจมูก",
+        "zh": "鼻骨",
+        "ko": "코뼈",
+        "ja": "鼻骨"
+      },
+      "gloss": {
+        "en": "the bridge of the nose",
+        "th": "สันจมูก",
+        "zh": "鼻梁",
+        "ko": "콧대",
+        "ja": "鼻すじ"
+      },
+      "sources": [
+        "kucik-2004-nasal",
+        "paliwoda-2026-nasal"
+      ]
+    },
+    {
+      "card": "throat",
+      "landmark": "larynx",
+      "view": 30,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Larynx",
+        "th": "กล่องเสียง",
+        "zh": "喉部",
+        "ko": "후두",
+        "ja": "喉頭"
+      },
+      "gloss": {
+        "en": "the voice box, mid-neck",
+        "th": "กล่องเสียง กลางลำคอ",
+        "zh": "喉结，脖子正中",
+        "ko": "목 가운데의 울대",
+        "ja": "首の真ん中にある喉仏"
+      },
+      "sources": [
+        "moroco-2023-laryngeal-fx",
+        "schaefer-2014-laryngeal-trauma",
+        "levine-2006-hyoid",
+        "nganzeu-2023-laryngeal"
+      ]
+    },
+    {
+      "card": "neck-side",
+      "landmark": "carotid-triangle",
+      "view": 35,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Carotid triangle",
+        "th": "สามเหลี่ยมคาโรติด",
+        "zh": "颈动脉三角",
+        "ko": "경동맥 삼각",
+        "ja": "頸動脈三角"
+      },
+      "gloss": {
+        "en": "the hollow by the windpipe",
+        "th": "แอ่งข้างหลอดลม",
+        "zh": "气管旁的凹陷处",
+        "ko": "기관 옆의 오목한 곳",
+        "ja": "気管の横のくぼみ"
+      },
+      "sources": [
+        "kharsa-2025-csh",
+        "strasberg-1989-csh",
+        "hartig-2018-css",
+        "biller-2014-aha",
+        "thomas-2015-cad",
+        "albuquerque-2011"
+      ]
+    },
+    {
+      "card": "jaw-ear",
+      "landmark": "mandible-angle",
+      "view": 75,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Angle of the jaw",
+        "th": "มุมขากรรไกร",
+        "zh": "下颌角",
+        "ko": "턱뼈 모서리",
+        "ja": "下顎角"
+      },
+      "gloss": {
+        "en": "the corner of the jawbone",
+        "th": "มุมกระดูกขากรรไกร ใต้ใบหู",
+        "zh": "耳朵下方的下颌骨角",
+        "ko": "귀 아래 턱뼈의 모서리",
+        "ja": "耳の下の顎の角"
+      },
+      "sources": [
+        "afrooz-2015-mandible",
+        "adik-2023-mandible",
+        "gottlieb-2022-tmj",
+        "long-2025-auricular-hematoma",
+        "sagiv-2018-tympanic"
+      ]
+    },
+    {
+      "card": "hair-head",
+      "landmark": "headTop",
+      "view": 20,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Scalp",
+        "th": "หนังศีรษะ",
+        "zh": "头皮",
+        "ko": "두피",
+        "ja": "頭皮"
+      },
+      "gloss": {
+        "en": "the skin over the skull",
+        "th": "ผิวหนังเหนือกะโหลก",
+        "zh": "颅骨上的皮肤",
+        "ko": "두개골을 덮는 피부",
+        "ja": "頭蓋骨を覆う皮膚"
+      },
+      "sources": [
+        "tajran-2026-scalp-anatomy",
+        "yoon-2021-scalp",
+        "vander-vorst-2003-skull-fracture",
+        "mesfin-2025-dai"
+      ]
+    },
+    {
+      "card": "collarbone",
+      "landmark": "clavicle",
+      "view": 15,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Clavicle",
+        "th": "กระดูกไหปลาร้า",
+        "zh": "锁骨",
+        "ko": "쇄골",
+        "ja": "鎖骨"
+      },
+      "gloss": {
+        "en": "the collarbone",
+        "th": "กระดูกไหปลาร้า",
+        "zh": "锁骨",
+        "ko": "쇄골",
+        "ja": "鎖骨"
+      },
+      "sources": [
+        "robinson-1998-clavicle",
+        "ropars-2017-clavicle",
+        "wasserstein-2016-recurrence"
+      ]
+    },
+    {
+      "card": "solar-plexus",
+      "landmark": "epigastrium",
+      "view": 42,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Epigastrium",
+        "th": "ลิ้นปี่",
+        "zh": "上腹部",
+        "ko": "명치",
+        "ja": "みぞおち"
+      },
+      "gloss": {
+        "en": "the hollow below the breastbone",
+        "th": "แอ่งใต้กระดูกอก",
+        "zh": "胸骨下方的凹陷",
+        "ko": "가슴뼈 아래의 오목한 곳",
+        "ja": "胸骨の下のくぼみ"
+      },
+      "sources": [
+        "fugere-1993-coeliac-block",
+        "janig-2014-visceral-pain",
+        "pillai-2021-hepatic",
+        "el-matbouly-2016-spleen"
+      ]
+    },
+    {
+      "card": "groin",
+      "landmark": "groin",
+      "view": 0,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Groin",
+        "th": "ขาหนีบ",
+        "zh": "腹股沟",
+        "ko": "사타구니",
+        "ja": "股間"
+      },
+      "gloss": {
+        "en": "between the legs, at the front",
+        "th": "ด้านหน้าระหว่างขา",
+        "zh": "两腿之间的前侧",
+        "ko": "다리 사이 앞쪽",
+        "ja": "脚の間の前側"
+      },
+      "sources": [
+        "munter-1989-scrotal",
+        "chandra-2007-scrotal",
+        "mucunguzi-2025-rupture",
+        "dalton-2016-scrotal",
+        "sharp-2013-torsion"
+      ]
+    },
+    {
+      "card": "knee",
+      "landmark": "knee",
+      "view": 20,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Knee",
+        "th": "เข่า",
+        "zh": "膝",
+        "ko": "무릎",
+        "ja": "膝"
+      },
+      "gloss": {
+        "en": "the kneecap and its joint",
+        "th": "ลูกสะบ้าและข้อเข่า",
+        "zh": "膝盖骨及其下方的关节",
+        "ko": "무릎뼈와 그 아래 관절",
+        "ja": "膝のお皿とその下の関節"
+      },
+      "sources": [
+        "duthon-2015-patellar",
+        "chia-2022-acl",
+        "wharton-2026-knee-dislocation",
+        "stannard-2020-popliteal"
+      ]
+    },
+    {
+      "card": "shin-instep",
+      "landmark": "shin",
+      "view": 60,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Shin",
+        "th": "หน้าแข้ง",
+        "zh": "胫骨",
+        "ko": "정강이",
+        "ja": "すね"
+      },
+      "gloss": {
+        "en": "the front of the lower leg, bone under the skin",
+        "th": "ด้านหน้าของขาช่วงล่าง กระดูกอยู่ใต้ผิวหนัง",
+        "zh": "小腿前侧，骨头紧贴皮肤",
+        "ko": "아래 다리 앞쪽, 뼈가 피부 바로 아래 있는 곳",
+        "ja": "ふくらはぎではなく、骨が皮膚のすぐ下にある前側"
+      },
+      "sources": [
+        "shen-2024-open-tibia",
+        "scheer-2020-ankle-fx",
+        "bergman-2025-ankle-sprain",
+        "raza-2015-compartment"
+      ]
+    },
+    {
+      "card": "fingers",
+      "landmark": "small-joints",
+      "pose": "handsUp",
+      "view": 90,
+      "box": {
+        "w": 36,
+        "h": 36
+      },
+      "name": {
+        "en": "Finger joints",
+        "th": "ข้อนิ้ว",
+        "zh": "指关节",
+        "ko": "손가락 관절",
+        "ja": "指の関節"
+      },
+      "gloss": {
+        "en": "the small joints of the hand",
+        "th": "ข้อเล็กๆ ของมือ",
+        "zh": "手部的小关节",
+        "ko": "손의 작은 관절",
+        "ja": "手の小さな関節"
+      },
+      "sources": [
+        "ramponi-2015-pip",
+        "saitta-2018-pip",
+        "sivakumar-2023-mallet",
+        "yoong-2010-phalangeal"
+      ]
+    }
+  ]
+}

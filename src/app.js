@@ -7,6 +7,8 @@
  *   4. ask the device where it is (panic surface only)
  *   5. copy coordinates on request
  *   6. keep the prep checklist on the reader's device
+ *   7. step a movement forward and back, on request
+ *   8. pin the card beside the notes only while the whole card fits the screen
  *
  * No analytics, no network calls, nothing that runs before the reader acts.
  */
@@ -128,17 +130,27 @@
     var answer = practice.querySelector('.practice-answer');
     var reveal = answer.querySelector('summary');
     var strip = document.querySelector('.strip');
+    var tabs = document.querySelector('.tabs');
     practice.addEventListener('toggle', function () {
       if (!practice.open) {
         answer.open = false;
         return;
       }
-      if (phone.matches && reveal.getBoundingClientRect().bottom > strip.getBoundingClientRect().top) {
-        practice.scrollIntoView({ block: 'start' });
-        if (!practice.querySelector('summary').matches(':focus-visible')) {
-          reveal.scrollIntoView({ block: 'nearest' });
-        }
-      }
+      if (!phone.matches) return;
+      // The band a reader can actually see: under the sticky tabs, over the
+      // fixed strip. Both grow with the text, so both are measured, never
+      // assumed — at 200% the strip is 123px and a 64px scroll-padding left the
+      // Reveal control underneath it.
+      var top = tabs ? tabs.getBoundingClientRect().bottom : 0;
+      var bottom = strip ? strip.getBoundingClientRect().top : window.innerHeight;
+      var box = reveal.getBoundingClientRect();
+      if (box.bottom <= bottom && box.top >= top) return;
+      practice.scrollIntoView({ block: 'start' });
+      box = reveal.getBoundingClientRect();
+      // A flap taller than the band cannot show its own top and its own
+      // control at once. The control wins: it is the way to the answer.
+      if (box.bottom > bottom) window.scrollBy(0, box.bottom - bottom + 8);
+      else if (box.top < top) window.scrollBy(0, box.top - top - 8);
     });
   }
 
@@ -180,7 +192,7 @@
     x0 = null;
     if (!phone.matches || e.touches.length !== 1 ||
         !e.target.closest('.spread') ||
-        e.target.closest('a, button, input, textarea, select, label, .pad, .langs, .practice')) return;
+        e.target.closest('a, button, input, textarea, select, label, .pad, .langs, .practice, .steps')) return;
     var t = e.changedTouches[0];
     x0 = t.clientX; y0 = t.clientY; t0 = Date.now();
   }, { passive: true });
@@ -297,5 +309,68 @@
         fields[0].focus();
       } catch { planStatus.textContent = prep.dataset.clearFailed; }
     });
+  }
+  /* ---- 7. a movement, one frame at a time ----
+     The frames are already on the page as a strip, so a reader with no script
+     sees the whole turn. Here they become a stepper: one frame, a counter, and
+     three buttons. Nothing starts by itself, Play runs through once and stops,
+     and under prefers-reduced-motion the stylesheet removes Play altogether, so
+     the only motion left is the reader's own click. */
+  var stepsEl = document.querySelector('[data-steps]');
+  if (stepsEl) {
+    var stage = stepsEl.querySelector('.steps-stage');
+    var frames = Array.prototype.slice.call(stage.querySelectorAll('.steps-frame'));
+    var counter = stepsEl.querySelector('.steps-count');
+    var stepPrev = stepsEl.querySelector('[data-steps-prev]');
+    var stepPlay = stepsEl.querySelector('[data-steps-play]');
+    var stepNext = stepsEl.querySelector('[data-steps-next]');
+    var at = 0;
+    var timer = null;
+
+    var show = function (i) {
+      at = Math.max(0, Math.min(frames.length - 1, i));
+      frames.forEach(function (frame, k) { frame.classList.toggle('is-current', k === at); });
+      counter.textContent = stepsEl.dataset.count.replace('{n}', at + 1).replace('{m}', frames.length);
+      stepPrev.disabled = at === 0;
+      stepNext.disabled = at === frames.length - 1;
+    };
+    var stop = function () {
+      if (timer === null) return;
+      window.clearInterval(timer);
+      timer = null;
+      stepPlay.textContent = stepsEl.dataset.play;
+    };
+    stepPrev.addEventListener('click', function () { stop(); show(at - 1); });
+    stepNext.addEventListener('click', function () { stop(); show(at + 1); });
+    stepPlay.addEventListener('click', function () {
+      if (timer !== null) { stop(); return; }
+      if (at === frames.length - 1) show(0);
+      stepPlay.textContent = stepsEl.dataset.pause;
+      timer = window.setInterval(function () {
+        if (at === frames.length - 1) { stop(); return; }
+        show(at + 1);
+      }, 900);
+    });
+
+    stepsEl.classList.add('is-live');
+    stepsEl.querySelector('.steps-controls').hidden = false;
+    show(0);
+  }
+
+  /* ---- 8. pin the card only while it fits ----
+     A pinned column taller than the screen never scrolls: its own controls and
+     notes pad sit below the fold with no way to reach them. So the card is
+     pinned only when all of it is on the screen, and the stylesheet leaves it
+     static otherwise — which is also what a reader without this script gets. */
+  var card = document.querySelector('.card');
+  if (card) {
+    var fitCard = function () {
+      card.classList.toggle('can-stick', card.offsetHeight <= window.innerHeight);
+    };
+    fitCard();
+    window.addEventListener('resize', fitCard);
+    /* opening Practice grows the card; the webfont changes its height too */
+    card.addEventListener('toggle', fitCard, true);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCard);
   }
 })();

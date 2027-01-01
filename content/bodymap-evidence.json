@@ -1,0 +1,245 @@
+{
+  "_why": "Back text for the 12 body-map target plates: for each target, two plain sentences on what the evidence documents and one on the claim it does not support, with every sentence resting only on that target's own cited sources.",
+  "evidence": {
+    "eyes": {
+      "basis": {
+        "says": ["ulagantheran-2010-hyphema", "christie-2018-retrobulbar", "burnstine-2002-orbital-floor"],
+        "myth": ["ulagantheran-2010-hyphema", "kuhn-2004-bett", "wang-2023-open-globe-biomech"]
+      },
+      "says": {
+        "en": "In 118 patients with bleeding inside the eye after a blunt injury, 85.4% reached 6/18 vision or better. Two injuries are time-critical: bleeding behind the eye, and a trapped eye muscle that should be repaired within two weeks.",
+        "th": "ในผู้ป่วย 118 รายที่มีเลือดออกในลูกตาหลังถูกกระแทก 85.4% มองเห็นได้ที่ระดับ 6/18 หรือดีกว่า มีสองภาวะที่ต้องรีบดูแล คือเลือดออกด้านหลังลูกตา และกล้ามเนื้อตาที่ถูกหนีบซึ่งควรได้รับการซ่อมแซมภายในสองสัปดาห์",
+        "zh": "118 例眼部受钝击后眼内出血的患者中，85.4% 的视力恢复到 6/18 或更好。有两种情况必须及时处理：眼球后出血，以及被卡住的眼肌，后者应在两周内修复。",
+        "ko": "둔기에 눈 안에 출혈이 생긴 환자 118명 중 85.4%가 시력 6/18 이상을 회복했습니다. 시간이 중요한 손상이 둘 있습니다. 눈 뒤쪽 출혈과, 2주 안에 수술로 고쳐야 하는 갇힌 눈 근육입니다.",
+        "ja": "鈍い力で眼球内に出血した118例のうち、85.4%は視力6/18以上まで回復しました。時間が勝負の損傷が二つあります。眼球の後ろの出血と、2週間以内に修復すべき、挟まった目の筋肉です。"
+      },
+      "myth": {
+        "en": "An eye strike is not a guaranteed instant blinding. Most patients with bleeding inside the eye reached 6/18 or better, and a ruptured globe needs force above a threshold.",
+        "th": "การถูกกระแทกที่ตาไม่ได้ทำให้ตาบอดทันทีเสมอไป ผู้ป่วยที่มีเลือดออกในลูกตาส่วนใหญ่กลับมามองเห็นที่ 6/18 หรือดีกว่า และลูกตาที่แตกต้องใช้แรงเกินระดับหนึ่ง",
+        "zh": "眼部受击并不一定会立刻失明。眼内出血的患者多数视力恢复到 6/18 或更好，而眼球破裂需要超过一定阈值的力。",
+        "ko": "눈을 맞았다고 해서 곧바로 실명하는 것은 아닙니다. 눈 안에 출혈이 생긴 환자 대부분은 시력 6/18 이상을 회복했고, 안구 파열은 일정 수준을 넘는 힘이 있어야 일어납니다.",
+        "ja": "目を打たれても、すぐに失明するとは限りません。眼球内に出血した患者の多くは視力6/18以上まで回復し、眼球破裂には一定の強さを超える力が必要です。"
+      }
+    },
+    "nose": {
+      "basis": {
+        "says": ["kucik-2004-nasal", "paliwoda-2026-nasal"],
+        "myth": ["kucik-2004-nasal", "paliwoda-2026-nasal"]
+      },
+      "says": {
+        "en": "Nasal fractures account for about 40% of facial bone injuries. Treatment is moving toward individual care, with attention to pain during packing and better quality of life after timely treatment.",
+        "th": "กระดูกจมูกหักคิดเป็นประมาณ 40% ของการบาดเจ็บของกระดูกใบหน้า การรักษากำลังเปลี่ยนไปสู่การดูแลเป็นรายบุคคล โดยให้ความสำคัญกับความเจ็บปวดระหว่างการอุดจมูก และคุณภาพชีวิตที่ดีขึ้นเมื่อได้รับการรักษาอย่างทันท่วงที",
+        "zh": "鼻骨骨折约占面部骨折的 40%。治疗正转向因人而异的方式，注意填塞时的疼痛，并及时治疗以改善生活质量。",
+        "ko": "코뼈 골절은 얼굴 뼈 부상의 약 40%를 차지합니다. 치료는 개인별 맞춤으로 가고 있으며, 코 안을 채울 때의 통증에 주의하고 제때 치료하면 삶의 질이 좋아집니다.",
+        "ja": "鼻骨骨折は顔面の骨折の約40%を占めます。治療は個別対応へと向かっており、鼻への詰め物の痛みへの配慮や、早めに治療した場合の生活の質の改善が重視されています。"
+      },
+      "myth": {
+        "en": "These sources contain no study of a nose blow knocking a person out or injuring the brain. They document only how often the bone breaks and how it is treated.",
+        "th": "แหล่งข้อมูลเหล่านี้ไม่มีงานศึกษาเรื่องการชกที่จมูกแล้วทำให้สลบหรือสมองบาดเจ็บ ข้อมูลมีเพียงว่ากระดูกหักบ่อยแค่ไหนและรักษาอย่างไร",
+        "zh": "这些资料中没有关于击打鼻子致人昏倒或损伤大脑的研究。它们只记录了鼻骨骨折的发生频率和治疗方法。",
+        "ko": "이 자료들에는 코를 맞아 기절하거나 뇌가 다치는지에 대한 연구가 없습니다. 자료는 뼈가 얼마나 자주 부러지는지와 어떻게 치료하는지만 기록합니다.",
+        "ja": "これらの文献には、鼻を打たれて気を失う、あるいは脳を損傷するかを調べた研究はありません。記録されているのは、骨がどれくらいの頻度で折れるかと、その治療法だけです。"
+      }
+    },
+    "throat": {
+      "basis": {
+        "says": ["moroco-2023-laryngeal-fx", "schaefer-2014-laryngeal-trauma", "levine-2006-hyoid"],
+        "myth": ["moroco-2023-laryngeal-fx", "schaefer-2014-laryngeal-trauma"]
+      },
+      "says": {
+        "en": "Laryngeal trauma is uncommon but serious: in 4,134 US patients, 85.9% was blunt, with voice change in 41.3% and breathing distress in 16.0%. Doctors call acute laryngeal injury life-threatening and a long-term challenge; hyoid fractures are rare but can threaten the airway.",
+        "th": "การบาดเจ็บของกล่องเสียงพบได้ไม่บ่อยแต่รุนแรง ในผู้ป่วยในสหรัฐ 4,134 ราย 85.9% เกิดจากแรงกระแทก โดยพบเสียงเปลี่ยน 41.3% และหายใจลำบาก 16.0% แพทย์กล่าวว่าการบาดเจ็บของกล่องเสียงแบบเฉียบพลันเป็นภาวะที่คุกคามชีวิตและเป็นความท้าทายในระยะยาว กระดูกไฮออยด์หักพบได้น้อยแต่คุกคามทางเดินหายใจได้",
+        "zh": "喉部外伤不常见但很严重：美国 4,134 例患者中，85.9% 为钝性伤，41.3% 出现声音改变，16.0% 出现呼吸困难。医生称急性喉部损伤危及生命，也是长期的管理难题；舌骨骨折少见，但可能危及气道。",
+        "ko": "후두 손상은 드물지만 심각합니다. 미국 환자 4,134명 중 85.9%가 둔기 손상이었고, 41.3%는 목소리가 변했으며 16.0%는 호흡 곤란을 겪었습니다. 의사들은 급성 후두 손상을 생명을 위협하고 오래 관리해야 하는 문제로 봅니다. 설골 골절은 드물지만 기도를 위협할 수 있습니다.",
+        "ja": "喉頭の外傷は多くはありませんが重篤です。米国の患者4,134人のうち85.9%が鈍的な力によるもので、41.3%に声の変化、16.0%に呼吸困難がみられました。医師は急性の喉頭損傷を生命を脅かすもので、長期的な治療課題だとしており、舌骨骨折はまれですが気道を脅かすことがあります。"
+      },
+      "myth": {
+        "en": "A blow to the throat does not reliably crush the windpipe or suffocate instantly. The documented outcomes are fracture, breathing distress in 16.0% and long-term voice change.",
+        "th": "การถูกกระแทกที่ลำคอไม่ได้ทำให้หลอดลมแตกหรือขาดอากาศทันทีเสมอไป ผลลัพธ์ที่บันทึกไว้คือกระดูกหัก หายใจลำบาก 16.0% และเสียงเปลี่ยนในระยะยาว",
+        "zh": "击打喉咙并不一定会压碎气管或让人立刻窒息。记录在案的结果是骨折、16.0% 的人呼吸困难，以及长期的声音改变。",
+        "ko": "목을 맞았다고 해서 기관지가 으스러지거나 곧바로 질식하는 것은 아닙니다. 기록된 결과는 골절, 16.0%의 호흡 곤란, 장기간의 목소리 변화입니다.",
+        "ja": "喉を打たれても、気管がつぶれたり即座に窒息したりするとは限りません。記録されているのは骨折、16.0%にみられる呼吸困難、そして長期的な声の変化です。"
+      }
+    },
+    "neck-side": {
+      "basis": {
+        "says": ["kharsa-2025-csh", "strasberg-1989-csh", "hartig-2018-css", "thomas-2015-cad", "albuquerque-2011", "biller-2014-aha"],
+        "myth": ["kharsa-2025-csh", "strasberg-1989-csh", "thomas-2015-cad", "albuquerque-2011", "biller-2014-aha"]
+      },
+      "says": {
+        "en": "Carotid sinus syndrome is a diagnosed condition in which stimulating the carotid sinus can cause low blood pressure, a slow heart, brief fainting or rarely cardiac arrest. Neck strain or manipulation is linked to a tear in a neck artery, a recognised cause of stroke; in one series 31% were disabled or died.",
+        "th": "กลุ่มอาการไซนัสคาโรติดเป็นภาวะที่ได้รับการวินิจฉัยแล้ว การกระตุ้นไซนัสคาโรติดอาจทำให้ความดันโลหิตต่ำ หัวใจเต้นช้า เป็นลมชั่วครู่ หรือนานๆ ครั้งอาจหัวใจหยุดเต้น การเกร็งหรือการจัดกระดูกที่คอเชื่อมโยงกับหลอดเลือดแดงที่คอฉีกขาด ซึ่งเป็นสาเหตุของโรคหลอดเลือดสมองที่เป็นที่รู้จัก และในผู้ป่วยกลุ่มหนึ่ง 31% พิการหรือเสียชีวิต",
+        "zh": "颈动脉窦综合征是一种已确诊的疾病，刺激颈动脉窦可导致血压下降、心跳变慢、短暂昏厥，少数情况下心脏骤停。颈部扭伤或被按压掰动与颈部动脉撕裂有关，这是已知的中风原因；在一组病例中，31% 的人残疾或死亡。",
+        "ko": "경동맥동 증후군은 진단된 질환으로, 경동맥동을 자극하면 혈압 저하, 느린 심박, 짧은 실신, 드물게 심정지가 생길 수 있습니다. 목의 부상이나 교정 조작은 목 동맥 파열과 연관되며, 이는 뇌졸중의 알려진 원인입니다. 한 사례군에서는 31%가 장애를 얻거나 사망했습니다.",
+        "ja": "頸動脈洞症候群は診断される病気で、頸動脈洞を刺激すると血圧低下、徐脈、一時的な失神、まれに心停止を起こすことがあります。首の捻挫や手技による矯正は首の動脈の裂傷と関連しており、これは脳卒中の知られた原因です。ある症例群では31%が障害を負うか死亡しました。"
+      },
+      "myth": {
+        "en": "No study shows that a blow to the neck reliably causes fainting in a healthy adult. Carotid sinus syndrome is a diagnosed condition, not a universal reflex; documented harm is a stroke risk, not instant knockout.",
+        "th": "ไม่มีงานศึกษาใดแสดงว่าการกระแทกที่ลำคอทำให้ผู้ใหญ่ที่มีสุขภาพดีเป็นลมได้อย่างแน่นอน กลุ่มอาการไซนัสคาโรติดเป็นภาวะที่ต้องวินิจฉัย ไม่ใช่ปฏิกิริยาสะท้อนที่เกิดกับทุกคน อันตรายที่บันทึกไว้คือความเสี่ยงโรคหลอดเลือดสมอง ไม่ใช่การสลบทันที",
+        "zh": "没有研究表明击打颈部能可靠地让健康成年人昏倒。颈动脉窦综合征是一种需要诊断的疾病，不是人人都会有的反射；记录在案的伤害是中风风险，不是瞬间昏倒。",
+        "ko": "목을 맞으면 건강한 성인이 확실히 기절한다는 연구는 없습니다. 경동맥동 증후군은 진단이 필요한 질환이지 누구에게나 일어나는 반사가 아닙니다. 기록된 피해는 뇌졸중 위험이며, 즉시 기절하는 것이 아닙니다.",
+        "ja": "首を打てば健康な成人が確実に気を失うことを示す研究はありません。頸動脈洞症候群は診断される病気であって、誰にでも起きる反射ではありません。記録された害は脳卒中のリスクで、即座に気絶させることではありません。"
+      }
+    },
+    "jaw-ear": {
+      "basis": {
+        "says": ["afrooz-2015-mandible", "adik-2023-mandible", "long-2025-auricular-hematoma", "sagiv-2018-tympanic"],
+        "myth": ["gottlieb-2022-tmj", "afrooz-2015-mandible", "adik-2023-mandible"]
+      },
+      "says": {
+        "en": "Jaw fractures are four times more common in men, and the angle is one of four parts that make up about two-thirds of all jaw fractures. A blow to the ear can collect blood that must be drained, and in one series 56 of 60 ruptured eardrums healed on their own.",
+        "th": "กระดูกขากรรไกรหักพบในผู้ชายมากกว่าผู้หญิงสี่เท่า และมุมขากรรไกรเป็นหนึ่งในสี่ส่วนที่รวมกันประมาณสองในสามของการหักขากรรไกรทั้งหมด การกระแทกที่หูอาจทำให้เลือดคั่งจนต้องเจาะระบาย และในชุดผู้ป่วยหนึ่ง แก้วหูทะลุ 60 รายมี 56 รายที่หายเอง",
+        "zh": "下颌骨骨折在男性中比女性多四倍，下颌角是构成约三分之二下颌骨折的四个部位之一。耳部受击可能积血，必须引流；在一个病例系列中，60 例鼓膜穿孔有 56 例自行愈合。",
+        "ko": "턱뼈 골절은 남성에서 여성보다 네 배 흔하며, 턱뼈 모서리는 전체 턱뼈 골절의 약 3분의 2를 차지하는 네 부위 중 하나입니다. 귀를 맞으면 피가 고여 빼내야 할 수 있으며, 한 사례군에서 고막이 뚫린 60명 중 56명은 스스로 나았습니다.",
+        "ja": "下顎骨骨折は男性では女性の4倍多く、下顎角は全下顎骨折の約3分の2を占める四つの部位のひとつです。耳を打つと血がたまり、抜く必要があります。ある症例群では、鼓膜が破れた60例のうち56例は自然に治りました。"
+      },
+      "myth": {
+        "en": "A blow to the jaw does not reliably dislocate the jaw joint or cause a knockout. Dislocation is linked to wide mouth opening, and no knockout mechanism is documented.",
+        "th": "การถูกกระแทกที่ขากรรไกรไม่ได้ทำให้ข้อขากรรไกรหลุดหรือทำให้สลบเสมอไป ข้อหลุดเกี่ยวข้องกับการอ้าปากกว้าง และไม่มีกลไกการทำให้สลบที่บันทึกไว้",
+        "zh": "击打下颌并不一定会使下颌关节脱位或让人昏倒。关节脱位与张大口有关，也没有记载任何致人昏倒的机制。",
+        "ko": "턱을 맞았다고 해서 턱관절이 빠지거나 기절하는 것은 아닙니다. 턱관절 탈구는 입을 크게 벌릴 때 생기며, 기절에 이르는 메커니즘은 기록되어 있지 않습니다.",
+        "ja": "顎を打たれても、顎の関節が外れたり気を失ったりするとは限りません。関節が外れるのは口を大きく開いたときで、気絶に至る仕組みは記録されていません。"
+      }
+    },
+    "hair-head": {
+      "basis": {
+        "says": ["tajran-2026-scalp-anatomy", "yoon-2021-scalp", "vander-vorst-2003-skull-fracture"],
+        "myth": ["tajran-2026-scalp-anatomy", "yoon-2021-scalp", "mesfin-2025-dai"]
+      },
+      "says": {
+        "en": "The scalp is a richly vascular five-layer structure, so wounds bleed a lot, and defects over 3 cm may need flap repair. Skull fracture probability can be predicted from the force of impact, with a measured criterion for a 15% or lower chance.",
+        "th": "หนังศีรษะมีหลอดเลือดมากและมีห้าชั้น บาดแผลจึงเลือดออกมาก และแผลที่กว้างเกิน 3 ซม. อาจต้องใช้แผ่นเนื้อเยื่อปิดซ่อม ความน่าจะเป็นของกะโหลกแตกสามารถทำนายได้จากแรงกระแทก โดยมีเกณฑ์ที่วัดได้สำหรับโอกาส 15% หรือต่ำกว่า",
+        "zh": "头皮是血供丰富的五层结构，所以伤口出血多，超过 3 厘米的缺损可能需要皮瓣修复。颅骨骨折的概率可根据冲击力预测，对于 15% 或更低的概率有可测量的判定标准。",
+        "ko": "두피는 혈관이 풍부한 다섯 겹 구조라 상처가 많이 나며, 3cm를 넘는 결손은 피부판으로 고쳐야 할 수 있습니다. 두개골 골절 확률은 충격의 힘으로 예측할 수 있으며, 15% 이하의 확률에 대한 측정 기준이 있습니다.",
+        "ja": "頭皮は血管に富んだ5層の構造なので傷はよく出血し、3センチを超える欠損は組織弁による修復が必要なことがあります。頭蓋骨骨折の確率は衝撃の力から予測でき、15%以下の確率に対する計測された基準があります。"
+      },
+      "myth": {
+        "en": "No study was found on hair pulling as a control method. A knockout is not a harmless brain reset: diffuse axonal injury is multifocal damage seen in severe brain injury.",
+        "th": "ไม่พบงานศึกษาเรื่องการดึงผมเพื่อใช้ควบคุมอีกฝ่าย การสลบไม่ใช่การรีเซ็ตสมองแบบไม่เป็นอันตราย การบาดเจ็บของเส้นใยประสาทแบบกระจายคือความเสียหายหลายจุดที่พบในการบาดเจ็บสมองรุนแรง",
+        "zh": "没有找到关于拉扯头发作为控制手段的研究。昏倒不是无害的大脑重启：弥漫性轴索损伤是严重脑损伤中出现的多灶性损伤。",
+        "ko": "머리카락을 잡아당겨 제압한다는 연구는 발견되지 않았습니다. 기절은 해 없는 뇌의 재시동이 아닙니다. 미만성 축삭 손상은 심한 뇌 손상에서 보이는 여러 곳의 손상입니다.",
+        "ja": "髪を引っ張って制圧することに関する研究は見つかりませんでした。気を失うことは無害な脳のリセットではありません。びまん性軸索損傷は重度の脳損傷でみられる多発性の損傷です。"
+      }
+    },
+    "collarbone": {
+      "basis": {
+        "says": ["robinson-1998-clavicle", "ropars-2017-clavicle", "wasserstein-2016-recurrence"],
+        "myth": ["robinson-1998-clavicle", "ropars-2017-clavicle", "wasserstein-2016-recurrence"]
+      },
+      "says": {
+        "en": "Undisplaced collarbone fractures heal with a benign outlook, while displaced fractures, especially those broken into several pieces, have a higher risk that the bone fails to join. Some badly displaced breaks around the shoulder benefit from early realignment and stabilisation, and shoulder dislocation recurs in 21% after non-surgical care.",
+        "th": "กระดูกไหปลาร้าที่หักโดยไม่ขยับมีแนวโน้มหายดี ส่วนที่ขยับออกจากกัน โดยเฉพาะที่แตกละเอียดเป็นหลายชิ้น มีความเสี่ยงสูงขึ้นที่กระดูกจะไม่เชื่อมติดกัน การหักรอบไหล่ที่ขยับมากบางรายได้ประโยชน์จากการจัดให้ตรงและตรึงแต่เนิ่นๆ และข้อไหล่หลุดเกิดซ้ำใน 21% ของผู้ที่รักษาโดยไม่ผ่าตัด",
+        "zh": "没有移位的锁骨骨折预后良好，而有移位的骨折，尤其是碎成多块的骨折，骨不连的风险更高。一些移位严重的肩部骨折从早期复位和固定中获益，肩关节脱位在非手术治疗后有 21% 会复发。",
+        "ko": "쇄골 골절이 어긋나지 않았을 때는 회복이 대체로 좋지만, 어긋난 골절, 특히 여러 조각으로 부서진 경우는 뼈가 붙지 않을 위험이 더 큽니다. 크게 어긋난 어깨 부위 골절은 이른 정복과 고정이 도움이 되며, 어깨 탈구는 수술 없이 치료한 경우 21%에서 다시 생깁니다.",
+        "ja": "ずれのない鎖骨骨折は経過が良好ですが、ずれた骨折、とくに細かく割れた骨折は骨がつながりにくいリスクが高くなります。大きくずれた肩の骨折は早めの整復と固定が役立つことがあり、肩の脱臼は手術しない治療のあと21%で再発します。"
+      },
+      "myth": {
+        "en": "No study in these sources measures a knockout or nerve strike at the collarbone. They document fracture outcomes and shoulder recurrence only.",
+        "th": "ไม่มีงานศึกษาในแหล่งข้อมูลเหล่านี้ที่วัดการทำให้สลบหรือการโจมตีเส้นประสาทที่กระดูกไหปลาร้า ข้อมูลบันทึกเพียงผลของการหักและอัตราการเกิดซ้ำของข้อไหล่",
+        "zh": "这些资料中没有研究测量击打锁骨致人昏倒或击中神经的效果。它们只记录了骨折的结局和肩关节脱位的复发。",
+        "ko": "이 자료들에서는 쇄골을 쳐서 기절시키거나 신경을 때리는 효과를 측정한 연구가 없습니다. 자료는 골절 결과와 어깨 탈구의 재발만 기록합니다.",
+        "ja": "これらの文献には、鎖骨への打撃で気を失わせる、あるいは神経を狙う効果を測った研究はありません。記録されているのは骨折の経過と肩の脱臼の再発だけです。"
+      }
+    },
+    "solar-plexus": {
+      "basis": {
+        "says": ["pillai-2021-hepatic", "el-matbouly-2016-spleen", "janig-2014-visceral-pain", "fugere-1993-coeliac-block"],
+        "myth": ["fugere-1993-coeliac-block", "janig-2014-visceral-pain"]
+      },
+      "says": {
+        "en": "In blunt abdominal injury the spleen and liver are the organs most often damaged, and the liver is the most common cause of death in such trauma. Visceral pain is distinct from body-surface pain and poorly localised, and coeliac plexus block is a pain-treatment procedure, not a knockout mechanism.",
+        "th": "ในการบาดเจ็บช่องท้องจากแรงกระแทก ม้ามและตับเป็นอวัยวะที่ถูกทำลายบ่อยที่สุด และตับเป็นสาเหตุการเสียชีวิตที่พบบ่อยที่สุดในการบาดเจ็บเช่นนี้ ความปวดจากอวัยวะภายในต่างจากความปวดที่ผิวร่างกายและบอกตำแหน่งได้ไม่ชัดเจน การบล็อกเซลิแอคพลักซัสเป็นการรักษาความปวด ไม่ใช่กลไกที่ทำให้สลบ",
+        "zh": "在腹部钝性伤中，脾和肝是最常受损的器官，而肝是这类创伤中最常见的死亡原因。内脏痛不同于体表疼痛且定位不清，腹腔神经丛阻滞是一种止痛治疗，不是使人昏倒的机制。",
+        "ko": "둔기로 복부를 다쳤을 때 가장 자주 다치는 장기는 비장과 간이며, 간은 이런 외상에서 가장 흔한 사망 원인입니다. 내장 통증은 몸 표면의 통증과 다르고 위치를 잘 모릅니다. 복강 신경총 차단은 통증 치료 시술이지 기절시키는 메커니즘이 아닙니다.",
+        "ja": "腹部を鈍い力で打った外傷では、脾臓と肝臓が最もよく損傷する臓器で、肝臓はこのような外傷で最も多い死亡原因です。内臓の痛みは体表の痛みとは異なり、場所をはっきりしません。腹腔神経叢ブロックは痛みの治療法であって、気絶させる仕組みではありません。"
+      },
+      "myth": {
+        "en": "No study measures incapacitation from a punch to the solar plexus; no duration, probability or mechanism is established. The coeliac plexus literature concerns anaesthetic blocks for chronic pain, not a nerve switch that stops breathing.",
+        "th": "ไม่มีงานศึกษาใดวัดการหมดความสามารถจากการชกที่ลิ้นปี่ ไม่มีระยะเวลา ความน่าจะเป็น หรือกลไกที่ยืนยันได้ งานวิจัยเรื่องเซลิแอคพลักซัสเป็นเรื่องการบล็อกเพื่อระงับปวดเรื้อรัง ไม่ใช่สวิตช์เส้นประสาทที่ทำให้หยุดหายใจ",
+        "zh": "没有研究测量击打上腹部造成的失能；没有确立持续时间、概率或机制。腹腔神经丛的文献讲的是治疗慢性疼痛的阻滞麻醉，不是让人停止呼吸的神经开关。",
+        "ko": "명치를 맞았을 때의 무력화를 측정한 연구는 없습니다. 지속 시간, 확률, 메커니즘 어느 것도 확립되지 않았습니다. 복강 신경총 문헌은 만성 통증을 위한 마취 차단에 관한 것이지, 호흡을 멈추게 하는 신경 스위치가 아닙니다.",
+        "ja": "みぞおちを殴られたときの行動不能を測った研究はありません。持続時間も確率も仕組みも確立していません。腹腔神経叢の文献は慢性痛のための麻酔ブロックに関するもので、呼吸を止める神経のスイッチではありません。"
+      }
+    },
+    "groin": {
+      "basis": {
+        "says": ["mucunguzi-2025-rupture", "dalton-2016-scrotal", "sharp-2013-torsion"],
+        "myth": ["munter-1989-scrotal", "mucunguzi-2025-rupture", "sharp-2013-torsion"]
+      },
+      "says": {
+        "en": "Blunt injury ruptures a testicle in 48 to 60% of cases; in one series, 2 of 44 patients had a testicle removed. Torsion, a twisting of the testicle, has a 4 to 8 hour window before permanent damage, and 42% of boys operated on lose the testicle.",
+        "th": "การบาดเจ็บจากแรงกระแทกทำให้อัณฑะแตกใน 48 ถึง 60% ของกรณี และในผู้ป่วยชุดหนึ่ง 44 รายมี 2 รายที่ต้องผ่าตัดอัณฑะออก การบิดของอัณฑะมีหน้าต่างเวลา 4 ถึง 8 ชั่วโมงก่อนเกิดความเสียหายถาวร และเด็กชายที่ผ่าตัด 42% ต้องเสียอัณฑะ",
+        "zh": "钝性伤导致睾丸破裂的比例为 48% 至 60%；在一组病例中，44 名患者里有 2 名切除了睾丸。睾丸扭转有 4 到 8 小时的窗口期，之后会造成永久损伤，42% 接受手术的男孩失去睾丸。",
+        "ko": "둔기 손상은 48~60%의 경우에서 고환을 파열시키며, 한 사례군에서는 44명 중 2명이 고환을 절제했습니다. 고환이 꼬이는 고환 염전은 영구 손상 전까지 4~8시간의 시간이 있고, 수술받은 남아의 42%가 고환을 잃습니다.",
+        "ja": "鈍い力による外傷では48〜60%の割合で精巣が破裂し、ある症例群では44人中2人が精巣を摘出されました。精巣がねじれる精巣捻転は、永久的な損傷までに4〜8時間の猶予があり、手術を受けた男児の42%が精巣を失います。"
+      },
+      "myth": {
+        "en": "No study measures how long a strike to the groin incapacitates a person. The documented risks are rupture, torsion and loss of a testicle, not shock.",
+        "th": "ไม่มีงานศึกษาใดวัดว่าการกระแทกที่ขาหนีบทำให้คนหมดความสามารถนานแค่ไหน ความเสี่ยงที่บันทึกไว้คือการแตก การบิดตัว และการเสียอัณฑะ ไม่ใช่ช็อก",
+        "zh": "没有研究测量击打腹股沟会使人失去行动能力多久。记录在案的风险是破裂、扭转和失去睾丸，而不是休克。",
+        "ko": "사타구니를 맞았을 때 사람이 얼마나 오래 무력해지는지 측정한 연구는 없습니다. 기록된 위험은 파열, 염전, 고환을 잃는 것이며 쇼크가 아닙니다.",
+        "ja": "股間を打たれて人がどれだけ動けなくなるかを測った研究はありません。記録された危険は破裂、捻転、精巣を失うことであって、ショックではありません。"
+      }
+    },
+    "knee": {
+      "basis": {
+        "says": ["duthon-2015-patellar", "chia-2022-acl", "stannard-2020-popliteal", "wharton-2026-knee-dislocation"],
+        "myth": ["duthon-2015-patellar", "chia-2022-acl", "stannard-2020-popliteal", "wharton-2026-knee-dislocation"]
+      },
+      "says": {
+        "en": "Up to 93% of kneecap dislocations come from a non-contact knee sprain, and over half of anterior cruciate ligament tears in team ball sports are non-contact. Knee dislocation is severe: the artery behind the knee is injured in 7 to 15% of cases, and limb loss is a risk.",
+        "th": "การเคลื่อนของลูกสะบ้าสูงถึง 93% เกิดจากการบาดเจ็บของเข่าที่ไม่มีการปะทะ และการฉีกของเอ็นไขว้หน้าข้อเข่าในกีฬาประเภททีมมากกว่าครึ่งไม่มีการปะทะ ข้อเข่าหลุดเป็นภาวะรุนแรง หลอดเลือดแดงหลังเข่าได้รับบาดเจ็บใน 7 ถึง 15% ของกรณี และมีความเสี่ยงที่จะเสียขา",
+        "zh": "高达 93% 的髌骨脱位来自非接触性膝关节扭伤，团队球类运动中超过一半的前交叉韧带撕裂也是非接触性的。膝关节脱位很严重：7% 至 15% 的病例伤及膝后的动脉，并有失去肢体的风险。",
+        "ko": "무릎뼈 탈구의 최대 93%는 접촉 없는 무릎 염좌로 생기며, 팀 구기 종목의 전방십자인대 파열도 절반 이상이 접촉 없이 일어납니다. 무릎 관절 탈구는 심각합니다. 7~15%에서 무릎 뒤쪽 동맥이 다치고, 다리를 잃을 위험이 있습니다.",
+        "ja": "膝蓋骨の脱臼は最大93%が接触のない膝の捻挫から起こり、チーム球技の前十字靭帯断裂も半数以上が非接触です。膝の脱臼は重篤で、7〜15%の症例で膝の後ろの動脈が損傷し、脚を失う危険があります。"
+      },
+      "myth": {
+        "en": "No study in these sources measures how reliably a blow disables a knee. The literature covers injury mechanisms and the artery risk in dislocation, not a disabling strike.",
+        "th": "ไม่มีงานศึกษาในแหล่งข้อมูลเหล่านี้ที่วัดว่าการกระแทกทำให้เข่าหมดสภาพได้แน่นอนเพียงใด วรรณกรรมครอบคลุมกลไกการบาดเจ็บและความเสี่ยงของหลอดเลือดแดงในข้อหลุด ไม่ใช่การกระแทกที่ทำให้ใช้ขาไม่ได้",
+        "zh": "这些资料中没有研究测量一次打击能多可靠地让膝部失效。文献涵盖的是损伤机制和脱位时的动脉风险，而不是一击致腿失效。",
+        "ko": "이 자료들에는 한 번의 타격이 무릎을 얼마나 확실히 무력화하는지 측정한 연구가 없습니다. 문헌은 손상 기전과 탈구 시 동맥 위험을 다루며, 다리를 못 쓰게 하는 타격은 다루지 않습니다.",
+        "ja": "これらの文献には、一撃で膝をどれだけ確実に使えなくするかを測った研究はありません。文献が扱うのは損傷の仕組みと脱臼時の動脈の危険で、脚を使えなくする打撃ではありません。"
+      }
+    },
+    "shin-instep": {
+      "basis": {
+        "says": ["shen-2024-open-tibia", "raza-2015-compartment"],
+        "myth": ["shen-2024-open-tibia", "raza-2015-compartment", "scheer-2020-ankle-fx", "bergman-2025-ankle-sprain"]
+      },
+      "says": {
+        "en": "The shin bone lies under little soft tissue, so open fractures are relatively common and the best way to fix them is still debated. Acute compartment syndrome, if missed and untreated, can endanger the limb and life.",
+        "th": "กระดูกหน้าแข้งอยู่ใต้เนื้อเยื่ออ่อนเพียงเล็กน้อย กระดูกหักแบบเปิดจึงพบได้ค่อนข้างบ่อย และวิธีตรึงที่ดีที่สุดยังเป็นที่ถกเถียงกันอยู่ ภาวะความดันในช่องกล้ามเนื้อเฉียบพลัน หากตรวจไม่พบและไม่ได้รับการรักษา อาจเป็นอันตรายต่อแขนขาและชีวิต",
+        "zh": "胫骨表面覆盖的软组织很少，所以开放性骨折比较常见，最佳固定方式仍有争论。急性骨筋膜室综合征如果被漏诊且未治疗，可能危及肢体和生命。",
+        "ko": "정강이뼈는 덮고 있는 연조직이 적어 개방성 골절이 비교적 흔하며, 가장 좋은 고정 방법은 아직 논쟁 중입니다. 급성 구획 증후군을 놓쳐 치료하지 않으면 팔다리와 생명이 위험해질 수 있습니다.",
+        "ja": "すねの骨は軟部組織がほとんどなく、開放骨折が比較的よく起こります。最適な固定法はまだ議論されています。急性コンパートメント症候群は見逃して治療しなければ、肢体と命を脅かすことがあります。"
+      },
+      "myth": {
+        "en": "No study in these sources measures a strike to the shin breaking the bone or disabling the leg. They document open fractures, ankle injury and compartment risk only.",
+        "th": "ไม่มีงานศึกษาในแหล่งข้อมูลเหล่านี้ที่วัดการกระแทกที่หน้าแข้งแล้วทำให้กระดูกหักหรือขาใช้ไม่ได้ ข้อมูลบันทึกเพียงกระดูกหักแบบเปิด การบาดเจ็บข้อเท้า และความเสี่ยงของภาวะความดันในช่องกล้ามเนื้อ",
+        "zh": "这些资料中没有研究测量击打胫骨能否致骨折或让腿失效。它们只记录了开放性骨折、踝部损伤和骨筋膜室综合征的风险。",
+        "ko": "이 자료들에는 정강이를 맞아 뼈가 부러지거나 다리를 못 쓰게 되는지 측정한 연구가 없습니다. 자료는 개방성 골절, 발목 손상, 구획 증후군 위험만 기록합니다.",
+        "ja": "これらの文献には、すねを打たれて骨が折れるか、脚が使えなくなるかを測った研究はありません。記録されているのは開放骨折、足首の損傷、コンパートメント症候群の危険だけです。"
+      }
+    },
+    "fingers": {
+      "basis": {
+        "says": ["ramponi-2015-pip", "saitta-2018-pip", "sivakumar-2023-mallet", "yoong-2010-phalangeal"],
+        "myth": ["ramponi-2015-pip", "saitta-2018-pip", "sivakumar-2023-mallet", "yoong-2010-phalangeal"]
+      },
+      "says": {
+        "en": "The middle finger joint is the most commonly dislocated finger joint, often easily put back, though one type can be hard to reduce and may leave deformity. A torn tendon at the fingertip (mallet finger) is common and causes significant lost function if missed, and small bone fractures need an X-ray to guide treatment.",
+        "th": "ข้อกลางนิ้วเป็นข้อนิ้วที่เคลื่อนออกบ่อยที่สุด มักจัดกลับได้ง่าย แต่บางประเภทจัดยากและอาจทิ้งความผิดรูปไว้ เส้นเอ็นปลายนิ้วฉีกขาด (นิ้วปลายงอ) พบบ่อยและทำให้สูญเสียการใช้งานอย่างมากหากตรวจไม่พบ และกระดูกนิ้วหักเล็กๆ ต้องถ่ายเอกซเรย์เพื่อวางแนวการรักษา",
+        "zh": "手指中间的关节是最常脱位的手指关节，通常容易复位，但有一种类型较难复位，可能留下畸形。指尖肌腱撕裂（锤状指）很常见，若被漏诊会造成明显的功能丧失；手指小骨骨折需要 X 光来指导治疗。",
+        "ko": "손가락 가운데 관절은 가장 자주 빠지는 손가락 관절로, 대개 쉽게 되돌아오지만 한 유형은 정복이 어렵고 변형을 남길 수 있습니다. 손끝 힘줄이 끊어지는 망치 손가락은 흔하며 놓치면 기능을 크게 잃습니다. 작은 손가락뼈 골절은 엑스레이로 치료 방향을 정해야 합니다.",
+        "ja": "指の真ん中の関節は最もよく脱臼する指の関節で、多くは簡単に戻せますが、ある型は整復しにくく変形を残すことがあります。指先の腱が切れるマレット指はよく起こり、見逃すと大きな機能障害につながります。指の小さな骨折は治療方針を決めるためにレントゲンが必要です。"
+      },
+      "myth": {
+        "en": "No study in these sources measures how reliably forcing a finger joint disables a hand. They document dislocation, tendon injury and fracture outcomes only.",
+        "th": "ไม่มีงานศึกษาในแหล่งข้อมูลเหล่านี้ที่วัดว่าการบิดข้อนิ้วให้ผิดทิศทำให้มือใช้ไม่ได้แน่นอนเพียงใด ข้อมูลบันทึกเพียงผลของข้อเคลื่อน การบาดเจ็บของเส้นเอ็น และกระดูกหัก",
+        "zh": "这些资料中没有研究测量掰手指关节能多可靠地让手失效。它们只记录了关节脱位、肌腱损伤和骨折的结局。",
+        "ko": "이 자료들에는 손가락 관절을 억지로 꺾어 손을 얼마나 확실히 못 쓰게 하는지 측정한 연구가 없습니다. 자료는 탈구, 힘줄 손상, 골절의 결과만 기록합니다.",
+        "ja": "これらの文献には、指の関節を無理に曲げて手をどれだけ確実に使えなくするかを測った研究はありません。記録されているのは脱臼、腱の損傷、骨折の経過だけです。"
+      }
+    }
+  }
+}

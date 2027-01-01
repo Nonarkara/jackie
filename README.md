@@ -45,6 +45,7 @@ npm run check     # node build.mjs --check   -> fails on dead links,
                   #                            unresolved citations, empty alt
 npm run fonts     # fetch + subset fonts     -> assets/fonts/, src/fonts.css
 npm run shoot     # capture and measure      -> shots/*.png, shots/measure.json
+npm run balance   # the pose and mechanics gate (see below)
 npm run serve     # http://localhost:8080
 ```
 
@@ -90,6 +91,13 @@ navigation, and sources from that list.
 
 ## The research
 
+`npm run balance` (`node tools/balance-check.mjs`) is the gate on the figures.
+It checks that every pose in the rig is a body that could actually stand where
+it is drawn — feet on the floor, nothing below it, weight inside its own base of
+support — and that the three mechanics claims the manual states are true of the
+solver. It also plants eight defects and fails if any of them stops being
+caught, so the gate cannot quietly become decoration.
+
 `research/` holds one bibliography per domain. Each file has the same shape:
 
 - **Verified** — every entry with what was actually opened to confirm it.
@@ -103,6 +111,19 @@ navigation, and sources from that list.
 The rule the research was done under: an entry that cannot be confirmed is
 quarantined, and a field that cannot be confirmed is omitted rather than
 guessed. No invented DOIs, no invented ISBNs, no invented page numbers.
+
+Two surfaces are built from it. `/<lang>/sources/` publishes the works the
+manual actually cites — 61 today, almost all of them behind the body map. The
+research index at `/<lang>/research/` publishes the whole verified corpus: an
+index page listing the thirteen subjects and one page per subject listing its
+works, 1052 distinct works in all. The build fails if the index stops covering
+the corpus or a subject page stops listing its entries, so the surface cannot
+quietly shrink.
+
+A work can belong to two subjects — the same paper is evidence for both "escape"
+and "threat" — so the corpus is a list of (subject, work) pairs and the distinct
+works are fewer than the pairs. Eleven keys are shared today. Headline counts
+count works; per-subject counts count pairs.
 
 `research/emergency-numbers.md` is the same rule applied to the numbers on the
 panic surface: every number printed in `content/site.json` is listed there with
@@ -127,13 +148,65 @@ final fallback that the font gate should never let the browser reach).
 The instrument is `tools/shoot.mjs`. It drives headless Chrome over the
 DevTools Protocol, sets a real viewport with `Emulation.setDeviceMetricsOverride`
 (a `--window-size` capture on macOS is a 500px layout cropped to 390 and is not
-evidence about a phone), captures at 390 / 1024 / 1440, and writes the measured
-numbers — horizontal overflow, tap-target sizes tested by hit-testing rather
-than by bounding box, sticky chrome heights, missing alt text — to
-`shots/measure.json`.
+evidence about a phone), captures at 320 / 390 / 390 at 200% text / 1024 / 1440,
+and writes the measured numbers — horizontal overflow, tap-target sizes tested by
+hit-testing rather than by bounding box, sticky chrome heights, missing alt text
+— to `shots/measure.json`. It also drives the one control that holds state: the
+stepper on `/{lang}/spot/pre-attack/` is clicked through, so a movement that
+starts by itself, a Next that does not move, or a Play that never stops fails
+the run rather than the reader.
+
+Three structural laws are judged as well, because a screenshot cannot show them:
+
+- **A pinned card must fit the screen.** A sticky column taller than the
+  viewport never scrolls, so its own controls and notes pad sit below the fold
+  with no way to reach them. The card is pinned only while it fits; the script
+  measures, and without the script the card is static, which is always safe.
+- **The action must win by 1.5x.** On a card and on the panic surface the type
+  step between the action and the title that names it is measured, so a title
+  set at the same size as the thing to do fails the run.
+- **Every index row carries a summary.** A row without one is a cell eighteen
+  times wider than its content.
+
+And one that a screenshot shows only as "it looks fine":
+
+- **No line of text runs past 75 characters.** The instrument counts the
+  characters on each *rendered* line, at every size, because `65ch` in Jost is
+  not 65 characters — it is 77 to 96 — and a 13 px caption in a column sized for
+  18 px prose runs just as long as body text does. This is what caught the
+  bibliography between 640 and 1023 px, where a single column ran 83 to 126
+  characters a line.
+
+Each of the four was seen red on a planted defect before it was trusted.
 
 The builder does not sign off on the result. A separate agent audits the
 screenshots.
+
+## Figures
+
+The arcade lobby and practice cards use locally shipped 3D game artwork. The technical plates use the measured SVG rig. `src/figures/` resolves a pose on a
+measured rig and lofts it into an SVG, so a plate can be traced to a
+proportion and to a rule in `docs/FIGURE-STYLE.md`. Each family has a review
+sheet that renders it to a PNG, because a drawing nobody has looked at is a
+drawing that is wrong:
+
+    node tools/figure-sheet.mjs      # the FIGURE-STYLE §8 test sheet
+    node tools/bodymap-plates.mjs    # the twelve body-map plates
+    node tools/practice-sheet.mjs    # the three rehearsal scenes
+    node tools/sequence-sheet.mjs    # the frames of a movement, one panel each
+
+`tools/figure-shot.mjs` is the camera they all use, and it is also a gate: it
+fails a plate whose lettering is under 13 px at the displayed size, whose
+lettering falls outside its own viewBox, or whose `url(#id)` reference resolves
+to nothing. The last of those shipped three plates whose shading silently did
+not paint — an unresolved paint server is not an error in SVG, the shape simply
+does not draw.
+
+A movement (`src/figures/sequence.mjs`) is a set of stills from one shared
+viewBox, so the figure stays where it stands while it turns. Without the script
+the frames are a strip; with it, one frame at a time and three controls. Nothing
+plays by itself, and under `prefers-reduced-motion` the Play button is not
+offered at all.
 
 ## Deployment
 

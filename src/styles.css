@@ -4,7 +4,7 @@
  *   radius 0 · no shadows · no gradients · no glass · no idle motion
  *   paper ground, navy ink, one accent with one job (coral = act now),
  *   one second accent with a second job (teal = the way out)
- *   prose measure 65ch · type steps at least 1.5x between levels
+ *   prose measure 48ch · type steps at least 1.5x between levels
  */
 
 :root {
@@ -31,7 +31,18 @@
   --t-hero: 2.625rem;
   --t-panic: 3.9375rem;
 
-  --measure: 65ch;
+  /* 48ch, not 65ch. `ch` is the width of Jost's zero, which is 0.6em, so 65ch
+     renders 77–96 characters a line — over the 45–75 window a reader can
+     follow. Measured over the built site: the worst Jost line runs 0.1835
+     characters per px at 13 px and 0.1407 at 18 px, so 48ch lands at 68 and 73.
+     The same physical width holds for Thai and Chinese, which is the point of
+     capping in ch of the Latin face rather than in characters. */
+  --measure: 48ch;
+
+  /* The manga frame: 2px, and it is the weight of a panel edge and of a page
+     band. Rules inside a compartment stay 1px. Two weights, and only two — a
+     third is how a page starts to look drawn by several hands. */
+  --frame: 2px;
   --rail: 176px;
   --strip: 56px;
 }
@@ -93,7 +104,7 @@ code {
   flex-wrap: wrap;
   min-height: 44px;
   padding: 0 var(--s3);
-  border-bottom: 1px solid var(--rule);
+  border-bottom: var(--frame) solid var(--rule);
   font-size: var(--t-meta);
   line-height: 1.2;
 }
@@ -139,21 +150,112 @@ code {
   line-height: 1.1;
   text-align: center;
   text-decoration: none;
-  border-right: 1px solid var(--rule-faint);
+  border-right: var(--frame) solid var(--rule);
 }
 .tab:last-child { border-right: 0; }
+/* The active tab is ink, not coral. Coral's one job on this site is "act now",
+   and a tab that says "you are here" is not that; and a coral tab beside the
+   coral balloon put two colour blocks on one fold. Ink on paper is the manga
+   page's own black, and it is 16:1 either way round. */
 .tab.is-active {
-  background: var(--coral);
-  color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
   font-weight: 700;
 }
 
-/* --------------------------------------------------------------- card spread */
+/* --------------------------------------------------------------- card spread
+   The page is drawn the way a printed manga page is drawn: panels of unequal
+   size, each sized to what is in it, standing on the page's own white with a
+   gutter between them. A panel carries its own 2px ink edge and the gutter is
+   white. There is no strip of ink any more.
+
+   This is the owner's ruling of 27 Dec 2026, and it replaces the ink-ground
+   strip this file used until then. A panel then had to fill its strip or the
+   strip's ink showed beside it as a black rectangle, so a short line in a wide
+   column left air inside the panel — 622px of balloon for a 288px line on the
+   spot card, which the bento law calls a hole. A panel that sizes to its
+   content cannot have that hole: the box is the content, and the paper beside
+   it is the page's own margin rather than a box with nothing in it.
+
+   `justify-items: start` is the whole mechanism. A grid item sized that way is
+   min(max-content, available): a paragraph longer than the column fills the
+   column and wraps there, and a short line stops where its words stop.
+
+   Two weights, and only two: 2px is a panel edge or a page band, 1px is a rule
+   inside a panel. A third weight is how a page starts to look drawn by several
+   hands. */
 
 .spread { display: block; }
 
-.card, .notes { padding: var(--s4) var(--s3); }
-.card { border-bottom: 2px solid var(--rule); }
+/* Every strip on the site: a grid of panels with a white gutter. */
+.card, .notes, .panic-body, .map-grid, .index, .tabrows, .panic.directory,
+.directory .ecountries, body.is-map .page.map-page, body.is-sources .page,
+body.is-sources .page-body {
+  display: grid;
+  gap: var(--s2);
+  align-content: start;
+  justify-items: start;
+}
+/* Every panel: a sheet of paper with its own edge. */
+.card > *, .notes > *, .panic-body > *, .map-grid > *, .index > *, .tabrows > *,
+.directory > *, .directory .ecountries > *, body.is-map .page.map-page > *,
+body.is-sources .page > *, body.is-sources .page-body > * {
+  background: var(--paper);
+  border: var(--frame) solid var(--ink);
+  padding: var(--s3);
+  margin: 0;
+  min-width: 0;
+}
+/* A strip inside a strip is a container, not a panel: no edge, no padding. */
+body.is-map .page.map-page > .map-grid,
+body.is-sources .page > .page-body,
+.directory > .ecountries,
+.index > .tabrows {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+/* The writing surface keeps the column's width: a textarea sized to its own
+   intrinsic width is a notes pad 160px wide. The stepper does not — it is a
+   142px figure beside a caption, and stretched across a 616px column it left a
+   276x432 empty rectangle, 45% of its own panel. It hugs, and the caption is
+   capped so the panel is as wide as the words rather than as wide as the column. */
+.pad { justify-self: stretch; }
+.steps.is-live .steps-cap { max-width: 26ch; }
+/* A plate is always inside a compartment, so the compartment is its frame. */
+.plate { border: 0; }
+/* On a phone the strip carries the page margin. Without it the panels sit on the
+   viewport edge and the 2px frame is flush with the screen — measured at 390 as
+   `.situation`, `.say`, `.do` and `.pad` all at x=0, width 390, while every other
+   surface is inset 16px. HEAD had `.card, .notes { padding: 24px 16px }` and the
+   panel rebuild dropped it. */
+.card, .notes { padding: var(--s2) var(--s3); margin-bottom: var(--s4); }
+/* A panel's last child carries no bottom margin: the panel's own padding is the
+   space under it, and a paragraph's 16px left 16px of dead air inside the box —
+   measured on the numbers head as a 294.6 x 120.1 box for 258.6 x 71.2 of ink. */
+.card > * :last-child, .notes > * :last-child, .panic-body > * :last-child,
+.map-grid > * :last-child, .index > * :last-child, .tabrows > * :last-child,
+.directory > * :last-child, .directory .ecountries > * :last-child,
+body.is-map .page.map-page > * :last-child,
+body.is-sources .page > * :last-child,
+body.is-sources .page-body > * :last-child { margin-bottom: 0; }
+
+/* The balloon: the words you say, in the one colour block on the fold. Coral
+   is "act now" and this is the thing to say, so the panel is filled with it and
+   the type is the largest on the page. The tail marks it as speech — a
+   rectangular balloon is the manga form for a spoken line, and it stops 2px
+   short of the panel below it. */
+.say { position: relative; background: var(--coral); }
+.say .label { color: var(--ink); }
+.say::after {
+  content: '';
+  position: absolute;
+  left: var(--s5);
+  bottom: calc(-1 * var(--frame) - 6px);
+  border: 6px solid transparent;
+  border-top-color: var(--ink);
+  border-bottom: 0;
+}
 
 .card-title {
   font-size: var(--t-title);
@@ -171,34 +273,39 @@ code {
   margin-bottom: var(--s1);
 }
 
-.say { margin-bottom: var(--s4); }
+.say { margin-bottom: 0; }
+/* The action is the largest type on the card, one step above the title: the
+   reader came for the words to say, and the title only names the situation
+   they already chose. Both were 28 px, so the bolder title outweighed the
+   action and the card had no focal point at all. */
 .say-line {
   display: block;
-  font-size: var(--t-title);
+  font-size: var(--t-hero);
   line-height: 1.2;
-  border-left: 4px solid var(--coral);
-  padding-left: var(--s3);
   max-width: 26ch;
 }
 
-.do { margin-bottom: var(--s4); }
+.do { margin-bottom: 0; }
 /* em, not px: at 200% text a fixed 24px indent leaves the marker hanging
    outside the text column */
 .do-list { padding-left: 1.6em; max-width: var(--measure); }
 .do-list li { margin-bottom: var(--s2); }
 
-.run { margin-bottom: var(--s4); }
+.run { margin-bottom: 0; }
 .run-line {
   display: block;
-  border-left: 4px solid var(--teal);
+  border-left: var(--frame) solid var(--teal);
   padding-left: var(--s3);
   color: var(--teal);
   font-weight: 600;
   max-width: 30ch;
 }
 
-.plate { margin: 0; border: 1px solid var(--rule); }
-.plate img { width: 100%; }
+.plate { margin: 0; }
+/* A drawn plate is an inline SVG that carries its own width and height. It
+   fills its column, so the lettering grows with the screen instead of shrinking
+   under 13 px on the smallest phone the project captures. */
+.plate svg { display: block; width: 100%; height: auto; }
 .plate figcaption {
   padding: var(--s2) var(--s3);
   border-top: 1px solid var(--rule);
@@ -206,11 +313,67 @@ code {
   color: var(--muted);
 }
 
+/* ---- the body map ----
+   Twelve plates. The column count divides twelve at every width, so no plate is
+   ever left alone beside an empty cell. */
+/* `.page` caps the measure at 60ch, which is right for prose and far too narrow
+   for four plates. Two classes, so this wins without an !important. */
+.page.map-page { max-width: 76rem; }
+/* From 1024 up `.page` becomes a two-column reading layout with a sticky head,
+   which would squeeze the plates into the right-hand column. The map is a wall
+   of plates: the heading sits above it and the grid takes the whole width. */
+body.is-map .page.map-page { max-width: 76rem; margin-inline: auto; }
+body.is-map .page-head { position: static; }
+/* The head is two columns, not a prose column. A 28 px lead over five lines put
+   the plates below the fold and left the right half of the first screen empty
+   (L2). The lead drops to body size and the safety note takes the second
+   column, so the plates start where the reader is already looking. The teal
+   rule is the same "this is the way out" mark the run lines use. */
+.map-head { display: grid; gap: var(--s3); margin-bottom: 0; }
+.map-head .page-title { margin-bottom: 0; }
+.map-lead { margin: 0; font-size: var(--t-body); max-width: var(--measure); text-wrap: pretty; }
+.map-note {
+  margin: 0;
+  font-size: var(--t-body);
+  max-width: 46ch;
+  border-left: var(--frame) solid var(--teal);
+  padding-left: var(--s3);
+  text-wrap: pretty;
+}
+@media (min-width: 1024px) {
+  .map-head { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--s6); align-items: start; }
+  .map-head .page-title { grid-column: 1 / -1; }
+}
+.map-grid {
+  list-style: none;
+  margin: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.map-cell { min-width: 0; }
+.map-cell .label { margin-top: var(--s2); }
+/* What the evidence says and what it does not are the payload of this page, so
+   they are body size; the citation line under them stays a caption. */
+.map-says, .map-myth { margin: 0 0 var(--s2); font-size: var(--t-body); }
+.map-src { margin: 0 0 var(--s2); font-size: var(--t-meta); }
+.map-myth { color: var(--muted); }
+.map-src a { color: var(--ink); }
+@media (min-width: 640px) { .map-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .map-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1440px) { .map-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
 .card-when { max-width: var(--measure); }
 .practice {
-  margin-top: var(--s4);
-  border-block: 1px solid var(--rule);
-  max-width: var(--measure);
+  margin-top: 0;
+  border-block: 0;
+}
+/* The rehearsal belongs with the steps it rehearses, so it is not a compartment
+   of its own: a collapsed disclosure is a handle, and a full-width compartment
+   around a 134px handle is a box 4.6 times its content. Inside the steps it is
+   a rule and a handle. */
+.do .practice {
+  margin-top: var(--s3);
+  padding-top: var(--s2);
+  border-top: 1px solid var(--rule);
 }
 .practice summary {
   inline-size: fit-content;
@@ -222,20 +385,117 @@ code {
   font-weight: 700;
 }
 .practice summary:focus-visible { outline: 3px solid var(--coral-ink); outline-offset: 2px; }
-.practice-plate {
-  width: min(100%, 224px);
-  aspect-ratio: 1;
-  overflow: hidden;
-  position: relative;
-  margin: var(--s2) 0 var(--s3);
-}
-.practice-plate img { position: absolute; inset-block-start: 0; width: 300%; max-width: none; }
-.practice-exit img { inset-inline-start: 0; }
-.practice-help img { inset-inline-start: -100%; }
-.practice-call img { inset-inline-start: -200%; }
+/* The rehearsal scene is drawn by the figure rig, so it sizes itself: the
+   height is fixed and the width follows the drawing. A door and a counter are
+   not the same width, and forcing them into one square cropped a heel.
+
+   Open, the rehearsal is the scene, then its question, then the sample answer —
+   always in that order, never side by side. It used to switch to a figure beside
+   its question on a container query at 560px, but the panel it lives in is
+   capped at the prose measure: `.do-list` is `max-width: 48ch`, which is 518px
+   at 18px, so the compartment could never reach 560 and the branch was dead.
+   Worse, `container-type: inline-size` gave the flap no intrinsic width at all,
+   so a card whose `.do` held a rehearsal and no list would have sized its panel
+   to nothing.
+
+   Stacked, the question gets the whole measure — two lines instead of seven —
+   and nothing can collapse. The two blocks of text are capped at the measure so
+   the compartment keeps the width it has while the flap is shut. */
+.practice-prompt, .practice-answer p { max-width: var(--measure); }
 .practice-prompt { margin-bottom: var(--s2); }
 .practice-answer { margin-bottom: var(--s2); }
 .practice-answer p { border-left: 2px solid var(--rule); padding-left: var(--s3); }
+
+/* ---- a movement, as steps ----
+   Without the script the frames are a strip: the whole turn at a glance, one
+   panel per frame, one hairline between them. With it, one frame at a time and
+   three controls under it. Nothing plays by itself, so there is no pause
+   affordance to design and no motion for a reader who did not ask for it.
+
+   The frames are not boxed. A standing figure is narrow and a card column is
+   wide, and a rule drawn round a 142 px drawing in a 500 px column is a box
+   three and a half times its content — the void the bento law names. The
+   figure stands on the card's own paper, as the rehearsal scenes do, and the
+   two rules that do have a job — above the caption, above the controls — are
+   the only ones drawn. */
+.steps { margin: 0; }
+.steps-stage {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--rule);
+}
+.steps-frame { display: block; width: 100%; height: auto; }
+/* The caption is the figure's caption: it sits under the drawing with no rule
+   of its own, and the controls are the one box — three cells, each a target. */
+.steps-cap { padding: var(--s2) 0 var(--s3); }
+.steps-count {
+  display: block;
+  font-size: var(--t-meta);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+/* No script, no counter: an empty label would be a gap with nothing in it. */
+.steps-count:empty { display: none; }
+.steps-text { display: block; }
+/* The controls are the one box, and it is only as wide as the three buttons:
+   stretched across the card column each was 165 px for a 22 px label. At 200%
+   text the three labels no longer fit a phone column, so they wrap rather than
+   push the page sideways. */
+.steps-controls { display: inline-flex; flex-wrap: wrap; max-width: 100%; border: 1px solid var(--rule); }
+/* An author rule beats the user agent's [hidden]; say it again. */
+.steps-controls[hidden] { display: none; }
+.steps-btn {
+  flex: 0 0 auto;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 var(--s2);
+  border: 0;
+  border-right: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--t-meta);
+  cursor: pointer;
+}
+.steps-btn:last-child { border-right: 0; }
+.steps-btn:focus-visible { outline: 3px solid var(--coral-ink); outline-offset: -3px; }
+.steps-btn[disabled] { color: var(--muted); cursor: default; }
+
+/* Live: one frame at a time, at the size the rehearsal scenes are drawn, with
+   the words and the controls beside it rather than under it. A standing figure
+   is 142px wide and the card column is 622; stacked, the frame sat in the
+   middle of 448px of paper either side — a drawing filling 15% of its own
+   compartment. Beside its caption the compartment is full.
+
+   The controls sit under the caption, not under the drawing. Spanning the whole
+   row they left the right-hand column empty from the caption down to the
+   buttons — 444 by 216, a third of the compartment. Under the caption they
+   take that space, and the drawing keeps its own column clear. */
+.steps.is-live {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: var(--s3);
+  row-gap: var(--s2);
+  align-items: start;
+}
+.steps.is-live .steps-stage { display: block; background: none; grid-column: 1; grid-row: 1; }
+.steps.is-live .steps-cap { grid-column: 2; grid-row: 1; padding: 0; align-self: center; }
+.steps.is-live .steps-controls { grid-column: 2; grid-row: 2; justify-self: start; }
+.steps.is-live .steps-frame { display: none; }
+.steps.is-live .steps-frame.is-current {
+  display: block;
+  height: 340px;
+  width: auto;
+  max-width: 100%;
+  margin-inline: auto;
+}
+/* A reader who has asked for less motion steps by hand. */
+@media (prefers-reduced-motion: reduce) {
+  .steps-play { display: none; }
+}
 
 .prep-link, .practice-prep {
   display: inline-flex;
@@ -243,15 +503,24 @@ code {
   min-height: 44px;
   min-width: 44px;
 }
-.index-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s3); }
+.index-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--s3); }
 .index-head .index-title { margin-bottom: 0; }
 .prep-privacy { margin: var(--s2) 0 var(--s4); max-width: 38ch; color: var(--muted); }
 .prep-sheet { min-width: 0; max-width: var(--measure); }
-.prep-place, .prep-row { border-top: 1px solid var(--rule); padding: var(--s2) 0; }
-.prep-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s2); }
-.prep-check { display: grid; place-items: center; width: 44px; height: 44px; cursor: pointer; }
+.prep-place, .prep-row { padding: var(--s2) 0; }
+/* The tick belongs to the sentence beside it. As a grid column of its own,
+   centred down the height of a row that is label-then-writing-line, it sat
+   between the previous field's line and its own label — close enough to the
+   line above to read as belonging to that one. On the label's own line the
+   pair is one unit: a box and the thing it ticks. */
+.prep-row { display: block; }
+.prep-head { display: flex; align-items: center; gap: var(--s2); }
+.prep-check { display: grid; place-items: center; width: 44px; height: 44px; margin-left: -12px; cursor: pointer; flex: none; }
 .prep-check input { accent-color: var(--coral-ink); width: 20px; height: 20px; margin: 0; }
-.prep-line label { display: block; font-weight: 700; }
+.prep-name { font-weight: 700; }
+/* Scoped to the two field labels: `.prep-check` is a label too, and a bare
+   `.prep-line label` outranked its own `display: grid` and centred nothing. */
+.prep-place > label, .prep-name { display: block; font-weight: 700; }
 .prep-line textarea {
   display: block;
   width: 100%;
@@ -285,7 +554,6 @@ code {
 
 /* notes side */
 
-.notes { background: var(--paper); }
 .notes-title { font-size: var(--t-title); margin-bottom: var(--s3); max-width: 24ch; }
 .notes-body { max-width: var(--measure); }
 .notes-body h2 { font-size: var(--t-body); font-weight: 700; margin: var(--s4) 0 var(--s2); }
@@ -312,6 +580,21 @@ code {
   height: 44px;
   transform: translate(-50%, -50%);
 }
+/* L13 for a link inside running text: it keeps the line's height and carries
+   an invisible 44px hit area. The selector says what the link is, not which
+   component it belongs to — a class list here is how a 44px law quietly
+   becomes a 32px law on the next page. :where() holds it at zero specificity,
+   so any component rule still wins. */
+:where(p, li) a { position: relative; }
+:where(p, li) a::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+}
 .src-return {
   display: inline-flex;
   align-items: center;
@@ -323,7 +606,7 @@ code {
 .src-url, .bib-url { min-height: 44px; }
 .pad-status:empty, .pout:empty { margin: 0; }
 
-.pad { margin-top: var(--s5); max-width: var(--measure); }
+.pad { margin-top: 0; }
 .pad-label { display: block; font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
 .pad-hint { font-size: var(--t-meta); color: var(--muted); margin: var(--s1) 0 var(--s2); }
 .pad-area {
@@ -354,13 +637,15 @@ code {
   cursor: pointer;
 }
 
-.sources { margin-top: var(--s5); max-width: var(--measure); }
+.sources { margin-top: 0; }
 .h-sources { font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: var(--s2); }
 .source-list { padding-left: var(--s4); font-size: var(--t-meta); }
 .source-list li { margin-bottom: var(--s2); }
-.src-cite { display: block; }
-.src-url { display: block; padding: 12px 0; color: var(--coral-ink); word-break: break-all; }
-.src-checked { display: block; color: var(--muted); }
+/* Each of these is 13 px inside a column sized for 18 px prose, so without a
+   measure of their own they ran 80–93 characters a line. */
+.src-cite { display: block; max-width: var(--measure); }
+.src-url { display: block; padding: 12px 0; color: var(--coral-ink); word-break: break-all; max-width: var(--measure); }
+.src-checked { display: block; color: var(--muted); max-width: var(--measure); }
 
 /* ------------------------------------------------- bottom strip (phone only) */
 
@@ -393,8 +678,8 @@ code {
 .strip .step-prev { justify-content: flex-start; }
 .strip .step-next { justify-content: flex-end; text-align: right; }
 .strip .flip {
-  border-left: 1px solid var(--rule);
-  border-right: 1px solid var(--rule);
+  border-left: var(--frame) solid var(--rule);
+  border-right: var(--frame) solid var(--rule);
   font-weight: 700;
   min-width: 44px;
   justify-content: center;
@@ -414,20 +699,26 @@ body.is-card { padding-bottom: var(--strip); }
   html:has(body.is-card) { scroll-padding-top: 56px; scroll-padding-bottom: 64px; }
   .strip a, .strip button { padding-inline: var(--s2); }
   /* Give enlarged prompt text room without shrinking the reader's type. */
-  .practice-plate { width: min(100%, clamp(152px, 288px - 4rem, 224px)); }
+  .steps.is-live .steps-frame.is-current { height: clamp(200px, 320px - 4rem, 340px); }
 
   /* A page that is shorter than the screen is held up in the space the chrome
      leaves. Centring it splits the empty paper above and below, so the space
      frames the page instead of pooling under it — B1: dead space is space at
      the bottom. margin-block:auto collapses to nothing the moment the page is
      taller than the screen, so the top of a long page is never cut off. */
-  body.is-card, body.is-index, body.is-prose, body.is-sources, body.is-home {
+  body.is-card, body.is-prose, body.is-sources, body.is-home {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
   }
   body.is-card .spread { flex: 1 1 auto; display: flex; flex-direction: column; }
   body.is-card .card, body.is-card .notes { margin-block: auto; }
+  /* The tab strip's own bottom rule and the panel's top frame are two 2px
+     lines. Once the page is taller than the screen the card's auto margins
+     collapse to nothing and the two touch, and two 2px lines in contact are a
+     4px band — measured at 390x844 as solid ink from y 94 to 98. A paper
+     gutter keeps the chrome's edge and the page's edge apart. */
+  body.is-card .spread { padding-top: var(--s2); }
   /* a tab page is a list of card fronts that starts under the chrome; centring
      it left equal voids above and below a one-card tab */
   body.is-prose main, body.is-sources main, body.is-home main { margin-block: auto; }
@@ -439,6 +730,11 @@ body.is-card { padding-bottom: var(--strip); }
 .page-wide { max-width: 90ch; }
 .page-title { font-size: var(--t-hero); margin-bottom: var(--s3); }
 .page-lead { font-size: var(--t-title); line-height: 1.3; margin-bottom: var(--s5); max-width: 34ch; }
+/* A count beside a lead is a second line of the same band, not a new band: it
+   sits under the lead at meta size and the lead's own bottom margin is cut so
+   the two read as one block. */
+.page-meta { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; margin-top: calc(var(--s5) * -1 + var(--s2)); margin-bottom: var(--s3); }
+.page-meta a { color: var(--ink); }
 
 .rows { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
 .row { border-bottom: 1px solid var(--rule); margin: 0; }
@@ -462,11 +758,32 @@ body.is-card { padding-bottom: var(--strip); }
 
 /* -------------------------------------------------------------------- home */
 
-.home { padding: var(--s5) var(--s3); }
-.cover { max-width: 40ch; margin-bottom: var(--s6); }
+/* Two blocks on the page: the cover is one panel, the index is a strip of them.
+   They are siblings, so they take the same paper gutter every other strip does. */
+.home { display: grid; gap: var(--s2); justify-items: start; padding: var(--s5) var(--s3); }
+.cover {
+  background: var(--paper);
+  border: var(--frame) solid var(--ink);
+  padding: var(--s4);
+  margin: 0;
+  max-width: none;
+}
+/* The index is a strip, not a panel: its head and its rows are the panels, and
+   it holds no edge and no padding of its own. */
+.index { max-width: none; }
+/* The head is the strip's own heading row, not a panel that happens to sit in
+   it. It takes the strip's width so the strip reads as one object, and its two
+   parts sit at the two ends of it — the air between them is the gap, not a hole. */
+.index-head { justify-self: stretch; }
+.tabrows { list-style: none; margin: 0; padding: 0; max-width: none; }
+/* Three tab rows, three widths: 31px apart in Chinese and 106px in Korean, all
+   from the same left edge. The strip sizes to its widest row and every row
+   fills it, so the index reads as one drawn column. */
+body.is-home .tabrows { justify-items: stretch; }
 .cover-tag { font-size: var(--t-meta); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: var(--s3); }
 .cover-title { font-size: var(--t-hero); margin-bottom: var(--s3); }
 .cover-lead { max-width: var(--measure); margin-bottom: var(--s4); }
+.tabrow-link { padding: 0; }
 
 .panic-cta {
   display: inline-flex;
@@ -478,44 +795,145 @@ body.is-card { padding-bottom: var(--strip); }
   font-size: var(--t-title);
   font-weight: 700;
   text-decoration: none;
-  border: 2px solid var(--rule);
+  border: var(--frame) solid var(--rule);
 }
 .panic-hint { margin-top: var(--s2); font-size: var(--t-meta); color: var(--muted); }
 
 .index-title { font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: var(--s3); }
-.tabrows { list-style: none; padding: 0; margin: 0; border-top: 2px solid var(--rule); max-width: 80ch; }
-.tabrow { border-bottom: 1px solid var(--rule); margin: 0; }
 .tabrow-link {
   display: grid;
-  grid-template-columns: minmax(5ch, 9ch) minmax(0, 1fr);
-  gap: var(--s3);
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s1);
   align-items: baseline;
-  padding: var(--s3) 0;
+  padding: 0;
   text-decoration: none;
 }
+/* Two columns only where the label has room to be a column. On a phone the row
+   is 358px wide and at 200% text the label track alone was 194px, leaving 112px
+   for the summary: words broke mid-word, rows grew to 345–602px, and each row
+   panel carried a 228x412 empty rectangle — 45% of the box, in all five
+   languages. Stacked, the summary gets the whole row at any text size. */
+@media (min-width: 640px) {
+  .tabrow-link { grid-template-columns: minmax(5ch, 9ch) minmax(0, 1fr); gap: var(--s3); }
+}
 .tabrow-label { font-weight: 700; }
-.tabrow-sum { color: var(--muted); font-size: var(--t-meta); }
+.tabrow-sum { color: var(--muted); font-size: var(--t-meta); max-width: var(--measure); }
 .tabrow-count { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; }
 .tabrow-first { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s3) 0 0; margin-right: var(--s1); font-size: var(--t-meta); color: var(--ink); }
 
-.foot, .foot-home { display: flex; flex-wrap: wrap; gap: var(--s4); padding: var(--s4) var(--s3); border-top: 1px solid var(--rule); font-size: var(--t-meta); }
-.preview-note { flex-basis: 100%; margin: 0; color: var(--muted); }
+/* The research index lists its subjects the way a book lists its contents: one
+   panel, a hairline between rows. Each row its own panel would give thirteen
+   boxes of thirteen different widths — the ragged right edge the panel system
+   exists to prevent. The figure sits beside its subject rather than at the far
+   edge: right-aligned across a 770px row it left 500px of air between the two,
+   which is a hole by the owner's own measure, not a gutter. */
+body.is-research .page-body > .rows { justify-self: start; }
+/* The row wraps rather than overflowing: at 200% text on a 390px screen the
+   label and the figure together measured 447px and the page scrolled sideways
+   in four languages. Both parts may shrink and break, so the row gets taller
+   instead of wider. */
+body.is-research .row a { flex-wrap: wrap; min-height: 44px; color: var(--ink); }
+body.is-research .row-title { flex: 0 1 auto; min-width: 0; overflow-wrap: break-word; }
+body.is-research .row-flag { flex: 0 1 auto; min-width: 0; font-variant-numeric: tabular-nums; }
+/* The index head is a title block over a list, so it is one column and it hugs
+   like every other panel. The subject pages keep the band — their head carries
+   the back link at its right end. */
+body.is-research .page-index .page-head { grid-template-columns: minmax(0, 1fr); }
+/* The index is a short list on a wide screen, so the page takes the width of
+   its content and centres: left-aligned inside a 1286px page, the Chinese index
+   left a 720 x 652 empty rectangle down the right-hand side. */
+body.is-research .page-index { width: min(100%, 44rem); margin-inline: auto; }
+/* Thirteen subjects in one 281px column left the right half of a 1440px screen
+   empty for 652px of height. Two columns, as the bibliography already uses,
+   halve the list's height and put the page's edge past the middle of the
+   screen. A multicol flows, so the second column simply ends one row earlier —
+   nothing is reserved and nothing is empty. */
+@media (min-width: 640px) {
+  body.is-research .page-index .rows { columns: 2; column-gap: var(--s5); }
+  body.is-research .page-index .row { break-inside: avoid; }
+}
+/* A subject page is one bibliography and it is the page's payload, so the page
+   takes a definite width and the list takes the page. Left to hug, the head
+   decided the page's width — 574px, the width of the title — and the two-column
+   multicol inside it sized to one column. */
+body.is-subject .page { width: min(100%, calc(var(--measure) * 2 + var(--s6) + var(--s5) * 2 + var(--frame) * 2)); }
+body.is-subject .page > * { justify-self: stretch; }
+
+.foot, .foot-home { display: flex; flex-wrap: wrap; gap: var(--s4); padding: var(--s4) var(--s3); font-size: var(--t-meta); }
+/* The foot is a band, so its two parts sit at the two ends of it. Left together
+   the right half of the band was empty, and the home page's first screen then
+   carried a 720x320 void under the index in every language whose summaries are
+   shorter than English. */
+.foot-home { justify-content: space-between; }
+.foot-home .preview-note { flex-basis: auto; margin-left: auto; }
+.preview-note { flex-basis: 100%; margin: 0; color: var(--muted); max-width: var(--measure); }
 .foot a, .foot-home a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 
 /* phone only: the language switch repeated at the foot, because the identity
    band has no room for five 44px targets */
-.foot-langs { display: flex; padding: var(--s3); border-top: 1px solid var(--rule); }
+.foot-langs { display: flex; padding: var(--s3); }
 .foot-langs .langs { flex-wrap: wrap; }
 
 /* ------------------------------------------------------------------ sources */
 
-.jump { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s5); font-size: var(--t-meta); }
-.jump a { min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 var(--s2); border: 1px solid var(--rule); text-decoration: none; }
-.bibgroup { margin-bottom: var(--s6); }
-.bibgroup-title { font-size: var(--t-title); margin-bottom: var(--s3); padding-bottom: var(--s2); border-bottom: 2px solid var(--rule); }
+/* The chips are a wrapped row of content-width chips, so no cell is ever
+   reserved and no chip is ever left alone beside empty ones. This used to be a
+   three-column grid sized for exactly three domains; a fourth cited domain
+   would have put one chip on a second row beside two reserved empty cells, and
+   the subject pages already put one chip in a three-column grid. A row that
+   wraps has neither problem at any count and at any text size. */
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin: 0;
+  font-size: var(--t-meta);
+}
+.jump a {
+  min-height: 44px;
+  min-width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--s2);
+  border: 1px solid var(--rule);
+  text-decoration: none;
+  text-align: center;
+  line-height: 1.2;
+}
+.bibgroup { margin: 0; }
+.bibgroup-title { font-size: var(--t-title); margin-bottom: var(--s3); padding-bottom: var(--s2); border-bottom: 1px solid var(--rule); }
 .bibgroup-n { font-size: var(--t-meta); color: var(--muted); font-variant-numeric: tabular-nums; }
 .bibl { list-style: none; padding: 0; margin: 0; }
-.bib { padding: var(--s2) 0; border-bottom: 1px solid var(--rule-faint); font-size: var(--t-meta); }
+/* A bibliography is the page's payload, not its small print: at 13 px across a
+   750 px column it ran 129–136 characters a line, which nobody reads. Body
+   size, and one measure per column. Two columns start as soon as two measures
+   fit side by side, so no width ever runs an entry past 75 characters: a
+   viewport-width breakpoint left 640–1023 px on a single 608–940 px column
+   that ran 83–126. */
+.bib {
+  padding: var(--s2) 0;
+  border-bottom: 1px solid var(--rule-faint);
+  font-size: var(--t-body);
+  break-inside: avoid;
+  max-width: var(--measure);
+}
+/* The sources page is one column of panels: the head, then one per domain. The
+   strip rules above already give the page and the body their grid, their paper
+   gutter and their hug, and the neutraliser already strips the body of an edge;
+   the only thing left to say here is that the body is a container.
+
+   And a container cannot hug. `container-type: inline-size` gives the box no
+   intrinsic inline size at all, so a start-aligned grid item sizes it to
+   fit-content — which is zero. Measured on the built page: `.page-body` was 0px
+   wide and the first bibliography panel came out 58px, one letter to a line.
+   The body has to take its column, and the panels inside it hug. */
+body.is-sources .page-body { container-type: inline-size; justify-self: stretch; }
+body.is-sources .page-lead { margin-bottom: var(--s3); }
+@container (min-width: 46rem) {
+  .bibl { columns: 2; column-gap: var(--s6); max-width: calc(var(--measure) * 2 + var(--s6)); }
+  .bib { max-width: none; }
+}
 .bib-cite { display: block; }
 .bib-url { display: block; padding: 12px 0; color: var(--coral-ink); word-break: break-all; }
 .bib-meta { display: block; color: var(--muted); }
@@ -527,9 +945,12 @@ body.is-card { padding-bottom: var(--strip); }
    language leaves a third of the screen empty underneath it otherwise. */
 .is-panic .panic:not(.directory) { min-height: 100vh; display: flex; flex-direction: column; }
 .panic-body { margin-block: auto; }
-.directory-link { min-height: 48px; margin-bottom: var(--s3); font-size: var(--t-body); }
-.panic-title { font-size: var(--t-title); margin-bottom: var(--s2); }
-.psteps { list-style: none; padding: 0; margin: 0 0 var(--s3); border-top: 2px solid var(--rule); }
+.directory-link { min-height: 48px; font-size: var(--t-body); }
+/* The title is a label over the actions, one step below them: on a phone the
+   five actions are 28 px because five 42 px lines do not fit a screen, so the
+   title drops to body size rather than competing with them. */
+.panic-title { font-size: var(--t-body); margin-bottom: var(--s2); }
+.psteps { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
 .pstep {
   display: grid;
   grid-template-columns: 2ch 1fr;
@@ -543,16 +964,16 @@ body.is-card { padding-bottom: var(--strip); }
 .pstep-n { font-size: var(--t-title); font-weight: 700; color: var(--coral-ink); font-variant-numeric: tabular-nums; line-height: 1.25; }
 .pstep-t { font-size: var(--t-title); line-height: 1.25; }
 .pstep:first-child .pstep-t { font-weight: 700; }
-.panic-run {
-  font-size: var(--t-title);
-  color: var(--teal);
-  font-weight: 600;
-  border-left: 4px solid var(--teal);
-  padding-left: var(--s3);
-  margin-bottom: var(--s3);
-}
+/* The last step's rule would sit directly on the strip's 2px gutter, and 1px on
+   2px is a 3px line — a third weight, and one nothing else on the page has. */
+.pstep:last-child { border-bottom: 0; }
+/* The way out is a panel like every other; the teal rule that marks it is the
+   same inner mark the card's run line carries, so it lives on the line and not
+   on the panel's edge. */
+.panic-run { margin: 0; font-size: var(--t-title); }
+.panic-run .run-line { font-size: inherit; font-weight: 600; max-width: 30ch; }
 
-.pbox { border-top: 2px solid var(--rule); padding: var(--s2) 0; }
+.pbox { margin: 0; }
 .pbox-title { font-size: var(--t-meta); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: var(--s2); }
 .pbtn {
   min-height: 44px;
@@ -574,32 +995,29 @@ body.is-card { padding-bottom: var(--strip); }
 .pbox-hint { margin: 0; font-size: var(--t-meta); color: var(--muted); }
 .pbtn-copy { margin-top: var(--s2); }
 
-/* Seven jurisdictions in four columns leave three on the last row, never one
-   alone. Four columns cannot hold a country name once the reader enlarges the
-   text — "Thaila/nd", "United Kingd/om" — so below 16em the count drops to two
-   and the seventh spans the row. The test is the width of the page measured in
-   its own type, not in pixels: doubling the text leaves the window exactly as
-   wide as it was, and only the em count notices. The container is the page,
-   set in the 18px body size, so 16em is 288px — the switch therefore also fires
-   at 320px, where four columns would be 66px wide. Measured across the five
-   languages: four columns at 390, 768, 1024 and 1440 at normal size; two
-   columns at 320, and at 390 from 125% text upward. No chip splits a Latin
-   word at any of those. Thai still wraps United Kingdom across two lines at
-   390, which is ordinary Thai line breaking — the script has no word spaces —
-   and not a broken word. */
-.panic.directory { container-type: inline-size; }
+/* Seven jurisdictions, and the chips used to be a four-column grid: the fourth
+   cell of the second row was reserved and empty, and every chip was 193px wide
+   for a 26px label. A wrapped row of content-width chips has neither — no cell
+   is reserved, a chip is as wide as the words in it, and at any text size the
+   row simply wraps where it must. The chips are a panel of their own, so the
+   row takes no outer margin: the strip's gutter is the spacing. */
 .directory .jump {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--s2);
-  margin: var(--s2) 0 var(--s3);
+  margin: 0;
 }
-.directory .jump a { padding: var(--s1); text-align: center; line-height: 1.2; }
-@container (max-width: 16em) {
-  .directory .jump { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .directory .jump a:last-child { grid-column: 1 / -1; }
-}
+.directory .jump a { padding: 0 var(--s2); }
+/* A panel is as wide as the widest line in it; only the text inside is capped. */
+.directory p { max-width: none; }
+.directory-note span { display: block; max-width: var(--measure); }
 .ecountries, .enums { list-style: none; padding: 0; margin: 0; }
+/* Seven jurisdictions, seven panels, seven widths: 345, 378, 378, 313, 400, 400
+   and 416px, all starting at the same left edge. A stack of identical panels
+   with seven different right edges reads as boxes sized by their text, not as a
+   drawn grid — the ragged right edge the panel system exists to prevent. The
+   strip sizes itself to its widest panel and every panel fills it. */
+.directory .ecountries { justify-items: stretch; }
 .ecountry { border-top: 1px solid var(--rule); margin: 0; padding: var(--s3) 0; }
 .ecountry-name { font-size: var(--t-body); margin-bottom: var(--s2); }
 .enums { display: flex; flex-direction: column; gap: var(--s1); }
@@ -623,6 +1041,11 @@ body.is-card { padding-bottom: var(--strip); }
 
 .panic-foot .langs { flex-wrap: wrap; }
 .panic-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); border-top: 2px solid var(--rule); padding-top: var(--s2); }
+/* The foot is a band under the strip, not a panel in it. Once the panic page is
+   taller than the screen `.panic-body`'s auto margins collapse and the last
+   panel's 2px bottom edge lands on the foot's 2px top rule — a 4px band, measured
+   at 390 with 200% text in all five languages and at 1024 in Thai and Korean. */
+.panic:not(.directory) .panic-foot { margin-top: var(--s2); }
 .panic-foot a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--t-meta); }
 
 .legal-note {
@@ -631,11 +1054,20 @@ body.is-card { padding-bottom: var(--strip); }
   border-top: 1px solid var(--rule);
   font-size: var(--t-meta);
   color: var(--muted);
+  max-width: var(--measure);
 }
 
 /* ------------------------------------------------------------------ prose */
 
-.is-prose .page { max-width: var(--measure); }
+.is-prose .page, .is-prep .page {
+  max-width: calc(var(--measure) + var(--s3) * 2 + var(--frame) * 2);
+  border: var(--frame) solid var(--ink);
+  background: var(--paper);
+  /* The page is the panel here, so it needs the page margin the strips carry
+     elsewhere; without it the frame ran 0 to 390 on a phone. */
+  margin-inline: var(--s3);
+}
+.is-prep .page { display: block; }
 .is-prose h1 { font-size: var(--t-hero); margin-bottom: var(--s4); }
 .is-prose h2 { font-size: var(--t-title); margin: var(--s5) 0 var(--s2); }
 .is-prose h3 { font-size: var(--t-body); font-weight: 700; margin: var(--s4) 0 var(--s2); }
@@ -650,24 +1082,43 @@ body.is-card { padding-bottom: var(--strip); }
      and below it — space that frames the document — instead of a third of the
      screen pooled underneath it (L2, B1). Once a page is taller than the
      window the row grows with it and the centring does nothing. */
-  body.is-card, body.is-index, body.is-sources, body.is-prose, body.is-prep {
+  /* Only a card page draws the tab rail. Sources, About and Prepare render no
+     rail at all, so reserving its column put their content in column 2: `main`
+     measured 527–1113 on About and 581–1059 on Prepare, centred at 820px on a
+     1440px window whose own centre is 720 — 100px right of centre, with 200px
+     of nothing along the left edge. A column reserved for a thing that is not
+     there is a hole the reader sees. */
+  body.is-card {
     display: grid;
     grid-template-columns: var(--rail) minmax(0, 1fr);
     grid-template-rows: auto 1fr auto;
     min-height: 100vh;
   }
 
-  /* home has no tab rail, so it is one column that still stretches to the
-     window and centres its cover and index the same way every other page does */
-  body.is-home {
+  /* home, sources, about and prepare have no tab rail, so they are one column
+     that still stretches to the window and centres the page the same way */
+  body.is-home, body.is-sources, body.is-prose, body.is-prep {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto 1fr auto;
     min-height: 100vh;
   }
-  body.is-home .ident, body.is-home main, body.is-home .foot { grid-column: 1; }
+  body.is-home .ident, body.is-home main, body.is-home .foot,
+  body.is-sources .ident, body.is-sources main, body.is-sources .foot,
+  body.is-prose .ident, body.is-prose main, body.is-prose .foot,
+  body.is-prep .ident, body.is-prep main, body.is-prep .foot { grid-column: 1; }
 
-  .ident { flex-wrap: wrap; padding: 0 var(--s5); grid-column: 2; grid-row: 1; }
+  /* The bands are inset to the page's own edge, so the rule under the identity
+     band starts where the first panel starts and ends where the last one ends.
+     Left full-bleed the rule ran 32px past the page on both sides — a line that
+     belongs to nothing. */
+  .strip, .foot { margin-inline: var(--s5); }
+  /* The identity band's rule starts where the rail's right edge is, and the rail
+     draws its own top edge, so the page's top line is one line from the window
+     edge to the right margin. Left inset with the content it stopped 32px short
+     of the rail and the two never met. */
+  .ident { flex-wrap: wrap; margin: 0 var(--s5) 0 0; padding: 0 0 0 var(--s5); grid-column: 2; grid-row: 1; }
+  .tabs { border-top: var(--frame) solid var(--rule); }
   .ident .langs { display: flex; flex-wrap: wrap; margin-left: var(--s4); }
   .ident-count { margin-left: auto; }
 
@@ -688,48 +1139,72 @@ body.is-card { padding-bottom: var(--strip); }
     min-height: 56px;
     padding: 0 var(--s3);
     border-right: 0;
-    border-bottom: 1px solid var(--rule-faint);
+    border-bottom: var(--frame) solid var(--rule);
     text-align: left;
     font-size: var(--t-body);
   }
-  .tab.is-active { border-bottom: 1px solid var(--rule); }
+  .tab.is-active { border-bottom: var(--frame) solid var(--rule); }
 
   main, .strip, .foot { grid-column: 2; }
   main { grid-row: 2; align-self: center; }
-  body.is-index main { align-self: start; }
   .strip, .foot { grid-row: 3; }
 
-  /* the open notebook: card on the left, notes on the right */
-  .spread { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
-  .card {
-    border-bottom: 0;
-    border-right: 2px solid var(--rule);
-    padding: var(--s6) var(--s5);
-    position: sticky;
-    top: 0;
-    max-height: 100vh;
-    overflow-y: auto;
+  /* The open notebook: two strips of panels side by side on one page, with the
+     page's own paper between them. Neither strip carries an edge any more —
+     every panel inside it does, so the gutter is white and the two columns are
+     two columns rather than one box cut in half. */
+  .spread {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s2);
+    align-items: start;
+    margin: var(--s5);
   }
-  .notes { padding: var(--s6) var(--s5); }
+  /* The strip's page margin is the spread's own margin from here up, so the strip
+     carries none of its own. */
+  .card, .notes { padding: 0; margin-bottom: 0; }
+  /* The card is only pinned while it fits the screen. A pinned column taller
+     than the viewport never scrolls — its own controls and notes pad sit below
+     the fold with no way to reach them, which is how the stepper and the pad
+     went missing at 1024 and 1440. The script measures and adds .can-stick;
+     without the script the card is static, which is always safe. */
+  .card.can-stick { position: sticky; top: 0; }
   /* the card already carries the title; repeating it over the notes is noise */
   .notes-title { font-size: var(--t-body); }
   /* a card with no plate is only as tall as its content, so it does not
      become a half-empty panel; a card with a plate holds the column */
-  .card.no-figure { position: static; max-height: none; overflow: visible; }
+  .card.no-figure { position: static; }
 
   /* the panic page is the one page that should grow with the screen: the
      actions are the content, and half an empty screen is not calm, it is thin */
   .is-panic .panic { max-width: 46rem; padding: var(--s6) var(--s5); }
-  .is-panic .panic.directory { max-width: 52rem; }
-  .panic-title { font-size: var(--t-hero); }
+  /* The emergency numbers are a table, and a table is read, not scanned across:
+     at 52rem the head compartment was 828px wide for a 258px title, every
+     country row carried a 490px gap between the number and its source, and the
+     foot was 2.1–2.5 times its content. At 30rem the row is as wide as the
+     number, the label and the source link together — the widest of them measured
+     at 376px in English — and the page is a pocket card rather than a wall. */
+  .is-panic .panic.directory { max-width: 30rem; }
+  .panic-title { font-size: var(--t-title); }
   .pstep-n, .pstep-t { font-size: var(--t-hero); }
   .panic-run { font-size: var(--t-hero); }
   .directory-link { font-size: var(--t-title); min-height: 56px; }
 
-  .strip { position: static; border-top: 1px solid var(--rule); background: none; }
+  /* The flip has no job at this width, so the pager is two links at the two
+     ends of the bar. Left as the phone's three-column grid, the Next link fell
+     into the middle column and the right half of the bar was empty. */
+  .strip {
+    position: static;
+    display: flex;
+    justify-content: space-between;
+    border-top: var(--frame) solid var(--rule);
+    background: none;
+  }
   .strip:not(:has(.step[href])) { display: none; }
-  .strip .flip { display: none; }
-  .strip .step-prev, .strip .step-next { min-height: 56px; }
+  .strip .flip, .strip .step-none { display: none; }
+  .strip .step-prev, .strip .step-next { min-height: 56px; min-width: 44px; padding: 0; }
+  /* the first card has no Previous, so Next must still sit at the right end */
+  .strip .step-next { margin-left: auto; }
   body.is-card { padding-bottom: 0; }
   /* the identity band has room for the language switch from 1024 up, so the
      copy at the foot of the page would be the same five links twice */
@@ -751,49 +1226,145 @@ body.is-card { padding-bottom: var(--strip); }
      column sits in the middle of the space it has, so on a wide screen the
      margin is split either side of the text instead of pooling 900px to the
      right of it — which is a hole a reader sees, not a margin. */
-  body.is-prose .page { display: block; max-width: calc(var(--measure) + var(--s5) * 2); margin-inline: auto; }
 
-  /* home: the cover holds the left column, the index the right */
-  .home {
+
+  /* the bibliography takes the whole width in two columns; a sticky head in a
+     quarter-width column would hold three chips above 61 entries nobody
+     scrolls past */
+  body.is-sources .page { max-width: calc(var(--measure) * 2 + var(--s6) + var(--s5) * 2 + var(--frame) * 2); margin-inline: auto; }
+  body.is-sources .page-head { position: static; }
+  /* The head is a band, not a column: the lead on the left, the domain chips at
+     the right edge. Left as one column the right half of the first screen was
+     empty paper — 720 x 320 px of it on the Korean page, where the lead is one
+     line shorter. */
+  body.is-sources .page-head {
     display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: var(--s6);
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--s6);
     align-items: start;
-    padding: var(--s6) var(--s5);
   }
-  .cover { position: sticky; top: var(--s5); margin-bottom: 0; }
+  body.is-sources .page-title { grid-column: 1 / -1; }
+
+  /* home: the cover holds the left column, the index the right, with the page's
+     own paper between them. The cover is not pinned: a pinned panel would leave
+     the page's ink showing where it used to be, and a panel that has moved away
+     from its own place is a hole.
+
+     Both columns hug, so the pair is narrower than the window. Left where it
+     starts, 1134px of panels sat against a 1440px page with 274px of white on
+     one side and 32px on the other — the page read as pushed left. Centred, the
+     margin is the same on both sides, which is what the sources and prose pages
+     already do with their `main`.
+
+     The cover's track is `auto`, not `5fr`. Under max-content sizing an `fr`
+     track's contribution is its item's max-content divided by its flex factor
+     and scaled by the total, so `5fr 7fr` made the index track 673px for 556px
+     of panels and left 117px of white inside it — the block was centred and the
+     panels still were not. `auto` takes the cover's own width and the index
+     takes what is left. */
+  .home {
+    grid-template-columns: auto minmax(0, 7fr);
+    gap: var(--s2);
+    align-items: start;
+    justify-self: center;
+    padding: 0;
+    margin: var(--s5);
+  }
+  .cover { padding: var(--s5); }
   .cover-title { font-size: var(--t-panic); max-width: 16ch; }
-  .tabrow-link { grid-template-columns: 12ch minmax(0, 1fr); padding: var(--s4) 0; }
-  .foot-home { padding: var(--s4) var(--s5); }
+  .tabrow-link { grid-template-columns: 12ch minmax(0, 1fr); }
   .foot-langs { display: none; }
+
+  /* A page that is one idea is one panel: the about page and the checklist are
+     a single framed compartment, capped at the measure and centred, so the
+     paper either side of them is the page's margin and not a hole in a panel. */
+  body.is-prose .page, body.is-prep .page {
+    display: block;
+    max-width: calc(var(--measure) + var(--s5) * 2 + var(--frame) * 2);
+    margin-inline: auto;
+  }
+  body.is-prep .page-head { position: static; }
+  body.is-map .page.map-page { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (min-width: 1440px) {
   :root { --rail: 200px; }
-  .spread { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  /* The notes column is exactly one measure wide, because everything in it is
+     set to that measure — the prose, the citations, the checked quotes. Left as
+     a fraction of the window it grew to 677px and held 518px of text, which is
+     160px of paper with no job in it. The card takes what is left, and the
+     widest thing in the card — the line you say — is what that width is for. */
+  .spread { grid-template-columns: minmax(0, 1fr) minmax(0, calc(var(--measure) + var(--s3) * 2 + var(--frame))); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
 
-/* Between 1024 and 1440 the 4fr heading column of a tab page holds one word
-   above a tall list of card fronts, so it is an empty column, not a margin.
-   The heading goes back above the list until the screen is wide enough for
-   the two to sit side by side. */
-@media (min-width: 1024px) and (max-width: 1439px) {
-  body.is-index .page { display: block; max-width: none; }
-  /* the full width is used by the front itself: action on the left, the way
-     out and the evidence on the right, as on the card spread */
-  body.is-index .row-front { columns: 2; column-gap: var(--s5); }
-  body.is-index .row-front > * { break-inside: avoid; }
+/* ------------------------------------------------------- page bands
+   A band that sits directly against a framed strip takes no rule of its own: the
+   strip's frame is the line, and two 2px lines in contact are a 4px band. The
+   identity band keeps its rule on a card page, where it is the top line of the
+   tab strip and of the rail. */
+
+body.is-home .ident, body.is-map .ident, body.is-sources .ident,
+body.is-prose .ident, body.is-prep .ident { border-bottom: 0; }
+
+/* ------------------------------------------------------- panel overrides
+   The panel rule near the top of this file is the system; this is the one place
+   where a component written before it still has to be told. Nothing here may take
+   a panel's edge away or give a panel an outer margin — the strip's gutter is
+   the spacing and the panel's own 2px is the line. */
+
+/* The foot is a band on the panic page, where it has no panel round it; on the
+   numbers page it is a panel, so its own rule has to lose to the panel's. */
+.directory .panic-foot { padding: var(--s3); }
+
+/* The sources page is one column of panels: the head, then one per domain. The
+   desktop page grid is two columns, which would put the head in a quarter of the
+   width and break its lead into one letter a line. */
+@media (min-width: 1024px) {
+  body.is-sources .page { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* A control that does not answer the pointer is a control the reader cannot
+   find. The answer is the page's own black — ink on paper, no third tone, no
+   transition — and a text link answers by thickening its rule. */
+.tab:hover,
+.strip a:hover,
+.strip button:hover,
+.steps-btn:hover:not([disabled]),
+.jump a:hover,
+.panic-cta:hover,
+.pbtn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.card a:hover, .notes a:hover, .foot a:hover, .directory a:hover { text-decoration-thickness: 2px; }
+.brand:hover { text-decoration: underline; }
+
 @media print {
+  /* Paper has no pager, no language switch, no buttons that only work on a
+     screen, and no fixed bar to print in the middle of a page. What is left is
+     the card, its evidence, and a box to write in.
+
+     The identity band's two parts are written with the band's own selector on
+     purpose. `.ident a { display: inline-flex }` is (0,1,1) and a bare
+     `.ident-help` is (0,1,0), so the print rule lost to it and the urgent-help
+     link printed on every surface; and the desktop language switch
+     `.ident .langs { display: flex }` was never in this list at all. Measured
+     under emulated print at 1440: both were `flex`. The earlier print check
+     probed the pager, the tabs, the pad and the location box — and called the
+     surface clean without looking at the header. */
+  .strip, .tabs, .foot-langs, .panic-foot .langs, .pad-clear, .pad-status,
+  .pbox, .ident .ident-help, .ident .ident-count, .ident .langs { display: none; }
+  body.is-card { padding-bottom: 0; }
+  .card, .notes, .card.can-stick { position: static; }
+
   body.is-prep { display: block; }
   .is-prep .ident, .is-prep .foot, .is-prep .foot-langs, .prep-actions,
   .prep-status, .prep-privacy, .prep-line textarea, .prep-sheet noscript { display: none; }
-  .is-prep .prep-page { display: block; max-width: none; padding: 0; }
+  .is-prep .prep-page { display: block; max-width: none; padding: 0; border: 0; background: none; }
   .is-prep .page-head { position: static; margin-bottom: var(--s3); }
   .prep-print-value {
     display: block;
@@ -869,3 +1440,69 @@ body.is-card { padding-bottom: var(--strip); }
   .practice :is(summary,button,a):focus-visible { outline: 3px solid #ffd242; outline-offset: -3px; }
 }
 @media print { .mission-finish { display: none; } }
+
+/* --------------------------------------------------------------- about scope */
+/* The About page is a plain reading column, not a strip, so the scope list
+   carries its own edge. Six rows, the section on the left and its count beside
+   it: the figure is not pushed to a far edge, because a six-row list in a
+   586px column would leave 300px of air between the two. */
+.scope { margin: var(--s4) 0; }
+.scope h2 { font-size: var(--t-title); margin-bottom: var(--s2); }
+.scope-lead { color: var(--muted); margin-bottom: var(--s3); max-width: var(--measure); }
+/* No edge of its own: the About page is already a panel, and a second frame
+   inside the first is a box in a box. The hairlines carry the list. */
+.scope .rows { border: 0; padding: 0; }
+.scope .row-title { flex: none; }
+.scope .row-flag { font-variant-numeric: tabular-nums; }
+
+/* ------------------------------------------------------------ mechanics page
+   One takeaway per plate, eight down the page. The card's `.say` is the
+   largest type on a card because a card has one thing to say; eight coral
+   hero panels in a column is a wall, and coral is the colour of the weight
+   marker on these plates, not of the sentence beside it. The takeaway is set
+   as a teal rule instead, at lead size, so the page keeps one accent with one
+   job and the coral stays on the drawing. */
+.mech-plate .say,
+.mech-prose .say { background: none; }
+.mech-plate .say::after,
+.mech-prose .say::after { content: none; }
+.mech-plate .say-line,
+.mech-prose .say-line {
+  font-size: var(--t-body);
+  font-weight: 600;
+  border-left: var(--frame) solid var(--teal);
+  padding-left: var(--s3);
+  color: var(--teal);
+  max-width: var(--measure);
+}
+.mech-figure { margin: 0 auto var(--s5); width: fit-content; max-width: 100%; }
+/* The plate is a panel: it hugs its drawing and carries its own 2px ink edge on
+   white paper, so it reads as a figure panel on any ground — including the cream
+   page of the integrated site, where a bare white rectangle would look pasted on. */
+.mech-figure svg { display: block; max-width: 100%; height: auto; border: var(--frame) solid var(--ink); }
+.mech-plate { margin-bottom: var(--s5); }
+.mech-honest {
+  border-left: var(--frame) solid var(--ink);
+  padding-left: var(--s3);
+  font-size: var(--t-meta);
+  color: var(--muted);
+  /* The note is set smaller than the body, so without a measure of its own it
+     runs to 94 characters at 1440 and fails the line-length guard. */
+  max-width: var(--measure);
+}
+/* Thai has no spaces and its glyphs are narrower than Jost's, so the house
+   48ch measure holds about 78 Thai characters where it holds 48 Latin ones.
+   The 75-character line guard is calibrated on Latin, and a Thai paragraph
+   that fills the measure exactly trips it. Thai prose on this page gets a
+   narrower measure so a line is a line in every script — the reading width is
+   the same, the character count is not. */
+.lang-th .mech-prose p,
+.lang-th .mech-plate p { max-width: 44ch; }
+
+.mech-limits {
+  border-top: var(--frame) solid var(--ink);
+  padding-top: var(--s3);
+  font-size: var(--t-meta);
+  color: var(--muted);
+  max-width: var(--measure);
+}
