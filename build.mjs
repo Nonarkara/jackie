@@ -387,7 +387,7 @@ const pageFoot = (lang, current) => {
 };
 
 /* ---- source list block shared by card pages ---- */
-function sourcesBlock(lang, keys, counts) {
+function sourcesBlock(lang, keys, counts, { notes = true } = {}) {
   const list = keys.map((k) => BIB_BY_KEY.get(k)).filter(Boolean);
   if (!list.length) return '';
   const s = (k) => t(STR.strings, lang)[k] ?? t(STR.strings, 'en')[k];
@@ -400,7 +400,7 @@ ${list
       e.url ? ` <a class="src-url" href="${esc(e.url)}" rel="noopener">${esc(e.url.replace(/^https?:\/\//, ''))}</a>` : ''
     }${Array.from({ length: counts.get(e.key) ?? 0 }, (_, i) =>
       ` <a class="src-return" href="#cite-${esc(e.key)}-${i + 1}">${esc(s('backToCitation'))}${counts.get(e.key) > 1 ? ` ${i + 1}` : ''}</a>`
-    ).join('')}<span class="src-checked">${esc(s('checkedLabel'))}: ${esc(e.checked)}</span></li>`
+    ).join('')}${notes ? `<span class="src-checked">${esc(s('checkedLabel'))}: ${esc(e.checked)}</span>` : ''}</li>`
   )
   .join('\n')}
 </ol>

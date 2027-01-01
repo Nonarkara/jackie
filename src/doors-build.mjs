@@ -599,7 +599,7 @@ ${ident(lang, href, `/${lang}/learn/`, ui(lang, 'backLearn'))}
   <p>${esc(t(MECH.standfirst, lang))}</p>
   ${plates}
   <p class="mech-limits">${esc(t(MECH.limits, lang))}</p>
-  ${sourcesBlock(lang, mechSources(), new Map())}
+  ${sourcesBlock(lang, mechSources(), new Map(), { notes: false })}
 </main>`;
     return shell({
       lang, langs: LANGS,

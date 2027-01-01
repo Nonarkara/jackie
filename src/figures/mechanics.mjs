@@ -222,15 +222,7 @@ export const MECHANICS_PLATES = {
     },
   },
 
-  /**
-   * Push them back, not forward.
-   *
-   * A standing person's weight sits close to their heels: the heel edge of the
-   * base of support is about 7 cm behind the centre of mass, while the toe edge
-   * is about 18 cm in front of it. The same push therefore needs roughly two
-   * and a half times the force to move the weight forward past the toes as it
-   * does to move it back past the heels. Both arrows are drawn to one scale.
-   */
+  /** Being pushed while standing still: the heel edge is a little closer than the toes. Both arrows share one scale. */
   pushBack: {
     figure: 'other',
     extent: (s) => {

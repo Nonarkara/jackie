@@ -23,11 +23,11 @@
     "ko": "누가 밀 때 넘어지지 않는 데 필요한 세 가지. 그림과 숫자는 같은 모델에서 나온다. 근거가 된 연구는 페이지 끝에 있다."
   },
   "limits": {
-    "en": "These numbers describe a body that does not step. A real person steps long before the force that would tip a statue, so none of them predicts a fall. Each foot is drawn as wide as its widest part, which puts the sideways numbers on the high side. The model also places the body's weight slightly higher than published tables do (55–57% of height).",
-    "th": "ตัวเลขเหล่านี้อธิบายร่างกายที่ไม่ก้าวเท้า คนจริงจะก้าวเท้านานก่อนถึงแรงที่ทำให้รูปปั้นล้ม จึงใช้ทำนายการล้มไม่ได้ เท้าแต่ละข้างถูกวาดกว้างเท่าส่วนที่กว้างที่สุด ตัวเลขด้านข้างจึงค่อนไปทางสูง และแบบจำลองวางจุดรวมน้ำหนักไว้สูงกว่าตารางที่ตีพิมพ์เล็กน้อย (55–57% ของส่วนสูง)",
-    "zh": "这些数字描述的是一个不迈步的身体。真人早在达到推倒雕像的力之前就会迈步，所以这些数字都不能预测摔倒。每只脚按最宽处的宽度来画，因此侧向数字偏高。模型算出的重心也比已发表的数据（身高的55–57%）略高。",
-    "ja": "これらの数字は、足を踏み出さない身体のものです。実際の人は、彫像が倒れるほどの力になるずっと前に足を踏み出すので、転倒を予測する数字ではありません。足は最も広い部分の幅で描いているため、横方向の数字は高めです。重心の位置も、発表されている値（身長の55〜57%）よりわずかに高く出ています。",
-    "ko": "이 숫자들은 발을 내딛지 않는 몸에 대한 것이다. 실제 사람은 조각상이 넘어질 힘에 이르기 훨씬 전에 발을 내딛으므로, 넘어짐을 예측하는 숫자가 아니다. 발은 가장 넓은 부분의 너비로 그렸기 때문에 옆 방향 숫자는 높은 편이다. 모델의 무게중심도 발표된 값(키의 55–57%)보다 조금 높다."
+    "en": "These numbers describe a body that does not step. A real person steps long before the force that would tip a statue, so none of them predicts a fall. Each foot is drawn as wide as its widest part, which puts the sideways numbers on the high side. The model also places the body's weight slightly higher than published tables do.",
+    "th": "ตัวเลขเหล่านี้อธิบายร่างกายที่ไม่ก้าวเท้า คนจริงจะก้าวเท้านานก่อนถึงแรงที่ทำให้รูปปั้นล้ม จึงใช้ทำนายการล้มไม่ได้ เท้าแต่ละข้างถูกวาดกว้างเท่าส่วนที่กว้างที่สุด ตัวเลขด้านข้างจึงค่อนไปทางสูง และแบบจำลองวางจุดรวมน้ำหนักไว้สูงกว่าตารางที่ตีพิมพ์เล็กน้อย",
+    "zh": "这些数字描述的是一个不迈步的身体。真人早在达到推倒雕像的力之前就会迈步，所以这些数字都不能预测摔倒。每只脚按最宽处的宽度来画，因此侧向数字偏高。模型算出的重心也比已发表的数据略高。",
+    "ja": "これらの数字は、足を踏み出さない身体のものです。実際の人は、彫像が倒れるほどの力になるずっと前に足を踏み出すので、転倒を予測する数字ではありません。足は最も広い部分の幅で描いているため、横方向の数字は高めです。重心の位置も、発表されている値よりわずかに高く出ています。",
+    "ko": "이 숫자들은 발을 내딛지 않는 몸에 대한 것이다. 실제 사람은 조각상이 넘어질 힘에 이르기 훨씬 전에 발을 내딛으므로, 넘어짐을 예측하는 숫자가 아니다. 발은 가장 넓은 부분의 너비로 그렸기 때문에 옆 방향 숫자는 높은 편이다. 모델의 무게중심도 발표된 값보다 조금 높다."
   },
   "plates": [
     {
@@ -99,7 +99,7 @@
         "th": "เท้าห่างกันมากขึ้น ล้มไปด้านข้างยากขึ้น",
         "zh": "双脚分得越开，越不容易向侧面倒",
         "ja": "足を広げるほど、横には倒れにくい",
-        "ko": "발을 넓게 벌릴수록 옆으로 덜 넘어진다"
+        "ko": "발을 넓게 벌릴수록 옆으로 넘어뜨리기 더 어렵다"
       },
       "body": {
         "en": "Standing square, this body needs a steady {standingSidewaysN} newtons at the shoulder to go over sideways. With the feet wide apart it needs {bracedSidewaysN}: {ratio} times as much, because the sideways margin has gone from {standingArmCm} cm to {bracedArmCm} cm. Pushed forward from behind, nothing changes: {standingForwardN} newtons standing, {bracedForwardN} with the feet apart. That is a body standing still. In a study that nudged people by hand, they lost their balance more often to the side than to the front or back.",
