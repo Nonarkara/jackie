@@ -110,22 +110,23 @@ export function reflexStrip(lang, kind) {
       onset: th ? 'ยังไม่วัด' : 'not measured',
       evidence: th ? 'หลักฐาน: แนวทางจากการสอน' : 'Evidence: coaching tradition',
       do: `<svg viewBox="0 0 120 120" aria-hidden="true">
-        <path d="M10 86c2-16 10-26 24-28 8-1 14 4 16 12v16H16c-4 0-6-2-6 0z" fill="${CREAM}" stroke="${INK}" stroke-width="2"/>
-        <path d="M22 58v-16M32 56v-20M42 58v-16" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
-        <path d="M54 78c10-2 16 6 12 14" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
-        <path d="M78 34c14 6 20 20 14 34-10 4-20-2-22-12" fill="${CREAM}" stroke="${RED}" stroke-width="2"/>
-        <path d="M74 48c-10 0-14 8-8 14" fill="none" stroke="${RED}" stroke-width="3" stroke-linecap="round"/>
-        <path d="M84 42v18M92 46v16M100 52v12" fill="none" stroke="${RED}" stroke-width="3" stroke-linecap="round"/>
-        <path d="M60 28c12-8 28-4 34 8" fill="none" stroke="${INK}" stroke-width="1.6"/>
-        <path d="M90 28l8 8-10 2" fill="none" stroke="${INK}" stroke-width="1.6"/>
+        <rect x="8" y="52" width="46" height="18" rx="9" fill="${CREAM}" stroke="${INK}" stroke-width="2"/>
+        <path d="M50 48c10-2 16 6 14 16-2 8-10 10-16 6" fill="${CREAM}" stroke="${INK}" stroke-width="2"/>
+        <path d="M78 28c16 8 22 24 14 40-12 6-24-2-26-14" fill="${CREAM}" stroke="${RED}" stroke-width="2"/>
+        <path d="M70 46c-12 2-16 12-8 18" fill="none" stroke="${RED}" stroke-width="4" stroke-linecap="round"/>
+        <path d="M86 40c2 10 0 18-6 22M96 46c1 9-1 16-6 20M104 54c0 8-2 14-6 16" fill="none" stroke="${RED}" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M62 58c6 2 8 8 4 12" fill="none" stroke="${INK}" stroke-width="1.2" stroke-dasharray="2 2"/>
+        <path d="M48 24c14-10 32-6 40 8" fill="none" stroke="${INK}" stroke-width="1.8"/>
+        <path d="M84 24l8 8-10 3" fill="none" stroke="${INK}" stroke-width="1.8"/>
       </svg>`,
       mech: `<svg viewBox="0 0 120 120" aria-hidden="true">
-        <path d="M24 90c2-18 14-30 32-30 12 0 22 8 26 20" fill="${CREAM}" stroke="${INK}" stroke-width="2"/>
-        <path d="M70 40c12 2 16 12 10 20" fill="none" stroke="${RED}" stroke-width="3" stroke-linecap="round"/>
-        <path d="M62 36c-8 2-10 10-4 14" fill="none" stroke="${RED}" stroke-width="3" stroke-linecap="round"/>
-        <path d="M78 34v-8" fill="none" stroke="${INK}" stroke-width="1.4"/>
-        <path class="mech-turn" d="M40 36c14-14 36-12 48 4" fill="none" stroke="${INK}" stroke-width="2"/>
-        <path d="M84 32l8 8-10 2" fill="none" stroke="${INK}" stroke-width="1.6"/>
+        <rect x="14" y="58" width="42" height="16" rx="8" fill="${CREAM}" stroke="${INK}" stroke-width="2"/>
+        <path d="M52 54c9-1 14 6 12 14" fill="${CREAM}" stroke="${INK}" stroke-width="2"/>
+        <path d="M74 32c14 6 18 22 10 36" fill="none" stroke="${RED}" stroke-width="4" stroke-linecap="round"/>
+        <path d="M66 48c-10 2-12 12-4 16" fill="none" stroke="${RED}" stroke-width="4" stroke-linecap="round"/>
+        <path d="M58 56h10" stroke="${INK}" stroke-width="1.2" stroke-dasharray="2 2"/>
+        <path class="mech-turn" d="M46 40c8-16 28-18 40-4" fill="none" stroke="${INK}" stroke-width="2"/>
+        <path d="M82 28l8 8-10 2" fill="none" stroke="${INK}" stroke-width="1.8"/>
       </svg>`,
       note: th ? 'หมุนไปทางช่องที่นิ้วโป้งปิดไว้ ไม่มีงานวิจัยวัดการหนีตามทิศ' : 'Turn toward the gap closed by the thumb. No study measured escape by direction.',
     },

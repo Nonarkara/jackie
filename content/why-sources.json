@@ -704,5 +704,71 @@
     "url": "https://www.nhs.uk/conditions/eye-injuries/",
     "supports": "Emergency care after an eye injury for any change in sight, severe eye pain, headache or light sensitivity, nausea or vomiting, inability to move the eye or keep it open, blood from the eye. Do not touch or rub the eye until it is better.",
     "strength": "strong"
+  },
+  {
+    "id": "S92",
+    "citation": "Stewart C, Cornett R, Baker JS, Gu Y, Dutheil F, Ugbolue UC. The role of lower limb kinetics in boxing punches and the impact of fatigue on biomechanical performance. Bioengineering. 2025;12(12):1355.",
+    "url": "https://doi.org/10.3390/bioengineering12121355",
+    "pmid": "41463652",
+    "pmcid": "PMC12729554",
+    "supports": "Ten male amateur boxers: lower-limb force generation, particularly rear-leg drive, contributed to punch force; fatigue reduced punch force. Describes research linking sequential proximal-to-distal activation with greater punch impact.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S93",
+    "citation": "Dinu D, Louis J. Biomechanical analysis of the cross, hook, and uppercut in junior vs. elite boxers: implications for training and talent identification. Front Sports Act Living. 2020;2:598861.",
+    "url": "https://doi.org/10.3389/fspor.2020.598861",
+    "pmid": "33345181",
+    "pmcid": "PMC7739747",
+    "supports": "15 elite and 8 junior boxers. Elite boxers punched with more force and velocity. During the cross, both feet carried ground reaction force, with a larger share on the front foot (60.6% vs 39.4%; 54.1% vs 45.9%). Explains punching as synchronisation of body segments and describes proximal-to-distal sequencing as the usual principle.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S94",
+    "citation": "Rinaldi M, Nasr Y, Atef G, et al. Biomechanical characterization of the Junzuki karate punch: indexes of performance. Eur J Sport Sci. 2018;18(6):796-805.",
+    "url": "https://doi.org/10.1080/17461391.2018.1455899",
+    "pmid": "29609507",
+    "supports": "Nine experienced karate athletes: punch force correlated positively with knee flexion at impact and with leg force. Upper-limb muscles co-activated during the punch. Did not test relaxing the arm and then tensing at impact.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S95",
+    "citation": "Pinto M, Crisóstomo J, Kirk C, Abián-Vicén J, Monteiro L. Influence of anthropometric characteristics and muscle performance on punch impact. Sports. 2025;13(8):281.",
+    "url": "https://doi.org/10.3390/sports13080281",
+    "pmid": "40863790",
+    "pmcid": "PMC12390596",
+    "supports": "69 boxing practitioners: punch impact power correlated positively with height, arm span and body mass. Described effective punching as coordinated upper- and lower-body action.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S96",
+    "citation": "Pinto M, Crisóstomo J, Kirk C, Abián-Vicén J, Monteiro L. Effects of specific training programs on punch performance. Sports. 2026;14(5):194.",
+    "url": "https://doi.org/10.3390/sports14050194",
+    "pmid": "42188570",
+    "pmcid": "PMC13211055",
+    "supports": "31 boxers, eight-week training study: targeted strength and conditioning, particularly rotational training, improved punch impact power. Participants used standardized gloves and hand bandages.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S97",
+    "citation": "Gatt IT, Allen T, Wheat J. Effects of using rigid tape with bandaging techniques on wrist joint motion during boxing shots in elite male athletes. Phys Ther Sport. 2023;61:82-90.",
+    "url": "https://doi.org/10.1016/j.ptsp.2023.03.002",
+    "pmid": "36965458",
+    "supports": "18 elite male boxers: adding rigid tape to bandages reduced wrist motion on impact by an additional 25-30% compared with bandage only. Measured wrist motion, not fracture rates.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S98",
+    "citation": "NHS. Broken arm or wrist. NHS website.",
+    "url": "https://www.nhs.uk/conditions/broken-arm-or-wrist/",
+    "supports": "Seek medical advice as soon as possible for a suspected break. Emergency signs: numbness or tingling, heavy bleeding, bone sticking out, change in colour or shape or odd angle. Support the arm, use a wrapped ice pack for up to 20 minutes every 2 to 3 hours, remove rings if possible.",
+    "strength": "strong"
+  },
+  {
+    "id": "S99",
+    "citation": "NHS. Broken finger or thumb. NHS website.",
+    "url": "https://www.nhs.uk/conditions/broken-finger/",
+    "supports": "A broken finger or thumb is likely to be painful, swollen, bruised and difficult to move. Stop moving it, raise the hand, cover cuts with a clean dressing, remove rings. Go to emergency care if it points at an odd angle, is blue or numb, or bone is visible.",
+    "strength": "strong"
   }
 ]

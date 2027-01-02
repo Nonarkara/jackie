@@ -82,6 +82,13 @@
       '</g>';
   }
 
+  function scaled(p, color, scale) {
+    if (!p) return '';
+    if (!scale || scale === 1) return person(p, color);
+    var fx = (p.lFoot[0] + p.rFoot[0]) / 2;
+    return '<g transform="translate(' + fx + ' 176) scale(' + scale + ') translate(' + (-fx) + ' -176)">' + person(p, color) + '</g>';
+  }
+
   function grip(x, y) {
     return '<g class="grip">' +
       '<circle cx="' + x + '" cy="' + y + '" r="11" fill="none" stroke="' + INK + '" stroke-width="3"/>' +
@@ -239,6 +246,11 @@
       { d: pose('stand', 170, 1), grips: [], arrow: [196, 70, 236, 70] },
       { d: pose('stand', 170, 1), grips: [], arrow: null }
     ],
+    space: [
+      { d: pose('guard', 96, 1), a: pose('stand', 230, -1), dScale: 0.86, aScale: 1.12, gap: [130, 196, 150], say: true, grips: [], arrow: null },
+      { d: pose('stand', 88, 1), a: pose('stand', 250, -1), dScale: 0.86, aScale: 1.12, prop: 'chair', grips: [], arrow: null },
+      { d: pose('run', 58, -1), a: pose('stand', 250, -1), dScale: 0.86, aScale: 1.12, prop: 'chair', exit: true, grips: [], arrow: [100, 150, 28, 150] }
+    ],
     blinkdrill: [
       { d: pose('guard', 108, 1), a: pose('stand', 236, -1), watch: true, grips: [], arrow: null },
       { d: pose('guard', 96, 1), a: pose('reach', 214, -1), foam: true, eye: true, grips: [], arrow: [118, 150, 68, 150] },
@@ -276,9 +288,9 @@
       html += person(prev.d, INK, 0.18);
     }
     if (fr.light) html += light(fr.light[0], fr.light[1]);
-    if (a) html += person(a, CORAL);
+    if (a) html += scaled(a, CORAL, fr.aScale);
     if (a2) html += person(a2, CORAL);
-    html += person(d, INK);
+    html += scaled(d, INK, fr.dScale);
     if (fr.extra === 'stick' && a) html += stick(a.rHand[0], a.rHand[1], -1);
     if (fr.prop === 'knife' && a) html += '<rect x="' + (a.lHand[0] - 4) + '" y="' + (a.lHand[1] - 18) + '" width="6" height="28" fill="' + CORAL + '"/>';
     if (fr.prop === 'bottle' && a) html += '<rect x="' + (a.lHand[0] - 5) + '" y="' + (a.lHand[1] - 22) + '" width="8" height="26" rx="2" fill="' + CORAL + '"/>';
@@ -287,6 +299,8 @@
     if (fr.foam && a) html += '<rect x="' + (a.lHand[0] - 46) + '" y="' + (a.lHand[1] - 5) + '" width="46" height="10" rx="5" fill="' + PAPER + '" stroke="' + CORAL + '" stroke-width="2"/>';
     if (fr.eye && d) html += '<g class="rig-eye"><ellipse cx="' + d.head[0] + '" cy="16" rx="10" ry="6" fill="' + PAPER + '" stroke="' + INK + '" stroke-width="1.5"/><circle cx="' + d.head[0] + '" cy="16" r="2.5" fill="' + INK + '"/></g>';
     if (fr.exit) html += '<rect x="18" y="78" width="22" height="48" fill="none" stroke="' + INK + '" stroke-width="2"/><circle cx="34" cy="104" r="2" fill="' + INK + '"/>';
+    if (fr.gap) html += '<path d="M' + fr.gap[0] + ' ' + fr.gap[2] + ' H' + fr.gap[1] + '" stroke="' + SIGNAL + '" stroke-width="4"/><path d="M' + (fr.gap[0] + 8) + ' ' + (fr.gap[2] - 6) + ' L' + fr.gap[0] + ' ' + fr.gap[2] + ' L' + (fr.gap[0] + 8) + ' ' + (fr.gap[2] + 6) + '" fill="none" stroke="' + INK + '" stroke-width="2"/><path d="M' + (fr.gap[1] - 8) + ' ' + (fr.gap[2] - 6) + ' L' + fr.gap[1] + ' ' + fr.gap[2] + ' L' + (fr.gap[1] - 8) + ' ' + (fr.gap[2] + 6) + '" fill="none" stroke="' + INK + '" stroke-width="2"/>';
+    if (fr.say && d) html += '<text x="' + (d.head[0] - 8) + '" y="22" font-size="12" font-weight="700" fill="' + INK + '">Help!</text>';
     if (fr.prop === 'bystander') html += person(pose('stand', 150, -1), '#8b93a7');
     if (fr.prop === 'bag') html += '<rect x="118" y="100" width="22" height="28" fill="' + INK + '"/>';
     if (fr.prop === 'bagdown') html += '<rect x="168" y="158" width="28" height="18" fill="' + INK + '"/>';

@@ -397,8 +397,8 @@ ${ident(lang, (id) => `/${id}/someone/${place.id}/`, `/${lang}/someone/`, ui(lan
   }
 
   function learnIndex(lang) {
-    const chapters = [...SYSTEM.chapters, { id: 'why', title: WHY_CHAPTER.title }, { id: 'cant-run', title: CANT.title }, { id: 'body', title: { en: 'Body map', th: 'แผนที่ร่างกาย' } }, { id: 'blink', title: { en: 'Blinking when a punch comes', th: 'กะพริบตาเมื่อหมัดมา' } }].map((ch, i) => {
-      const n = ch.id === 'why' ? WHY_CHAPTER.principles.length : ch.id === 'cant-run' ? CANT.entries.length : ch.id === 'body' ? 4 : ch.id === 'blink' ? 3 : SYSTEM.items.filter((item) => item.chapter === ch.id).length;
+    const chapters = [...SYSTEM.chapters, { id: 'why', title: WHY_CHAPTER.title }, { id: 'cant-run', title: CANT.title }, { id: 'body', title: { en: 'Body map', th: 'แผนที่ร่างกาย' } }, { id: 'blink', title: { en: 'Blinking when a punch comes', th: 'กะพริบตาเมื่อหมัดมา' } }, { id: 'space', title: { en: 'Less strength? Make space, not punches', th: 'แรงน้อยกว่า? หาช่องออก อย่าต่อยสวน' } }].map((ch, i) => {
+      const n = ch.id === 'why' ? WHY_CHAPTER.principles.length : ch.id === 'cant-run' ? CANT.entries.length : ch.id === 'body' ? 4 : ch.id === 'blink' || ch.id === 'space' ? 3 : SYSTEM.items.filter((item) => item.chapter === ch.id).length;
       return `<li><a class="pick" href="/${lang}/learn/${esc(ch.id)}/" data-chapter="${esc(ch.id)}"><span class="seq-n">${i + 1}</span>${sign(lang, ch.title)}<span class="learn-count" data-progress-for="${esc(ch.id)}">${n}</span></a></li>`;
     }).join('');
     const body = `
@@ -585,6 +585,7 @@ ${ident(lang, (id) => `/${id}/learn/why/`, `/${lang}/learn/`, ui(lang, 'backLear
 ${ident(lang, (id) => lessonHref(id, item.id), `/${lang}/learn/${item.chapter}/`, t(chapter.title, lang))}
 <main class="page">
   ${moveArticle(lang, move)}
+  ${item.id === 'new:bigger-person' ? `<p><a class="way-link" href="/${lang}/learn/space/">${ARROW}${lang === 'th' ? 'แรงน้อยกว่า? หาช่องออก อย่าต่อยสวน' : 'Less strength? Make space, not punches'}</a></p>` : ''}
   <p><button type="button" class="mark-read" data-mark-read data-lesson="${esc(item.id)}" data-done="${esc(ui(lang, 'markedRead'))}">${esc(ui(lang, 'markRead'))}</button></p>
 </main>`;
     return shell({
@@ -633,6 +634,7 @@ ${ident(lang, (id) => `/${id}/learn/cant-run/`, `/${lang}/learn/`, ui(lang, 'bac
   <p class="sign-pair" lang="${lang === 'th' ? 'en' : 'th'}">${esc(leadPair)}</p>
   ${CANT.entries.map((entry) => entryBlock(lang, entry)).join('\n')}
   <p class="law">${esc(law)}</p>
+  <p><a class="way-link" href="/${lang}/learn/space/">${ARROW}${lang === 'th' ? 'แรงน้อยกว่า? หาช่องออก อย่าต่อยสวน' : 'Less strength? Make space, not punches'}</a></p>
   <p><a class="way-link" href="/${lang}/learn/why/sources/">${ARROW}${lang === 'th' ? 'ที่มา' : 'Sources'}</a></p>
 </main>`;
     return shell({
@@ -742,6 +744,59 @@ ${ident(lang, (id) => `/${id}/learn/blink/`, `/${lang}/learn/`, ui(lang, 'backLe
     });
   }
 
+  function spacePage(lang) {
+    const th = lang === 'th';
+    // Thai awaits native review.
+    const enSteps = [
+      'Keep some distance, with your hands raised in front of you. Say loudly "Don\'t come closer!" and shout "Help!"',
+      'Put a bag, chair, or table between you. Stand with your feet apart so you stay balanced.',
+      'If there is a gap, leave and go to other people. Only if you cannot get away, push the other person away with open hands to create space, then leave.',
+    ];
+    const thSteps = [
+      'รักษาระยะห่างและยกมือไว้ข้างหน้า พูดเสียงดังว่า "อย่าเข้ามา!" แล้วตะโกน "ช่วยด้วย!"',
+      'ใช้กระเป๋า เก้าอี้ หรือโต๊ะ กั้นระหว่างคุณกับเขา ยืนแยกเท้าให้พอดีเพื่อทรงตัว',
+      'มีช่องเมื่อไร รีบออกไปหาผู้คน ถ้าออกไปไม่ได้จริง ๆ ให้ใช้ฝ่ามือดันออกเพื่อให้มีช่อง แล้วรีบออกไป',
+    ];
+    const steps = th ? thSteps : enSteps;
+    const move = {
+      title: th ? 'แรงน้อยกว่า? หาช่องออก อย่าต่อยสวน' : 'Less strength? Make space, not punches',
+      steps,
+      stepPairs: enSteps.map((en, i) => ({ en, th: thSteps[i] })),
+      animation: 'space',
+    };
+    const why = th
+      ? 'แรงของการต่อยมาจากทั้งตัว ขา ลำตัว และแขนทำงานร่วมกัน [S92][S95] แต่ขนาดตัวและพละกำลังก็ยังสำคัญ คนที่ตัวใหญ่และหนักกว่ามักต่อยได้แรงกว่า [S14][S95] ถ้าเราแรงน้อยกว่า การอยู่ต่อยกันทำให้เรายังอยู่ในระยะที่อีกฝ่ายเอื้อมถึง การรักษาระยะและใช้สิ่งของกั้นจึงดีกว่าการแลกหมัด และช่วยให้มือของอีกฝ่ายอยู่ห่างออกไป การยืนให้ทรงตัวช่วยให้ขยับได้เมื่อมีช่อง [S12] การใช้มือเปล่าต่อยอาจทำให้กระดูกมือของเราเองหัก จากการศึกษาหนึ่ง ผู้ป่วยที่ตรวจภาพหลังตั้งใจต่อยมีกระดูกหัก 41% [S16] การใช้ฝ่ามือดันออกมีไว้เพื่อหาโอกาสหนีเท่านั้น และงานวิจัยที่นี่ไม่ได้ทดสอบวิธีดันนี้'
+      : 'Punching force comes from the whole body: legs, trunk, and arms work together [S92][S95]. Body size and strength still matter. A bigger, heavier person can usually hit harder [S14][S95]. If you are less strong, staying to trade punches keeps you within the other person\'s reach. Distance and a barrier beat trading punches, because they keep that person\'s hands farther from you. Balanced feet help you move when a gap opens [S12]. A bare-handed punch can break your own hand: in one study, 41% of imaged patients with intentional punch injuries had a fracture [S16]. Pushing away with open hands is only for making a chance to leave. The studies here did not test that move.';
+    const body = `
+${ident(lang, (id) => `/${id}/learn/space/`, `/${lang}/learn/`, ui(lang, 'backLearn'))}
+<main class="page">
+  <h1>${sign(lang, { en: 'Less strength? Make space, not punches', th: 'แรงน้อยกว่า? หาช่องออก อย่าต่อยสวน' })}</h1>
+  <p>${esc(th ? 'หน้านี้ไม่สอนการต่อย เป้าหมายคือหาระยะ สิ่งกั้น และทางออก' : 'This page does not teach punching. The aim is distance, a barrier, and a way out.')}</p>
+  ${rigBlock(lang, move)}
+  <p class="dont">${esc(th ? 'อย่าอยู่ต่อยกันต่อ และไม่ต้องพิสูจน์ว่าตัวเองแข็งแรง การใช้มือเปล่าต่อยอาจทำให้กระดูกมือของเราเองหักได้' : 'Don\'t stay to trade punches, and don\'t try to prove you are strong. Punching with a bare hand can break your own hand.')}</p>
+  <section class="why-works">
+    <h2>${sign(lang, uiTexts('whyWorks'))}</h2>
+    <p class="why-rating">${esc(ui(lang, 'evidenceModerate'))}</p>
+    <p>${citeText(lang, why)}</p>
+  </section>
+  <p>${citeText(lang, th ? 'ถ้ามือ นิ้ว หรือข้อมือเจ็บ บวม ช้ำ หรือขยับยาก ให้พบแพทย์โดยเร็ว แยกกระดูกหักกับเคล็ดได้ยากถ้าไม่มีเอกซเรย์ [S98][S99]' : 'If your hand, finger, or wrist is painful, swollen, bruised, or hard to move, see a doctor as soon as possible. A break is hard to tell from a sprain without an X-ray. [S98][S99]').replace('[1]', '[6]').replace('[2]', '[7]')}</p>
+  <p>${citeText(lang, th ? 'ระหว่างรอ ให้ส่วนที่เจ็บอยู่นิ่ง ยกมือขึ้น และประคบเย็นที่ห่อผ้าไม่เกิน 20 นาที ทุก 2 ถึง 3 ชั่วโมง ถอดแหวนถ้าทำได้ เพราะมืออาจบวม [S98][S99]' : 'While waiting, keep the injured part still, raise the hand, and use an ice pack wrapped in cloth for up to 20 minutes every 2 to 3 hours. Remove rings if you can, because the hand may swell. [S98][S99]').replace('[1]', '[6]').replace('[2]', '[7]')}</p>
+  <p>${citeText(lang, th ? 'โทร 1669 ถ้ามือหรือนิ้วผิดรูป เขียว ชา หรือมีกระดูกโผล่ [S98][S99]' : 'Call 1669 if the hand or finger is at an odd angle, turns blue, feels numb, or bone is visible. [S98][S99]').replace('[1]', '[6]').replace('[2]', '[7]')}</p>
+  <p><a class="way-link" href="/${lang}/learn/cant-run/">${ARROW}${th ? 'เมื่อหนีไม่ได้' : 'When you can\'t run'}</a></p>
+  <p><a class="way-link" href="/${lang}/learn/why/sources/">${ARROW}${th ? 'ที่มา' : 'Sources'}</a></p>
+</main>`;
+    return shell({
+      lang, langs: LANGS,
+      title: `${th ? 'แรงน้อยกว่า? หาช่องออก อย่าต่อยสวน' : 'Less strength? Make space, not punches'} · ${s(lang, 'siteName')}`,
+      description: 'Less strength? Make space, not punches',
+      body,
+      canonical: `${ORIGIN}/${lang}/learn/space/`,
+      hreflangs: LANGS.map((l) => ({ lang: l.id, href: `${ORIGIN}/${l.id}/learn/space/` })),
+      bodyClass: 'is-learn',
+      langHref: (l) => `/${l.id}/learn/space/`,
+    });
+  }
+
   function bottlePage(lang) {
     const th = lang === 'th';
     const steps = th
@@ -844,6 +899,7 @@ ${ident(lang, (id) => `/${id}/someone/group/`, `/${lang}/someone/`, ui(lang, 'ba
       writeFile(path.join(DIST, lang, 'learn', 'cant-run', 'index.html'), cantRunPage(lang));
       writeFile(path.join(DIST, lang, 'learn', 'body', 'index.html'), bodyMapPage(lang));
       writeFile(path.join(DIST, lang, 'learn', 'blink', 'index.html'), blinkPage(lang));
+      writeFile(path.join(DIST, lang, 'learn', 'space', 'index.html'), spacePage(lang));
       writeFile(path.join(DIST, lang, 'now', 'bottle', 'index.html'), bottlePage(lang));
       writeFile(path.join(DIST, lang, 'someone', 'group', 'index.html'), groupPage(lang));
       for (const item of SYSTEM.items) {

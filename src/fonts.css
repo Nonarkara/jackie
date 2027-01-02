@@ -5,7 +5,7 @@
   font-weight: 400 700;
   font-display: swap;
   src: url("/assets/fonts/jost.woff2") format("woff2");
-  unicode-range: U+0020-0022, U+0025-005D, U+005F, U+0061-007D, U+00A7, U+00AE, U+00B7, U+00E1, U+00E9-00EA, U+00ED, U+00F6, U+00FC, U+0105, U+0131, U+0142, U+2013-2014, U+2019, U+201C-201D;
+  unicode-range: U+0020-0022, U+0025-005D, U+005F, U+0061-007D, U+00A7, U+00AE, U+00B7, U+00E1, U+00E9-00EA, U+00ED, U+00F3, U+00F6, U+00FC, U+0105, U+0131, U+0142, U+2013-2014, U+2019, U+201C-201D;
 }
 
 @font-face {
