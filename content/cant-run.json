@@ -1,0 +1,108 @@
+{
+  "_note": "Thai awaits native review. From the 2 January 2027 When you can't run draft. No move here is claimed to guarantee safety.",
+  "title": {
+    "en": "When you can't run",
+    "th": "เมื่อหนีไม่ได้"
+  },
+  "lead": {
+    "en": "Running is best. If you can't run, protect yourself. Against a knife, distance and a barrier beat any technique. A chair, table, bag, or door between you and the blade means the knife cannot reach you. Never grab the blade.",
+    "th": "การหนีดีที่สุด ถ้าหนีไม่ได้ ให้ป้องกันตัว เมื่อเจอมีด ระยะห่างและสิ่งกีดขวางดีกว่าท่าใด ๆ เก้าอี้ โต๊ะ กระเป๋า หรือประตูที่กั้นระหว่างคุณกับใบมีด ทำให้มีดเอื้อมไม่ถึง อย่าจับใบมีด"
+  },
+  "law": {
+    "en": "Section 68 of the Thai Criminal Code allows defence of yourself or another person against imminent danger from an unlawful attack, if what you do is reasonable in the circumstances. Courts decide each case on its facts. This is not legal advice.",
+    "th": "มาตรา 68 แห่งประมวลกฎหมายอาญา ให้ป้องกันตนเองหรือผู้อื่นจากภยันตรายซึ่งเกิดจากการประทุษร้ายอันละเมิดต่อกฎหมายและเป็นภยันตรายที่ใกล้จะถึงได้ หากกระทำพอสมควรแก่เหตุ ศาลดูข้อเท็จจริงเป็นรายคดี ข้อความนี้ไม่ใช่คำแนะนำทางกฎหมาย"
+  },
+  "entries": [
+    {
+      "id": "knife",
+      "animation": "knife",
+      "rating": "moderate",
+      "sources": ["S59", "S87", "S33"],
+      "title": { "en": "Knife: put something between you", "th": "มีด: ใช้ของกั้นไว้" },
+      "steps": {
+        "en": ["Step back. Do not grab the blade.", "Put a chair, table, bag, or door between you and the knife.", "Keep the barrier there and move toward people."],
+        "th": ["ถอยออก อย่าจับใบมีด", "เอาเก้าอี้ โต๊ะ กระเป๋า หรือประตู กั้นระหว่างคุณกับมีด", "คงสิ่งกีดขวางไว้ แล้วไปทางที่มีคน"]
+      },
+      "dont": { "en": "Don't grab the blade or try to take the knife.", "th": "อย่าจับใบมีด และอย่าพยายามแย่งมีด" },
+      "why": {
+        "en": "Police advice is to flee and call for help [S59]. A barrier is coaching tradition plus the reach of the arm. Grabbing the knife is very difficult, and hands often meet the blade [S87].",
+        "th": "คำแนะนำของตำรวจคือหนีและโทรขอความช่วยเหลือ [S59] สิ่งกีดขวางเป็นแนวทางจากการสอน บวกกับระยะเอื้อมของแขน การแย่งมีดทำได้ยาก และมือมักไปโดนใบมีด [S87]"
+      }
+    },
+    {
+      "id": "protect",
+      "animation": "protect",
+      "rating": "moderate",
+      "sources": ["S52", "S21", "S22"],
+      "title": { "en": "Protect what matters most", "th": "ป้องส่วนที่สำคัญที่สุด" },
+      "steps": {
+        "en": ["Protect your head, neck, and chest first.", "Cover your head with your arms.", "Turn side-on and step away."],
+        "th": ["ป้องศีรษะ คอ และหน้าอกก่อน", "ยกแขนบังศีรษะ", "หันข้างแล้วก้าวออก"]
+      },
+      "why": {
+        "en": "In one homicide series the left chest was the most injured area, and neck vessel injury caused 20% of deaths [S52]. Head rotation drives brain injury [S21][S22]. Turning side-on is coaching tradition.",
+        "th": "ในชุดคดีฆาตกรรมหนึ่ง หน้าอกซ้ายเป็นบริเวณที่บาดเจ็บมากที่สุด และการบาดเจ็บของหลอดเลือดที่คอเป็นเหตุตาย 20% [S52] การหมุนของศีรษะเป็นปัจจัยหลักของการบาดเจ็บที่สมอง [S21][S22] การหันข้างเป็นแนวทางจากการสอน"
+      }
+    },
+    {
+      "id": "bottle",
+      "animation": "bottle",
+      "rating": "moderate",
+      "sources": ["S54", "S21", "S22"],
+      "title": { "en": "Bottle or stick: cover and move", "th": "ขวดหรือไม้: บังแล้วขยับออก" },
+      "steps": {
+        "en": ["Cover your head and move away.", "Put furniture between you.", "Leave when you can. Don't stand still."],
+        "th": ["บังศีรษะแล้วขยับออก", "ใช้เฟอร์นิเจอร์กั้น", "ออกไปเมื่อทำได้ อย่ายืนนิ่ง"]
+      },
+      "why": {
+        "en": "A bottle can injure even if it does not break [S54]. Covering the head is coaching tradition built on how the brain is injured [S21][S22].",
+        "th": "ขวดทำร้ายได้แม้ยังไม่แตก [S54] การบังศีรษะเป็นแนวทางจากการสอน ซึ่งอิงกับกลไกการบาดเจ็บของสมอง [S21][S22]"
+      }
+    },
+    {
+      "id": "standup",
+      "animation": "standup",
+      "rating": "tradition",
+      "sources": ["S37", "S38"],
+      "title": { "en": "Knocked down: get up and get away", "th": "ล้มลง: ลุกขึ้นแล้วออกไป" },
+      "steps": {
+        "en": ["Keep an arm up to protect your head.", "Put one hand on the ground and one foot under you.", "Stand facing the danger and move away."],
+        "th": ["ยกแขนป้องศีรษะ", "วางมือหนึ่งบนพื้นและเท้าหนึ่งใต้ตัว", "ลุกขึ้นโดยหันหน้าเข้าหาอันตราย แล้วขยับออก"]
+      },
+      "why": {
+        "en": "This way of getting up is coaching tradition. No study tested it for self-defence. Judo breakfall research is about falling, not about this stand-up [S37][S38].",
+        "th": "วิธีลุกแบบนี้เป็นแนวทางจากการสอน ยังไม่มีงานวิจัยที่ทดสอบเพื่อการป้องกันตัว งานวิจัยการล้มในยูโดเป็นเรื่องการล้ม ไม่ใช่การลุกแบบนี้ [S37][S38]"
+      }
+    },
+    {
+      "id": "press",
+      "animation": "press",
+      "rating": "strong",
+      "sources": ["S56", "S57"],
+      "title": { "en": "After a stab or cut", "th": "หลังถูกแทงหรือถูกบาด" },
+      "steps": {
+        "en": ["Press firmly on the wound with a clean cloth.", "If something is stuck in the wound, don't pull it out. Press on either side.", "Call 1669."],
+        "th": ["ใช้ผ้าสะอาดกดแผลให้แน่น", "ถ้ามีของปักคาอยู่ อย่าดึงออก ให้กดข้าง ๆ", "โทร 1669"]
+      },
+      "why": {
+        "en": "Firm pressure is the main way to stop most bleeding [S57]. If an object is stuck, do not take it out and do not press on it; press on either side [S56].",
+        "th": "การกดให้แน่นเป็นวิธีหลักในการห้ามเลือดส่วนใหญ่ [S57] ถ้ามีของปักคา อย่าดึงออกและอย่ากดลงบนของนั้น ให้กดข้าง ๆ [S56]"
+      }
+    },
+    {
+      "id": "give",
+      "animation": "give",
+      "rating": "weak",
+      "sources": ["S87", "S01", "S03"],
+      "title": { "en": "Give up things", "th": "ยอมเสียของ" },
+      "steps": {
+        "en": ["If someone wants your phone, bag, or money, don't fight for it.", "Put it down and step back. Don't step closer.", "Move away toward people."],
+        "th": ["ถ้ามีคนต้องการโทรศัพท์ กระเป๋า หรือเงิน อย่าสู้เพื่อของนั้น", "วางลงแล้วถอย อย่าก้าวเข้าไปใกล้", "ถอยไปทางที่มีคน"]
+      },
+      "why": {
+        "en": "Guidance says let them leave with the property [S87]. A struggle favours the stronger grip [S01][S03].",
+        "th": "คำแนะนำคือปล่อยให้เขาไปพร้อมของ [S87] การแย่งกันเอื้อต่อคนที่แรงบีบมากกว่า [S01][S03]"
+      }
+    }
+  ]
+}

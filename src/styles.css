@@ -991,6 +991,9 @@ body.is-doors .foot-langs { display: none; }
 .why-principle { margin: 0 0 var(--s5); max-width: var(--measure); }
 .why-principle h2 { display: flex; gap: var(--s2); align-items: baseline; margin: 0 0 var(--s2); }
 .why-principle p { margin: 0 0 var(--s3); }
+.body-map { width: min(100%, 220px); height: auto; display: block; margin: 0 0 var(--s3); }
+.reflex-graphic { width: 100%; max-width: 320px; height: auto; display: block; margin: 0 0 var(--s2); }
+.run-cue { font-weight: 700; }
 .why-source-list { padding-left: var(--s4); }
 .why-source-list li { margin: 0 0 var(--s4); }
 .why-source-list p { margin: 0 0 var(--s1); }

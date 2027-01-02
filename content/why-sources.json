@@ -388,5 +388,289 @@
     "pmid": "38794955",
     "supports": "Strong evidence that participants in women's self-defence training reported fewer attempted and completed rapes than controls; programme-level evidence.",
     "strength": "strong"
+  },
+  {
+    "id": "S51",
+    "citation": "Laing AJ, Sendall MC, Barker R. Alcohol-related violence presenting to the emergency department: is 'glassing' the big issue? Emerg Med Australas. 2013;25(6):550-557.",
+    "url": "https://doi.org/10.1111/1742-6723.12136",
+    "pmid": "24118859",
+    "supports": "4,629 alcohol-related violence ED presentations in Queensland, 1999-2011; 9% of alcohol-related assault injuries were glassings; bottles were the glass object in 75% overall (licensed venues: drinking glass 44%, bottle 45%). The press release (EurekAlert/Medical Xpress) adds that the head and face were the most frequently injured region in alcohol-related violence, 54% of presentations; that 54% is for all alcohol-related violence, not glassings alone.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S52",
+    "citation": "Handlos P, et al. Review of patterns in homicides by sharp force: one institution's experience. Forensic Sci Med Pathol. 2023.",
+    "url": "https://doi.org/10.1007/s12024-023-00576-8",
+    "pmid": "36763090",
+    "pmcid": "PMC10752844",
+    "supports": "71 sharp-force homicides, Ostrava 2008-2020. Most often injured area: left chest (49%). Causes of death: hemorrhagic shock 33%, fatal heart injury 27%, neck vessel injury 20%, thoracic vascular injury 13%, abdominal vascular 3%, extremity vascular 3%. Sharp-force defensive wounds in 54% (85% when more than 10 wounds), most often left hands and forearms. Blunt-force defensive wounds (back of hand, ulnar forearm) in 23%.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S53",
+    "citation": "A Swedish nationwide forensic study of the manner of death in single stab injuries to the trunk. Forensic Sci Int. 2024;355:111910.",
+    "url": "https://doi.org/10.1016/j.forsciint.2023.111910",
+    "pmid": "38096751",
+    "supports": "94 homicides and 45 suicides (2010-2021) died from a single stab injury to the trunk; shows one trunk stab can be fatal. Bibliographic record and abstract checked; full text not read.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S54",
+    "citation": "Nentwig C, Steinhoff S, Adamec J, Kunz SN. Head/skull injury potential of empty 0.5-l beer glass bottles vs. 0.33-l Coke bottles. Int J Legal Med. 2021;135. Erratum 2023 (force plate calibration).",
+    "url": "https://doi.org/10.1007/s00414-021-02562-7",
+    "pmid": "33783605",
+    "pmcid": "PMC8354923",
+    "supports": "Dummy-skull tests: both bottle types can fracture facial bones; cranial fractures primarily not expected; bottles can cause severe blunt and sharp injuries. Bottles were struck repeatedly until they broke, and unbroken bottles transferred the highest forces, consistent with an intact bottle remaining usable. Force values not used because of the 2023 erratum.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S55",
+    "citation": "Zheng A, Wang H, Xiong J. Advances in junctional hemorrhage control methods. Trauma Surg Acute Care Open. 2026.",
+    "url": "https://doi.org/10.1136/tsaco-2026-002452",
+    "pmcid": "PMC13872137",
+    "supports": "Uncontrolled major hemorrhage is the leading cause of preventable death after trauma; junctional injuries (groin, neck, axilla) are hard to control because they are not compressible like limbs and a tourniquet cannot be applied in the usual way.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S56",
+    "citation": "NHS. Cuts and grazes. NHS website (page last reviewed 2 April 2026).",
+    "url": "https://www.nhs.uk/conditions/Cuts-and-grazes/",
+    "supports": "Press on the wound with a clean folded cloth; if something is stuck in the wound do not take it out, do not press on it, press firmly either side; add another cloth on top if blood soaks through; emergency care if bleeding cannot be stopped, blood spurts, numbness, or something stuck in the cut.",
+    "strength": "strong"
+  },
+  {
+    "id": "S57",
+    "citation": "Australian and New Zealand Committee on Resuscitation (ANZCOR). Guideline 9.1.1: First aid for management of bleeding.",
+    "url": "https://www.anzcor.org/home/first-aid/guideline-9-1-1-first-aid-for-management-of-bleeding",
+    "supports": "Firm pressure on or around the wound is the most effective way to stop most bleeding; in life-threatening bleeding, control of bleeding takes priority; tourniquet only for life-threatening limb bleeding not controlled by pressure, if trained.",
+    "strength": "strong"
+  },
+  {
+    "id": "S58",
+    "citation": "American College of Surgeons. Stop the Bleed.",
+    "url": "https://www.stopthebleed.org/",
+    "supports": "Bleeding-control programme: bleeding is the number one cause of preventable death after injury.",
+    "strength": "strong"
+  },
+  {
+    "id": "S59",
+    "citation": "Polizei Nordrhein-Westfalen. Danger from knife attacks (prevention page, English).",
+    "url": "https://polizei.nrw/en/artikel/danger-from-knife-attacks",
+    "supports": "If threatened with a knife in a conflict, do not seek confrontation, flee, call the emergency number. Even small knives can cause severe or fatal injuries; stab or cut wounds to arms or legs can become life-threatening within a very short time. Witnesses: keep your distance and call for help. (Page returned 503 on a later curl check; read via web fetch earlier the same day.)",
+    "strength": "strong"
+  },
+  {
+    "id": "S60",
+    "citation": "Kofler M, Hallett M. The blink reflex and its modulation - Part 1: Physiological mechanisms. Clin Neurophysiol. 2024.",
+    "url": "https://doi.org/10.1016/j.clinph.2023.11.015",
+    "pmcid": "PMC10978309",
+    "supports": "Blink reflex: R1 latency about 10-12 ms; R2 about 29-37 ms (up to 50-60 ms at low intensity). Blinks to visual (photic) stimuli average about 45 to over 75 ms. Reflex blinking can persist when the cortex is not functioning, i.e. it does not need a conscious decision.",
+    "strength": "strong"
+  },
+  {
+    "id": "S61",
+    "citation": "Situ P, Simpson TL. Interaction of corneal nociceptive stimulation and lacrimal secretion. Invest Ophthalmol Vis Sci. 2010;51(11):5640-5645.",
+    "url": "https://doi.org/10.1167/iovs.10-5502",
+    "pmid": "20554608",
+    "supports": "Noxious mechanical and chemical stimulation of the cornea evokes reflex tear secretion; central corneal mechanical stimulation is the strongest driver (15 subjects).",
+    "strength": "moderate"
+  },
+  {
+    "id": "S62",
+    "citation": "Thorell O, Ydrefors J, Svantesson M, et al. Investigations into an overlooked early component of painful nociceptive withdrawal reflex responses in humans. Front Pain Res. 2023;3:1112614.",
+    "url": "https://doi.org/10.3389/fpain.2022.1112614",
+    "pmcid": "PMC9872115",
+    "supports": "Nociceptive withdrawal reflex pulls a limb away from a painful stimulus; conventional nociceptive latency window 90-150 ms, and short-latency painful responses at 50-89 ms were also found.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S63",
+    "citation": "Greenwood TA, Swerdlow NR, et al. Heritability of acoustic startle magnitude and latency from the Consortium on the Genetics of Schizophrenia. Schizophr Res. 2020;224.",
+    "url": "https://doi.org/10.1016/j.schres.2020.11.003",
+    "pmid": "33189519",
+    "pmcid": "PMC7728376",
+    "supports": "Healthy controls: mean startle latency about 65 ms (64.9 ± 6.3 ms) on pulse-alone trials to 115 dB noise bursts.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S64",
+    "citation": "Brown P, Rothwell JC, Thompson PD, Britton TC, Day BL, Marsden CD. New observations on the normal auditory startle reflex in man. Brain. 1991;114(4):1891-1902.",
+    "url": "https://doi.org/10.1093/brain/114.4.1891",
+    "pmid": "1884184",
+    "supports": "The generalised auditory startle begins in the brainstem; earliest EMG in sternocleidomastoid, with recruitment spreading to limb muscles; the early eye blink is a separate auditory blink reflex.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S65",
+    "citation": "Grönblad M, Liesi P, Korkala O, Karaharju E, Polak J. Innervation of human bone periosteum by peptidergic nerves. Anat Rec. 1984;209(3):297-299.",
+    "url": "https://doi.org/10.1002/ar.1092090306",
+    "pmid": "6205609",
+    "supports": "Substance P-containing (pain-related) nerves form a network in human periosteum, a likely explanation for the marked pain sensitivity of periosteum.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S66",
+    "citation": "Runer A, Amis AA, et al. Current concepts in isolated and combined injuries of the medial collateral ligament complex - Part I. Knee Surg Sports Traumatol Arthrosc. 2026.",
+    "url": "https://doi.org/10.1002/ksa.70588",
+    "pmid": "42748362",
+    "supports": "The superficial MCL is the primary restraint against valgus loading of the knee.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S67",
+    "citation": "Kerschhagl M, et al. An evidence-based algorithm for the management of common peroneal nerve injury associated with traumatic knee dislocation. EFORT Open Rev. 2017.",
+    "url": "https://doi.org/10.1302/2058-5241.160012",
+    "pmid": "28461914",
+    "pmcid": "PMC5367548",
+    "supports": "The common peroneal nerve runs around the posterolateral knee, closely approximated to the neck of the fibula, where it is vulnerable.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S68",
+    "citation": "Wieling W, Krediet CTP, Solari D, et al. At the heart of the arterial baroreflex: a physiological basis for a new classification of carotid sinus hypersensitivity. J Intern Med. 2013;273(4):345-358.",
+    "url": "https://doi.org/10.1111/joim.12042",
+    "pmid": "23510365",
+    "supports": "Carotid sinus stimulation can trigger reflex syncope through slowed heart rate and vasodilation causing cerebral hypoperfusion; carotid sinus syncope can be triggered by manipulation of the carotid sinus in daily life.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S69",
+    "citation": "Unilateral testicular rupture after blunt scrotal trauma: a case report and literature review. Int J Surg Case Rep. 2025;112089.",
+    "url": "https://doi.org/10.1016/j.ijscr.2025.112089",
+    "pmid": "41332093",
+    "pmcid": "PMC12589988",
+    "supports": "Testicular trauma accounts for up to 66% of urological injuries; rupture occurs in 48-60% of blunt scrotal injuries in the cited literature; causes include sports, violence and traffic accidents.",
+    "strength": "weak"
+  },
+  {
+    "id": "S70",
+    "citation": "Life in the Fast Lane (LITFL). Common peroneal nerve lesions. Updated 15 February 2025.",
+    "url": "https://litfl.com/common-peroneal-nerve-lesions/",
+    "supports": "Common peroneal nerve wraps around the neck of the fibula; injury causes foot drop (loss of dorsiflexion) and sensory loss over the lateral leg and dorsum of the foot; most vulnerable at the fibular neck.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S71",
+    "citation": "Acıbadem International. The solar plexus: what it actually is and why a blow there winds you. Hospital blog, 2026.",
+    "url": "https://acibademinternational.com/blog/the-solar-plexus-what-it-actually-is-and-why-a-blow-there-winds-you/",
+    "supports": "Popular medical explanation: a blow to the upper abdomen briefly stuns the diaphragm, causing the winded feeling, usually easing within a minute or two. Not peer-reviewed; no study of blows found.",
+    "strength": "weak"
+  },
+  {
+    "id": "S72",
+    "citation": "Pantazi E. No such thing as pressure points. USAdojo.com, 15 January 2014.",
+    "url": "https://www.usadojo.com/no-such-thing-as-pressure-points/",
+    "supports": "A long-time kyusho teacher states he no longer believes kyusho is about pressure points, and that older vital-point charts point to areas over deeper anatomical structures rather than discrete points. Opinion, not a controlled test.",
+    "strength": "weak"
+  },
+  {
+    "id": "S73",
+    "citation": "Thai Penal Code, Section 68: Lawful self-defence (Thai text and English translation). ThaiLawOnline.",
+    "url": "https://www.thailawonline.com/thai-penal-code/section-68/",
+    "supports": "A person who must act to defend their own or another's right against imminent danger from an unlawful attack, and acts reasonably under the circumstances (พอสมควรแก่เหตุ), commits lawful defence and is not guilty.",
+    "strength": "strong"
+  },
+  {
+    "id": "S74",
+    "citation": "Thailand.go.th (Government Public Relations Department). List of emergency telephone numbers. Updated 16 January 2023.",
+    "url": "https://thailand.go.th/public/useful-information-detail/003_003",
+    "supports": "191 emergency report (police), 1669 Narenthorn EMS Centre (ambulance), 1155 Tourist Police.",
+    "strength": "strong"
+  },
+  {
+    "id": "S75",
+    "citation": "Philpot R, Liebst LS, Levine M, Bernasco W, Lindegaard MR. Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts. Am Psychol. 2020;75(1):66-75. (Online 2019.)",
+    "url": "https://doi.org/10.1037/amp0000469",
+    "pmid": "31157529",
+    "supports": "219 CCTV-recorded public conflicts in the UK, Netherlands and South Africa: in 9 of 10, at least one bystander, typically several, did something to help; average 3.76 interveners per video; more bystanders present was linked to a higher likelihood that someone intervened. Intervention included pacifying gestures, calming touches, blocking, holding or pulling an aggressor away, and helping a harmed victim.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S76",
+    "citation": "Liebst LS, Philpot R, Levine M, Lindegaard MR. Cross-national CCTV footage shows low victimization risk for bystander interveners in public conflicts. Psychol Violence. 2021;11(4). Preprint 2020.",
+    "url": "https://doi.org/10.1037/vio0000299",
+    "supports": "93 CCTV videos, 417 intervening and 636 non-intervening bystanders: interveners were physically harmed at a rate of 3.6%; conflict-party affiliation associated with victimization (moderately robust); conflict severity at the time of intervention did not increase risk.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S77",
+    "citation": "Liebst LS, Heinskou MB, Ejbye-Ernst P. On the actual risk of bystander intervention: a statistical study based on naturally occurring violent emergencies. J Res Crime Delinq. 2018;55(1).",
+    "url": "https://doi.org/10.1177/0022427817710776",
+    "supports": "Copenhagen Police violence cases with CCTV: about one in six (18.0%) interventions led to some victimization of the bystander, usually low severity; bystanders who were friends or acquaintances of the victim had about seven times the odds of being victimized; escalatory (aggressive) interventions were linked to higher risk (OR about 2.1).",
+    "strength": "moderate"
+  },
+  {
+    "id": "S78",
+    "citation": "Levine M, Taylor PJ, Best R. Third parties, violence, and conflict resolution: the role of group size and collective action in the microregulation of violence. Psychol Sci. 2011;22(3):406-412.",
+    "url": "https://doi.org/10.1177/0956797611398495",
+    "pmid": "21303991",
+    "supports": "42 CCTV incidents, 312 people (Lancaster, UK): third parties were more likely to act conciliatorily than to escalate, more so as group size grew; conciliatory behaviour was more successful when carried out by multiple third parties than by one person.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S79",
+    "citation": "Manning R, Levine M, Collins A. The Kitty Genovese murder and the social psychology of helping: the parable of the 38 witnesses. Am Psychol. 2007;62(6):555-562.",
+    "url": "https://doi.org/10.1037/0003-066x.62.6.555",
+    "pmid": "17874896",
+    "supports": "Archival evidence does not support the story that 38 witnesses watched the 1964 murder and remained inactive.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S80",
+    "citation": "Ejbye-Ernst P, Lindegaard MR, Bernasco W, et al. How to stop a fight: a qualitative video analysis of how third parties de-escalate real-life interpersonal conflicts in public. Psychol Violence. 2022.",
+    "url": "https://doi.org/10.1037/vio0000410",
+    "supports": "48 Amsterdam CCTV conflicts: de-escalation typically moves through objection, separation and placation, with third parties adapting to how the antagonists react.",
+    "strength": "weak"
+  },
+  {
+    "id": "S81",
+    "citation": "Right To Be. The 5Ds of Bystander Intervention.",
+    "url": "https://righttobe.org/guides/bystander-intervention-training/",
+    "supports": "Distract, Delegate, Document, Delay, Direct; designed to be safe and not escalate. Delegate: ask a specific person, often the one next to you, and say clearly what you want them to do. Document: only if someone is already helping and you are safe; always ask the person harmed what they want done with the recording; never post without permission. Delay: check in afterwards. Direct: use with caution, it can be risky.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S82",
+    "citation": "Carnegie Hero Fund Commission. Ione Fletcher Kleven.",
+    "url": "https://www.carnegiehero.org/hero-search/ione-fletcher-kleven/",
+    "supports": "14 May 2010, Castro Valley, California: Kleven, 64, saw a 14-year-old boy attacked by three men; screaming, she ran to him, shouted at the assailants to get off him, pulled him up by the arm; her husband shouted from the porch; the assailants fled by car. One assailant had stabbed the boy three times; he was hospitalised for a week.",
+    "strength": "weak"
+  },
+  {
+    "id": "S83",
+    "citation": "Liebst LS, Philpot R, Bernasco W, et al. Social relations and presence of others predict bystander intervention: evidence from violent incidents captured on CCTV. Aggress Behav. 2019;45(6).",
+    "url": "https://doi.org/10.1002/ab.21853",
+    "pmid": "31359450",
+    "pmcid": "PMC6790599",
+    "supports": "In real violent incidents on CCTV, social relationship to those involved and the presence of others predict intervention; the classic bystander effect does not clearly generalise to dangerous emergencies.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S84",
+    "citation": "Thai Penal Code, Section 374: Failing to help a person in danger of death (Thai text and English translation). ThaiLawOnline.",
+    "url": "https://www.thailawonline.com/thai-penal-code/section-374/",
+    "supports": "Whoever sees another in danger of losing their life and could help without risk of danger to themselves or others, but does not give the help necessary, faces up to one month in prison or a fine up to 10,000 baht or both. The annotation notes there is no duty where helping would endanger the helper, and that calling emergency services can be the necessary help.",
+    "strength": "strong"
+  },
+  {
+    "id": "S85",
+    "citation": "British Red Cross. Learn first aid for someone unresponsive and breathing.",
+    "url": "https://www.redcross.org.uk/first-aid/learn-first-aid/unresponsive-and-breathing",
+    "supports": "If an unresponsive person is breathing, move them onto their side (recovery position) and tilt the head back; still do this if a back or neck injury is suspected, so they can keep breathing.",
+    "strength": "strong"
+  },
+  {
+    "id": "S86",
+    "citation": "Social Assistance Center hotline 1300, Ministry of Social Development and Human Security. Service guide (PDF).",
+    "url": "https://www.m-society.go.th/ewtadmin/ewt/mso_web/download/article/article_20260625132210.pdf",
+    "supports": "สายด่วน 1300 ให้บริการ 7 วัน 24 ชั่วโมง (social assistance hotline, 24 hours, 7 days).",
+    "strength": "strong"
+  },
+  {
+    "id": "S87",
+    "citation": "SAWMAK (Stay Safe, Act Now). Knife attacks (article, November 2025).",
+    "url": "https://www.sawmak.co.uk/articles",
+    "supports": "Charity guidance: knife attacks usually last less than 15 seconds; look for exits; a chair, bag or belt can keep an attacker at bay; grabbing the knife hand is very difficult and not advised as the primary goal without specialised training; if they took something and are leaving, let them. Also advises striking sensitive areas, which Jackie does not adopt.",
+    "strength": "weak"
   }
 ]

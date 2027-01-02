@@ -144,6 +144,41 @@
       { d: pose('stand', 112, -1), a: pose('stand', 240, -1), grips: [], arrow: [160, 150, 78, 150] },
       { d: pose('run', 78, -1), a: pose('stand', 250, -1), grips: [], arrow: [110, 150, 36, 150] }
     ],
+    knife: [
+      { d: pose('stand', 120, 1), a: pose('reach', 230, -1), prop: 'knife', grips: [], arrow: [150, 150, 80, 150] },
+      { d: pose('stand', 100, 1), a: pose('stand', 250, -1), prop: 'chair', grips: [], arrow: null },
+      { d: pose('run', 70, -1), a: pose('stand', 260, -1), prop: 'chair', grips: [], arrow: [110, 150, 36, 150], light: [36, 70] }
+    ],
+    protect: [
+      { d: pose('stand', 160, 1), grips: [], arrow: null, marks: [[160, 36], [160, 54], [160, 78]] },
+      { d: pose('guard', 160, 1), grips: [], arrow: null },
+      { d: pose('run', 110, -1), grips: [], arrow: [140, 150, 60, 150] }
+    ],
+    bottle: [
+      { d: pose('guard', 140, 1), a: pose('reach', 240, -1), prop: 'bottle', grips: [], arrow: [160, 150, 90, 150] },
+      { d: pose('stand', 110, 1), a: pose('stand', 260, -1), prop: 'chair', grips: [], arrow: null },
+      { d: pose('run', 70, -1), a: pose('stand', 270, -1), prop: 'chair', grips: [], arrow: [100, 150, 32, 150], light: [32, 70] }
+    ],
+    standup: [
+      { d: pose('sit', 150, 1), a: pose('stand', 250, -1), grips: [], arrow: null },
+      { d: pose('low', 150, 1), a: pose('stand', 250, -1), grips: [], arrow: [150, 140, 150, 110] },
+      { d: pose('run', 100, -1), a: pose('stand', 250, -1), grips: [], arrow: [130, 150, 50, 150] }
+    ],
+    press: [
+      { d: pose('stand', 160, 1), grips: [[176, 100]], arrow: null },
+      { d: pose('stand', 160, 1), grips: [[150, 108], [186, 108]], arrow: null },
+      { d: pose('stand', 160, 1), grips: [], arrow: null, call: '1669' }
+    ],
+    give: [
+      { d: pose('stand', 130, 1), a: pose('reach', 230, -1), prop: 'bag', grips: [], arrow: null },
+      { d: pose('stand', 110, 1), a: pose('stand', 240, -1), prop: 'bagdown', grips: [], arrow: [150, 150, 90, 150] },
+      { d: pose('run', 70, -1), a: pose('stand', 250, -1), grips: [], arrow: [100, 150, 32, 150] }
+    ],
+    group: [
+      { d: pose('stand', 70, 1), a: pose('stand', 230, -1), a2: pose('stand', 280, -1), prop: 'point', grips: [], arrow: null },
+      { d: pose('stand', 80, 1), a: pose('stand', 240, -1), a2: pose('stand', 290, -1), grips: [], arrow: null, call: '191' },
+      { d: pose('low', 120, 1), grips: [], arrow: null, call: '1669' }
+    ],
     stick: [
       { d: pose('stand', 108, 1), a: pose('reach', 248, -1), extra: 'stick', grips: [], arrow: [180, 150, 88, 150] },
       { d: pose('guard', 118, 1), a: pose('reach', 248, -1), extra: 'stick', grips: [], arrow: null },
@@ -240,6 +275,13 @@
     if (a2) html += person(a2, CORAL);
     html += person(d, INK);
     if (fr.extra === 'stick' && a) html += stick(a.rHand[0], a.rHand[1], -1);
+    if (fr.prop === 'knife' && a) html += '<rect x="' + (a.lHand[0] - 4) + '" y="' + (a.lHand[1] - 18) + '" width="6" height="28" fill="' + CORAL + '"/>';
+    if (fr.prop === 'bottle' && a) html += '<rect x="' + (a.lHand[0] - 5) + '" y="' + (a.lHand[1] - 22) + '" width="8" height="26" rx="2" fill="' + CORAL + '"/>';
+    if (fr.prop === 'chair') html += '<rect x="168" y="118" width="36" height="8" fill="none" stroke="' + SIGNAL + '" stroke-width="4"/><path d="M172 126v40M200 126v40" stroke="' + INK + '" stroke-width="4"/>';
+    if (fr.prop === 'bag') html += '<rect x="118" y="100" width="22" height="28" fill="' + INK + '"/>';
+    if (fr.prop === 'bagdown') html += '<rect x="168" y="158" width="28" height="18" fill="' + INK + '"/>';
+    if (fr.marks) fr.marks.forEach(function (m) { html += '<circle cx="' + m[0] + '" cy="' + m[1] + '" r="7" fill="' + SIGNAL + '" stroke="' + INK + '" stroke-width="2"/>'; });
+    if (fr.call) html += '<text x="250" y="48" font-size="22" font-weight="700" fill="' + INK + '">' + fr.call + '</text>';
     (fr.grips || []).forEach(function (g) { html += grip(g[0], g[1]); });
     if (fr.arrow) html += arrow(fr.arrow[0], fr.arrow[1], fr.arrow[2], fr.arrow[3]);
     html += '</svg>';
