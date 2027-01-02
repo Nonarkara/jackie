@@ -1,0 +1,148 @@
+{
+  "_note": "Thai awaits native review. Blurbs copied from the 1 January 2027 research draft. Ratings are the strength of the support for the move, not a claim that the move was tested.",
+  "moves": {
+    "new:punched-face": {
+      "rating": "moderate",
+      "sources": [
+        "S21",
+        "S22",
+        "S24",
+        "S16"
+      ],
+      "en": "A punch to the head can spin the head, and rotational motion is the main driver of brain injury, so keeping your guard up and your eyes on the attacker helps you protect your face and see the next move [S21][S22]. Tucking the chin is common coaching advice, but no study shows it prevents concussion [S24]. Pushing off to make a gap avoids punching back, which risks breaking your own hand: 61% of fractures from intentional punches were in the little-finger metacarpal [S16].",
+      "th": "หมัดที่โดนศีรษะทำให้ศีรษะหมุนได้ และการหมุนของศีรษะเป็นปัจจัยหลักของการบาดเจ็บที่สมอง การยกมือป้องหน้าและมองผู้ทำร้ายไว้จึงช่วยปกป้องใบหน้าและทำให้เห็นการเคลื่อนไหวต่อไป [S21][S22] การเก็บคางเป็นคำแนะนำที่ครูฝึกสอนกันทั่วไป แต่ยังไม่มีงานวิจัยที่แสดงว่าช่วยป้องกันการกระทบกระเทือนของสมองได้ [S24] การดันออกเพื่อเปิดช่องช่วยให้ไม่ต้องต่อยตอบ ซึ่งเสี่ยงทำให้มือตัวเองหัก เพราะ 61% ของกระดูกหักจากการต่อยโดยตั้งใจเกิดที่กระดูกฝ่ามือของนิ้วก้อย [S16]"
+    },
+    "new:robbery": {
+      "rating": "moderate",
+      "sources": [
+        "S01",
+        "S03",
+        "S09",
+        "S36",
+        "S45"
+      ],
+      "en": "Handing over belongings and moving away avoids a strength contest you are unlikely to win, since grip strength rises with body size and is much higher on average in men than in women [S01][S03]. If you are grabbed, shout and leave when the grip loosens rather than pulling arm against arm [S09]. Forceful resistance and fleeing were associated with avoiding rape in assault data, and serious extra injury after resisting was rare, but that evidence is about sexual assault, not robbery [S36][S45].",
+      "th": "การยอมส่งของให้แล้วถอยออกไปช่วยเลี่ยงการปะทะด้วยกำลังซึ่งเรามักเป็นฝ่ายเสียเปรียบ เพราะแรงบีบมือเพิ่มขึ้นตามขนาดร่างกาย และโดยเฉลี่ยผู้ชายมีแรงบีบมือสูงกว่าผู้หญิงมาก [S01][S03] ถ้าถูกจับ ให้ส่งเสียงและออกไปเมื่อมือที่จับคลายลง แทนการดึงแขนสู้กับแขน [S09] ข้อมูลการทำร้ายทางเพศพบว่าการขัดขืนอย่างจริงจังและการหนีสัมพันธ์กับการรอดพ้นจากการถูกข่มขืน และการบาดเจ็บสาหัสเพิ่มเติมหลังขัดขืนพบได้น้อย แต่หลักฐานนี้เป็นเรื่องการทำร้ายทางเพศ ไม่ใช่การปล้น [S36][S45]"
+    },
+    "new:arms-locked": {
+      "rating": "weak",
+      "sources": [
+        "S12",
+        "S09",
+        "S10"
+      ],
+      "en": "Bending your knees lowers your centre of mass, which helps you stay steady, because balance depends on where your centre of mass sits over your feet [S12]. Being held by one person while another attacks means you cannot win by strength, so the aim is to slip out when the grip loosens, using your body weight and legs rather than pulling with your arms [S09][S10]. Then run to people.",
+      "th": "การย่อเข่าช่วยลดจุดศูนย์ถ่วงของร่างกาย ทำให้ยืนได้มั่นคงขึ้น เพราะการทรงตัวขึ้นอยู่กับตำแหน่งของจุดศูนย์ถ่วงเมื่อเทียบกับเท้า [S12] การถูกคนหนึ่งล็อกแขนไว้ขณะที่อีกคนเข้าทำร้าย หมายความว่าเราไม่อาจเอาชนะด้วยกำลังได้ เป้าหมายจึงเป็นการลอดออกไปเมื่อการจับคลายลง โดยใช้น้ำหนักตัวและขาแทนการดึงด้วยแขน [S09][S10] จากนั้นให้วิ่งไปหาผู้คน"
+    },
+    "new:stick": {
+      "rating": "moderate",
+      "sources": [
+        "S33",
+        "S34",
+        "S21",
+        "S22"
+      ],
+      "en": "A stick lets the attacker hit from farther away, so staying beyond its reach and putting something between you buys time: even noticing and starting to react takes about a fifth of a second, and choosing and doing a move takes longer [S33][S34]. Protecting your head matters because blows to the head can cause brain injury through rotational motion [S21][S22]. Run as soon as there is a way out.",
+      "th": "ไม้ทำให้ผู้ทำร้ายตีได้จากระยะไกลขึ้น การอยู่นอกระยะของไม้และมีสิ่งกีดขวางคั่นกลางจึงช่วยซื้อเวลา เพราะแค่การรับรู้และเริ่มตอบสนองก็ใช้เวลาราวหนึ่งในห้าของวินาที ส่วนการเลือกและลงมือทำใช้เวลานานกว่านั้น [S33][S34] การป้องกันศีรษะสำคัญ เพราะการถูกตีที่ศีรษะทำให้สมองบาดเจ็บได้จากการหมุนของศีรษะ [S21][S22] ให้วิ่งออกไปทันทีที่มีทางออก"
+    },
+    "new:bigger-person": {
+      "rating": "moderate",
+      "sources": [
+        "S14",
+        "S15",
+        "S33"
+      ],
+      "en": "Against a bigger person, punching is a poor bet: heavier boxers hit harder, largely because of greater effective mass, and trained boxers hit far harder than novices [S14][S15]. Keeping distance gives you time to react and a way out [S33]. The low kick is kept only as a last resort to create an opening; I found no study showing it helps a smaller person escape, so treat it as coaching tradition.",
+      "th": "เมื่อต้องเผชิญคนที่ตัวใหญ่กว่า การใช้หมัดเป็นทางเลือกที่เสียเปรียบ เพราะนักมวยที่หนักกว่าต่อยได้แรงกว่า ส่วนใหญ่เพราะมวลประสิทธิผลที่มากกว่า และนักมวยที่ฝึกมาแล้วต่อยแรงกว่ามือใหม่อย่างมาก [S14][S15] การรักษาระยะห่างช่วยให้มีเวลาตอบสนองและมีทางออก [S33] การเตะต่ำเก็บไว้เป็นทางเลือกสุดท้ายเพื่อเปิดช่องเท่านั้น ยังไม่พบงานวิจัยที่แสดงว่าช่วยให้คนตัวเล็กกว่าหนีได้ จึงควรถือเป็นแนวทางจากการสอนของครูฝึก"
+    },
+    "new:collar-grab": {
+      "rating": "moderate",
+      "sources": [
+        "S12",
+        "S11",
+        "S01",
+        "S29"
+      ],
+      "en": "A collar grab controls you through the grip and can pull you off balance, so bending your knees and covering your head keeps you steady and protected [S12]. Sweeping down the gripping arm uses your arm as a lever and your body movement against the fingers holding the cloth, rather than pulling straight back against a stronger grip [S11][S01]. If the neck was squeezed, get checked even if you feel fine [S29].",
+      "th": "การถูกจับปกเสื้อทำให้ถูกควบคุมผ่านการจับและอาจถูกดึงจนเสียหลัก การย่อเข่าและยกแขนป้องศีรษะจึงช่วยให้ยืนมั่นคงและป้องกันตัวได้ [S12] การกวาดแขนลงบนแขนที่จับอยู่ใช้แขนของเราเป็นคาน และใช้การเคลื่อนไหวของร่างกายต้านนิ้วที่กำผ้าไว้ แทนการดึงกลับตรง ๆ สู้กับแรงบีบที่มากกว่า [S11][S01] ถ้าถูกบีบคอ ให้ไปตรวจแม้จะรู้สึกว่าไม่เป็นอะไร [S29]"
+    },
+    "new:front-choke": {
+      "rating": "moderate",
+      "sources": [
+        "S26",
+        "S27",
+        "S11",
+        "S29",
+        "S31"
+      ],
+      "en": "Pressure on the neck can cut blood flow to the brain through the carotid arteries, and signs of approaching unconsciousness appeared in about 10 seconds in a lab study, so act at once rather than pulling his hands off in a contest of strength [S26][S27]. Sweeping one arm down across both his arms while turning away uses your arm as a lever and your body's rotation, and moves your neck out of line with his hands [S11]. Afterwards see a doctor even if you feel fine: half of strangulation victims have no visible marks, and stroke can appear later [S29][S31].",
+      "th": "แรงกดที่คออาจตัดการไหลเวียนของเลือดไปเลี้ยงสมองผ่านหลอดเลือดแดงคาโรติด และในการศึกษาในห้องปฏิบัติการพบสัญญาณว่าใกล้หมดสติในราว 10 วินาที จึงต้องรีบทำทันที แทนการดึงมือเขาออกด้วยการสู้แรง [S26][S27] การเหวี่ยงแขนข้างหนึ่งลงพาดแขนทั้งสองข้างของเขาพร้อมกับหันตัวหนี ใช้แขนเป็นคานและใช้การหมุนของลำตัว และทำให้คอเคลื่อนออกจากแนวมือของเขา [S11] หลังจากนั้นให้ไปพบแพทย์แม้จะรู้สึกว่าไม่เป็นอะไร เพราะครึ่งหนึ่งของผู้ถูกบีบคอไม่มีรอยให้เห็น และโรคหลอดเลือดสมองอาจเกิดขึ้นภายหลังได้ [S29][S31]"
+    },
+    "card:run/on-the-ground": {
+      "rating": "moderate",
+      "sources": [
+        "S21",
+        "S22",
+        "S37",
+        "S38"
+      ],
+      "en": "On the ground, cover your head: direct blows to the head produce more rotational acceleration than throws, and rotation is the main driver of brain injury [S21][S22]. Judo breakfall research shows that a skilled fall keeps the head from striking directly, which supports protecting the head, though it was studied in judoka [S37][S38]. Get onto your side and up, because standing gives you back the chance to run.",
+      "th": "เมื่ออยู่บนพื้น ให้ป้องศีรษะไว้ เพราะการถูกกระแทกที่ศีรษะโดยตรงทำให้ศีรษะหมุนด้วยความเร่งมากกว่าการถูกทุ่ม และการหมุนเป็นปัจจัยหลักของการบาดเจ็บที่สมอง [S21][S22] งานวิจัยเรื่องการล้มอย่างปลอดภัยในยูโดแสดงว่าการล้มอย่างถูกวิธีช่วยไม่ให้ศีรษะกระแทกพื้นโดยตรง ซึ่งสนับสนุนการป้องศีรษะ แม้จะศึกษาในนักยูโดก็ตาม [S37][S38] ให้พลิกตัวตะแคงแล้วลุกขึ้น เพราะการยืนขึ้นทำให้กลับมามีโอกาสวิ่งหนีได้"
+    },
+    "card:run/wrist-grab": {
+      "rating": "tradition",
+      "sources": [
+        "S03",
+        "S01",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "en": "Pulling straight back fights the attacker's grip with your arm alone, and grip strength is strongly tied to body size [S03][S01]. Pulling toward the thumb side, where one thumb closes the grip, is standard teaching based on grip anatomy, but no study has measured it [S08]. Dropping your weight and turning your body adds your body mass and legs to the pull, as motion-capture studies of wrist escapes describe [S09][S10].",
+      "th": "การดึงกลับตรง ๆ คือการใช้แขนของเราเพียงอย่างเดียวสู้กับแรงบีบของผู้ทำร้าย ซึ่งแรงบีบมือสัมพันธ์กับขนาดร่างกายอย่างมาก [S03][S01] การดึงไปทางด้านนิ้วหัวแม่มือ ซึ่งเป็นด้านที่นิ้วหัวแม่มือข้างเดียวปิดการจับ เป็นวิธีสอนมาตรฐานที่อิงกายวิภาคของการจับ แต่ยังไม่มีงานวิจัยที่วัดผลไว้ [S08] การทิ้งน้ำหนักลงและหมุนลำตัวเป็นการเพิ่มน้ำหนักตัวและแรงขาเข้าไปในการดึง ตามที่งานศึกษาการหลุดจากการจับข้อมือด้วยการจับการเคลื่อนไหวอธิบายไว้ [S09][S10]"
+    },
+    "card:run/held-from-behind": {
+      "rating": "tradition",
+      "sources": [
+        "S12",
+        "S09"
+      ],
+      "en": "A bear hug uses the bigger person's arms and weight, so pushing straight out is a strength contest. Dropping your weight lowers your centre of mass and makes you harder to lift or move, and turning your hips uses the large muscles of the trunk and legs to work an arm free [S12][S09]. This is coaching practice supported by balance mechanics, not a tested technique.",
+      "th": "การถูกรัดด้วยท่ารัดแบบหมีใช้ทั้งแขนและน้ำหนักของคนที่ตัวใหญ่กว่า การดันออกตรง ๆ จึงเป็นการสู้ด้วยกำลัง การทิ้งน้ำหนักลงช่วยลดจุดศูนย์ถ่วง ทำให้ถูกยกหรือเคลื่อนย้ายได้ยากขึ้น และการหมุนสะโพกใช้กล้ามเนื้อมัดใหญ่ของลำตัวและขาเพื่อหาทางให้แขนหลุดออกมา [S12][S09] วิธีนี้เป็นแนวปฏิบัติจากการสอนที่สอดคล้องกับกลไกการทรงตัว ไม่ใช่เทคนิคที่ผ่านการทดสอบแล้ว"
+    },
+    "way:hair-grab": {
+      "rating": "tradition",
+      "sources": [],
+      "en": "A hair grab lets the attacker steer your head, so putting your hand on theirs stops them pulling your head freely, and turning in toward them reduces the pull. I found no study of hair-grab escapes, so this is coaching tradition. Keep the goal the same: when the grip slips, run to people.",
+      "th": "การถูกดึงผมทำให้ผู้ทำร้ายควบคุมศีรษะของเราได้ การเอามือของเราวางทับมือเขาจึงช่วยไม่ให้เขาดึงศีรษะเราได้อย่างอิสระ และการหันเข้าหาเขาช่วยลดแรงดึง ยังไม่พบงานวิจัยเกี่ยวกับการหลุดจากการถูกดึงผม จึงถือเป็นแนวทางจากการสอนของครูฝึก เป้าหมายยังเหมือนเดิม คือเมื่อมือที่จับหลุด ให้วิ่งไปหาผู้คน"
+    },
+    "card:spot/followed": {
+      "rating": "moderate",
+      "sources": [
+        "S33",
+        "S34",
+        "S36"
+      ],
+      "en": "Distance buys time, because noticing and starting to react takes about a fifth of a second and choosing a response takes longer [S33][S34]. Acting early, changing direction and heading for people or a staffed desk keeps that distance and keeps a way out open. A corner removes the smaller person's main advantage, which is movement. Fleeing was associated with avoiding assault in sexual-assault data [S36].",
+      "th": "ระยะห่างช่วยซื้อเวลา เพราะการรับรู้และเริ่มตอบสนองใช้เวลาราวหนึ่งในห้าของวินาที และการเลือกวิธีตอบสนองใช้เวลานานกว่านั้น [S33][S34] การลงมือแต่เนิ่น ๆ เปลี่ยนเส้นทาง และมุ่งไปหาผู้คนหรือเคาน์เตอร์ที่มีเจ้าหน้าที่ ช่วยรักษาระยะห่างและเปิดทางออกไว้ มุมอับทำให้คนที่ตัวเล็กกว่าเสียเปรียบหลักไป นั่นคือการเคลื่อนไหว ข้อมูลการทำร้ายทางเพศพบว่าการหนีสัมพันธ์กับการรอดพ้นจากการถูกทำร้าย [S36]"
+    },
+    "way:bear-hug-behind": {
+      "rating": "tradition",
+      "sources": [
+        "S12",
+        "S09"
+      ],
+      "en": "A bear hug uses the bigger person's arms and weight, so pushing straight out is a strength contest. Dropping your weight lowers your centre of mass and makes you harder to lift or move, and turning your hips uses the large muscles of the trunk and legs to work an arm free [S12][S09]. This is coaching practice supported by balance mechanics, not a tested technique.",
+      "th": "การถูกรัดด้วยท่ารัดแบบหมีใช้ทั้งแขนและน้ำหนักของคนที่ตัวใหญ่กว่า การดันออกตรง ๆ จึงเป็นการสู้ด้วยกำลัง การทิ้งน้ำหนักลงช่วยลดจุดศูนย์ถ่วง ทำให้ถูกยกหรือเคลื่อนย้ายได้ยากขึ้น และการหมุนสะโพกใช้กล้ามเนื้อมัดใหญ่ของลำตัวและขาเพื่อหาทางให้แขนหลุดออกมา [S12][S09] วิธีนี้เป็นแนวปฏิบัติจากการสอนที่สอดคล้องกับกลไกการทรงตัว ไม่ใช่เทคนิคที่ผ่านการทดสอบแล้ว"
+    },
+    "way:bear-hug-front": {
+      "rating": "tradition",
+      "sources": [
+        "S12",
+        "S09"
+      ],
+      "en": "A bear hug uses the bigger person's arms and weight, so pushing straight out is a strength contest. Dropping your weight lowers your centre of mass and makes you harder to lift or move, and turning your hips uses the large muscles of the trunk and legs to work an arm free [S12][S09]. This is coaching practice supported by balance mechanics, not a tested technique.",
+      "th": "การถูกรัดด้วยท่ารัดแบบหมีใช้ทั้งแขนและน้ำหนักของคนที่ตัวใหญ่กว่า การดันออกตรง ๆ จึงเป็นการสู้ด้วยกำลัง การทิ้งน้ำหนักลงช่วยลดจุดศูนย์ถ่วง ทำให้ถูกยกหรือเคลื่อนย้ายได้ยากขึ้น และการหมุนสะโพกใช้กล้ามเนื้อมัดใหญ่ของลำตัวและขาเพื่อหาทางให้แขนหลุดออกมา [S12][S09] วิธีนี้เป็นแนวปฏิบัติจากการสอนที่สอดคล้องกับกลไกการทรงตัว ไม่ใช่เทคนิคที่ผ่านการทดสอบแล้ว"
+    }
+  }
+}

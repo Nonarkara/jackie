@@ -35,11 +35,11 @@ strip and the sticky tab bar, both of which are chrome, not content.
 
 | Token | Value | Job |
 |---|---|---|
-| paper | `#fbfaf7` | the page |
-| ink | `#10182b` | text, rules |
-| muted | `#5a6072` | secondary text, checked-notes |
-| coral | `#e4572e` | **act now** — the active tab, the panic entry, the line to say |
-| teal | `#1b7a72` | **the way out** — the run line, and nothing else |
+| paper | `#f7f4ec` | the page, warm like a printed card |
+| ink | `#0b1b3f` | text, rules, the person using the manual |
+| signal | `#ffe100` | the current step and the Help now door, ink on yellow, never decoration |
+| action | `#b42318` | Help now and the call numerals |
+| attacker | `#8c1d2c` | the other person in the figure, named in the legend |
 
 Two accents, two stated jobs. No third accent. No status-colour scale, because
 the site states no statuses. Purple is not used anywhere.
@@ -111,9 +111,21 @@ is a column rather than a band, so band chrome is 5% of the height.
 
 ## Motion
 
-None. There is no animation in this site except the focus ring, and
-`prefers-reduced-motion` is honoured. A manual that animates is a manual that is
-slower to read.
+The three doors use one teaching motion: a solid figure that holds each key
+pose, then snaps to the next. A faint ghost shows the pose just left. The
+reader can pause it, or tap a step to jump there.
+`prefers-reduced-motion` replaces the loop with three still frames. The home
+page uses the same rig once, under the headline, for a figure stepping out
+toward light. Nothing else on the page moves on its own.
+
+The line to say is larger and heavier. It has no coloured bar beside it.
+
+## Three doors
+
+Home offers Help now, Help someone, and Learn, and nothing else competing.
+Help now is one-thumb and can dim. Help someone uses Right To Be's 5Ds.
+Learn is the reading path. The old card and way pages stay reachable from a
+lesson, so the sourced text is not thrown away.
 
 ## Audit
 

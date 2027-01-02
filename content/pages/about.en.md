@@ -18,6 +18,10 @@ The first: resistance works. A randomised trial of a four-session sexual assault
 
 The second: you cannot judge danger by appearance. No validated profile identifies a violent person [@silver-2018-pre-attack], and people detect lies at about 54%, barely above chance [@bond-depaulo-2006-deception].
 
+## Pose reference
+
+The running figure in the animations uses joint positions sampled from one Booca sprint clip and redrawn as a flat 2D pose. Motions and muscle data: Booca All Sports, booca.org, CC BY 4.0. The clip was modified: only a side-view pose was kept. Booca says most of its joint angles are hand-built and are not reference data. This manual does not use Booca’s sport techniques as self-defence advice, and Help now does not load the 3D figure.
+
 ## Limits
 
 - Almost all of this research is North American, British or Australian, and much of it comes from university campuses. None of it is Thai. Read the numbers as patterns, not as your country's statistics.

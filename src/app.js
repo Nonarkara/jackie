@@ -238,4 +238,45 @@
       } catch { planStatus.textContent = prep.dataset.clearFailed; }
     });
   }
+
+  /* ---- 7. dim Help now, remember Learn progress, keep the manual offline ---- */
+  var dim = document.querySelector('[data-dim]');
+  if (dim) {
+    var dimKey = 'jackie:dim';
+    var applyDim = function (on) {
+      document.body.classList.toggle('is-dim', on);
+      dim.textContent = on ? dim.dataset.off : dim.dataset.on;
+    };
+    try { applyDim(window.localStorage.getItem(dimKey) === '1'); } catch (e) {}
+    dim.addEventListener('click', function () {
+      var on = !document.body.classList.contains('is-dim');
+      applyDim(on);
+      try { window.localStorage.setItem(dimKey, on ? '1' : '0'); } catch (e) {}
+    });
+  }
+
+  var readKey = 'jackie:learn:v1';
+  var readSet = function () {
+    try { return JSON.parse(window.localStorage.getItem(readKey) || '{}') || {}; }
+    catch (e) { return {}; }
+  };
+  var mark = document.querySelector('[data-mark-read]');
+  if (mark) {
+    var lesson = mark.getAttribute('data-lesson');
+    var saved = readSet();
+    if (saved[lesson]) mark.textContent = mark.dataset.done;
+    mark.addEventListener('click', function () {
+      var next = readSet();
+      next[lesson] = true;
+      try { window.localStorage.setItem(readKey, JSON.stringify(next)); } catch (e) {}
+      mark.textContent = mark.dataset.done;
+    });
+  }
+  document.querySelectorAll('[data-lesson]').forEach(function (link) {
+    if (readSet()[link.getAttribute('data-lesson')]) link.classList.add('is-read');
+  });
+
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js').catch(function () {});
+  }
 })();
