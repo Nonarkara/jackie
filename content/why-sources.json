@@ -672,5 +672,37 @@
     "url": "https://www.sawmak.co.uk/articles",
     "supports": "Charity guidance: knife attacks usually last less than 15 seconds; look for exits; a chair, bag or belt can keep an attacker at bay; grabbing the knife hand is very difficult and not advised as the primary goal without specialised training; if they took something and are leaving, let them. Also advises striking sensitive areas, which Jackie does not adopt.",
     "strength": "weak"
+  },
+  {
+    "id": "S88",
+    "citation": "Biggio M, Bisio A, Ruggeri P, Bove M. Defensive peripersonal space is modified by a learnt protective posture. Sci Rep. 2019;9(1):6739.",
+    "url": "https://doi.org/10.1038/s41598-019-43258-8",
+    "pmid": "31043673",
+    "pmcid": "PMC6494889",
+    "supports": "13 boxers vs 13 people naive to boxing. Hand blink reflex elicited by electrical stimulation of the median nerve: boxers did not show the usual increase when the hand was held still close to the face; suppression increased with years of practice. No suppression was seen when boxers moved the hand toward or away from the face. Did not test actual punches or drills.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S89",
+    "citation": "Willett SM, Maenner SK, Mayo JP. The perceptual consequences and neurophysiology of eye blinks. Front Syst Neurosci. 2023;17:1242654.",
+    "url": "https://doi.org/10.3389/fnsys.2023.1242654",
+    "pmid": "37654528",
+    "supports": "A full blink can last 250-450 ms; vision is fully occluded for about 40-200 ms. Down phase roughly 50-130 ms. Blinks strongly reduce visual input.",
+    "strength": "strong"
+  },
+  {
+    "id": "S90",
+    "citation": "Limballe A, Kulpa R, Verhulst E, Ledouit S, Bennett SJ. Virtual reality boxing: impact of gaze-contingent blur on elite boxers performance and gaze behavior. Front Sports Act Living. 2024;6:1430719.",
+    "url": "https://doi.org/10.3389/fspor.2024.1430719",
+    "pmid": "39777017",
+    "supports": "States that a boxing punch typically lasts less than 200 ms and similar to reaction time, so avoiding one requires anticipating from early body movement. Gaze in combat sports tends to be around the opponent's trunk or head, to pick up information from peripheral locations such as the fists. 11 elite boxers in VR.",
+    "strength": "moderate"
+  },
+  {
+    "id": "S91",
+    "citation": "NHS. Eye injuries. NHS website.",
+    "url": "https://www.nhs.uk/conditions/eye-injuries/",
+    "supports": "Emergency care after an eye injury for any change in sight, severe eye pain, headache or light sensitivity, nausea or vomiting, inability to move the eye or keep it open, blood from the eye. Do not touch or rub the eye until it is better.",
+    "strength": "strong"
   }
 ]

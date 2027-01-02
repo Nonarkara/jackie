@@ -239,6 +239,11 @@
       { d: pose('stand', 170, 1), grips: [], arrow: [196, 70, 236, 70] },
       { d: pose('stand', 170, 1), grips: [], arrow: null }
     ],
+    blinkdrill: [
+      { d: pose('guard', 108, 1), a: pose('stand', 236, -1), watch: true, grips: [], arrow: null },
+      { d: pose('guard', 96, 1), a: pose('reach', 214, -1), foam: true, eye: true, grips: [], arrow: [118, 150, 68, 150] },
+      { d: pose('run', 64, -1), a: pose('stand', 230, -1), prop: 'chair', exit: true, grips: [], arrow: [96, 150, 28, 150] }
+    ],
     still: [
       { d: pose('stand', 140, 1), a: pose('stand', 230, -1), grips: [], arrow: [168, 150, 96, 150] },
       { d: pose('guard', 140, 1), a: pose('stand', 230, -1), grips: [], arrow: null },
@@ -278,6 +283,10 @@
     if (fr.prop === 'knife' && a) html += '<rect x="' + (a.lHand[0] - 4) + '" y="' + (a.lHand[1] - 18) + '" width="6" height="28" fill="' + CORAL + '"/>';
     if (fr.prop === 'bottle' && a) html += '<rect x="' + (a.lHand[0] - 5) + '" y="' + (a.lHand[1] - 22) + '" width="8" height="26" rx="2" fill="' + CORAL + '"/>';
     if (fr.prop === 'chair') html += '<rect x="168" y="118" width="36" height="8" fill="none" stroke="' + SIGNAL + '" stroke-width="4"/><path d="M172 126v40M200 126v40" stroke="' + INK + '" stroke-width="4"/>';
+    if (fr.watch && d) html += '<path d="M' + (d.head[0] + 16) + ' ' + d.head[1] + ' L250 70 L250 130 Z" fill="' + SIGNAL + '" fill-opacity="0.35" stroke="' + INK + '" stroke-width="1" stroke-dasharray="4 3"/>';
+    if (fr.foam && a) html += '<rect x="' + (a.lHand[0] - 46) + '" y="' + (a.lHand[1] - 5) + '" width="46" height="10" rx="5" fill="' + PAPER + '" stroke="' + CORAL + '" stroke-width="2"/>';
+    if (fr.eye && d) html += '<g class="rig-eye"><ellipse cx="' + d.head[0] + '" cy="16" rx="10" ry="6" fill="' + PAPER + '" stroke="' + INK + '" stroke-width="1.5"/><circle cx="' + d.head[0] + '" cy="16" r="2.5" fill="' + INK + '"/></g>';
+    if (fr.exit) html += '<rect x="18" y="78" width="22" height="48" fill="none" stroke="' + INK + '" stroke-width="2"/><circle cx="34" cy="104" r="2" fill="' + INK + '"/>';
     if (fr.prop === 'bystander') html += person(pose('stand', 150, -1), '#8b93a7');
     if (fr.prop === 'bag') html += '<rect x="118" y="100" width="22" height="28" fill="' + INK + '"/>';
     if (fr.prop === 'bagdown') html += '<rect x="168" y="158" width="28" height="18" fill="' + INK + '"/>';

@@ -324,6 +324,7 @@ ${ident(lang, (id) => `/${id}/now/`, `/${lang}/`, ui(lang, 'backHome'))}
 ${ident(lang, (id) => `/${id}/now/${sit.id}/`, `/${lang}/now/`, ui(lang, 'backNow'))}
 <main class="now now-answer">
   ${moveArticle(lang, move, { urgent: true })}
+  ${sit.id === 'punched' ? `<p><a class="way-link" href="/${lang}/learn/blink/">${ARROW}${lang === 'th' ? 'ฝึก' : 'Practise'}</a></p>` : ''}
   <div class="now-tools">
     <button type="button" class="dim-toggle" data-dim data-on="${esc(ui(lang, 'dimOn'))}" data-off="${esc(ui(lang, 'dimOff'))}">${esc(ui(lang, 'dimOn'))}</button>
   </div>
@@ -396,8 +397,8 @@ ${ident(lang, (id) => `/${id}/someone/${place.id}/`, `/${lang}/someone/`, ui(lan
   }
 
   function learnIndex(lang) {
-    const chapters = [...SYSTEM.chapters, { id: 'why', title: WHY_CHAPTER.title }, { id: 'cant-run', title: CANT.title }, { id: 'body', title: { en: 'Body map', th: 'แผนที่ร่างกาย' } }].map((ch, i) => {
-      const n = ch.id === 'why' ? WHY_CHAPTER.principles.length : ch.id === 'cant-run' ? CANT.entries.length : ch.id === 'body' ? 4 : SYSTEM.items.filter((item) => item.chapter === ch.id).length;
+    const chapters = [...SYSTEM.chapters, { id: 'why', title: WHY_CHAPTER.title }, { id: 'cant-run', title: CANT.title }, { id: 'body', title: { en: 'Body map', th: 'แผนที่ร่างกาย' } }, { id: 'blink', title: { en: 'Blinking when a punch comes', th: 'กะพริบตาเมื่อหมัดมา' } }].map((ch, i) => {
+      const n = ch.id === 'why' ? WHY_CHAPTER.principles.length : ch.id === 'cant-run' ? CANT.entries.length : ch.id === 'body' ? 4 : ch.id === 'blink' ? 3 : SYSTEM.items.filter((item) => item.chapter === ch.id).length;
       return `<li><a class="pick" href="/${lang}/learn/${esc(ch.id)}/" data-chapter="${esc(ch.id)}"><span class="seq-n">${i + 1}</span>${sign(lang, ch.title)}<span class="learn-count" data-progress-for="${esc(ch.id)}">${n}</span></a></li>`;
     }).join('');
     const body = `
@@ -693,6 +694,54 @@ ${ident(lang, (id) => `/${id}/learn/body/`, `/${lang}/learn/`, ui(lang, 'backLea
     });
   }
 
+  function blinkPage(lang) {
+    const th = lang === 'th';
+    // Thai awaits native review.
+    const steps = th
+      ? ['ยกสองมือขึ้นป้องหน้า มองลำตัวส่วนบนและมือทั้งสองข้างของอีกฝ่าย', 'ฝึกกับคนที่ไว้ใจ ให้เขาขยับท่อนโฟมช้า ๆ เข้าหามือที่คุณยกขึ้น และหยุดก่อนถึงหน้า ส่วนคุณป้องหน้าแล้วถอยออก ถ้ากระพริบตาก็เป็นเรื่องปกติ', 'จบแต่ละรอบด้วยการถอยออกและมองหาทางออก ถ้าเกิดเรื่องจริง ให้ตะโกน "ช่วยด้วย!" ถอยห่างหรือใช้สิ่งของกั้น แล้วไปหาผู้คน']
+      : ['Raise both hands in front of your face. Watch the other person\'s upper body and both hands.', 'Practise with someone you trust. They slowly move a soft foam stick toward your raised hands and stop before your face. You cover up and step back. If you blink, that is normal.', 'End each round by moving away and looking for a way out. In a real situation, shout "Help!", put distance or an object between you, and go to other people.'];
+    const move = {
+      title: th ? 'กะพริบตาเมื่อหมัดมา' : 'Blinking when a punch comes',
+      steps,
+      stepPairs: steps.map((step, i) => ({
+        en: ['Raise both hands in front of your face. Watch the other person\'s upper body and both hands.', 'Practise with someone you trust. They slowly move a soft foam stick toward your raised hands and stop before your face. You cover up and step back. If you blink, that is normal.', 'End each round by moving away and looking for a way out. In a real situation, shout "Help!", put distance or an object between you, and go to other people.'][i],
+        th: ['ยกสองมือขึ้นป้องหน้า มองลำตัวส่วนบนและมือทั้งสองข้างของอีกฝ่าย', 'ฝึกกับคนที่ไว้ใจ ให้เขาขยับท่อนโฟมช้า ๆ เข้าหามือที่คุณยกขึ้น และหยุดก่อนถึงหน้า ส่วนคุณป้องหน้าแล้วถอยออก ถ้ากระพริบตาก็เป็นเรื่องปกติ', 'จบแต่ละรอบด้วยการถอยออกและมองหาทางออก ถ้าเกิดเรื่องจริง ให้ตะโกน "ช่วยด้วย!" ถอยห่างหรือใช้สิ่งของกั้น แล้วไปหาผู้คน'][i],
+      })),
+      animation: 'blinkdrill',
+    };
+    const why = th
+      ? 'การกะพริบตาเมื่อมีสิ่งที่อาจเป็นอันตรายต่อดวงตาเป็นปฏิกิริยาอัตโนมัติ ไม่ได้แปลว่าขี้ขลาด [S60] การกะพริบตาบังการมองเห็นช่วงสั้น ๆ [S89] งานวิจัยในนักมวย 13 คนพบว่าปฏิกิริยากะพริบตาเปลี่ยนเมื่อยกมือใกล้หน้า แต่ไม่ได้ทดสอบวิธีฝึกเหล่านี้หรือการต่อยจริง [S88] การมองลำตัวส่วนบนคล้ายวิธีที่นักมวยมองคู่ต่อสู้ [S90] หมัดมาเร็ว บางครั้งพอ ๆ กับเวลาตอบสนอง [S33][S90] การลืมตาไว้จึงไม่ได้รับประกันว่าจะกันหมัดได้ การอยู่ให้พ้นระยะช่วยให้มีเวลาหนี วิธีฝึกเป็นแนวทางจากการสอน'
+      : 'Blinking when something threatens the eyes is an automatic reflex, not cowardice [S60]. A blink briefly blocks part of what you see [S89]. A study of 13 boxers found their blink reflex changed when a hand was held near the face. That study did not test these drills or real punches [S88]. Watching the upper body is similar to how boxers watch an opponent [S90]. A punch can be about as fast as a simple reaction [S33][S90]. Keeping your eyes open does not guarantee you can block. Distance gives you more time to get away. The drills are coaching tradition.';
+    const body = `
+${ident(lang, (id) => `/${id}/learn/blink/`, `/${lang}/learn/`, ui(lang, 'backLearn'))}
+<main class="page">
+  <h1>${sign(lang, { en: 'Blinking when a punch comes', th: 'กะพริบตาเมื่อหมัดมา' })}</h1>
+  <p>${esc(th ? 'หน้านี้เป็นการฝึกก่อนเกิดเหตุ ไม่ใช่สิ่งที่ต้องทำตอนถูกต่อย' : 'This page is practice for beforehand. It is not what to do while a punch is coming.')}</p>
+  ${rigBlock(lang, move)}
+  <p>${esc(th ? 'ตอนฝึก อย่าตีแรงหรือเล็งไปที่หน้าและตา และอย่าใช้ไม้แข็ง ถ้าถูกคุกคามจริง อย่ายืนรอให้เขาต่อย' : 'During practice, do not hit hard or aim at the face or eyes, and do not use a hard stick. In a real threat, do not stand and wait for the punch.')}</p>
+  <p>${esc(th ? 'ถ้ากระพริบระหว่างฝึก เป็นเรื่องปกติ อย่าฝืนเบิกตา' : 'If you blink during practice, that is normal. Do not force your eyes wide open.')}</p>
+  <section class="why-works">
+    <h2>${sign(lang, uiTexts('whyWorks'))}</h2>
+    <p class="why-rating">${esc(ui(lang, 'evidenceTradition'))}</p>
+    <p>${citeText(lang, why)}</p>
+  </section>
+  <p>${citeText(lang, th ? 'ถ้าโดนที่ตา อย่าขยี้ตา และอย่าใส่คอนแทคเลนส์ ถ้าการมองเห็นเปลี่ยน ปวดตามาก ปวดหัว คลื่นไส้ หรือมีเลือดออกจากตา ให้โทร 1669 [S91]' : 'If an eye was hit, do not rub it, and do not wear contact lenses. Call 1669 if sight changes, the eye is very painful, you have a headache, you feel sick, or blood comes from the eye. [S91]').replace('[1]', '[6]')}</p>
+  <p>${citeText(lang, th ? 'ถ้าโดนที่หัว ให้พบแพทย์ ถ้าหมดสติ ปลุกไม่ตื่น ชัก หรืออาเจียนซ้ำ ให้ขอความช่วยเหลือฉุกเฉิน [S25]' : 'If the head was hit, see a doctor. Get emergency help if the person was knocked out, cannot stay awake, has a seizure, or vomits repeatedly. [S25]').replace('[1]', '[7]')}</p>
+  <p><a class="way-link" href="/${lang}/now/punched/">${ARROW}${th ? 'โดนต่อยหน้า' : 'Punched in the face'}</a></p>
+  <p><a class="way-link" href="/${lang}/learn/why/sources/">${ARROW}${th ? 'ที่มา' : 'Sources'}</a></p>
+</main>`;
+    return shell({
+      lang, langs: LANGS,
+      title: `${th ? 'กะพริบตาเมื่อหมัดมา' : 'Blinking when a punch comes'} · ${s(lang, 'siteName')}`,
+      description: 'Blinking when a punch comes',
+      body,
+      canonical: `${ORIGIN}/${lang}/learn/blink/`,
+      hreflangs: LANGS.map((l) => ({ lang: l.id, href: `${ORIGIN}/${l.id}/learn/blink/` })),
+      bodyClass: 'is-learn',
+      langHref: (l) => `/${l.id}/learn/blink/`,
+    });
+  }
+
   function bottlePage(lang) {
     const th = lang === 'th';
     const steps = th
@@ -794,6 +843,7 @@ ${ident(lang, (id) => `/${id}/someone/group/`, `/${lang}/someone/`, ui(lang, 'ba
       writeFile(path.join(DIST, lang, 'learn', 'why', 'sources', 'index.html'), whySourcesPage(lang));
       writeFile(path.join(DIST, lang, 'learn', 'cant-run', 'index.html'), cantRunPage(lang));
       writeFile(path.join(DIST, lang, 'learn', 'body', 'index.html'), bodyMapPage(lang));
+      writeFile(path.join(DIST, lang, 'learn', 'blink', 'index.html'), blinkPage(lang));
       writeFile(path.join(DIST, lang, 'now', 'bottle', 'index.html'), bottlePage(lang));
       writeFile(path.join(DIST, lang, 'someone', 'group', 'index.html'), groupPage(lang));
       for (const item of SYSTEM.items) {
