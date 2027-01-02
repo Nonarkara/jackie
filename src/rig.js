@@ -175,8 +175,8 @@
       { d: pose('run', 70, -1), a: pose('stand', 250, -1), grips: [], arrow: [100, 150, 32, 150] }
     ],
     group: [
-      { d: pose('stand', 70, 1), a: pose('stand', 230, -1), a2: pose('stand', 280, -1), prop: 'point', grips: [], arrow: null },
-      { d: pose('stand', 80, 1), a: pose('stand', 240, -1), a2: pose('stand', 290, -1), grips: [], arrow: null, call: '191' },
+      { d: pose('stand', 70, 1), a: pose('stand', 250, -1), a2: pose('stand', 300, -1), prop: 'bystander', grips: [], arrow: [96, 80, 128, 80] },
+      { d: pose('stand', 70, 1), a: pose('stand', 250, -1), a2: pose('stand', 300, -1), prop: 'bystander', grips: [], arrow: null, call: '191', phone: [148, 78] },
       { d: pose('low', 120, 1), grips: [], arrow: null, call: '1669' }
     ],
     stick: [
@@ -278,10 +278,16 @@
     if (fr.prop === 'knife' && a) html += '<rect x="' + (a.lHand[0] - 4) + '" y="' + (a.lHand[1] - 18) + '" width="6" height="28" fill="' + CORAL + '"/>';
     if (fr.prop === 'bottle' && a) html += '<rect x="' + (a.lHand[0] - 5) + '" y="' + (a.lHand[1] - 22) + '" width="8" height="26" rx="2" fill="' + CORAL + '"/>';
     if (fr.prop === 'chair') html += '<rect x="168" y="118" width="36" height="8" fill="none" stroke="' + SIGNAL + '" stroke-width="4"/><path d="M172 126v40M200 126v40" stroke="' + INK + '" stroke-width="4"/>';
+    if (fr.prop === 'bystander') html += person(pose('stand', 150, -1), '#8b93a7');
     if (fr.prop === 'bag') html += '<rect x="118" y="100" width="22" height="28" fill="' + INK + '"/>';
     if (fr.prop === 'bagdown') html += '<rect x="168" y="158" width="28" height="18" fill="' + INK + '"/>';
     if (fr.marks) fr.marks.forEach(function (m) { html += '<circle cx="' + m[0] + '" cy="' + m[1] + '" r="7" fill="' + SIGNAL + '" stroke="' + INK + '" stroke-width="2"/>'; });
-    if (fr.call) html += '<text x="250" y="48" font-size="22" font-weight="700" fill="' + INK + '">' + fr.call + '</text>';
+    if (fr.phone) {
+      html += '<rect x="' + fr.phone[0] + '" y="' + fr.phone[1] + '" width="28" height="40" rx="3" fill="' + PAPER + '" stroke="' + INK + '" stroke-width="2"/>';
+      html += '<text x="' + (fr.phone[0] + 3) + '" y="' + (fr.phone[1] + 24) + '" font-size="11" font-weight="700" fill="' + INK + '">' + fr.call + '</text>';
+    } else if (fr.call) {
+      html += '<text x="250" y="48" font-size="22" font-weight="700" fill="' + INK + '">' + fr.call + '</text>';
+    }
     (fr.grips || []).forEach(function (g) { html += grip(g[0], g[1]); });
     if (fr.arrow) html += arrow(fr.arrow[0], fr.arrow[1], fr.arrow[2], fr.arrow[3]);
     html += '</svg>';

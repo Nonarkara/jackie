@@ -3,6 +3,8 @@
  * Called from build.mjs with the shared helpers.
  */
 
+import { mirrorMap, reflexStrip, notTaughtMap } from './body-graphics.mjs';
+
 export function attachDoors(ctx) {
   const {
     STR, LANGS, ORIGIN, CONTENT, VIDEOS, AWAY, CARDS,
@@ -644,54 +646,10 @@ ${ident(lang, (id) => `/${id}/learn/cant-run/`, `/${lang}/learn/`, ui(lang, 'bac
     });
   }
 
-  function bodyFigure() {
-    return `<svg class="body-map" viewBox="0 0 220 320" role="img" aria-label="Body map">
-      <rect width="220" height="320" fill="#f7f4ec"/>
-      <circle cx="110" cy="36" r="22" fill="#0b1b3f"/>
-      <rect x="78" y="64" width="64" height="90" fill="#0b1b3f"/>
-      <rect x="48" y="70" width="24" height="78" fill="#0b1b3f"/>
-      <rect x="148" y="70" width="24" height="78" fill="#0b1b3f"/>
-      <rect x="82" y="158" width="24" height="110" fill="#0b1b3f"/>
-      <rect x="114" y="158" width="24" height="110" fill="#0b1b3f"/>
-      <circle cx="110" cy="36" r="8" fill="#ffe100"/>
-      <circle cx="110" cy="68" r="7" fill="#ffe100"/>
-      <circle cx="110" cy="100" r="8" fill="#ffe100"/>
-      <circle cx="110" cy="128" r="7" fill="#ffe100"/>
-      <circle cx="62" cy="108" r="6" fill="#ffe100"/>
-      <circle cx="158" cy="108" r="6" fill="#ffe100"/>
-      <circle cx="100" cy="168" r="6" fill="#ffe100"/>
-      <circle cx="120" cy="168" r="6" fill="#ffe100"/>
-    </svg>`;
-  }
-
-  function reflexGraphic(kind) {
-    const mark = kind === 'shout'
-      ? '<path d="M150 40c12 8 12 24 0 32" fill="none" stroke="#ffe100" stroke-width="5"/><path d="M162 32c18 12 18 36 0 48" fill="none" stroke="#ffe100" stroke-width="5"/>'
-      : kind === 'thumb'
-        ? '<circle cx="150" cy="56" r="16" fill="none" stroke="#8c1d2c" stroke-width="8"/><path d="M166 48l22-10" stroke="#ffe100" stroke-width="5"/>'
-        : kind === 'blink'
-          ? '<circle cx="168" cy="48" r="10" fill="#ffe100" stroke="#0b1b3f" stroke-width="3"/>'
-          : '<path d="M150 70h40" stroke="#ffe100" stroke-width="6"/><path d="M178 58l16 12-16 12" fill="none" stroke="#0b1b3f" stroke-width="4"/>';
-    return `<svg class="reflex-graphic" viewBox="0 0 240 110" role="img" aria-label="${kind}">
-      <rect width="240" height="110" fill="#f7f4ec"/>
-      <circle cx="48" cy="28" r="14" fill="#0b1b3f"/>
-      <rect x="34" y="46" width="28" height="40" fill="#0b1b3f"/>
-      <circle cx="188" cy="28" r="14" fill="#8c1d2c"/>
-      <rect x="174" y="46" width="28" height="40" fill="#8c1d2c"/>
-      ${mark}
-      <path d="M96 92h48" stroke="#0b1b3f" stroke-width="4"/>
-      <path d="M132 82l14 10-14 10" fill="none" stroke="#0b1b3f" stroke-width="4"/>
-    </svg>`;
-  }
-
-  function reflexCard(lang, kind, title, line, time, note) {
-    return `<section class="why-principle">
+  function reflexCard(lang, kind, title) {
+    return `<section class="reflex-block">
       <h2>${esc(title)}</h2>
-      ${reflexGraphic(kind)}
-      <p>${esc(line)}</p>
-      <p class="why-rating">${esc(time)}</p>
-      <p>${esc(note)}</p>
-      <p class="run-cue">${lang === 'th' ? 'แล้วหนี' : 'Then run'}</p>
+      ${reflexStrip(lang, kind)}
     </section>`;
   }
 
@@ -699,26 +657,22 @@ ${ident(lang, (id) => `/${id}/learn/cant-run/`, `/${lang}/learn/`, ui(lang, 'bac
     const th = lang === 'th';
     const body = `
 ${ident(lang, (id) => `/${id}/learn/body/`, `/${lang}/learn/`, ui(lang, 'backLearn'))}
-<main class="page">
+<main class="page body-page">
   <h1>${sign(lang, { en: 'Body map', th: 'แผนที่ร่างกาย' })}</h1>
   <p>${esc(th ? 'รีเฟล็กซ์มีจริงและเร็ว แต่ยังไม่มีงานวิจัยที่แสดงว่าการกระตุ้นรีเฟล็กซ์ในการถูกทำร้ายทำให้หนีได้ ระยะห่าง การหนี และการโทรขอความช่วยเหลือยังมาก่อน' : 'Reflexes are real and fast. No study shows that triggering one in an attack makes escape possible. Distance, running, and calling for help still come first.')}</p>
-  ${reflexCard(lang, 'shout', th ? 'ตะโกน' : 'Shout', th ? 'เสียงดังฉับพลันทำให้สะดุ้ง และทำให้คนอื่นหันมาสนใจ' : 'A sudden shout triggers a fast startle and can draw other people.', th ? 'เริ่มราว 65 มิลลิวินาที' : 'Onset about 65 ms', th ? 'ผลต่อการหนียังไม่ได้วัด เป็นแนวทางจากการสอน' : 'The escape effect is not measured. Coaching tradition.')}
-  ${reflexCard(lang, 'thumb', th ? 'ด้านนิ้วหัวแม่มือ' : 'Thumb side of a grip', th ? 'บิดไปทางด้านนิ้วหัวแม่มือ และใช้แรงจากลำตัว' : 'Turn toward the thumb side and use your body, not just your arm.', th ? 'แนวทางจากการสอน' : 'Coaching tradition', th ? 'ยังไม่มีงานวิจัยที่วัดการหลุดตามทิศทาง' : 'No study measured escape by direction.')}
-  ${reflexCard(lang, 'blink', th ? 'กะพริบตา' : 'Blink', th ? 'ตาหลับเองโดยรีเฟล็กซ์ คู่มือนี้ไม่สอนให้ทำร้ายดวงตา' : 'The eyes close by reflex. This manual does not teach striking the eyes.', th ? 'ราว 10–75 มิลลิวินาที' : 'About 10–75 ms', th ? 'อธิบายเท่านั้น' : 'Explain only.')}
-  ${reflexCard(lang, 'withdraw', th ? 'ชักหนี' : 'Withdrawal', th ? 'ความเจ็บทำให้แขนขาชักหนี ไม่ได้แปลว่ามือที่จับจะปล่อย' : 'Pain makes a limb pull away. That does not mean a grip will release.', th ? 'ราว 50–150 มิลลิวินาที' : 'About 50–150 ms', th ? 'อธิบายเท่านั้น' : 'Explain only.')}
+  <div class="reflex-grid">
+  ${reflexCard(lang, 'shout', th ? 'ตะโกน' : 'Shout')}
+  ${reflexCard(lang, 'thumb', th ? 'ด้านนิ้วหัวแม่มือ' : 'Thumb side of a grip')}
+  ${reflexCard(lang, 'blink', th ? 'กะพริบตา' : 'Blink')}
+  ${reflexCard(lang, 'withdraw', th ? 'ชักหนี' : 'Withdrawal')}
+  </div>
   <section class="why-principle">
     <h2>${esc(th ? 'ป้องตัวเอง' : 'Protect yourself')}</h2>
-    ${bodyFigure()}
-    <p>${esc(th ? 'ศีรษะ คอ ทางเดินหายใจ หลอดเลือดแดงคาโรติด หน้าอก ท้อง ขาหนีบ รักแร้ และหลอดเลือดที่ต้นขาด้านใน' : 'Head, neck, airway, carotid, chest, belly, groin, armpit, and the inner-thigh vessels.')}</p>
-    <p>${esc(th ? 'ป้องกันส่วนเหล่านี้ของตัวเอง และไม่ใช้เป็นจุดทำร้ายผู้อื่น' : 'Protect these on yourself. Do not target them on anyone.')}</p>
+    ${mirrorMap(lang)}
   </section>
   <section class="why-principle">
     <h2>${esc(th ? 'ไม่สอน' : 'Not taught')}</h2>
-    <svg class="reflex-graphic" viewBox="0 0 320 70" role="img" aria-label="${th ? 'ไม่สอน' : 'Not taught'}">
-      <rect width="320" height="70" fill="#f7f4ec"/>
-      ${['eye','nose','groin','knee','chest','nerve'].map((name, i) => `<g transform="translate(${16 + i * 50} 12)"><circle cx="16" cy="16" r="14" fill="none" stroke="#0b1b3f" stroke-width="3"/><path d="M8 8l16 16M24 8L8 24" stroke="#8c1d2c" stroke-width="3"/></g>`).join('')}
-    </svg>
-    <p>${esc(th ? 'ตา จมูก ขาหนีบ เข่า ลิ้นปี่ และเส้นประสาทด้านนอกเข่า จุดเหล่านี้อาจทำให้บาดเจ็บถาวร หรือไม่มีหลักฐานว่าช่วยให้หนีได้' : 'Eyes, nose, groin, knee, solar plexus, and the nerve at the outer knee. These can cause lasting harm, or there is no evidence they help you escape.')}</p>
+    ${notTaughtMap(lang)}
   </section>
   <section class="why-principle">
     <h2>${esc(th ? 'แผนภาพจุดกด' : 'About pressure-point charts')}</h2>
